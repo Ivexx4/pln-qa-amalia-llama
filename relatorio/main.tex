@@ -30,9 +30,14 @@
         \def\atitle{Meta 2 -- Resposta a Perguntas}
         \def\subdate{5/11/2026}
     \else
-        \PackageError{relatorio}
-            {Meta \metaSelecionada nao configurada}
-            {Escolhe 1 ou 2, ou configura uma nova meta.}
+        \ifnum\metaSelecionada=3
+            \def\atitle{Meta 3 -- RAG documental e otimização}
+            \def\subdate{Versão de trabalho}
+        \else
+            \PackageError{relatorio}
+                {Meta \metaSelecionada\space não configurada}
+                {Escolhe 1, 2 ou 3.}
+        \fi
     \fi
 \fi
 
@@ -46,6 +51,13 @@
 
 \begin{document}
 
+\ifnum\metaSelecionada=3
+    \begin{center}
+        {\large\bfseries \atitle}\\[0.3em]
+        \name\ (\stunum) --- \university\\
+        \coursecode\ --- \subdate
+    \end{center}
+\else
 \begin{titlepage}
     \color{Fuchsia}
     \begin{center}
@@ -61,12 +73,19 @@
 \setcounter{page}{1}
 
 \newpage
+\fi
 \color{black}
 
 \ifnum\metaSelecionada=1
     \input{meta1/main}
 \else
-    \input{meta2/main}
+    \ifnum\metaSelecionada=2
+        \input{meta2/main}
+    \else
+        \input{meta3/main}
+        \typeout{META3-BODY-PAGES=\thepage}
+        \clearpage
+    \fi
 \fi
 
 \begingroup\footnotesize\printbibliography[title={Referências}]\endgroup

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "campaign": "meta3-doe-v1",
+  "sources": "rag_sources.json",
+  "models": ["teex/amalia:q4_K_M", "llama3.1:8b"],
+  "judge_model": "qwen2.5:7b",
+  "embedding_model": "bge-m3:latest",
+  "bert_model": "PORTULAN/albertina-100m-portuguese-ptpt-encoder",
+  "seed": 42,
+  "temperature": 0,
+  "max_output_tokens": 120,
+  "num_ctx": 8192,
+  "space": {
+    "method": ["dense", "tfidf", "hybrid"],
+    "top_k": [1, 3, 5, 8],
+    "chunk_words": [128, 256, 512],
+    "overlap_words": [0, 32, 64],
+    "context_chars": [4000, 8000, 12000]
+  },
+  "reference": {"method": "dense", "top_k": 3, "chunk_words": 256, "overlap_words": 32, "context_chars": 8000},
+  "screen_per_theme": 2,
+  "initial_promotions": 3,
+  "max_hours": null,
+  "min_free_gib": 10,
+  "require_ac": true,
+  "judge_attempts": 3,
+  "failure_limit": 3
+}

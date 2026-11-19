@@ -33,8 +33,15 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--run-id", default=config.DEFAULT_RUN_ID, help="nome da experiência retomável")
     ap.add_argument("--source-run", help="experiência com previsões e vereditos já gerados; apenas para score/analyze")
     ap.add_argument("--allow-partial", action="store_true", help="permitir resultados incompletos, identificados como parciais")
-    ap.add_argument("--rag", action="store_true", help="modo experimental anterior, separado da Meta 2; não corresponde à Meta 3")
-    ap.add_argument("--rag-top-k", type=int, default=3, help="número de itens de contexto no modo experimental")
+    ap.add_argument("--rag", action="store_true", help="recuperação de documentos externos; exige --rag-index")
+    ap.add_argument("--rag-index", type=Path)
+    ap.add_argument("--rag-top-k", type=int, default=3)
+    ap.add_argument("--rag-method", choices=["dense", "tfidf", "hybrid"], default="dense")
+    ap.add_argument("--rag-context-chars", type=int, default=8000)
+    ap.add_argument("--rag-corpus", type=Path, help="corpus congelado da suite, incluindo a baseline")
+    ap.add_argument("--suite", help="nome da bateria RAG, isolada da Meta 2")
+    ap.add_argument("--question-ids", nargs="+", help="subconjunto exato, registado no manifesto")
+    ap.add_argument("--num-ctx", type=int, default=8192, help="janela usada nas experiências RAG")
     ap.add_argument("--stats", action="store_true",
                     help="apenas as tabelas estatísticas, a partir do all_results.csv já existente")
     return ap
@@ -42,7 +49,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 def _versions() -> dict:
     result = {"python": platform.python_version()}
-    for name in ("numpy", "pandas", "requests", "tqdm", "matplotlib", "torch", "bert-score", "transformers", "scipy"):
+    for name in ("numpy", "pandas", "requests", "tqdm", "matplotlib", "torch", "bert-score", "transformers", "scipy",
+                 "scikit-learn", "chromadb", "pypdf", "trafilatura"):
         try:
             result[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
@@ -50,7 +58,7 @@ def _versions() -> dict:
     return result
 
 
-def build_manifest(args, digests: dict) -> dict:
+def build_manifest(args, digests: dict, frame=None) -> dict:
     datasets = {}
     for name, path in (("train", args.train), ("test", args.test)):
         path = path.resolve()
@@ -58,12 +66,12 @@ def build_manifest(args, digests: dict) -> dict:
     modules = ["config.py", "data.py", "cache.py", "cli.py", "generation.py", "judge.py",
                "llm.py", "prompts.py", "metrics.py", "scoring.py", "analysis.py", "stats.py",
                "validation.py"]
-    if args.rag:
-        modules.append("retrieval.py")
+    if args.rag or args.suite:
+        modules.extend(["retrieval.py", "rag_index.py", "corpus.py"])
     code = {name: cache.digest_file(Path(__file__).parent / name) for name in modules}
     manifest = {
         "version": 1,
-        "mode": "rag-experimental" if args.rag else "meta2",
+        "mode": "rag" if args.rag or args.suite else "meta2",
         "datasets": datasets,
         "models": args.models,
         "judge_model": args.judge_model,
@@ -81,20 +89,32 @@ def build_manifest(args, digests: dict) -> dict:
         "versions": _versions(),
         "source_sha256": code,
     }
-    if args.rag:
-        # O recuperador experimental depende do próprio subconjunto selecionado.
-        manifest["rag"] = {"top_k": args.rag_top_k, "split": args.split, "limit": args.limit}
+    if args.rag or args.suite:
+        from .corpus import load_corpus
+        from .rag_index import load_index_manifest
+        manifest["generation"]["num_ctx"] = args.num_ctx
+        manifest["experiment"] = {"suite": args.suite or "manual", "split": args.split,
+                                  "question_ids": frame["id"].tolist() if frame is not None else args.question_ids,
+                                  "corpus_sha256": load_corpus(args.rag_corpus)["sha256"] if args.rag_corpus else None}
+        if args.rag:
+            index = load_index_manifest(args.rag_index)
+            if (manifest["experiment"]["corpus_sha256"] is not None
+                    and manifest["experiment"]["corpus_sha256"] != index["corpus_sha256"]):
+                raise ValueError("O índice não pertence ao corpus da experiência.")
+            manifest["experiment"]["corpus_sha256"] = index["corpus_sha256"]
+            manifest["rag"] = {"index": index, "method": args.rag_method, "top_k": args.rag_top_k,
+                               "context_chars": args.rag_context_chars, "rrf": 60, "candidates": 20}
     return manifest
 
 
 def validate_source_run(source_manifest: dict, manifest: dict) -> None:
     """Verifica que previsões e vereditos provêm da mesma experiência de geração."""
     fields = ("mode", "datasets", "models", "judge_model", "ollama_model_digests",
-              "ollama_url", "generation", "judgement", "rag")
+              "ollama_url", "generation", "judgement", "rag", "experiment")
     differing = [name for name in fields if source_manifest.get(name) != manifest.get(name)]
     modules = ["data.py", "cache.py", "generation.py", "judge.py", "llm.py", "prompts.py"]
-    if manifest["mode"] == "rag-experimental":
-        modules.append("retrieval.py")
+    if manifest["mode"] == "rag":
+        modules.extend(["retrieval.py", "rag_index.py", "corpus.py"])
     old_code = source_manifest.get("source_sha256", {})
     new_code = manifest["source_sha256"]
     differing.extend(name for name in modules if old_code.get(name) != new_code.get(name))
@@ -122,16 +142,27 @@ def main(argv=None) -> None:
         print("Aviso: a comparação exigida na Meta 2 requer AMALIA e pelo menos outro LLM aberto com menos de 21B parâmetros.")
     if args.judge_model in args.models:
         print("Aviso: o modelo de avaliação também consta entre os modelos avaliados.")
-    if args.rag:
-        print("Aviso: RAG experimental não cumpre os requisitos da Meta 3 e usa uma pasta separada.")
+    if args.rag and args.rag_index is None:
+        parser.error("--rag exige --rag-index documental; as respostas do dataset nunca são contexto")
+    if args.rag_index and not args.rag:
+        parser.error("--rag-index exige --rag")
+    if args.suite and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", args.suite):
+        parser.error("Nome de suite inválido")
+    if args.rag_context_chars < 1 or args.num_ctx < 256:
+        parser.error("Orçamento de contexto inválido")
+    if args.question_ids and not (args.suite or args.rag):
+        parser.error("--question-ids só pode ser usado nas experiências RAG")
     if args.stats and args.stage != "analyze":
         parser.error("--stats só pode ser usado com a fase analyze")
 
-    mode = "rag-experimental" if args.rag else "meta2"
-    run_dir = args.output_dir.resolve() / mode / args.run_id
+    mode = "rag" if args.rag or args.suite else "meta2"
+    base_dir = args.output_dir.resolve() / mode
+    if mode == "rag":
+        base_dir = base_dir / (args.suite or "manual")
+    run_dir = base_dir / args.run_id
     scope = f"{args.split}_{'limite_' + str(args.limit) if args.limit else 'todas'}"
     output_dir = run_dir / "analises" / (scope + ("_parcial" if args.allow_partial else "_completa"))
-    source_dir = args.output_dir.resolve() / mode / args.source_run if args.source_run else run_dir
+    source_dir = base_dir / args.source_run if args.source_run else run_dir
     if args.stats:
         # Não reescreve o manifesto nem as restantes tabelas: apenas a análise estatística.
         export_statistics(output_dir)
@@ -151,6 +182,10 @@ def main(argv=None) -> None:
         return
 
     df = load_data(args.train, args.test, args.split)
+    if args.question_ids:
+        if len(set(args.question_ids)) != len(args.question_ids) or not set(args.question_ids) <= set(df["id"]):
+            parser.error("Lista de perguntas repetida ou com identificadores desconhecidos")
+        df = df[df["id"].isin(args.question_ids)].sort_values("id")
     if args.limit:
         df = df.head(args.limit)
     source_manifest_path = source_dir / "manifest.json"
@@ -162,7 +197,7 @@ def main(argv=None) -> None:
             raise ValueError(f"Experiência inexistente em {source_dir}; execute generate primeiro.")
         source_manifest = json.loads(source_manifest_path.read_text(encoding="utf-8"))
         digests = source_manifest["ollama_model_digests"]
-    manifest = build_manifest(args, digests)
+    manifest = build_manifest(args, digests, df)
     if args.source_run:
         validate_source_run(source_manifest, manifest)
         manifest["source_run"] = {"id": args.source_run, "manifest_sha256": cache.digest_file(source_manifest_path)}
@@ -174,7 +209,9 @@ def main(argv=None) -> None:
 
     run = STAGES if args.stage == "all" else [args.stage]
     if "generate" in run:
-        generate(df, args.models, use_rag=args.rag, top_k=args.rag_top_k, run_dir=run_dir)
+        generate(df, args.models, use_rag=args.rag, top_k=args.rag_top_k, run_dir=run_dir,
+                 index_path=args.rag_index, method=args.rag_method, context_chars=args.rag_context_chars,
+                 num_ctx=args.num_ctx, telemetry=bool(args.suite))
     if "judge" in run:
         judge(df, args.models, args.judge_model, run_dir=run_dir, allow_partial=args.allow_partial)
     if "score" in run:

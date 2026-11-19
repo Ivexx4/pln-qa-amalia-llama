@@ -1,72 +1,45 @@
-"""Recuperação lexical de contexto para geração aumentada por recuperação (RAG)."""
+"""Recuperação de documentos externos e montagem limitada do contexto RAG."""
 from __future__ import annotations
 
 from typing import Sequence
 
-try:
-    from sklearn.feature_extraction.text import TfidfVectorizer
-    from sklearn.metrics.pairwise import cosine_similarity
-except ModuleNotFoundError as exc:  # pragma: no cover - depende do ambiente do projeto.
-    raise ModuleNotFoundError(
-        "scikit-learn é necessário para a recuperação lexical; instalar as dependências com "
-        "'python -m pip install -r requirements.txt'."
-    ) from exc
+from .rag_index import ExternalRetriever
 
 
-def build_retriever(df, top_k: int = 3):
-    """Cria um recuperador TF-IDF a partir do conjunto de perguntas."""
-    data = df.reset_index(drop=True)
-    if data.empty:
-        return {"df": data, "vectorizer": None, "embeddings": None, "top_k": top_k}
-
-    vectorizer = TfidfVectorizer(ngram_range=(1, 2), lowercase=True)
-    embeddings = vectorizer.fit_transform(data["Pergunta"].fillna("").astype(str))
-    return {"df": data, "vectorizer": vectorizer, "embeddings": embeddings, "top_k": top_k}
+def build_retriever(index_path, top_k: int = 3, method="dense"):
+    """Só aceita um índice documental persistente, nunca um dataframe QA."""
+    if index_path is None or hasattr(index_path, "columns"):
+        raise ValueError("O RAG exige um índice documental externo (--rag-index).")
+    return ExternalRetriever(index_path, top_k, method)
 
 
-def retrieve_context(question: str, retriever, top_k: int | None = None, exclude_id: str | None = None):
-    """Devolve as entradas mais semelhantes à pergunta."""
-    data = retriever["df"]
-    top_k = top_k or retriever.get("top_k", 3)
-    if data.empty:
-        return []
+def retrieve_context(question: str, retriever, top_k: int | None = None):
+    return retriever.retrieve(question, top_k)[0]
 
-    query = retriever["vectorizer"].transform([question])
-    scores = cosine_similarity(query, retriever["embeddings"])[0]
-    ranked = sorted(
-        enumerate(scores),
-        key=lambda item: item[1],
-        reverse=True,
-    )
 
-    hits = []
-    for idx, score in ranked:
-        row = data.iloc[idx]
-        if exclude_id and row.get("id") == exclude_id:
-            continue
-        if score <= 0:
-            continue
-        hits.append({
-            "Tema": row.get("Tema", ""),
-            "Pergunta": row.get("Pergunta", ""),
-            "Resposta": row.get("Resposta", ""),
-            "score": float(score),
-        })
-        if len(hits) >= top_k:
+def pack_context(context: Sequence[dict], max_chars=8000):
+    """Conta cabeçalhos e separadores; só o último excerto pode ser cortado."""
+    if max_chars < 1:
+        raise ValueError("O orçamento de contexto deve ser positivo.")
+    blocks, used = [], []
+    length = 0
+    for item in context:
+        title = item['title'].replace('\n', ' ')[:200]
+        header = f"[Excerto {len(used) + 1}: {title}; {item['label']}]\n"
+        separator = "\n\n" if blocks else ""
+        available = max_chars - length - len(separator) - len(header)
+        if available <= 0:
             break
-
-    return hits
+        text = item["text"][:available]
+        block = separator + header + text
+        blocks.append(block)
+        length += len(block)
+        used.append({**item, "sent_text": text, "truncated": len(text) < len(item["text"])})
+        if used[-1]["truncated"]:
+            break
+    return "".join(blocks), used
 
 
 def format_context(context: Sequence[dict]) -> str:
-    """Formata a recuperação para inserir no prompt do modelo."""
-    if not context:
-        return ""
-    blocks = []
-    for idx, item in enumerate(context, start=1):
-        blocks.append(
-            f"[Contexto {idx}] Tema: {item.get('Tema', '')}\n"
-            f"Pergunta: {item.get('Pergunta', '')}\n"
-            f"Resposta relevante: {item.get('Resposta', '')}"
-        )
-    return "\n\n".join(blocks)
+    """Formata apenas conteúdo proveniente de documentos externos."""
+    return pack_context(context)[0]

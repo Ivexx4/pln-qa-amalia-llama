@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "suite": "multifonte-v1",
+  "sources": "rag_sources.json",
+  "models": ["teex/amalia:q4_K_M", "llama3.1:8b"],
+  "judge_model": "qwen2.5:7b",
+  "bert_model": "PORTULAN/albertina-100m-portuguese-ptpt-encoder",
+  "embedding_model": "bge-m3:latest",
+  "seed": 42,
+  "temperature": 0,
+  "max_output_tokens": 120,
+  "num_ctx": 8192,
+  "defaults": {"method": "dense", "top_k": 3, "chunk_words": 256, "overlap_words": 32, "context_chars": 8000, "sources": "all"},
+  "experiments": [
+    {"id": "B0", "method": "none", "description": "Baseline sem contexto externo"},
+    {"id": "R0", "description": "RAG denso de referência"},
+    {"id": "R1", "top_k": 1, "description": "Efeito de um único excerto"},
+    {"id": "R2", "top_k": 5, "description": "Efeito de cinco excertos"},
+    {"id": "R3", "chunk_words": 128, "description": "Excertos pequenos"},
+    {"id": "R4", "chunk_words": 512, "description": "Excertos grandes"},
+    {"id": "R5", "overlap_words": 0, "description": "Sem sobreposição"},
+    {"id": "R6", "method": "tfidf", "description": "Recuperação lexical TF-IDF"},
+    {"id": "R7", "method": "hybrid", "description": "Fusão densa e lexical RRF"},
+    {"id": "E1", "extended": true, "context_chars": 4000, "description": "Orçamento menor de contexto"},
+    {"id": "E2", "extended": true, "context_chars": 12000, "description": "Orçamento maior de contexto"},
+    {"id": "E3", "extended": true, "sources": "wikipedia", "description": "Ablação: apenas Wikipédia"}
+  ]
+}

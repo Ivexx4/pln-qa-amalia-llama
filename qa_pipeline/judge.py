@@ -28,11 +28,16 @@ def parse_verdict(text: str) -> int | None:
     return None
 
 
-def judge(df, models, judge_model, run_dir=None, allow_partial=False):
+VERDICT_SCHEMA = {"type": "object", "properties": {"veredito": {"type": "string", "enum": ["CORRETO", "INCORRETO"]}},
+                  "required": ["veredito"], "additionalProperties": False}
+
+
+def judge(df, models, judge_model, run_dir=None, allow_partial=False, *, store=None,
+          control=None, chat_fn=None, structured=False, attempts=3):
     for model in models:
-        preds = cache.read_cache(cache.preds_path(model, run_dir))
+        preds = cache.read_cache(cache.preds_path(model, run_dir), store)
         path = cache.judge_path(model, judge_model, run_dir)
-        done = cache.read_cache(path)
+        done = cache.read_cache(path, store)
         missing = df[~df["id"].isin(preds)]
         if not missing.empty and not allow_partial:
             raise ValueError(f"Faltam {len(missing)} previsões de {model}; execute generate primeiro.")
@@ -43,9 +48,24 @@ def judge(df, models, judge_model, run_dir=None, allow_partial=False):
                 cache.validate_judgement(done[identifier], preds[identifier]["pred"], identifier)
         todo = df[df["id"].isin(preds) & ~df["id"].isin(done)]
         for _, row in tqdm(todo.iterrows(), total=len(todo), desc=f"juiz({model})"):
+            if control:
+                control()
             pred = preds[row["id"]]["pred"]
             prompt = JUDGE_PROMPT.format(q=row["Pergunta"], gold=row["Resposta"], pred=pred)
-            out = llm.chat(judge_model, [{"role": "user", "content": prompt}],
-                           max_tokens=config.JUDGE_MAX_TOKENS)
+            history = []
+            for attempt in range(attempts if structured else 1):
+                if control:
+                    control()
+                options = {"format": VERDICT_SCHEMA} if structured else {}
+                if structured and chat_fn:
+                    options["cache_attempt"] = attempt
+                out = (chat_fn or llm.chat)(judge_model, [{"role": "user", "content": prompt}],
+                                           max_tokens=config.JUDGE_MAX_TOKENS, **options)
+                history.append(out)
+                if parse_verdict(out) is not None:
+                    break
+            extra = {"attempts": history} if structured else {}
             cache.append_cache(path, {"id": row["id"], "pred_sha256": cache.digest_text(pred),
-                                      "raw": out, "judge": parse_verdict(out)})
+                                      "raw": out, "judge": parse_verdict(out), **extra}, store)
+            if control:
+                control()

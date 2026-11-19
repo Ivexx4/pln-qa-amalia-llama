@@ -1,0 +1,62 @@
+% Metodologia da campanha; resultados e interpretação permanecem condicionais.
+\section{Introdução e dados}
+A Meta 3 estende a resposta a perguntas da Meta 2 com recuperação de documentos externos (RAG), combinando memória paramétrica e evidência documental \cite{lewis_rag_2020}. O enunciado exige pelo menos um tema, uma base vetorial, os mesmos modelos e avaliação da recuperação e das respostas. Mantêm-se os 23 temas. A configuração de cada modelo é escolhida por um desenho de experiências (DOE) fracionado, apenas no treino. O objetivo é identificar a melhor configuração do plano, sem garantir um ótimo global.
+
+O dataset contém 362 perguntas de treino e 91 de teste, com tema, autor, origem HUM/LLM e resposta de referência. Os TSV são preservados. A otimização usa exclusivamente treino; duas perguntas por tema constituem uma amostra estratificada fixa de triagem, até 46 perguntas, e uma delas por tema integra o piloto. Os identificadores são congelados com seed 42. Duplicações entre divisões são assinaladas na avaliação final. O teste já foi observado na Meta 2: não é apresentado como conjunto nunca utilizado.
+
+\section{Síntese da Meta 2 e comparação controlada}
+A Meta 2 comparou AMALIA e Llama 3.1 8B com métricas lexicais e semânticas, incluindo julgamento automático. Os resultados históricos agregam 453 perguntas e têm limitações de proveniência; não são diretamente comparáveis com uma média de RAG nas 91 perguntas de teste. A nova campanha reproduz o procedimento sem contexto como baseline B0, nos mesmos modelos e perguntas das condições RAG. Preserva o prompt sem contexto, mas fixa janela de 8192 tokens, seed 42, temperatura zero e máximo de 120 tokens de saída. Não se presume identidade com as inferências históricas.
+
+AMALIA \cite{amalia_ollama} e Llama \cite{llama31_card} geram as respostas. Qwen 2.5 7B \cite{qwen25_card} atribui CORRETO/INCORRETO perante a referência, agora com saída JSON estruturada, janela 8192 e até três tentativas totais. Os outputs inválidos são preservados; falhas não são zeros. A elegibilidade exige todas as métricas finitas e vereditos válidos em todas as perguntas da fase. O modo histórico do pipeline mantém o seu comportamento original.
+
+\section{Corpus e recuperação documental}
+O catálogo explícito inclui fontes enciclopédicas e institucionais/especializadas em português e inglês. Os URLs, títulos, datas de recolha e hashes efetivamente utilizados ficam no manifesto documental e nos snapshots; o catálogo inicial não constitui prova de recolha bem-sucedida. Exige-se cobertura mínima de dois documentos distintos e dois domínios por tema, incluindo uma fonte especializada. Cobertura insuficiente bloqueia o congelamento: não se eliminam temas para contornar falhas. As fontes devem ser citadas a partir da proveniência final; a tabela de cobertura e a revisão temática permanecem pendentes até à recolha.
+
+A ingestão respeita robots.txt, redirecionamentos, limites de tamanho e timeouts. Suporta HTML via Trafilatura \cite{trafilatura}, PDF com texto via pypdf \cite{pypdf} e documentos locais explicitamente listados; não inclui OCR. Perguntas/respostas do dataset, resultados e relatórios não alimentam o índice. A base ChromaDB \cite{chroma} usa embeddings BGE-M3 \cite{bge_m3}; excertos preservam documento, fonte e posição. O corpus não muda durante a pesquisa.
+
+Comparam-se recuperação densa por cosseno, TF-IDF de unigramas/bigramas e fusão híbrida RRF \cite{rrf_2009}, com constante 60 e os primeiros 20 resultados de cada ranking. Não há filtro pelo tema da pergunta. Os excertos são delimitados como dados não confiáveis; o orçamento conta cabeçalhos e pode cortar o último excerto. Sem contexto utilizável, o RAG responde ``Não sei.''. Esta política difere da baseline e deve ser considerada na interpretação. A ablação só Wikipédia permanece disponível na bateria fixa, fora desta otimização.
+
+\section{DOE e seleção}
+\begin{center}
+\small
+\begin{tabular}{ll}
+\hline
+Fator & Níveis \\
+\hline
+Método & dense, tfidf, hybrid \\
+A: top-$k$ & 1, 3, 5, 8 \\
+B: palavras por excerto & 128, 256, 512 \\
+C: sobreposição em palavras & 0, 32, 64 \\
+D: orçamento de contexto & 4000, 8000, 12000 caracteres \\
+\hline
+\end{tabular}
+\end{center}
+O espaço fatorial completo contém $3\times4\times3\times3\times3=324$ configurações RAG por modelo, além de B0. A otimização não percorre esse espaço: avalia o desenho. Corpus, embeddings, prompts, referências e juiz são fixos. O plano é um fatorial fracionado $2^{4-1}$ de resolução IV, com $D=ABC$, nos extremos quantitativos, cruzado com os três métodos: 24 pontos. Acrescentam-se três centros operacionais R0/R6/R7 e cinco pontos OFAT R1--R5, totalizando 32 configurações distintas. A ordem é aleatorizada com seed 42. A relação definidora $I=ABCD$ implica $AB=CD$, $AC=BD$ e $AD=BC$: os efeitos exportados são exploratórios, sem atribuição independente às interações confundidas \cite{nist_fractional}.
+
+Cada ponto do plano é avaliado na amostra fixa de triagem. A ordenação usa Judge médio e, em empate, BERTScore e ID. Não há pesquisa adaptativa nem propostas fora do plano. B0 e R0 são avaliados no treino completo. Confirmam-se também no treino completo os três melhores pontos da triagem. As fases partilham resultados por pergunta, mas não médias de escopos diferentes. O vencedor é o melhor entre essas confirmações, pela mesma regra. Mantêm-se rankings separados de triagem e confirmação.
+
+No término congela-se a seleção e avaliam-se uma única vez B0 e o vencedor de cada modelo no teste. A retoma preenche apenas pontos em falta; depois do congelamento não há nova otimização. Uma paragem manual não desencadeia o teste. A finalização antecipada explícita só avalia o teste se já existir um candidato confirmado no treino completo. Há limite opcional de horas e controlo manual; não há limite de horas por omissão.
+
+\section{Avaliação e resultados}
+As respostas são avaliadas por EM, Contains, ROUGE-L \cite{lin_rouge_2004}, BERTScore F1 \cite{zhang_bertscore_2020} com Albertina PTPT \cite{santos_albertina_2024}, camada 12, e Judge. A revisão e os hashes dos pesos de Albertina são fixados. A pontuação decorre em CPU. Comparam-se RAG e B0 nas mesmas perguntas/modelos, com diferenças e IC bootstrap emparelhados a 95\% (10\,000 reamostragens, seed 42), incluindo análises por tema, autor e HUM/LLM. Grupos pequenos são sinalizados; os intervalos não incorporam toda a incerteza da seleção feita na amostra de triagem.
+
+\providecommand{\ragExpectedCampaign}{meta3-doe-v1}
+\begingroup\small
+\IfFileExists{../results/rag/\ragExpectedCampaign/exports/final.tex}{
+    \input{../results/rag/\ragExpectedCampaign/exports/final.tex}
+}{\noindent\textbf{Resultados pendentes.} Ainda não está disponível um fragmento final compatível desta campanha. As tabelas provisórias não são importadas como resultados finais.}
+\endgroup
+
+A relevância da recuperação exige anotação humana: exportam-se duas perguntas de treino por tema, para R0 e vencedores, com fontes e excertos. A coluna de relevância fica por preencher. Precisão@$k$ e MRR@$k$ só são calculadas quando toda a amostra estiver anotada; não se estima Recall global. O próprio juiz não é usado como anotador humano. \textbf{Anotação e análise de recuperação pendentes.}
+
+\section{Reprodutibilidade, erros e limitações}
+O manifesto imutável regista dados/divisões, corpus, digests dos modelos, revisão de Albertina, prompts, versões, código e protocolo. O estado mutável é separado. Checkpoints SQLite guardam cada resposta, julgamento e BERTScore; índices são criados por necessidade. As inferências só são reutilizadas com modelo/digest, mensagens e opções idênticos. São exportados tempos, tokens reportados pelo Ollama, contexto efetivo e indicadores de cache; a pré-recuperação é contabilizada separadamente. Estimativas de duração só surgem após o piloto e não garantem o custo dos restantes parâmetros.
+
+O worker Windows é sequencial, possui bloqueio, PID, heartbeat e log, e aceita pausa, retoma, paragem e finalização. Só liberta os modelos que carregou, protegendo os já residentes. Pausa em bateria ou abaixo de 10 GiB livres; o pedido de prevenção de suspensão é temporário. Uma chamada interrompida antes do checkpoint pode ser repetida. Não há instalação de arranque automático nem alteração permanente do plano de energia.
+
+\textbf{Análise de erros pendente.} Após execução, rever erros factuais, ausência de evidência, truncagem, respostas sensíveis à data e discrepâncias entre juiz e métricas. As referências podem ser discutíveis; não são corrigidas para melhorar os resultados. A mistura linguística do corpus, a cobertura temática desigual, a amostra pequena de triagem, o enviesamento do juiz e a ausência inicial de relevância humana limitam as conclusões. A seed não garante determinismo absoluto no hardware/modelos. Não se infere qualidade a partir de mera conclusão técnica da campanha.
+
+\section{Balanço e assistência por IA}
+\textbf{Conclusões pendentes.} Completar após teste final e anotação humana: ganhos e perdas por modelo/tema, relevância da recuperação, custo e limitações. O worker não reescreve esta discussão. A entrega deve manter no máximo sete páginas de corpo, excluindo referências; os exports detalhados ficam fora do corpo.
+
+A preparação do pipeline e desta estrutura teve assistência por IA no IDE, com Qoder; o histórico anterior declara também GitHub Copilot. Pedidos conhecidos incluem preparar experiências RAG com parâmetros diferentes, usar informação de vários sites em vez das respostas do dataset e alinhar a Meta 3 com o enunciado mediante otimização DOE autónoma. Os planos e o código registam as escolhas implementadas. Não foi arquivado um histórico integral de prompts e não se inventam validações humanas; a revisão académica final cabe ao autor.

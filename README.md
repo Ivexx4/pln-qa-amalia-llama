@@ -144,9 +144,116 @@ A inclusão de `stats.py` e das versões de NumPy e SciPy no manifesto altera a 
 
 O enunciado do projeto (`Projeto_Enunciado_26_27.pdf`) é fornecido pela unidade curricular e não é versionado; a cópia local está na pasta acima do repositório. Do diretório `results/` são versionados o `manifest.json` de cada experiência, o `all_results.csv` e as `tabela_*.csv` das análises; as caches `*.jsonl`, as figuras, os modelos e os ficheiros `validacao_juiz*.csv` (anotações humanas locais) ficam fora do repositório.
 
-A opção `--rag` conserva uma experiência lexical anterior em `results/rag-experimental/`, separada da Meta 2. **Não cumpre a Meta 3**: esta exige documentos sobre pelo menos um tema, uma base de dados vetorial e avaliação da recuperação. O desenvolvimento dessa etapa fica para trabalho posterior.
+### Experiências RAG com fontes externas
+
+`--rag` exige agora `--rag-index`: não recupera respostas do dataset. Os resultados antigos de `results/rag-experimental/` não são reutilizados. O novo percurso usa documentos externos, ChromaDB persistente e embeddings `bge-m3:latest` no Ollama. As respostas de referência são usadas exclusivamente pelo julgamento e pelas métricas.
+
+O catálogo `configs/rag_sources.json` contém 46 URLs iniciais para os 23 temas, de fontes institucionais/especializadas e da Wikipédia. Combina textos em português e inglês. Os URLs institucionais foram identificados em pesquisa; HTTP, permissões de recolha e extração são verificados por `prepare`. É uma coleção inicial, não uma garantia de resposta a todas as perguntas. Para adicionar PDF com texto, TXT, Markdown ou HTML local, copiar o objeto `local_source_example` para a lista `sources` e preencher o caminho e os metadados. Caminhos relativos partem da pasta do catálogo. Nunca adicionar datasets, resultados ou relatórios QA. A licença de um projeto de código não concede direitos sobre todos os conteúdos dos sites.
+
+Instalar as dependências atualizadas e garantir o modelo de embeddings:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+ollama pull bge-m3:latest
+```
+
+A sequência abaixo é explícita: `plan` e `run` sem `--execute` não usam rede, não chamam modelos e não escrevem resultados. `prepare` descarrega documentos e calcula embeddings; as restantes fases só usam a coleção congelada.
+
+```powershell
+# Inspecionar o piloto: 23 perguntas, B0/R0 e dois modelos
+.\.venv\Scripts\python.exe scripts\rag_experiments.py plan --profile pilot
+
+# Após rever/adicionar fontes: recolher documentos e criar índices
+.\.venv\Scripts\python.exe scripts\rag_experiments.py prepare
+
+# Verificação funcional; estes resultados não servem para selecionar parâmetros
+.\.venv\Scripts\python.exe scripts\rag_experiments.py run --profile pilot --execute
+
+# Exploração das nove configurações no treino e comparação com B0
+.\.venv\Scripts\python.exe scripts\rag_experiments.py run --split train --execute
+.\.venv\Scripts\python.exe scripts\rag_experiments.py summarize --split train
+.\.venv\Scripts\python.exe scripts\rag_experiments.py select
+
+# Teste apenas com B0 e a configuração selecionada para cada modelo
+.\.venv\Scripts\python.exe scripts\rag_experiments.py run --split test --execute
+.\.venv\Scripts\python.exe scripts\rag_experiments.py summarize --split test
+
+# Exportar a amostra, preencher relevance com 0/1 e só depois pontuar
+.\.venv\Scripts\python.exe scripts\rag_experiments.py export-retrieval
+.\.venv\Scripts\python.exe scripts\rag_experiments.py score-retrieval
+```
+
+`configs/rag_experiments.json` define B0 (sem RAG), R0 (denso: k=3, 256 palavras, sobreposição 32), k=1/5, excertos de 128/512 palavras, sobreposição zero, TF-IDF e fusão híbrida RRF. `--profile extended` acrescenta orçamentos de 4000/12000 caracteres e a ablação apenas Wikipédia; as runs alargadas estão desativadas por omissão, mas `prepare` deixa os índices correspondentes preparados. O orçamento normal é 8000 caracteres, contando cabeçalhos; caracteres/palavras não são tokens. O número de excertos efetivamente enviado e a truncagem são registados.
+
+`--configs B0 R0 R6` limita as runs de treino; `--stage generate|judge|score|analyze` permite executar fases separadas. `select` exige resultados completos do perfil escolhido e usa Judge médio nas perguntas válidas comuns, com desempate por BERTScore e ID. Os identificadores das perguntas usadas são registados. O teste não aceita escolha manual de configurações. Temperatura 0 e seed 42 reduzem a variabilidade, sem garantir determinismo absoluto. Num corpus sem evidência o RAG pode abster-se, ao contrário da baseline; esta diferença de política deve ser reconhecida no relatório.
+
+Resultados em `results/rag/multifonte-v1/`: previsões com proveniência por run, `summaries/train/` e `summaries/test/` com CSV/LaTeX/gráficos e `retrieval_evaluation/annotations.csv` para anotação humana. Precisão@k e MRR@k só são calculados após anotação completa da amostra; não se estima Recall global sem referências de recuperação completas. Latências incluem efeitos de cache, registados separadamente. Os intervalos por tema devem ser interpretados com cautela quando `n<30`.
+
+Documentos, snapshots, falhas, cobertura e índices ficam em `data/rag/` e não são versionados. Falhas de recolha ou cobertura mínima insuficiente bloqueiam as runs completas; consultar `corpus.json`/`coverage.csv`, corrigir as fontes e repetir `prepare`. Depois de uma preparação concluída, alterações a código, configuração, modelos ou dados exigem outro `--suite` em todos os comandos. Não há atualização silenciosa do corpus nem reutilização de resultados incompatíveis.
 
 O relatório apresenta os resultados completos de `principal-ptpt`, com BERTScore calculado usando Albertina a partir das previsões e dos vereditos de `principal`. Os resultados históricos diretamente em `results/` são distintos e não têm proveniência suficiente para confirmar o prompt do juiz.
+
+## Meta 3: otimização por DOE
+
+O percurso `scripts/rag_optimize.py` mantém a bateria fixa acima operacional. A configuração está em `configs/rag_optimization.json`. O espaço completo tem 324 candidatos RAG por modelo (dense/TF-IDF/hybrid, k=1/3/5/8, excertos de 128/256/512 palavras, sobreposição 0/32/64 e contexto de 4000/8000/12000 caracteres), mas a otimização não o percorre. O plano é um DOE de resolução IV (`D=ABC`): 24 pontos extremos, três centros operacionais e cinco pontos OFAT, 32 configurações distintas, por ordem aleatória com seed 42. As interações `AB=CD`, `AC=BD`, `AD=BC` são confundidas; os efeitos exportados são exploratórios.
+
+```powershell
+# Só leitura: não recolhe fontes, não chama modelos, não escreve resultados
+.\.venv\Scripts\python.exe scripts\rag_optimize.py plan
+
+# Recolha validada, piloto B0/R0 e, se válido, o plano DOE
+.\.venv\Scripts\python.exe scripts\rag_optimize.py start --execute --background
+.\.venv\Scripts\python.exe scripts\rag_optimize.py status
+
+# Pedidos cooperativos; resume relança um processo independente
+.\.venv\Scripts\python.exe scripts\rag_optimize.py pause
+.\.venv\Scripts\python.exe scripts\rag_optimize.py resume --execute --background
+.\.venv\Scripts\python.exe scripts\rag_optimize.py stop
+
+# Encerramento antecipado explícito, com seleção e teste dos confirmados
+.\.venv\Scripts\python.exe scripts\rag_optimize.py finalize --execute --background
+
+# Com o worker parado: regenerar exports e pontuar anotações completas
+.\.venv\Scripts\python.exe scripts\rag_optimize.py summarize
+```
+
+Usar `--campaign nome-novo` em todos os comandos para separar campanhas. Caminhos personalizados (`--config`, `--train`, `--test`, `--rag-dir`, `--output-dir`) devem ser repetidos na retoma. Alterações a código, dados, catálogo, dependências ou digests depois do congelamento exigem outra campanha. Não editar TSV, prompts, referências ou fontes para melhorar uma campanha já iniciada. Falhas de fontes ficam em `artifacts/rag/corpora/<hash>/corpus.json` e `coverage.csv`; resolver os URLs antes do congelamento, sem contornar robots.txt ou eliminar temas.
+
+O piloto usa uma pergunta por tema e a triagem duas, ambas apenas do treino. Cada ponto do DOE é avaliado nessa triagem. B0/R0 e os três melhores pontos da triagem são confirmados no treino completo. O vencedor é o melhor **confirmado**, por Judge, BERTScore e ID. Repetições reutilizam checkpoints e não contam como experiências novas. O teste não entra na pesquisa.
+
+A paragem normal ocorre quando o plano está avaliado e os promovidos confirmados, ou por limite opcional de horas. Não há limite de horas por omissão. Não há lotes adaptativos nem propostas fora do plano. Só a conclusão normal ou `finalize` congelam a seleção e avaliam B0+vencedor de cada modelo no teste, uma vez. `finalize` exige já um candidato confirmado. `pause` e `stop` são retomáveis e não disparam o teste. Se o limite de horas chegar antes de haver candidatos confirmados para todos os modelos, o worker pausa com diagnóstico em vez de inventar vencedores. Após iniciar o teste não é possível voltar a otimizar a mesma campanha. Três falhas persistentes pausam com causa visível; incompatibilidades de proveniência bloqueiam imediatamente.
+
+### Operação, custos e recuperação
+
+O processo Windows é independente do IDE, com bloqueio exclusivo do SO, PID, heartbeat a cada cinco segundos e `worker.log` persistente. `status` mostra fase, modelo, candidato, progresso da fase, melhor confirmado/paciência e estimativa de um candidato completo a partir do piloto, sem prever antecipadamente quantos lotes serão necessários. Consultar também `worker_lock`: um PID/heartbeat antigo não prova que o worker continua vivo. Pausa/paragem são verificadas entre perguntas, tentativas e batches; uma chamada em curso é guardada antes de sair. O timeout HTTP de inferência é 600 s por tentativa (mais eventuais tempos de ligação/limpeza); o timeout de socket não é um prazo absoluto se o servidor continuar a enviar dados. Recolha tem timeout de 30 s por pedido e redirecionamentos limitados. BERTScore CPU/compilação de índice podem prolongar a espera até ao ponto de controlo seguinte. Não terminar à força para uma pausa normal.
+
+A campanha exige alimentação elétrica e pelo menos 10 GiB livres. O pedido temporário de prevenção de suspensão só dura enquanto o worker está ativo; não muda o plano de energia, não impede encerramentos e não instala arranque automático. Há uma inferência de cada vez; só os modelos carregados pelo worker são descarregados, protegendo os residentes no início. Albertina corre em CPU; não é instalado CUDA. O custo pode ser elevado: 32 pontos de triagem em cada um dos dois modelos, além de B0/R0 e de até três confirmações no treino completo. Há geração e julgamento por pergunta (até três outputs de juiz, cada pedido com retentativas HTTP limitadas), embeddings, memória dos índices e BERTScore. A GPU de 8 GB pode exigir offload gerido pelo Ollama; não são alterados parâmetros silenciosamente para contornar falta de memória.
+
+Resultados em `results/rag/<campanha>/`: manifesto imutável `campaign.json`, estado `state.json`, checkpoints transacionais `checkpoints.sqlite3`, caches por candidato, manifestos/tabelas separados por fase e `selection.json` congelado. Previsões, julgamentos e BERTScore são guardados por pergunta; uma chamada interrompida antes de persistir pode repetir-se. As caches de inferência exigem modelo/digest, mensagens e opções idênticos, preservando metadados de recuperação específicos do candidato. Não copiar apenas tabelas para tentar retomar: preservar toda a pasta local e os índices/snapshots. Fazer cópias com o worker parado; evitar sincronizar SQLite em escrita entre PCs.
+
+`exports/` contém inventário de candidatos não avaliados/provisórios/completos/falhados, rankings `screen`/`full`, DOE, efeitos exploratórios, evolução, custos e comparação com B0. Médias da triagem não são misturadas com confirmação/teste. Diferenças e IC bootstrap a 95% são emparelhados por pergunta/modelo, incluindo tema, autor e HUM/LLM. Tokens/latências de inferências reutilizadas são identificados; `retrieval_prefetch_seconds` contém o custo de recuperação prévia, separado da leitura cacheada durante a geração. Um resultado baixo não implica falha técnica.
+
+Na conclusão exporta-se `retrieval_evaluation/annotations.csv`: duas perguntas de treino por tema, para R0 e vencedores. Preencher apenas `relevance` com 0/1; repetir `summarize` calcula Precisão@k/MRR@k só quando a anotação estiver completa, preservando o ficheiro humano. Esta tarefa continua pendente para a entrega, embora não bloqueie a otimização. O juiz automático não substitui a relevância humana.
+
+### Relatório e checklist do enunciado
+
+`relatorio/main.tex` aceita `metaSelecionada=3`; `relatorio/meta3/main.tex` contém metodologia e pendências, com cabeçalho compacto. Não altera os textos das Metas 1/2. O relatório importa apenas `exports/final.tex` da campanha selecionada; resultados provisórios, discussão e conclusões não são escritos pelo worker. A comparação controlada usa nova B0 nas mesmas 91 perguntas de teste, não a média histórica das 453. Assinalam-se duplicações e a utilização anterior do teste na Meta 2.
+
+- [x] Implementação de corpus externo, base vetorial e mesmos dois LLMs.
+- [x] Variação de parâmetros, seleção só no treino e comparação emparelhada.
+- [x] Avaliação de respostas e exportação para relevância humana.
+- [ ] Recolha/piloto/campanha reais concluídos e documentados.
+- [ ] Anotação humana completa, resultados, análise de erros e conclusões revistas.
+- [ ] Revisão final do limite de sete páginas de corpo, referências e entrega sem pesos.
+
+Verificar código e compilar as três metas sem sobrescrever PDFs anteriores:
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv\Scripts\python.exe scripts\verificar_relatorios.py
+```
+
+Os PDFs e logs de verificação ficam em `relatorio/build/meta1`, `meta2` e `meta3`; o script verifica o limite do corpo da Meta 3. A assistência da presente extensão por Qoder e os pedidos conhecidos são declarados no relatório, sem inventar um histórico integral de prompts.
 
 ## Uso de ferramentas de assistência
 

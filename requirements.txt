@@ -10,3 +10,7 @@ scipy==1.18.1
 # No Windows foi instalado 2.15.0+cpu; sem o sufixo, o pip escolhe o wheel da plataforma.
 torch==2.15.0
 tqdm==4.70.1
+# Ingestão e base vetorial das experiências RAG externas.
+chromadb==1.5.9
+pypdf==6.21.4
+trafilatura==2.3.1

@@ -55,7 +55,9 @@ def ensure_manifest(run_dir: Path, manifest: dict) -> None:
     path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def read_cache(path: Path) -> dict:
+def read_cache(path: Path, store=None) -> dict:
+    if store is not None:
+        return store.records(str(Path(path).resolve()))
     records = {}
     if not path.exists():
         return records
@@ -72,10 +74,23 @@ def read_cache(path: Path) -> dict:
     return records
 
 
-def append_cache(path: Path, rec: dict) -> None:
+def append_cache(path: Path, rec: dict, store=None) -> None:
+    if store is not None:
+        store.put(str(Path(path).resolve()), rec["id"], rec)
+        return
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as stream:
         stream.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+
+def export_cache(path: Path, store) -> None:
+    """Publica uma fotografia JSONL completa, sem expor uma última linha truncada."""
+    records = read_cache(path, store)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    temporary.write_text("".join(json.dumps(records[key], ensure_ascii=False) + "\n"
+                                 for key in sorted(records)), encoding="utf-8")
+    temporary.replace(path)
 
 
 def validate_prediction(record: dict, question: str, identifier: str) -> None:
