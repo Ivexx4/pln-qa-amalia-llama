@@ -80,6 +80,7 @@
     </requires>
     <requires type="editable">
       <file>References.bib</file>
+      <file>rag.bib</file>
     </requires>
   </external>
 </requests>
