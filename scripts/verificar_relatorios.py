@@ -12,6 +12,11 @@ def main():
         out = root / "build" / f"meta{meta}"
         out.mkdir(parents=True, exist_ok=True)
         name = f"verificacao-meta{meta}"
+        # Remove the PDF from any previous run so pdflatex does not pause
+        # for interactive confirmation when rewriting an existing file.
+        prev_pdf = out / f"{name}.pdf"
+        if prev_pdf.exists():
+            prev_pdf.unlink()
         tex = ["pdflatex", "-interaction=nonstopmode", "-halt-on-error", "-file-line-error",
                f"-output-directory={out}", f"-jobname={name}", rf"\def\metaSelecionada{{{meta}}}\input{{main.tex}}"]
         commands = [tex, ["biber", "--input-directory", str(out), "--output-directory", str(out), name], tex, tex]

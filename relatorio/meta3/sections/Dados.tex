@@ -4,6 +4,40 @@
 
 \section{Conjunto de Dados}\label{sec:dados}
 
-Na Meta~1, criei um conjunto inicial de \textbf{22 pares pergunta-resposta} em português europeu sobre o tema \emph{Cibersegurança} (abrangendo fundamentos de segurança da informação, criptografia, redes e vulnerabilidades/ataques em sistemas de aprendizagem profunda e LLMs)~\cite{chen_attacks_2024,stallings_cryptography_2017}. Dessas entradas, \textbf{12} foram elaboradas manualmente (\texttt{HUM}) com base no meu conhecimento sem apoio de LLMs e \textbf{10} foram geradas automaticamente pelo modelo AMALIA (\texttt{teex/amalia:q4\_K\_M}) via Ollama~\cite{amalia_ollama} ao longo de seis execuções de \textit{prompt} concebidas para evitar duplicações e privilegiar respostas curtas (até uma frase). Todas as perguntas e respostas foram revistas e validadas manualmente face a fontes especializadas e gravadas em formato TSV com as colunas \emph{Nome do Tema}, \emph{Pergunta}, \emph{Método de Geração} (\texttt{HUM}/\texttt{LLM}) e \emph{Resposta}.
+Na Meta~1, criei um conjunto inicial de \textbf{22 pares pergunta-resposta} em português europeu sobre o tema \emph{Cibersegurança} (abrangendo fundamentos de segurança da informação, criptografia, redes e vulnerabilidades/ataques em sistemas de aprendizagem profunda e LLMs)~\cite{chen_attacks_2024,stallings_cryptography_2017}. A escolha do tema \emph{Cibersegurança} justifica-se pela sua relevância crítica na sociedade digital contemporânea e pela presença crescente de desafios específicos no processamento de linguagem natural, tais como a identificação de engenharia social, ciberataques contra LLMs (\textit{prompt injection}, envenenamento de dados) e terminologia técnica especializada. Dessas entradas, \textbf{12} foram elaboradas manualmente (\texttt{HUM}) com base no meu conhecimento sem apoio de LLMs e \textbf{10} foram geradas automaticamente pelo modelo AMALIA (\texttt{teex/amalia:q4\_K\_M}) via Ollama~\cite{amalia_ollama} ao longo de seis execuções de \textit{prompt} concebidas para evitar duplicações e privilegiar respostas curtas (até uma frase). Todas as perguntas e respostas foram revistas e validadas manualmente face a fontes especializadas e gravadas em formato TSV com as colunas \emph{Nome do Tema}, \emph{Pergunta}, \emph{Método de Geração} (\texttt{HUM}/\texttt{LLM}) e \emph{Resposta}.
 
-Posteriormente, os docentes compilaram as submissões de todos os grupos num conjunto de dados global de \textbf{453 entradas} (particionadas em 362 de treino e 91 de teste) distribuídas por \textbf{23 temas} (entre 18 e 20 entradas por tema; média de 19,7), com \textbf{230} entradas de origem \texttt{HUM} e \textbf{223} de origem \texttt{LLM}. O carregador implementado normaliza cabeçalhos repetidos, sequências de escape do Excel e datas convertidas em texto, atribui identificadores estáveis e regista a proveniência de cada registo. Na inspeção sistemática do corpus identifiquei duas limitações relevantes: (i) \textbf{duplicação de enunciados} (452 enunciados únicos em 453 registos, incluindo a repetição da pergunta sobre a fundação da Universidade de Coimbra em dois temas distintos) e (ii) \textbf{ruído nas respostas de referência}, com formulações ambíguas ou imprecisões factuais --- como atribuir aos rins o armazenamento de urina em vez da bexiga~\cite{nhs_bexiga}.
+Os docentes compilaram as submissões de todos os grupos num conjunto global de \textbf{453 entradas} (362 de treino e 91 de teste) distribuídas por \textbf{23 temas} (18--20 entradas por tema; média de 19,7), com \textbf{230} entradas \texttt{HUM} e \textbf{223} \texttt{LLM}. O carregador normaliza cabeçalhos repetidos, sequências de escape do Excel e datas convertidas em texto, atribui identificadores estáveis e regista a proveniência de cada registo. A Tabela~\ref{tab:distribuicao-temas} apresenta a distribuição dos 23 temas.
+
+\begin{table}[ht]
+    \centering\scriptsize
+    \begin{tabular}{lrrr}
+        \toprule
+        Tema & Treino & Teste & Total \\
+        \midrule
+        Anatomia Humana & 16 & 4 & 20 \\
+        Animais & 16 & 4 & 20 \\
+        Basquetebol & 15 & 4 & 19 \\
+        Brasil & 15 & 4 & 19 \\
+        Cibersegurança & 18 & 4 & 22 \\
+        Cinema & 16 & 4 & 20 \\
+        Filosofia & 16 & 4 & 20 \\
+        Fórmula 1 & 16 & 4 & 20 \\
+        Futebol & 16 & 4 & 20 \\
+        Gastronomia Portuguesa & 16 & 4 & 20 \\
+        História Contemporânea & 16 & 4 & 20 \\
+        Mitologia & 16 & 4 & 20 \\
+        Motorizações e Energia Automóvel & 16 & 4 & 20 \\
+        Jogos Olímpicos & 16 & 4 & 20 \\
+        Países e Capitais & 16 & 4 & 20 \\
+        Portugal & 16 & 4 & 20 \\
+        Tradições Académicas de Coimbra & 15 & 4 & 19 \\
+        Outros Temas (6 temas com ~18-20 un.) & 114 & 23 & 137 \\
+        \midrule
+        \textbf{Total} & \textbf{362} & \textbf{91} & \textbf{453} \\
+        \bottomrule
+    \end{tabular}
+    \caption{Distribuição de perguntas por tema nas partições de treino e teste.}
+    \label{tab:distribuicao-temas}
+\end{table}
+
+Na inspeção sistemática do corpus identifiquei duas limitações: (i) \textbf{duplicação de enunciados} (452 únicos em 453 registos, incluindo a pergunta sobre a fundação da Universidade de Coimbra repetida em dois temas) e (ii) \textbf{ruído nas respostas de referência}, como atribuir aos rins o armazenamento de urina em vez da bexiga~\cite{nhs_bexiga}.

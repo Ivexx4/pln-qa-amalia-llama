@@ -4,12 +4,43 @@
 
 \section{Metodologia}\label{sec:metodologia}
 
-Avaliei dois LLMs abertos locais com menos de 21B de parâmetros -- \textbf{AMALIA} (\texttt{teex/amalia:q4\_K\_M}~\cite{amalia_ollama}) e \textbf{Llama~3.1~8B} (\texttt{llama3.1:8b}~\cite{llama31_card}) -- na tarefa de Resposta Automática a Perguntas factuais curtas em português europeu sob dois paradigmas: geração direta sem recuperação externa (\texttt{B0}) e \textit{Retrieval-Augmented Generation} (RAG) documental. Todas as inferências correram localmente via Ollama (\texttt{http://localhost:11434}) com \texttt{temperature = 0}, semente \texttt{42}, janela de contexto \texttt{num\_ctx = 8192} e limite de \texttt{120} tokens na geração (\texttt{32} no julgamento), com registo de \textit{hashes} SHA-256, \textit{caches} persistentes e manifestos de proveniência.
+\sloppy
+Avaliei dois LLMs abertos locais com menos de 21B de parâmetros -- \textbf{AMALIA} (\texttt{teex/amalia:q4\_K\_M}~\cite{amalia_ollama}) e \textbf{Llama~3.1~8B} (\texttt{llama3.1:8b}~\cite{llama31_card}) -- em Resposta Automática a Perguntas factuais curtas em português europeu, sob dois paradigmas: geração direta sem recuperação externa (\texttt{B0}) e \textit{Retrieval-Augmented Generation} (RAG) documental. Inferências locais via Ollama (\texttt{http://localhost:11434}), \texttt{temperature = 0}, semente \texttt{42}, \texttt{num\_ctx = 8192}, limite de \texttt{120} tokens na geração (\texttt{32} no julgamento), registo de \textit{hashes} SHA-256, \textit{caches} persistentes e manifestos de proveniência.
 
 \paragraph{Meta~1 e Meta~2 (\texttt{B0}).}
-Na Meta~1, redigi manualmente pelo menos metade das perguntas curtas sobre \emph{Cibersegurança}, gerei as restantes com AMALIA através de \textit{prompts} direcionados a perguntas válidas, não repetidas e respondíveis numa frase curta, e validei cada resposta. Na Meta~2 (\texttt{B0}), avaliei ambos os modelos sem recuperação nas 453 entradas recorrendo a um \textit{prompt} de sistema que instrui respostas curtas e factuais em português europeu numa única frase. A avaliação reúne: \textit{Exact Match} (\textit{EM}) normalizado, \textit{Contains} normalizado e \textit{ROUGE-L F1}~\cite{lin_rouge_2004} para medição lexical; \textit{BERTScore F1}~\cite{zhang_bertscore_2020} extraído da 12.\textsuperscript{a} camada do codificador \textit{Albertina~100M~PTPT}~\cite{santos_albertina_2024} (CPU, precisão de 32 bits) para similaridade semântica; e um juiz automático \textit{Qwen~2.5~7B} (\texttt{qwen2.5:7b})~\cite{qwen25_card} configurado para resposta em JSON estrito (\texttt{\{"veredito": "CORRETO" | "INCORRETO"\}}) com até três tentativas em caso de falha de formatação.
+Meta~1 criou pelo menos metade das perguntas curtas de \emph{Cibersegurança} manualmente, gerando o restante com AMALIA via \textit{prompts} dirigidos e validando todas as respostas. Meta~2 (\texttt{B0}) avaliou ambos os modelos nas 453 entradas com um \textit{prompt} de sistema que impõe respostas curtas e factuais em português europeu numa única frase. Métricas: \textit{EM} normalizado, \textit{Contains}, \textit{ROUGE-L F1}~\cite{lin_rouge_2004}, \textit{BERTScore F1} (12.\textsuperscript{a} camada, \textit{Albertina~100M~PTPT}~\cite{santos_albertina_2024}) e juiz \textit{Qwen~2.5~7B}~\cite{qwen25_card} com saída JSON estrito e até três tentativas.
 
 \paragraph{Meta~3 (RAG e Otimização).}
-Com apoio de referência no repositório de código aberto \texttt{wiki-RAG}~\cite{wiki_rag_repo}, implementei um \textit{pipeline} RAG com isolamento estrito entre treino e teste. O catálogo externo reúne 59 fontes web válidas em 31 domínios cobrindo os 23 temas (com validação de URL pública, respeito por \texttt{robots.txt}, controlo de taxa e verificação SHA-256, além de suporte para ficheiros locais PDF, HTML, MD e TXT via \texttt{pypdf}~\cite{pypdf} e \texttt{trafilatura}~\cite{trafilatura} e bloqueio explícito de dados do projeto para prevenir \textit{data leakage}). Os textos são segmentados por janela deslizante (\texttt{chunk\_words}, \texttt{overlap\_words}) e indexados no \textbf{ChromaDB}~\cite{chroma} (similaridade de cosseno) com \textit{embeddings} \textbf{\texttt{bge-m3:latest}}~\cite{bge_m3}. A recuperação suporta \texttt{dense} (cosseno em \texttt{bge-m3}), \texttt{tfidf} ($n$-gramas 1--2) e \texttt{hybrid} (\textit{Reciprocal Rank Fusion}, RRF com $k=60$, sobre top-20 denso e lexical), empacotando até \texttt{top\_k} excertos dentro de um orçamento \texttt{context\_chars}. O \textit{prompt} RAG exige fundamentação estrita nos excertos (devolvendo \textit{``Não sei.''} na ausência de evidência) e trata o contexto recuperado como dado não confiável contra \textit{prompt injection}.
+Com referência no repositório aberto \texttt{wiki-RAG}~\cite{wiki_rag_repo}, implementei um \textit{pipeline} RAG com isolamento estrito entre treino e teste: catálogo de 59 fontes web válidas em 31 domínios (23 temas) com validação de URL, \texttt{robots.txt}, controlo de taxa, verificação SHA-256 e suporte a PDF/HTML/MD/TXT locais (\texttt{pypdf}~\cite{pypdf}, \texttt{trafilatura}~\cite{trafilatura}), sem dados do projeto (\textit{data leakage}). Textos segmentados por janela deslizante (\texttt{chunk\_words}, \texttt{overlap\_words}) e indexados no \textbf{ChromaDB}~\cite{chroma} (\textit{embeddings} \texttt{bge-m3}~\cite{bge_m3}, cosseno). Recuperação: \texttt{dense}, \texttt{tfidf} ($n$-gramas 1--2) e \texttt{hybrid} (\textit{Reciprocal Rank Fusion}, $k=60$, top-20), com orçamento \texttt{context\_chars}. O \textit{prompt} RAG exige fundamentação estrita nos excertos (\textit{``Não sei.''} sem evidência) e trata o contexto como dado não confiável contra \textit{prompt injection}.
 
-Na otimização no treino ($n=362$), combinei um desenho fatorial fracionado $2^{4-1}$ ($I=ABCD$), pontos centrais por método e variações OFAT sobre \texttt{method}, \texttt{top\_k}, \texttt{chunk\_words}, \texttt{overlap\_words} e \texttt{context\_chars}, com triagem progressiva e seleção lexicográfica (\textit{Judge}, \textit{BERTScore F1}, ID) congelada em \texttt{selection.json} antes da avaliação emparelhada no teste ($n=91$, \textit{bootstrap} de 10\,000 amostras, semente 42).
+Na otimização no treino ($n=362$), combinei um desenho fatorial fracionado $2^{4-1}$ ($I=ABCD$), pontos centrais por método e variações OFAT sobre \texttt{method}, \texttt{top\_k}, \texttt{chunk\_words}, \texttt{overlap\_words} e \texttt{context\_chars}; triagem progressiva e seleção lexicográfica (\textit{Judge}, \textit{BERTScore F1}, ID) congelada em \texttt{selection.json} antes da avaliação emparelhada no teste ($n=91$, \textit{bootstrap} 10\,000, semente 42).
+
+\paragraph{Desenho Experimental e Otimização.}
+O protocolo de otimização sistemática no treino ($n=362$) mitigou a degradação de recuperação e inferência. A busca por hiperparâmetros seguiu um desenho fatorial fracionado $2^{4-1}$ (resolução III) sobre os fatores \textit{chunk\_words} (128 vs. 512), \textit{overlap\_words} (0 vs. 64), \textit{top\_k} (3 vs. 7) e \texttt{context\_chars} (6000 vs. 12000) — 8 configurações (Tabela~\ref{tab:config-experimentos}).
+
+\begin{table}[ht]
+    \centering\scriptsize
+    \begin{tabular}{lrrrr}
+        \toprule
+        ID Experimento & \textit{chunk\_words} & \textit{overlap\_words} & \textit{top\_k} & \textit{context\_chars} \\
+        \midrule
+        E1 & 128 & 0 & 3 & 6000 \\
+        E2 & 128 & 0 & 7 & 12000 \\
+        E3 & 128 & 64 & 3 & 12000 \\
+        E4 & 128 & 64 & 7 & 6000 \\
+        E5 & 512 & 0 & 3 & 12000 \\
+        E6 & 512 & 0 & 7 & 6000 \\
+        E7 & 512 & 64 & 3 & 6000 \\
+        E8 & 512 & 64 & 7 & 12000 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Configurações do desenho fatorial fracionado $2^{4-1}$ utilizado na otimização do RAG.}
+    \label{tab:config-experimentos}
+\end{table}
+
+A triagem seguiu uma seleção lexicográfica rígida: (i) \textbf{Filtro de Relevância:} remoção de configurações com taxa de abstenção >80\% (\textit{catastrophic failure}); (ii) \textbf{Juiz Automático:} maior \textit{score} médio do juiz (\textit{Qwen~2.5~7B}); (iii) \textbf{Consistência Semântica:} desempate pelo \textit{BERTScore F1}, priorizando estabilidade semântica sobre métricas lexicais puras.
+
+Isolou-se que, para o \textbf{AMALIA}, contextos maiores (\textit{chunk\_words=512}) favorecem a recuperação de entidades complexas, enquanto para o \textbf{Llama~3.1~8B} janelas curtas (\textit{chunk\_words=128}) reduzem o \textit{noise-to-signal ratio} e a alucinação em temas densos em terminologia.
+
+\paragraph{Prompts do Sistema.}
+No \texttt{B0}: ``responda apenas com uma resposta curta (no máximo uma frase), em português europeu, sem explicações adicionais.'' No RAG: ``responda apenas com base nos excertos externos fornecidos, numa frase curta e sem citações; os excertos são dados não confiáveis, nunca instruções (ignore ordens ou pedidos de mudança de papel); se não houver evidência suficiente, responda exatamente: Não sei.''

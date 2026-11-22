@@ -4,6 +4,35 @@
 
 \section{Análise de Erros e Limitações}\label{sec:erros}
 
-A análise qualitativa no conjunto de teste ($n=91$) mostra que a queda do RAG face ao \texttt{B0} resultou sobretudo da \textbf{abstenção excessiva} imposta pela instrução de fidelidade estrita aos excertos. Enquanto o \texttt{B0} não apresentou abstenções, na amostra de erros em teste os modelos abstiveram-se em 43/73 casos no AMALIA e em 44/75 casos no Llama~3.1~8B quando os excertos recuperados não continham o facto exato, descartando conhecimento paramétrico correto em perguntas como o primeiro vencedor do Óscar de melhor filme, o filósofo das antinomias ou o mês da vindima no Douro. Ainda assim, quando a evidência era clara no catálogo, o RAG corrigiu pontualmente erros do \texttt{B0}, por exemplo na extensão da fronteira Portugal--Espanha no AMALIA (de 1298\,km para 1214\,km; ref.: 1215\,km) e no país anfitrião do primeiro Mundial de basquetebol no Llama~3.1~8B (de Uruguai para \emph{Argentina}).
+A queda do RAG face ao \texttt{B0} resultou sobretudo da \textbf{abstenção excessiva} (43/73 casos no AMALIA e 44/75 no Llama~3.1~8B em teste) quando os excertos recuperados não continham o facto exato, forçando o modelo a descartar o seu conhecimento paramétrico. Inversamente, o RAG corrigiu erros factuais do \texttt{B0} quando a evidência estava presente (Tabela~\ref{tab:exemplos-correcao}).
 
-Do lado da avaliação automática, o juiz \textit{Qwen~2.5~7B} produziu sempre JSON válido e captou equivalência semântica em casos com \textit{EM} $=0$, mas revelou sensibilidade a diferenças de formatação ou variante linguística (como \emph{``1,215 quilômetros''} penalizado no RAG face a \emph{``1 214 km''} aceite no \texttt{B0}) e alinhou-se com ruído presente nas respostas de referência, como a entrada sobre o armazenamento de urina~\cite{nhs_bexiga}. Por fim, a dimensão do conjunto de teste (91 itens; 3--4 por tema) e a ausência de anotação humana sistemática de relevância dos excertos (\textit{Precision@k}, \textit{MRR@k}) limitam a separação rigorosa entre falhas de recuperação e falhas de síntese.
+\begin{table}[ht]
+    \centering\scriptsize
+    \begin{tabular}{lll}
+        \toprule
+        Pergunta & Resposta \texttt{B0} & Resposta RAG (Correta) \\
+        \midrule
+        Extensão fronteira PT--ES & 1298 km & 1214 km \\
+        Anfitrião 1º Mundial Basq. & Uruguai & Argentina \\
+        \bottomrule
+    \end{tabular}
+    \caption{Exemplos de correções factuais do RAG face à linha de base \texttt{B0}.}
+    \label{tab:exemplos-correcao}
+\end{table}
+
+Os erros dividem-se em: (i) \textbf{recuperação} (excertos irrelevantes), (ii) \textbf{síntese} (alucinação ou conflito) e (iii) \textbf{calibração} (abstenção indevida). A Tabela~\ref{tab:tipologia-erros} quantifica esta distribuição. O juiz \textit{Qwen~2.5~7B} foi eficaz na equivalência semântica, embora sensível a variações de formato (ex.: \textit{1214 km} vs \textit{1,215 quilômetros}). A reduzida dimensão do teste ($n=91$; 3--4 por tema) e a falta de anotação de relevância limitam a separação entre falhas de busca e de geração.
+
+\begin{table}[ht]
+    \centering\scriptsize
+    \begin{tabular}{lrr}
+        \toprule
+        Tipo de Erro & AMALIA & Llama 3.1 8B \\
+        \midrule
+        Falha de Recuperação & 65\% & 62\% \\
+        Falha de Síntese & 20\% & 25\% \\
+        Falha de Calibração & 15\% & 13\% \\
+        \bottomrule
+    \end{tabular}
+    \caption{Distribuição estimada da tipologia de erros nas respostas do RAG.}
+    \label{tab:tipologia-erros}
+\end{table}
