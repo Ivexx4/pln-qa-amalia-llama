@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.12)  18 NOV 2026 23:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.12)  22 NOV 2026 04:52
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1253,116 +1253,35 @@ Package: mdwlist 1996/05/02 1.1 Various list-related things
 Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \@enLab=\toks54
 )
-(c:/texlive/2026/texmf-dist/tex/latex/minted/minted.sty
-Package: minted 2026/03/03 v3.8.0 Yet another Pygments shim for LaTeX
-
-(c:/texlive/2026/texmf-dist/tex/generic/catchfile/catchfile.sty
-Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
-)
-(c:/texlive/2026/texmf-dist/tex/latex/fvextra/fvextra.sty
-Package: fvextra 2026/02/25 v1.14.0 fvextra - extensions and patches for fancyv
-rb
-
-(c:/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
-Package: fancyvrb 2026/04/16 4.6a verbatim text (tvz,hv)
-\FV@CodeLineNo=\count494
-\FV@InFile=\read5
-\FV@TabBox=\box92
-\c@FancyVerbLine=\count495
-\FV@StepNumber=\count496
-\FV@OutFile=\write5
-)
-(c:/texlive/2026/texmf-dist/tex/latex/upquote/upquote.sty
-Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
-tim
-
-(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty
-Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
-))
-(c:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty
-Package: lineno 2026/03/08 line numbers on paragraphs v5.9
-\linenopenalty=\count497
-\output=\toks55
-\linenoprevgraf=\count498
-\linenumbersep=\dimen318
-\linenumberwidth=\dimen319
-\c@linenumber=\count499
-\c@pagewiselinenumber=\count500
-\c@LN@truepage=\count501
-\c@internallinenumber=\count502
-\c@internallinenumbers=\count503
-\quotelinenumbersep=\dimen320
-\bframerule=\dimen321
-\bframesep=\dimen322
-\bframebox=\box93
-\@LN@amsmath@ams@eqpen=\count504
-)
-\c@FancyVerbWriteLine=\count505
-\c@FancyVerbBufferLine=\count506
-\c@FV@TrueTabGroupLevel=\count507
-\c@FV@TrueTabCounter=\count508
-\FV@TabBox@Group=\box94
-\FV@bgcolorstructbox=\box95
-\FV@TmpLength=\skip160
-\c@FV@HighlightLinesStart=\count509
-\c@FV@HighlightLinesStop=\count510
-\FV@LoopCount=\count511
-\FV@NCharsBox=\box96
-\FV@BreakIndent=\dimen323
-\FV@BreakIndentNChars=\count512
-\FV@BreakSymbolSepLeft=\dimen324
-\FV@BreakSymbolSepLeftNChars=\count513
-\FV@BreakSymbolSepRight=\dimen325
-\FV@BreakSymbolSepRightNChars=\count514
-\FV@BreakSymbolIndentLeft=\dimen326
-\FV@BreakSymbolIndentLeftNChars=\count515
-\FV@BreakSymbolIndentRight=\dimen327
-\FV@BreakSymbolIndentRightNChars=\count516
-\c@FancyVerbLineBreakLast=\count517
-\FV@LineBox=\box97
-\FV@LineIndentBox=\box98
-\c@FV@BreakBufferDepth=\count518
-\FV@LineWidth=\dimen328
-)
-(c:/texlive/2026/texmf-dist/tex/latex/latex2pydata/latex2pydata.sty
-Package: latex2pydata 2026/02/25 v0.7.0 latex2pydata - write data to file in Py
-thon literal format
-)
-(c:/texlive/2026/texmf-dist/tex/latex/pgfopts/pgfopts.sty
-Package: pgfopts 2014/07/10 v2.1a LaTeX package options with pgfkeys
-\pgfopts@list@add@a@toks=\toks56
-\pgfopts@list@add@b@toks=\toks57
-)
-\c@minted@FancyVerbLineTemp=\count519
-\@float@every@listing=\toks58
-\c@listing=\count520
-)
 (c:/texlive/2026/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
 Package: matlab-prettifier 2014/06/19 v0.3 A package for prettyprinting Matlab 
 source code
 
+(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
-\lst@mode=\count521
-\lst@gtempboxa=\box99
-\lst@token=\toks59
-\lst@length=\count522
-\lst@currlwidth=\dimen329
-\lst@column=\count523
-\lst@pos=\count524
-\lst@lostspace=\dimen330
-\lst@width=\dimen331
-\lst@newlines=\count525
-\lst@lineno=\count526
-\lst@maxwidth=\dimen332
+\lst@mode=\count494
+\lst@gtempboxa=\box92
+\lst@token=\toks55
+\lst@length=\count495
+\lst@currlwidth=\dimen318
+\lst@column=\count496
+\lst@pos=\count497
+\lst@lostspace=\dimen319
+\lst@width=\dimen320
+\lst@newlines=\count498
+\lst@lineno=\count499
+\lst@maxwidth=\dimen321
 
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
-\c@lstnumber=\count527
-\lst@skipnumbers=\count528
-\lst@framebox=\box100
+\c@lstnumber=\count500
+\lst@skipnumbers=\count501
+\lst@framebox=\box93
 )
 (c:/texlive/2026/texmf-dist/tex/latex/listings/listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
@@ -1375,39 +1294,39 @@ Package: listings 2025/11/14 1.11b (Carsten Heinz)
     but found:
         2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
-\netBracketCount@mlpr=\count529
-\blkLvl@mlpr=\count530
-\blkLvlAtClassdef@mlpr=\count531
-\emHeight@mlpr=\skip161
-\jayDepth@mlpr=\skip162
-\sectionRuleOffset@mlpr=\skip163
-\toks@mlpr=\toks60
+\netBracketCount@mlpr=\count502
+\blkLvl@mlpr=\count503
+\blkLvlAtClassdef@mlpr=\count504
+\emHeight@mlpr=\skip160
+\jayDepth@mlpr=\skip161
+\sectionRuleOffset@mlpr=\skip162
+\toks@mlpr=\toks56
 ) (c:/texlive/2026/texmf-dist/tex/latex/framed/framed.sty
 Package: framed 2011/10/22 v 0.96: framed or shaded text with page breaks
-\OuterFrameSep=\skip164
-\fb@frw=\dimen333
-\fb@frh=\dimen334
-\FrameRule=\dimen335
-\FrameSep=\dimen336
+\OuterFrameSep=\skip163
+\fb@frw=\dimen322
+\fb@frh=\dimen323
+\FrameRule=\dimen324
+\FrameSep=\dimen325
 )
 (c:/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 
-\f@nch@headwidth=\skip165
-\f@nch@offset@elh=\skip166
-\f@nch@offset@erh=\skip167
-\f@nch@offset@olh=\skip168
-\f@nch@offset@orh=\skip169
-\f@nch@offset@elf=\skip170
-\f@nch@offset@erf=\skip171
-\f@nch@offset@olf=\skip172
-\f@nch@offset@orf=\skip173
-\f@nch@height=\skip174
-\f@nch@footalignment=\skip175
-\f@nch@widthL=\skip176
-\f@nch@widthC=\skip177
-\f@nch@widthR=\skip178
-\@temptokenb=\toks61
+\f@nch@headwidth=\skip164
+\f@nch@offset@elh=\skip165
+\f@nch@offset@erh=\skip166
+\f@nch@offset@olh=\skip167
+\f@nch@offset@orh=\skip168
+\f@nch@offset@elf=\skip169
+\f@nch@offset@erf=\skip170
+\f@nch@offset@olf=\skip171
+\f@nch@offset@orf=\skip172
+\f@nch@height=\skip173
+\f@nch@footalignment=\skip174
+\f@nch@widthL=\skip175
+\f@nch@widthC=\skip176
+\f@nch@widthR=\skip177
+\@temptokenb=\toks57
 )
 (c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
 Package: placeins 2005/04/18  v 2.2
@@ -1425,81 +1344,16 @@ LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
 
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd
 File: upsy.fd 2001/06/04 font definitions for U/psy.
-))
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.sty
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.tex Bootstrap'ing: catcodes,
-docmode, (c:/texlive/2026/texmf-dist/tex/generic/xypic/xyrecat.tex)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xyidioms.tex)
-
- Xy-pic version 3.8.9 <2013/10/06>
- Copyright (c) 1991-2013 by Kristoffer H. Rose <krisrose@tug.org> and others
- Xy-pic is free software: see the User's Guide for details.
-
-Loading kernel: messages; fonts; allocations: state,
-\X@c=\dimen337
-\Y@c=\dimen338
-\U@c=\dimen339
-\D@c=\dimen340
-\L@c=\dimen341
-\R@c=\dimen342
-\Edge@c=\toks62
-\X@p=\dimen343
-\Y@p=\dimen344
-\U@p=\dimen345
-\D@p=\dimen346
-\L@p=\dimen347
-\R@p=\dimen348
-\Edge@p=\toks63
-\X@origin=\dimen349
-\Y@origin=\dimen350
-\X@xbase=\dimen351
-\Y@xbase=\dimen352
-\X@ybase=\dimen353
-\Y@ybase=\dimen354
-\X@min=\dimen355
-\Y@min=\dimen356
-\X@max=\dimen357
-\Y@max=\dimen358
-\lastobjectbox@=\box101
-\zerodotbox@=\box102
-\almostz@=\dimen359
- direction,
-\d@X=\dimen360
-\d@Y=\dimen361
-\K@=\count532
-\KK@=\count533
-\Direction=\count534
-\K@dXdY=\dimen362
-\K@dYdX=\dimen363
-\xyread@=\read6
-\xywrite@=\write6
-\csp@=\count535
-\quotPTK@=\dimen364
-
-utility macros; pictures: \xy, positions,
-\swaptoks@@=\toks64
-\connectobjectbox@@=\box103
- objects,
-\styletoks@=\toks65
- decorations;
-kernel objects: directionals, circles, text; options; algorithms: directions,
-edges, connections;  Xy-pic loaded)
-(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty
-Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
-)
-Package: xy 2013/10/06 Xy-pic version 3.8.9
-
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xypdf.tex
- Xy-pic option: PDF driver v.1.7 loaded)))
+)))
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
 Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
-\csq@reset=\count536
-\csq@gtype=\count537
-\csq@glevel=\count538
-\csq@qlevel=\count539
-\csq@maxlvl=\count540
-\csq@tshold=\count541
-\csq@ltx@everypar=\toks66
+\csq@reset=\count505
+\csq@gtype=\count506
+\csq@glevel=\count507
+\csq@qlevel=\count508
+\csq@maxlvl=\count509
+\csq@tshold=\count510
+\csq@ltx@everypar=\toks58
 
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def
 File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
@@ -1509,7 +1363,7 @@ Package csquotes Info: ... configuration file loaded successfully.
 
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg
 File: csquotes.cfg 
-))
+)) (./details.tex)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
@@ -1518,42 +1372,42 @@ Package csquotes Info: Redefining alias 'default' -> 'portuguese'.
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.aux
 Package babel Info: 'portuguese' activates 'portuges' shorthands.
-(babel)             Reported on input line 12.
+(babel)             Reported on input line 11.
 )
 \openout1 = `verificacao-meta2.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 47.
+LaTeX Font Info:    ... okay on input line 47.
 
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count542
-\scratchdimen=\dimen365
-\scratchbox=\box104
-\nofMPsegments=\count543
-\nofMParguments=\count544
-\everyMPshowfont=\toks67
-\MPscratchCnt=\count545
-\MPscratchDim=\dimen366
-\MPnumerator=\count546
-\makeMPintoPDFobject=\count547
-\everyMPtoPDFconversion=\toks68
+\scratchcounter=\count511
+\scratchdimen=\dimen326
+\scratchbox=\box94
+\nofMPsegments=\count512
+\nofMParguments=\count513
+\everyMPshowfont=\toks59
+\MPscratchCnt=\count514
+\MPscratchDim=\dimen327
+\MPnumerator=\count515
+\makeMPintoPDFobject=\count516
+\everyMPtoPDFconversion=\toks60
 ) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -1579,16 +1433,16 @@ Package biblatex Info: ... file 'verificacao-meta2.bbl' found.
 
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.bbl)
-Package biblatex Info: Reference section=0 on input line 52.
-Package biblatex Info: Reference segment=0 on input line 52.
-Package hyperref Info: Link coloring OFF on input line 52.
+Package biblatex Info: Reference section=0 on input line 47.
+Package biblatex Info: Reference segment=0 on input line 47.
+Package hyperref Info: Link coloring OFF on input line 47.
 
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.out)
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.out)
-\@outlinefile=\write7
-\openout7 = `verificacao-meta2.out'.
+\@outlinefile=\write5
+\openout5 = `verificacao-meta2.out'.
 
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: listings package is loaded.
@@ -1614,13 +1468,13 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
 Couldn't patch \deferred@thm@head!
-LaTeX Info: Redefining \microtypecontext on input line 52.
-Package microtype Info: Applying patch `item' on input line 52.
-Package microtype Info: Applying patch `toc' on input line 52.
-Package microtype Info: Applying patch `eqnum' on input line 52.
-Package microtype Info: Applying patch `footnote' on input line 52.
-Package microtype Info: Applying patch `verbatim' on input line 52.
-LaTeX Info: Redefining \microtypesetup on input line 52.
+LaTeX Info: Redefining \microtypecontext on input line 47.
+Package microtype Info: Applying patch `item' on input line 47.
+Package microtype Info: Applying patch `toc' on input line 47.
+Package microtype Info: Applying patch `eqnum' on input line 47.
+Package microtype Info: Applying patch `footnote' on input line 47.
+Package microtype Info: Applying patch `verbatim' on input line 47.
+LaTeX Info: Redefining \microtypesetup on input line 47.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1635,37 +1489,11 @@ Package microtype Info: No adjustment of character kerning.
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-\c@lstlisting=\count548
-LaTeX Font Info:    Trying to load font information for U+msa on input line 52.
-
-
-(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
-File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
-File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
-)
-LaTeX Font Info:    Trying to load font information for U+msb on input line 52.
-
-
-(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
-File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
-File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
-)
-LaTeX Font Info:    Trying to load font information for U+stmry on input line 5
-2.
-
-(c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg
-File: mt-eur.cfg 2006/07/31 v1.1 microtype config. file: AMS Euler Roman (RS)
-)
-Package xypdf Info: Line width: 0.47998pt on input line 52.
+\c@lstlisting=\count517
 <FCTUC.png, id=27, 3066.45625pt x 1083.04625pt>
 File: FCTUC.png Graphic file (type png)
 <use FCTUC.png>
-Package pdftex.def Info: FCTUC.png  used on input line 64.
+Package pdftex.def Info: FCTUC.png  used on input line 53.
 (pdftex.def)             Requested size: 341.43306pt x 120.58974pt.
  [1
 
@@ -1678,7 +1506,31 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 )
-(./meta2/sections/Resultados.tex) (./meta2/sections/Erros_e_Limitacoes.tex
+(./meta2/sections/Resultados.tex
+LaTeX Font Info:    Trying to load font information for U+msa on input line 3.
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
+File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 3.
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
+File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
+)
+LaTeX Font Info:    Trying to load font information for U+stmry on input line 3
+.
+
+(c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg
+File: mt-eur.cfg 2006/07/31 v1.1 microtype config. file: AMS Euler Roman (RS)
+))
+(./meta2/sections/Erros_e_Limitacoes.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
@@ -1686,10 +1538,6 @@ been already used, duplicate ignored
 l.1 \section
             {Erros e Limitações} [1{c:/texlive/2026/texmf-dist/fonts/enc/dvip
 s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]
-runsystem(latexminted cleantemp  --timestamp 20261118234207Z FA7448D9185FDD7716
-6F16973FC8152F)...executed safely (allowed).
-
-
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.aux)
  ***********
@@ -1703,13 +1551,13 @@ Package logreq Info: Writing requests to 'verificacao-meta2.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 46629 strings out of 467349
- 907533 string characters out of 5419862
- 2000242 words of memory out of 5000000
- 74838 multiletter control sequences out of 15000+600000
- 653215 words of font info for 160 fonts, out of 8000000 for 9000
+ 41702 strings out of 467349
+ 783913 string characters out of 5419862
+ 1747040 words of memory out of 5000000
+ 69961 multiletter control sequences out of 15000+600000
+ 652342 words of font info for 155 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 103i,8n,100p,1099b,1638s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 103i,8n,100p,1099b,1636s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/tex
 live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/
 texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist
@@ -1723,7 +1571,7 @@ exmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/
 fonts/type1/public/cm-super/sftt1095.pfb><c:/texlive/2026/texmf-dist/fonts/type
 1/public/cm-super/sftt1200.pfb>
 Output written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PL
-N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458543 bytes).
+N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458604 bytes).
 PDF statistics:
  141 PDF objects out of 1000 (max. 8388607)
  104 compressed objects within 2 object streams

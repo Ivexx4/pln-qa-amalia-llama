@@ -28,3 +28,12 @@ data/rag/**/_cache/
 !results/meta3/**/comparacao_*.csv
 !results/meta3/**/efeito_*.csv
 *.patch
+
+# Ficheiros pesados: índices vetoriais e bases de dados regeneráveis
+artifacts/rag/indexes/**/*.sqlite3
+artifacts/rag/indexes/**/*.jsonl
+data/rag/indexes/**/*.sqlite3
+data/rag/indexes/**/*.jsonl
+**/*.zip
+!results/meta3/**/test.zip
+**/*.sqlite3

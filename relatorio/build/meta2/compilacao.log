@@ -210,16 +210,8 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf))
 (c:/texlive/2026/texmf-dist/tex/latex/mdwtools/mdwlist.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/minted/minted.sty
-(c:/texlive/2026/texmf-dist/tex/generic/catchfile/catchfile.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/fvextra/fvextra.sty
-(c:/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/upquote/upquote.sty
-(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/latex2pydata/latex2pydata.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/pgfopts/pgfopts.sty))
 (c:/texlive/2026/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
+(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty)
@@ -235,112 +227,64 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/pifont.sty
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upzd.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd))
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.sty
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.tex Bootstrap'ing: catcodes,
-docmode, (c:/texlive/2026/texmf-dist/tex/generic/xypic/xyrecat.tex)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xyidioms.tex)
-
- Xy-pic version 3.8.9 <2013/10/06>
- Copyright (c) 1991-2013 by Kristoffer H. Rose <krisrose@tug.org> and others
- Xy-pic is free software: see the User's Guide for details.
-
-Loading kernel: messages; fonts; allocations: state, direction,
-utility macros; pictures: \xy, positions, objects, decorations;
-kernel objects: directionals, circles, text; options; algorithms: directions,
-edges, connections;  Xy-pic loaded)
-(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xypdf.tex
- Xy-pic option: PDF driver v.1.7 loaded)))
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd)))
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def)
-(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg))
-No file verificacao-meta2.aux.
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg)) (./details.tex)
+(C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
+meta2/verificacao-meta2.aux)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 ) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
 (c:/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/portuguese.lbx)
-No file verificacao-meta2.bbl.
+(C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
+meta2/verificacao-meta2.bbl)
+(C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
+meta2/verificacao-meta2.out)
+(C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
+meta2/verificacao-meta2.out)
 (c:/texlive/2026/texmf-dist/tex/latex/caption/ltcaption.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape.sty
 (c:/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
 (c:/texlive/2026/texmf-dist/tex/latex/graphics/lscape.sty)))
 Couldn't patch \deferred@thm@head!
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg) [1{c:/texlive/2026/
+texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
+enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
+(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex)
+(./meta2/sections/Resultados.tex
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg) [1{c:/texlive/2026/
-texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
-enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
-(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex
-
-LaTeX Warning: Citation 'lin_rouge_2004' on page 1 undefined on input line 7.
-
-
-LaTeX Warning: Citation 'zhang_bertscore_2020' on page 1 undefined on input lin
-e 7.
-
-
-LaTeX Warning: Citation 'santos_albertina_2024' on page 1 undefined on input li
-ne 7.
-
-) (./meta2/sections/Resultados.tex
-
-LaTeX Warning: Reference `tab:resultados-globais' on page 1 undefined on input 
-line 3.
-
-) (./meta2/sections/Erros_e_Limitacoes.tex
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg))
+(./meta2/sections/Erros_e_Limitacoes.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.1 \section
             {Erros e LimitaÃ§Ãµes} [1{c:/texlive/2026/texmf-dist/fonts/enc/dvip
-s/cm-super/cm-super-ts1.enc}]
-
-LaTeX Warning: Citation 'nhs_bexiga' on page 2 undefined on input line 5.
-
-) (./meta2/sections/Conclusao.tex)) [2]
-
-LaTeX Warning: Empty bibliography on input line 91.
-
-[3]
+s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
-meta2/verificacao-meta2.aux)
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `verificacao-meta2.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                verificacao-meta2
-(biblatex)                and rerun LaTeX afterwards.
-
- )
+meta2/verificacao-meta2.aux) )
 (see the transcript file for additional information)<c:/texlive/2026/texmf-dist
 /fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public
-/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/
-sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.p
+/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/
+sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1095.p
 fb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/tex
 live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/
 texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb><c:/texlive/2026/texmf-dist
 /fonts/type1/public/cm-super/sfrm2488.pfb><c:/texlive/2026/texmf-dist/fonts/typ
-e1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/
-cm-super/sftt1200.pfb>
+e1/public/cm-super/sfti1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/
+cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/s
+ftt1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pf
+b>
 Output written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PL
-N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 393480 bytes).
+N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458604 bytes).
 Transcript written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº An
 o\PLN\relatorio\build\meta2/verificacao-meta2.log".
 INFO - This is Biber 2.21
@@ -351,8 +295,8 @@ INFO - Processing section 0
 INFO - Looking for bibtex file 'References.bib' for section 0
 INFO - LaTeX decoding ...
 INFO - Found BibTeX data source 'References.bib'
-INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
 INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
 INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
 INFO - No sort tailoring available for locale 'pt-PT'
 INFO - Writing 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\meta2\verificacao-meta2.bbl' with encoding 'UTF-8'
@@ -569,16 +513,8 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf))
 (c:/texlive/2026/texmf-dist/tex/latex/mdwtools/mdwlist.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/minted/minted.sty
-(c:/texlive/2026/texmf-dist/tex/generic/catchfile/catchfile.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/fvextra/fvextra.sty
-(c:/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/upquote/upquote.sty
-(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/latex2pydata/latex2pydata.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/pgfopts/pgfopts.sty))
 (c:/texlive/2026/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
+(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty)
@@ -594,26 +530,10 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/pifont.sty
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upzd.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd))
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.sty
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.tex Bootstrap'ing: catcodes,
-docmode, (c:/texlive/2026/texmf-dist/tex/generic/xypic/xyrecat.tex)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xyidioms.tex)
-
- Xy-pic version 3.8.9 <2013/10/06>
- Copyright (c) 1991-2013 by Kristoffer H. Rose <krisrose@tug.org> and others
- Xy-pic is free software: see the User's Guide for details.
-
-Loading kernel: messages; fonts; allocations: state, direction,
-utility macros; pictures: \xy, positions, objects, decorations;
-kernel objects: directionals, circles, text; options; algorithms: directions,
-edges, connections;  Xy-pic loaded)
-(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xypdf.tex
- Xy-pic option: PDF driver v.1.7 loaded)))
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd)))
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def)
-(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg)) (./details.tex)
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.aux)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -632,37 +552,27 @@ meta2/verificacao-meta2.out)
 (c:/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
 (c:/texlive/2026/texmf-dist/tex/latex/graphics/lscape.sty)))
 Couldn't patch \deferred@thm@head!
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg) [1{c:/texlive/2026/
+texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
+enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
+(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex)
+(./meta2/sections/Resultados.tex
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg) [1{c:/texlive/2026/
-texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
-enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
-(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex)
-(./meta2/sections/Resultados.tex) (./meta2/sections/Erros_e_Limitacoes.tex
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg))
+(./meta2/sections/Erros_e_Limitacoes.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.1 \section
             {Erros e LimitaÃ§Ãµes} [1{c:/texlive/2026/texmf-dist/fonts/enc/dvip
-s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]Python não foi encontrado; executar sem argumentos para instalar a partir da Microsoft Store ou desativar este atalho a partir de Definições > Aplicações > Definições avançadas da aplicação > Aliases de execução de aplicações.
-C:\texlive\2026\bin\windows\runscript.tlu:933: command failed with exit code 9009:
-python.exe c:\texlive\2026\texmf-dist\scripts\minted\latexminted.py "cleantemp"  "--timestamp" "20261118234203Z" "FA7448D9185FDD77166F16973FC8152F"
-system returned with code 9009
-
+s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
-meta2/verificacao-meta2.aux)
-
-LaTeX Warning: There were undefined references.
-
-
-Package biblatex Warning: Please rerun LaTeX.
-
- )
+meta2/verificacao-meta2.aux) )
 (see the transcript file for additional information)<c:/texlive/2026/texmf-dist
 /fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public
@@ -677,7 +587,7 @@ cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/s
 ftt1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pf
 b>
 Output written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PL
-N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458543 bytes).
+N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458604 bytes).
 Transcript written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº An
 o\PLN\relatorio\build\meta2/verificacao-meta2.log".
 This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex)
@@ -892,16 +802,8 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/mdframed/md-frame-0.mdf))
 (c:/texlive/2026/texmf-dist/tex/latex/mdwtools/mdwlist.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/minted/minted.sty
-(c:/texlive/2026/texmf-dist/tex/generic/catchfile/catchfile.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/fvextra/fvextra.sty
-(c:/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/upquote/upquote.sty
-(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/lineno/lineno.sty))
-(c:/texlive/2026/texmf-dist/tex/latex/latex2pydata/latex2pydata.sty)
-(c:/texlive/2026/texmf-dist/tex/latex/pgfopts/pgfopts.sty))
 (c:/texlive/2026/texmf-dist/tex/latex/matlab-prettifier/matlab-prettifier.sty
+(c:/texlive/2026/texmf-dist/tex/latex/base/textcomp.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/listings.sty
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstpatch.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty)
@@ -917,26 +819,10 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/pifont.sty
 (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upzd.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd))
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.sty
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xy.tex Bootstrap'ing: catcodes,
-docmode, (c:/texlive/2026/texmf-dist/tex/generic/xypic/xyrecat.tex)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xyidioms.tex)
-
- Xy-pic version 3.8.9 <2013/10/06>
- Copyright (c) 1991-2013 by Kristoffer H. Rose <krisrose@tug.org> and others
- Xy-pic is free software: see the User's Guide for details.
-
-Loading kernel: messages; fonts; allocations: state, direction,
-utility macros; pictures: \xy, positions, objects, decorations;
-kernel objects: directionals, circles, text; options; algorithms: directions,
-edges, connections;  Xy-pic loaded)
-(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifpdf.sty)
-(c:/texlive/2026/texmf-dist/tex/generic/xypic/xypdf.tex
- Xy-pic option: PDF driver v.1.7 loaded)))
+(c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd)))
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def)
-(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg))
+(c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg)) (./details.tex)
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.aux)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
@@ -955,28 +841,25 @@ meta2/verificacao-meta2.out)
 (c:/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
 (c:/texlive/2026/texmf-dist/tex/latex/graphics/lscape.sty)))
 Couldn't patch \deferred@thm@head!
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg) [1{c:/texlive/2026/
+texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
+enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
+(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex)
+(./meta2/sections/Resultados.tex
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
-(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg) [1{c:/texlive/2026/
-texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/
-enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta2/main.tex
-(./meta2/sections/Introducao.tex) (./meta2/sections/Dados_e_Metodologia.tex)
-(./meta2/sections/Resultados.tex) (./meta2/sections/Erros_e_Limitacoes.tex
+(c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg))
+(./meta2/sections/Erros_e_Limitacoes.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.1 \section
             {Erros e LimitaÃ§Ãµes} [1{c:/texlive/2026/texmf-dist/fonts/enc/dvip
-s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]Python não foi encontrado; executar sem argumentos para instalar a partir da Microsoft Store ou desativar este atalho a partir de Definições > Aplicações > Definições avançadas da aplicação > Aliases de execução de aplicações.
-C:\texlive\2026\bin\windows\runscript.tlu:933: command failed with exit code 9009:
-python.exe c:\texlive\2026\texmf-dist\scripts\minted\latexminted.py "cleantemp"  "--timestamp" "20261118234207Z" "FA7448D9185FDD77166F16973FC8152F"
-system returned with code 9009
-
+s/cm-super/cm-super-ts1.enc}]) (./meta2/sections/Conclusao.tex)) [2] [3]
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PLN\relatorio\build\
 meta2/verificacao-meta2.aux) )
 (see the transcript file for additional information)<c:/texlive/2026/texmf-dist
@@ -993,6 +876,6 @@ cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/s
 ftt1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pf
 b>
 Output written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº Ano\PL
-N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458543 bytes).
+N\relatorio\build\meta2/verificacao-meta2.pdf" (4 pages, 458604 bytes).
 Transcript written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3Âº An
 o\PLN\relatorio\build\meta2/verificacao-meta2.log".
