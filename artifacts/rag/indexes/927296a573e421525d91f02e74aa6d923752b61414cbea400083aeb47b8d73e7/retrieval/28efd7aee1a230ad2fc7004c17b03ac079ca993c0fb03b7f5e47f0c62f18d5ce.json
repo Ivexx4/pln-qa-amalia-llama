@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "tfidf",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5b35e3267cd5445801ff7e86265a810de722c077abd22c28cf88166a106a08f8",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 6540,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte | 1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a primeira Constituição republicana.\nA lei eleitoral determinava que apenas os cidadãos alfabetizados e os chefes de família maiores de 21 anos poderiam votar.\nAproveitando o facto de a lei não especificar que apenas os cidadãos do sexo masculino tinham capacidade eleitoral, Carolina Beatriz Ângelo, médica, republicana, sufragista e chefe de família foi a primeira mulher a votar em Portugal.\nÀ exceção de um Deputado eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.1369088523896332,
+      "rank": 1
+    },
+    {
+      "id": "9eb3025c37e717f34f3fc5e2201e4c8ccf16cf1ef6ce4b7fad74a7472168e85b",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 6541,
+      "end": 9751,
+      "text": "povo e pelas forças militares de terra e mar, e reunida para definir e exercer a consciente soberania, tendo em vista manter a integridade de Portugal, consolidar a paz e a confiança na justiça, e o bem-estar e progresso do Povo Português - proclama e decreta:\n1.° Fica para sempre abolida a monarquia e banida a dinastia de Bragança.\n2.° A forma de Governo de Portugal é a de República Democrática.\n3.° São declarados beneméritos da Pátria todos aqueles que para depor a monarquia heroicamente combateram até conquistar a vitória, consagrando-se para todo o sempre, com piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das Sessões, ouviram-se “vivas à República, às nações estrangeiras, a Portugal independente, à Pátria livre”. De seguida, a República foi proclamada na varanda do Palácio dos Cortes perante uma multidão que saudava o novo regime.\nA Constituição foi aprovada no dia 21 de agosto de 1911, consagrando uma organização política, em que o Congresso da República, composto por duas câmaras (Câmara dos Deputados e Senado), tinha a supremacia legislativa.\nO Presidente da República era eleito pelo Congresso para um mandato de quatro anos e tinha funções representativas, não tendo qualquer autoridade sobre o Congresso da República.\nO primeiro Presidente da República, Manuel de Arriaga, foi eleito pela Assembleia Nacional Constituinte na sessão de 24 de agosto de 1911.\nApesar de consagrar direitos e garantias individuais, a Constituição republicana não instituiu o sufrágio universal, pois não conferia direito de voto às mulheres, aos analfabetos e, em parte, aos militares.\nA Constituição de 1911 vigorou na prática até ao Golpe de 28 de Maio de 1926, que determinou a dissolução do Parlamento e instituiu uma ditadura militar.\nO primeiro texto constitucional teve várias alterações e esteve suspenso durante a ditadura de Pimenta de Castro, em 1915, e no período do sidonismo.\nAssembleia Nacional | 1935\nApós o Golpe Militar de 28 de Maio de 1926, não foi eleita uma assembleia constituinte para elaborar e aprovar o texto constitucional e o Parlamento manteve-se encerrado até 1935.\nO projeto de Constituição foi elaborado pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, contando apenas com o apoio de uma pequena equipa. O projeto foi publicado nos jornais de 28 de maio de 1932 para efeitos de discussão e, novamente, com pequenas alterações, sob a forma de Decreto, a 21 de fevereiro de 1933. O texto foi depois submetido a plebiscito nacional, sendo que o voto era obrigatório e as abstenções foram consideradas como votos a favor.\nA Constituição previa um Parlamento monocameral – a Assembleia Nacional -, instituindo ainda a Câmara Corporativa como órgão de consulta, em representação dos interesses locais e socioeconómicos.\nEm 1934, a Assembleia Nacional foi eleita por sufrágio direto dos cidadãos maiores de 21 anos ou emancipados, embora com um colégio eleitoral muito restrito. Os analfabetos só podiam votar se pagassem impostos não inferiores a 100$00 e as mulheres no caso de possuírem curso",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.13406299159861162,
+      "rank": 2
+    },
+    {
+      "id": "85c9d0598ed47710495fc34701e727a1a57bd0d23d4a09434c116bc8b76c9d6f",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12898,
+      "end": 15419,
+      "text": "com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria objeto de sete revisões constitucionais em 1982, 1989, 1992, 1997, 2001, 2004 e 2005.",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.10980580897526403,
+      "rank": 3
+    },
+    {
+      "id": "669afface95d0fc8662feceb0aa4ed4ca8c83aafa6e02c29ca805e850475a57d",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 0,
+      "end": 3281,
+      "text": "\" />\nEste artigo apresenta uma síntese das aberturas do Parlamento nos quatro momentos inaugurais dos períodos da Monarquia Constitucional, 1.ª República, Estado Novo e Democracia.\nO início das assembleias constituintes foram momentos solenes e festivos, mas também de esperança das populações que acolhiam a elaboração de uma Constituição como uma oportunidade de ver os seus problemas resolvidos. Apenas a Assembleia Nacional de 1935 não teve poderes constituintes, uma vez que a Constituição de 1933, elaborada pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, foi plebiscitada.\nCortes Gerais e Extraordinárias da Nação Portuguesa | 1821\nA Revolução de 1820 esteve na origem do primeiro Parlamento português, as Cortes Constituintes, tendo como missão primordial a elaboração de uma Constituição.\nAs eleições em Portugal Continental (1) para a formação das Cortes Constituintes, denominadas Cortes Gerais e Extraordinárias da Nação Portuguesa, realizaram-se em dezembro de 1820 e os trabalhos do primeiro Parlamento português decorreram entre 24 de janeiro de 1821 e 4 de novembro de 1822.\nA Livraria do Convento das Necessidades foi o local escolhido para acolher as Cortes Constituintes.\nEsta assembleia constituinte, embora com a incumbência primeira de elaborar uma Constituição, designou desde logo um novo governo, a Regência, substituindo a Junta Provisional do Governo Supremo do Reino, que tinha dirigido o país desde o triunfo da Revolução. Legislou igualmente de forma soberana sobre os mais variados assuntos de natureza política, económica e social e impôs ao Rei D. João VI o seu regresso do Brasil – onde se havia refugiado com a corte após as invasões francesas - para prestar juramento das Bases da Constituição.\nInstituiu-se, assim, o primeiro sistema de governo parlamentar controlado por uma assembleia que viria a aprovar, em 23 de setembro, a Constituição de 1822.\nApós a sessão preparatória de 24 de janeiro para verificação dos mandatos dos Deputados, a sessão inaugural das Cortes Constituintes teve lugar dois dias depois, pelas 14h30, na Livraria do Convento das Necessidades, conforme descrito na ata da reunião:\n“Aos 26 dias do mês de janeiro de 1821, nesta Cidade de Lisboa, Paço e Sala das Cortes, reunidos os Senhores Deputados, cujos Diplomas e Poderes tinham sido verificados e havidos por legais na Sessão Preparatória do dia 24; e, achando-se presente em seus respetivos lugares a Junta Provisional do Governo Supremo do Reino, e a Preparatória das Cortes, abriu-se a Sessão pelas duas horas e meia da tarde”.\nO Presidente do Governo, Conde de Sampaio, dirigiu-se aos 74 Deputados presentes:\n“Ilustres Representantes da Nação Portuguesa: Chegou por fim o dia venturoso que os Portugueses tão ansiosamente desejavam, e que vai a coroar seus ardentes votos, e suas lisonjeiras esperanças; dia para sempre glorioso e memorável, que fará a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.10907193917454155,
+      "rank": 4
+    },
+    {
+      "id": "26645de036a31ecd38207da895306d894eeb906906d2c967fad3f6fe794446fb",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 9752,
+      "end": 12897,
+      "text": "especial, secundário ou superior.\nOs eleitos, incluindo as três primeiras mulheres Deputadas em Portugal, foram propostos pela União Nacional, organização política que se subordinava à orientação ideológica do regime.\nA primeira reunião do Parlamento teve lugar no dia 10 de janeiro de 1935, tendo-se procedido à eleição da Comissão de Verificação de Poderes e à aprovação do seu parecer. De seguida, foi eleita a Mesa, com José Alberto dos Reis a assumir a Presidência da Assembleia Nacional.\nNo seu discurso, deixava o mote do que seria a subordinação do Parlamento ao Governo:\n“É dever nosso, minhas senhoras e meus senhores, dar satisfação ao País e ao Governo, corresponder ao que um e outro esperam de nós (…).\nVamos trabalhar, meus senhores, numa casa onde se desencadearam por vezes tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP)",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09448831267314402,
+      "rank": 5
+    },
+    {
+      "id": "21718268d0903eb44f9a62060821ef69b18c30eaf7dfc07aaa92fd34450c37c0",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 78787,
+      "end": 82006,
+      "text": "- ↑ Fort, Rodney (September 2000). \"European and North American Sports Differences(?)\". Scottish Journal of Political Economy. 47 (4): 431–55. doi:10.1111/1467-9485.00172.\n- ↑ \"Estudiantes win Argentina Apertura title\". Fox Sports. Associated Press. 13 December 2010. Archived from the original on 23 June 2013. Retrieved 4 March 2011. Under the system used in Argentina and most of Latin America, two season titles are awarded each year – the Apertura and Clausura.\n- ↑ \"En Uruguay, Liverpool hizo historia con un ex Boca\". Olé (in Spanish). 17 December 2023. Archived from the original on 21 September 2024. Retrieved 8 April 2025.\n- ↑ Oliveira, Letícia (10 April 2024). \"Como funciona o Campeonato Brasileiro? Veja tudo sobre a competição\". ge (in Portuguese). Rio de Janeiro. Archived from the original on 20 January 2025. Retrieved 8 April 2025.\n- ↑ Priori, Jorge (14 January 2025). \"Uma solução para os campeonatos estaduais\". Monitor Mercantil (in Portuguese). Archived from the original on 18 January 2025. Retrieved 8 April 2025.\n- ↑ Parrela, Leonardo (12 April 2024). \"A história do Campeonato Brasileiro: formatos e campeões\". CNN Brasil (in Portuguese). Archived from the original on 7 December 2024. Retrieved 8 April 2025.\n- ↑ \"Competition Guidelines\". MLS soccer. Archived from the original on 1 April 2025. Retrieved 8 April 2025.\n- ↑ \"Official Documents and Rules\". A-Leagues. Archived from the original on 14 March 2025. Retrieved 8 April 2025.\n- ↑ Rueter, Jeff (22 August 2023). \"What is the U.S. Open Cup? Soccer tournament history, how to watch and Messi's path to another trophy\". The Athletic. Archived from the original on 24 August 2023. Retrieved 8 September 2023.\n- ↑ Hughes, Ian (31 March 2008). \"Premier League conquering Europe\". BBC Sport. Archived from the original on 18 November 2018. Retrieved 27 May 2008.\n- ↑ Taylor, Louise (29 May 2008). \"Leading clubs losing out as players and agents cash in\". The Guardian. London. Archived from the original on 7 April 2013. Retrieved 28 November 2008.\n- ↑ Buckingham, Philip (14 June 2023). \"Premier League generated £5.5bn in 2021–22 – more than La Liga and Bundesliga combined\". The Athletic. Archived from the original on 2 September 2023. Retrieved 1 September 2023.\n- ↑ \"Annual Review of Football Finance: Europe's Premier Leagues\". www.deloitte.com. 25 June 2024. Archived from the original on 8 January 2025. Retrieved 8 April 2025.\n- ↑ Berlin, Jeremy; Hilltout, Jessica (1 February 2013). \"Joy Is Round\". National Geographic Magazine. Archived from the original on 26 October 2020. Retrieved 23 October 2020.\n- ↑ \"Forget jumpers... these are the best makeshift goalposts\". BBC Sport. 1 November 2014. Archived from the original on 1 July 2022. Retrieved 8 April 2025.\n- ↑ \"How street football shapes elite talent\". Times of Malta. 27 March 2025. Archived from the original on 31 March 2025. Retrieved 8 April 2025.\nExternal links\n- Fédération Internationale de Football Association (FIFA) (in English, French, Spanish, Portuguese, German, Italian, Arabic, Japanese, Korean, and Indonesian)\n- International Football Association Board (IFAB) (in English, French, Spanish, and German)\n- Association football at the Encyclopædia Britannica",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.0774895197452452,
+      "rank": 6
+    },
+    {
+      "id": "a039f02387b354b5e66d3b552eb637ec912d71898f61acb9e93fa3f7297cdf6e",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 94523,
+      "end": 97612,
+      "text": "change\". formula1.com. Retrieved 23 August 2025.\n- ↑ Holding, Joe (22 March 2021). \"F1 Driver Training, What's their workout regime, diet, cardio, & more\". motorsport.com. Archived from the original on 28 December 2024. Retrieved 8 December 2024.\n- ↑ Nickless, Steve (7 January 2019). \"Don't call it a comeback: Formula Ford at 50 is showing fresh legs\". racer.com. Retrieved 15 March 2025.\n- ↑ Wood, Ida (20 November 2020). \"Where Formula Renault is headed next, and how it got there\". FormulaScout.com. Retrieved 15 March 2025.\n- ↑ Messham, Paul. \"The Path to F1\". autosport.com. Retrieved 15 March 2025.\n- ↑ \"Championnat F3\". ART Grand Prix. Retrieved 19 August 2025.\n- ↑ Newbold, James. \"Formula 3000: In defence of F1's unloved feeder series\". motorsport.com. Retrieved 19 August 2025.\n- ↑ Edmondson, Laurence (9 March 2017). \"GP2 renamed Formula Two\". ESPN India. Retrieved 19 August 2025.\n- ↑ \"Nigel Mansell\". Formula 1®. Retrieved 19 August 2025.\n- ↑ \"Ayrton Senna\". Britannica. 9 August 2025. Retrieved 19 August 2025.\n- ↑ \"Skipping Class in School\". autosport.com. Retrieved 19 August 2025.\n- ↑ Benson, Andrew (9 December 2021). \"Max Verstappen: Formula 1's 'bull fighter' & the family that shaped him\". BBC Sport. Retrieved 19 August 2025.\n- ↑ \"10 reasons why Top Gear loves Kimi Raikkonen\". Top Gear. 10 December 2021. Retrieved 19 August 2025.\n- ↑ \"Drivers active in both IndyCar and F1\". Honda Racing Corporation. 27 May 2022. Retrieved 15 March 2025.\n- 1 2 \"1950 RACE RESULTS\". formula1.com. Retrieved 23 August 2025.\n- ↑ \"Non World Championship Grand Prix - 1950\". statsf1.com. Retrieved 23 August 2025.\n- ↑ \"F1 2024 calendar revealed: Saturday night Grands Prix in Bahrain and Saudi Arabia to kick off record 24-race season\". Sky Sports. Archived from the original on 8 July 2023. Retrieved 5 July 2023.\n- ↑ Coleman, Madeline (13 May 2025). \"F1 at 75: The historic tracks that held the sport's first world championship season\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"French Grand Prix: Adding to the history of F1's oldest race\". pirelli.com (in Italian). Retrieved 23 August 2025.\n- ↑ \"Since 2004: How Bahrain's International Circuit put Middle East on global F1 map with its first race\". The Times of India. 26 July 2025. Retrieved 23 August 2025.\n- ↑ \"Which country has hosted the most F1 races?\". motorsport.com. Retrieved 23 August 2025.\n- ↑ \"Monaco announce cancellation of 2020 F1 race due to coronavirus\". Formula 1®. Retrieved 23 August 2025.\n- ↑ \"His Serene Highness Prince Rainier of Monte Carlo awarded the first FIA Gold Medal for Motor Sport\". Fédération Internationale de l'Automobile. 14 October 2004. Archived from the original on 15 November 2007. Retrieved 23 April 2014.\n- ↑ \"Singapore confirms 2008 night race\". formula1.com. 11 May 2007. Archived from the original on 17 May 2010. Retrieved 30 August 2009.\n- ↑ \"Abu Dhabi confirms 5 pm race start\". autosport.com. 29 October 2009. Archived from the original on 26 June 2019. Retrieved 30 October 2009.\n- ↑ \"Bahrain switches to night race for 2014\". formula1.com. Retrieved 23 August 2025.",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.06305064736580179,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "3f0c9fdafa9c91ab0f6e822e91c359487aad2c45c575949179f9d6d810cedb67",
+  "seconds": 0.00700199999846518
+}

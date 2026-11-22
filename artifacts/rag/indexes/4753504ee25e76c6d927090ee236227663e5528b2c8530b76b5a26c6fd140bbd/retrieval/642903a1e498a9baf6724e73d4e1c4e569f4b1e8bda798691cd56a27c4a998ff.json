@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Quantos pontos contam por jogo no ténis?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4481eeb912a4f7840af51e2093c074efa7d4899b7a75376006987b31f9198f04",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 22563,
+      "end": 23937,
+      "text": "has one more point than their opponent, the score of the game is \"advantage\" for the player in the lead. During informal games, advantage can also be called \"ad in\" or \"van in\" when the serving player is ahead, and \"ad out\" or \"van out\" when the receiving player is ahead; alternatively, either player may simply call out \"my ad\" or \"your ad\".\nThe score of a tennis game during play is always read with the serving player's score first. In tournament play, the chair umpire calls the point count (e.g., \"15–love\") after each point. At the end of a game, the chair umpire also announces the winner of the game and the overall score.[71]\nSet\nA set consists of a sequence of games played with service alternating between games, ending when the count of games won meets certain criteria. Typically, a player wins a set by winning at least six games and at least two games more than the opponent. If one player has won six games and the opponent five, an additional game is played. If the leading player wins that game, the player wins the set 7–5. If the trailing player wins the game (tying the set 6–6) a tiebreak is played. A tiebreak, played under a separate set of rules, allows one player to win one more game and thus the set, to give a final set score of 7–6. A tiebreak game can be won by scoring at least seven points and at least two points more than the opponent. In",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6597743034362793,
+      "rank": 1
+    },
+    {
+      "id": "8971320890239677c9906e6697a70e5da85e2ad08887962a432536f72a7845f5",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 44452,
+      "end": 46095,
+      "text": "to 128 players for each gender.\nMost large tournaments seed players, but players may also be matched by their skill level. According to how well a person does in sanctioned play, a player is given a rating that is adjusted periodically to maintain competitive matches. For example, the United States Tennis Association administers the National Tennis Rating Program (NTRP), which rates players between 1.0 and 7.0 in 1/2 point increments. Average club players under this system would rate 3.0–4.5 while world class players would be 7.0 on this scale.\nGrand Slam tournaments\nThe four Grand Slam tournaments are considered to be the most prestigious tennis events in the world. They are held annually and comprise, in chronological order, the Australian Open, the French Open, Wimbledon, and the US Open. Apart from the Olympic Games, Davis Cup, Fed Cup, and Hopman Cup, they are the only tournaments regulated by the International Tennis Federation (ITF).[96] The ITF's national associations, Tennis Australia (Australian Open), the Fédération Française de Tennis (French Open), the Lawn Tennis Association (Wimbledon) and the United States Tennis Association (US Open) are delegated the responsibility to organize these events.[96]\nAside from the historical significance of these events, they also carry larger prize funds than any other tour event and are worth double the number of ranking points to the champion than in the next echelon of tournaments, the ATP Masters 1000 (men) and Premier events (women).[97][98] Another distinguishing feature is the number of players in the singles draw. There are 128, more than any other professional",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6560943722724915,
+      "rank": 2
+    },
+    {
+      "id": "0ee89f25572cbfd588cc3edb6d91e51c3d6534589b9d6bd48fd11c421c7e842b",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 26345,
+      "end": 27771,
+      "text": "break point or triple break point, respectively. If the receiver does, in fact, win their break point, the game is awarded to the receiver, and the receiver is said to have converted their break point. If the receiver fails to win their break point it is called a failure to convert. Winning break points, and thus the game, is also referred to as breaking serve, as the receiver has disrupted, or broken the natural advantage of the server. If in the following game the previous server also wins a break point it is referred to as breaking back. Except where tiebreaks apply, at least one break of serve is required to win a set (otherwise a two-game lead would never occur).\nRule variations\n- No ad\n- From 'No advantage'. Scoring method created by Jimmy Van Alen. The first player or doubles team to win four points wins the game, regardless of whether the player or team is ahead by two points. When the game score reaches three points each, the receiver chooses which side of the court (advantage court or deuce court) the service is to be delivered on the seventh and game-deciding point. Utilized by World Team Tennis professional competition, ATP tours, WTA tours, ITF Pro Doubles and ITF Junior Doubles.[75][76]\n- Pro set\n- Instead of playing multiple sets, players may play one pro set. A pro set is first to 8 (or 10) games by a margin of two games, instead of first to 6 games. A 12-point tiebreak is usually played",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6542559266090393,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "00cb47bac1510b5d15790968e5558ecee31cdd1aa61b8650f3e80870c6ef60ac",
+  "seconds": 0.06581170007120818
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é um exemplo de jogo procedimental?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "928b2360a4973fda82365a1d2a2d047a6fbbec33283f16bf1ab082bfa7a850be",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 5975,
+      "end": 9149,
+      "text": "is historical evidence. The game was first recorded as an exercise in the Zhan Guo Ce, a military history from the Han dynasty.[27] Cuju players would pass the ball around, having to avoid it touching the ground at any point. It was then passed to a designated player, who attempted to kick it through the fengliu yan, a circular goal atop 10–11-metre poles.[25] During the Han dynasty (206 BCE – 220 CE), cuju games were standardised and rules were established.[28] The Silk Road facilitated the transmission of cuju outside of China, especially the form of the game popular in the Tang dynasty, the period when the inflatable ball was invented and replaced the stuffed ball.[29] Other East Asian games include kemari in Japan and chuk-guk in Korea, both influenced by cuju.[30][31] Kemari originated after the year 600 during the Asuka period. It was a ceremonial rather than a competitive game, and involved the kicking of a mari, a ball made of animal skin.[32] In North America, pasuckuakohowog was a ball game played by the Algonquians; it was described as \"almost identical to the kind of folk football being played in Europe at the same time, in which the ball was kicked through goals\".[33]\nMediaeval precursors\nIn the Middle Ages, one notable game with similarities to modern football was calcio storico fiorentino, which originated in Florence, Italy.[34] Another mediaeval sport that can be considered a form of early football is la soule (or choule), played in France from the 12th century,[35] in which the ball was propelled by hands, feet, and sticks.[36] As with pre-codified mob football, the antecedent of all modern football codes, these mediaeval games involved more handling of the ball than kicking it.[37][3]\nModern era\nThe Cambridge rules, first drawn up at the University of Cambridge in 1848, were particularly influential in the development of subsequent codes, including association football. The Cambridge rules were written at Trinity College, Cambridge, at a meeting attended by representatives from Eton, Harrow, Rugby, Winchester, and Shrewsbury schools. They were not universally adopted. During the 1850s, many clubs unconnected to schools or universities were formed throughout the English-speaking world to play various forms of football. Some came up with their own distinct codes of rules, most notably the Sheffield Football Club, formed by former public school pupils in 1857,[38] which led to the formation of a Sheffield FA in 1867. In 1862, John Charles Thring of Uppingham School also devised an influential set of rules.[39]\nThese ongoing efforts contributed to the formation of the Football Association (the FA) in 1863, which first met on the morning of 26 October 1863 at the Freemasons' Tavern in Great Queen Street, London.[40] The only school to be represented on this occasion was Charterhouse. The Freemasons' Tavern was the setting for five more meetings of the FA between October and December 1863; the English FA eventually issued the first comprehensive set of rules named Laws of the Game, forming modern football.[13] The laws included bans on running with the ball in hand and hacking (kicking an opponent in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.48164141178131104,
+      "rank": 1
+    },
+    {
+      "id": "c9489065dfe1ed282ddd73a9701f4d7a2f8c1d1bf437ba7b4aee1f66d23671ff",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 3089,
+      "end": 6456,
+      "text": "in the industry; Nintendo followed this same model in the release of the Nintendo Switch.\nFrom the 2000s and into the 2010s, the industry has seen a shift of demographics as mobile gaming on smartphones and tablets displaced handheld consoles, and casual gaming became an increasingly larger sector of the market, as well as a growth in the number of players from China and other areas not traditionally tied to the industry. To take advantage of these shifts, traditional revenue models were supplanted with ongoing revenue stream models such as free-to-play, freemium, and subscription-based games. As triple-A video game production became more costly and risk-averse, opportunities for more experimental and innovative independent game development grew over the 2000s and 2010s, aided by the popularity of mobile and casual gaming and the ease of digital distribution. Hardware and software technology continues to drive improvement in video games, with support for high-definition video at high framerates and for virtual and augmented reality-based games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain in 1950, a tic-tac-toe machine intended for exhibition rather than personal use.[4] The following year, the Ferranti company demonstrated Nimrod, a computer programmed specifically to play the game of Nim.[7] In 1952, Christopher Strachey created a Checkers game for the Ferranti Mark 1 computer,[4] inspiring Arthur Samuel to develop one of the first checkers-playing artificial intelligence programs on IBM hardware.[8] Military and research simulations, like CARMONETTE (Combined Arms Computer Model), which modeled ground combat scenarios, were also developed,[9] though most of these games were dismantled or forgotten once their immediate purpose was completed.[10]\nBy the early 1950s, interactive visual games started to emerge. By the summer of 1952 the program 'Bouncing Ball', which ran on MIT's Whirlwind I computer, had been converted from a simple demonstration on the computer's CRT display into a game, by the addition of a hole in the 'floor' through which the eponymous ball might be made to pass.[11] Also in 1952 Sandy Douglas created OXO on the EDSAC, allowing players to play tic-tac-toe on a CRT screen.[12] Around the same time, Strachey and Stanley Gill experimented with visual games, while the Whirlwind I computer at MIT featured an early real-time ball simulation.[13] The University of Michigan developed a pool game using MIDSAC, one of EDSAC's successors, in 1954, which continuously updated graphics on screen.[4] In 1958, William Higinbotham created",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4615115523338318,
+      "rank": 2
+    },
+    {
+      "id": "efb352633a64c9e4aeac4f1e76e09b5d44424a2a64440491a2b83d9edbbb8fec",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 20999,
+      "end": 24185,
+      "text": "field of play or when play is stopped by the referee for an infringement of the rules. After a stoppage, play recommences with a specified restart.[108]\nAt a professional level, most matches produce only a few goals. For example, the 2022–23 season of the English Premier League produced an average of 2.85 goals per match.[109] The Laws of the Game do not specify any player positions other than goalkeeper,[110] but a number of specialised roles have evolved.[111] Broadly, these include three main categories: strikers, or forwards, whose main task is to score goals; defenders, who specialise in preventing their opponents from scoring; and midfielders, who dispossess the opposition and keep possession of the ball to pass it to the forwards on their team. Players in these positions are referred to as outfield players, to distinguish them from the goalkeeper.[112]\nThese positions are further subdivided according to the area of the field in which the player spends the most time. For example, there are central defenders and left and right midfielders. The ten outfield players may be arranged in any combination. The number of players in each position determines the style of the team's play; more forwards and fewer defenders creates a more aggressive and offensive-minded game, while the reverse creates a slower, more defensive style of play. While players typically spend most of the game in a specific position, there are few restrictions on player movement, and players can switch positions at any time.[113] The layout of a team's players is known as a formation. Defining the team's formation and tactics is usually the prerogative of the team's manager.[114]\nLaws\nThere are seventeen laws in the official Laws of the Game, each containing a collection of stipulations and guidelines. The same laws are designed to apply to all levels of football for both sexes, although certain modifications for groups such as juniors, seniors and people with physical disabilities are permitted.[c] The laws are often framed in broad terms, which allow flexibility in their application depending on the nature of the game. The Laws of the Game are published by FIFA, but are maintained by the IFAB.[115] In addition to the seventeen laws, numerous IFAB decisions and other directives contribute to the regulation of association football.[116][117] Within the United States, Major League Soccer used a distinct ruleset during the 1990s,[118] and the NFHS and NCAA still use rulesets that are comparable to, but different from, the IFAB Laws.[119]\nPlayers, equipment, and officials\nEach team consists of a maximum of eleven players (excluding substitutes), one of whom must be the goalkeeper. Competition rules may state a minimum number of players required to constitute a team, which is usually seven. Goalkeepers are the only players allowed to play the ball with their hands or arms, provided they do so within the penalty area in front of their own goal. Though there are a variety of positions in which the outfield (non-goalkeeper) players are strategically placed by a coach, these positions are not defined or required by the Laws.[110]\nThe basic equipment or kit players are",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4582970142364502,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "9920f00e34f17aa4590565a51e25705ec62a4c505f42a2fd1fbbd24d497fcd56",
+  "seconds": 0.059383400017395616
+}

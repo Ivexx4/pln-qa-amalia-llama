@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Como se chama a técnica de pintura que usa tinta diluída em água sobre papel?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "3acf2aa1d58ba80888b4239a10e062da150fb2b20709dd6e1fe5be446baf0c63",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 7027,
+      "end": 7807,
+      "text": "that was facilitated by the rapid development of Korean astronomy.\nEast Asian\n[edit]\nChina, Japan and Korea have a strong tradition in painting which is also highly attached to the art of calligraphy and printmaking (so much that it is commonly seen as painting). Far east traditional painting is characterized by water based techniques, less realism, \"elegant\" and stylized subjects, graphical approach to depiction, the importance of white space (or negative space) and a preference for landscape (instead of the human figure) as a subject. Beyond ink and color on silk or paper scrolls, gold on lacquer was also a common medium in painted East Asian artwork. Although silk was a somewhat expensive medium to paint upon in the past, the invention of paper during the 1st century",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5473369359970093,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "532af19254a173fd027e35d6acd194518f7d366c4757ec7181c7f8f1430b44eb",
+  "seconds": 0.04954939999151975
+}

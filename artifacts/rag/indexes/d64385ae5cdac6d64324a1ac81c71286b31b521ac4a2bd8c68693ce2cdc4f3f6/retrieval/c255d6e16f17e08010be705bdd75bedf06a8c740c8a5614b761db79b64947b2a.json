@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Quem é considerado o primeiro chefe de cozinha modernista do movimento cozinheiro francês?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f12b22e065ec16abae4e9f172d76f35f302813c3812373919ec316e63831ea4f",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 63217,
+      "end": 63999,
+      "text": "Turner 1838\n- Gustave Courbet 1849–1850\n- Ivan Aivazovsky 1850\n- Albert Bierstadt 1866\n- Camille Corot c.1867\n- Ilya Repin 1870–1873\n- Camille Pissarro 1872\n- Claude Monet 1872\n- Edgar Degas 1876\n- Édouard Manet 1882\n- Thomas Eakins 1884–1885\n- Georges Seurat 1884–1886\n- Valentin Serov 1887\n- Vincent van Gogh 1889\n- Albert Pinkham Ryder 1890\n- Paul Gauguin 1897–1898\n- Winslow Homer 1899\n- Paul Cézanne 1906\n20th-century modern and contemporary\n[edit]\nPioneers of the 20th century\n[edit]\nPainters such as Van Gogh, Cézanne, Gauguin, and Seurat was essential for the development of modern art. At the beginning of the 20th century Henri Matisse and several other young artists including the pre-cubist Georges Braque, André Derain, Raoul Dufy and Maurice de Vlaminck revolutionized",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5287290215492249,
+      "rank": 1
+    },
+    {
+      "id": "e619df58f9a760a6750a235b1d1c41d2f1a1d68e614b72f9e4feeecbd4457460",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 63785,
+      "end": 64637,
+      "text": "development of modern art. At the beginning of the 20th century Henri Matisse and several other young artists including the pre-cubist Georges Braque, André Derain, Raoul Dufy and Maurice de Vlaminck revolutionized the Paris art world with \"wild\", multi-colored, expressive, landscapes and figure paintings that the critics called Fauvism. Henri Matisse's second version of The Dance signifies a key point in his career and in the development of modern painting.[63] It reflects Matisse's incipient fascination with primitive art: the intense warm colors against the cool blue-green background and the rhythmical succession of dancing nudes convey the feelings of emotional liberation and hedonism. Pablo Picasso made his first cubist paintings based on Cézanne's idea that all depiction of nature can be reduced to three solids: cube, sphere and cone.",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.49363934993743896,
+      "rank": 2
+    },
+    {
+      "id": "7bf61396f77abf6134cc28192d1e4b38ef681ec81c64e0a94fbde10f75567ba8",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 58699,
+      "end": 59578,
+      "text": "Claude Monet, whom in 1857 he introduced to Plein air painting. A major force in the turn towards Realism at mid-century was Gustave Courbet. In the latter third of the century Impressionists like Édouard Manet, Claude Monet, Pierre-Auguste Renoir, Camille Pissarro, Alfred Sisley, Berthe Morisot, Mary Cassatt, and Edgar Degas worked in a more direct approach than had previously been exhibited publicly. They eschewed allegory and narrative in favor of individualized responses to the modern world, sometimes painted with little or no preparatory study, relying on deftness of drawing and a highly chromatic pallette. Manet, Degas, Renoir, Morisot, and Cassatt concentrated primarily on the human subject. Both Manet and Degas reinterpreted classical figurative canons within contemporary situations; in Manet's case the re-imaginings met with hostile public reception. Renoir,",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4519820213317871,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "d477dbd7ab8fff0013acb0c5a4c09c62edf4b3b1b302155cf1d2ac0dbbce061d",
+  "seconds": 0.069035500055179
+}

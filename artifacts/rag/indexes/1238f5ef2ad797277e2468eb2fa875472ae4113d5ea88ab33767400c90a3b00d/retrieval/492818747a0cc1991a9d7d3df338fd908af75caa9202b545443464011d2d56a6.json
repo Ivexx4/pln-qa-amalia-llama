@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "54e0999a42fc31984e696258f7e1071c88a040183de79b548f583c759f03ca8b",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 20075,
+      "end": 20923,
+      "text": "be modified.[88] The start of the 2020 season was delayed by several months,[89] and both it and the 2021 seasons were subject to several postponements, cancellations, and rescheduling of races due to shifting restrictions on international travel. Many races took place behind closed doors and with only essential personnel present in order to adhere to rules regarding social distancing.[90]\nIn 2022, the F1 governing body announced a major rule and car design change intended to promote closer racing through the use of ground effects, new aerodynamics, larger wheels with low-profile tyres, and redesigned nose and wing regulations.[91][92] Red Bull emerged as the dominant force after the rule shakeup. The 2022 and 2023 Constructors' and Drivers' championships were won by Red Bull and Verstappen, with multiple races to spare.[93][94][95][96]",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5335023403167725,
+      "rank": 1
+    },
+    {
+      "id": "558555b1ae89ec0b5f6eea7d78b72d8546aaad0c3a62c5da2462d146395bf0e2",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 45714,
+      "end": 46484,
+      "text": "generally agreed that these newer circuits meet the safety standards of modern Formula One better than the older ones.[252]\nThe Circuit of the Americas in Austin, the Sochi Autodrom in Sochi, and the Baku City Circuit in Azerbaijan have all been introduced as brand new tracks since 2012.[252] In 2020, Algarve International Circuit debuted on the F1 calendar as the venue of the Portuguese Grand Prix, with that country having last hosted a race in 1996;[253][k] Formula One announced its return to Portimão for the 2027 and 2028 seasons.[238] In 2021, Circuit Zandvoort returned to the F1 calendar as the Dutch Grand Prix, having last hosted a race in 1985.[254] The Las Vegas Grand Prix entered the series in 2023.[255]\nCars and technology\nModern Formula One cars are",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.529636800289154,
+      "rank": 2
+    },
+    {
+      "id": "a55b0c3c65d2a2a7e7aa132c6bd090ec7e330c4d8e4beaee460e207e5f007c23",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 81243,
+      "end": 81993,
+      "text": "Sundaram (21 November 2022). \"The F1 records Verstappen and Red Bull broke in 2022\". motorsport.com. Archived from the original on 9 January 2023. Retrieved 9 January 2023.\n- ↑ Parkes, Ian (13 December 2023). \"For Red Bull and Max Verstappen, 2023 Was a Dominant Year\". The New York Times. ISSN 0362-4331. Archived from the original on 14 January 2024. Retrieved 15 January 2024.\n- ↑ Joseph, Samuel (9 October 2023). \"Why Red Bull's RB19 is one of the most dominant F1 cars ever\". CNN. Archived from the original on 15 January 2024. Retrieved 15 January 2024.\n- ↑ \"Drake launches Sauber's new era as they unveil rebrand\". formula1.com. Archived from the original on 22 February 2024. Retrieved 14 February 2024.\n- ↑ Smith, Luke. \"New name, new goals:",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5237497687339783,
+      "rank": 3
+    },
+    {
+      "id": "315c7292e116b90ccbaaa436fa6ec432433a012edfdd43f09d311e87f189a645",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 18421,
+      "end": 19267,
+      "text": "aerodynamic regulations were introduced, the 2017 and 2018 seasons featured a title battle between Mercedes and Ferrari.[73][74] Mercedes ultimately won the titles with multiple races to spare and continued to dominate until 2020.[75][76][77][78] In 2021, the Honda-powered Red Bull team began to seriously challenge Mercedes, with Verstappen beating Hamilton to the Drivers' Championship after a season-long battle that saw the pair exchange the championship lead multiple times.[79]\nThis era has seen an increase in car manufacturers' presence in the sport. After Honda's return as an engine manufacturer in 2015, Renault came back as a team in 2016, upon buying back the Lotus F1 Team.[80] In 2018, Aston Martin and Alfa Romeo became Red Bull and Sauber's title sponsors, respectively.[81][82] Sauber was rebranded as Alfa Romeo Racing for the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5149657130241394,
+      "rank": 4
+    },
+    {
+      "id": "188b1f249127c0ece3da897531e31fe0666393dae10e29ab6b46f19a3520d2e6",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 81994,
+      "end": 82763,
+      "text": "Stake bids to stop its F1 slide\". The New York Times. Archived from the original on 14 February 2024. Retrieved 14 February 2024.\n- ↑ Baldwin, Alan (24 January 2024). \"AlphaTauri becomes Visa Cash App RB F1 team\". Reuters. Retrieved 23 August 2025.\n- ↑ \"Formula 1 announces new multi-year partnership with Hot Wheels\". formula1.com. 9 October 2024. Archived from the original on 28 January 2025.\n- ↑ The Lego Group (18 September 2024). \"We're Putting Play in Pole Position! The LEGO Group and Formula 1® To Go Full Throttle On New Brand Partnership\". LEGO.com. Retrieved 22 November 2024.\n- 1 2 \"Cadillac receive final approval to join F1 grid in 2026\". formula1.com. Retrieved 20 October 2025.\n- ↑ \"Practice and qualifying\". formula1.com. Archived from the original on",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5101222991943359,
+      "rank": 5
+    },
+    {
+      "id": "86061ab413f9e2cf412b3ab27eb7a885e109b3a57370ba5d785fd583cb5920e5",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 97613,
+      "end": 98341,
+      "text": "- ↑ \"Malaysia start time under review\". BBC Sport. 6 April 2009. Archived from the original on 30 May 2020. Retrieved 25 April 2014.\n- ↑ \"Formula 1 renews Abu Dhabi Grand Prix contract until 2030\". Formula 1. 9 December 2021. Archived from the original on 12 June 2022. Retrieved 2 February 2024.\n- ↑ \"Melbourne In The Formula 1 Driver's Seat Until 2037\". Premier of Victoria (Government of Victoria). 15 December 2022. Archived from the original on 18 December 2022. Retrieved 1 July 2025.\n- ↑ \"Formula 1 to race in Austria through to 2041 with new extension\". Formula 1. 29 June 2025. Archived from the original on 29 June 2025. Retrieved 1 July 2025.\n- ↑ Cleeren, Filip (20 September 2025). \"Azerbaijan GP secures F1 contract",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5029454231262207,
+      "rank": 6
+    },
+    {
+      "id": "44e6d4bc675fc9500656bf340639bb4de90a0ac7bcb7406b95cd0a652b24dea8",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 55443,
+      "end": 56272,
+      "text": "and race pace, and in 2024, they won the Constructors' Championship. McLaren would go on to secure both championships the following year.[303]\nFuture\nThe expense of Formula One has seen the FIA and the Formula One Commission attempt to create new regulations to lower the costs for a team to compete in the sport.[304][305]\nFollowing their purchase of the commercial rights to the series in 2017,[306][307] Liberty Media announced their vision for the future of Formula One at the 2018 Bahrain Grand Prix. Their proposal identified five key areas, including streamlining the governance of the sport, emphasising cost-effectiveness, maintaining the sport's relevance to road cars, and encouraging new manufacturers to enter the championship whilst enabling them to be competitive.[308] On 19 August 2020, it was announced that all",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.50141841173172,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "884e6f9853cad6410ac3f481d1895eceaea0ab8c2f368b255a6b833d1b188d62",
+  "seconds": 0.11449710000306368
+}

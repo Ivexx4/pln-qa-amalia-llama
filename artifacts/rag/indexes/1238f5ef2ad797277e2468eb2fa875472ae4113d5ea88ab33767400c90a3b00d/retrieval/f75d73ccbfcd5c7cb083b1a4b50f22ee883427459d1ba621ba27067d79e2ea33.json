@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o número aproximado de filmes produzidos na indústria cinematográfica mundial anualmente?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "863de79caa5cce2785ff3a38759bd2fb1eb9ebd3654200fe0d822f78df1a45e6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 48662,
+      "end": 49468,
+      "text": "Adventures of Prince Achmed, the oldest surviving and oldest European made animated movie.\nMany German and German-based directors, actors, writers and others emigrated to the US when the Nazis gained power, giving Hollywood and the American film industry the final edge in its competition with other movie producing countries.[100]\nThe American industry, or \"Hollywood\", as it was becoming known after its new geographical center in California, gained the position it has held, more or less, ever since: film factory for the world and exporting its product to most countries on earth.\nBy the 1920s, the United States reached what is still its era of greatest-ever output, producing an average of 800 feature films annually,[101] or 82% of the global total (Eyman, 1997). The comedies of Charlie Chaplin and",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5538660883903503,
+      "rank": 1
+    },
+    {
+      "id": "ccf2bcf8fe39ec53573a64b8c7fe4ca1e7e1c92ff24f92cae2638ef6815a6e61",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 780,
+      "end": 1677,
+      "text": "consisted of a single shot from a steady camera. The first decades saw film move from a novelty, to an established mass entertainment industry, with film production companies and studios established throughout the world. Conventions toward a general cinematic language developed, with film editing, camera movements and other cinematic techniques contributing specific roles in the narrative of films.\nPopular new media, including television (mainstream since the 1950s), home video (1980s), and the internet (1990s), influenced the distribution and consumption of films. Film production usually responded with content to fit the new media, technical innovations (including widescreen (1950s), 3D, and 4D film), and more spectacular films to keep theatrical screenings attractive. Systems that were cheaper and more easily handled (including 8mm film, video, and smartphone cameras) allowed for an",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5377071499824524,
+      "rank": 2
+    },
+    {
+      "id": "5620f3d7bf6fc625ae3a7fe3466e0d705bdf80e68ec330439d05964b39e29505",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 90221,
+      "end": 91074,
+      "text": "3D films experienced a resurgence in popularity, with many subsequent films receiving 3D releases. Some of the most commercially successful and critically well-received examples were animated films such as Universal Pictures/Illumination Entertainment's Despicable Me and DreamWorks Animation's How to Train Your Dragon, Shrek Forever After, and Megamind. Avatar has also been noted for its use of motion capture technology and its influence on later films such as Rise of the Planet of the Apes.[138]\n2010s\n[edit]\nIn 2011, the largest film industries by number of feature films produced were those of India, the United States, China, Nigeria, and Japan.[139] In Hollywood, superhero films greatly increased in popularity and financial success, with films based on Marvel and DC Comics released every year.[140] The superhero genre was the most dominant",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.535262942314148,
+      "rank": 3
+    },
+    {
+      "id": "005d1e1df610df2e9a1645b06e54275e99681d2a31a63391da96c26830ee50d5",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 29552,
+      "end": 30432,
+      "text": "film industry as the companies moved towards the wider production of feature films.[44]\nDuring the 1900s, the leader in the United States was the French group Pathé, which held almost 50% of the global market on its own.[74][75]\nAustralia: Limelight Department\nOne of the largest early film studios was the Limelight Department of The Salvation Army in Melbourne. The company unofficially started in 1891 with the production of lantern slides and released about 300 films of various lengths between 1898 and 1910, many for their own evangelistic purposes, but also for private clients and government contracts. Notable productions include the feature-length multi-media presentation Soldiers of the Cross (1900) and the short Bushranging in North Queensland (Joseph Perry, 1904, considered the first bushranger drama).[citation needed]\nContinued international growth (1900s–1910s)",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5198761224746704,
+      "rank": 4
+    },
+    {
+      "id": "26f6f5a3935c23392bbc401386fc6dec08605a06ca4874029cf864ceab37e84a",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 0,
+      "end": 779,
+      "text": "History of film\n| Part of a series on |\n| Filmmaking |\n|---|\n| Glossary |\nThe history of film chronicles the artistic and cultural development of a visual art form that uses film technologies that began in the late 19th century, influenced by the existing screen culture of magic lantern shows, and by traditions in photography, theater, and other popular media.\nThe advent of film as an artistic medium is not clearly defined. There were moving picture screenings long before the commercial, public screening of ten Lumière brothers' short films in Paris on 28 December 1895, which has generally been regarded as the breakthrough of projected cinematographic motion pictures. The earliest films were typically in black and white, under a minute long, without recorded sound, and",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5184400081634521,
+      "rank": 5
+    },
+    {
+      "id": "f43c65b2ba76c101440d3f31f8941fc556fdaeae53bee1d8de2c36b44741d5df",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 34465,
+      "end": 35321,
+      "text": "minor part of the German market in 1914.[citation needed]\nContrary to the claim that American films dominated European markets from the mid-1910s, the French film industry remained the world leader until the outbreak of World War I in July 1914. In 1913, French films occupied 85% of the screens worldwide, with Pathé alone accounting for around 50% of the global market through its extensive network of subsidiaries, production, and distribution channels. Gaumont also held a major position internationally, often outperforming American studios. It was only the disruptions caused by the war that allowed American companies to gradually become the world leaders in cinema.[79][80][81][82]\nFilm technique\n[edit]\nNew film techniques that were introduced in this period include the use of artificial lighting, fire effects and low-key lighting (i.e. lighting",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5173697471618652,
+      "rank": 6
+    },
+    {
+      "id": "8612081cee95f63d183106a511ec24d03f9aaf9e16ff9ce879ed4a48f7606327",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 66621,
+      "end": 67566,
+      "text": "1960s to 1980s.\nDuring Indian cinema's 'Golden Age' of the 1950s, it was producing 200 films annually, while Indian independent films gained greater recognition through international film festivals. One of the most famous was The Apu Trilogy (1955–1959) from critically acclaimed Bengali film director Satyajit Ray, whose films had a profound influence on world cinema, with directors such as Akira Kurosawa,[111] Martin Scorsese,[112][113] James Ivory,[114] Abbas Kiarostami, Elia Kazan, François Truffaut,[115] Steven Spielberg,[116][117] Carlos Saura,[118] Jean-Luc Godard,[119] Isao Takahata,[120] Gregory Nava, Ira Sachs, Wes Anderson[121] and Danny Boyle[122] being influenced by his cinematic style. According to Michael Sragow of The Atlantic Monthly, the \"youthful coming-of-age dramas that have flooded art houses since the mid-fifties owe a tremendous debt to the Apu trilogy\".[123] Subrata Mitra's cinematographic technique of bounce",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5158100724220276,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "82499e7487e79a43c78fc1464de4e600e7020ac9c9226b0e40af209144af14a3",
+  "seconds": 0.11413279990665615
+}

@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual país da Oceania é a maior economia em PIB nominal?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ac8b76bf9b2d6c1cd30759a0b6c024d6a6d206815f38ad3101b494f0e63f7fb4",
+      "document": "779e30791438fef106b419b40731bee03d34787fa96942c5eef1e15b8533c83d",
+      "section": 0,
+      "start": 0,
+      "end": 1567,
+      "text": "List of countries and dependencies by population (United Nations)\nAppearance\nThis is a list of countries and other inhabited territories of the world by estimated total population. It is based on estimates published by the United Nations in the 2024 revision of World Population Prospects. It presents population estimates from 1950 to the present.[2]\nList\n[edit]\nData are mid-year estimates from the United Nations and are for 2022 and 2023.[2]\nSee also\n[edit]\nWorld\n[edit]\nContinental\n[edit]\nTranscontinental\n[edit]\nSubregional\n[edit]\nOthers\n[edit]\nExplanatory notes\n[edit]\n- ↑ Refers to mainland China only. The UN source document states: \"For statistical purposes, the data for China do not include special administrative regions (SAR) of China (Hong Kong and Macau) and Taiwan.\"\n- ↑ Including Zanzibar.\n- ↑ Refers to Metropolitan France only.\n- ↑ Including the Canary Islands, Ceuta, and Melilla.\n- ↑ Including Crimea, the Donetsk People's Republic, the Luhansk People's Republic, and Sevastopol.\n- ↑ Including Christmas Island, the Cocos (Keeling) Islands, and Norfolk Island.\n- ↑ Listed as China, Taiwan Province of China.\n- ↑ Including Somaliland.\n- ↑ Refers to the European Netherlands only.\n- ↑ Including the Azores and Madeira.\n- ↑ Listed as China, Hong Kong SAR.\n- ↑ Excluding Kosovo.\n- ↑ Including Åland.\n- ↑ Including Svalbard and Jan Mayen.\n- ↑ Including East Jerusalem.\n- ↑ Including Abkhazia and South Ossetia.\n- ↑ Including Transnistria.\n- ↑ Listed as Kosovo (under UNSC res. 1244).\n- ↑ Including Northern Cyprus.\n- ↑ Listed as China, Macao SAR.\n- ↑",
+      "title": "Countries by population: United Nations",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-wiki",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "title": "Countries by population: United Nations",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "retrieved_at": "2026-11-21T11:50:39.048424+00:00",
+          "raw_sha256": "bed7ac1ff095cd71732d5341a474b66e58c7ea3c6e0dabfc5db832ac0984b8c4"
+        }
+      ],
+      "score": 0.5011262893676758,
+      "rank": 1
+    },
+    {
+      "id": "71bdc9ae04fdfb3ad485b5f8b2a131a5a7eb9d104289c03e9613ac1afd501d0f",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 24656,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest, also known as the rain forest, home to some of the planet's richest biological diversity.[1] The North has served as a source of forest products ranging from \"backlands drugs\" (such as sarsaparilla, cocoa, cinnamon, and turtle butter) in the colonial period to rubber and Brazil nuts in more recent times.[1] In the mid-twentieth century, non-forest products from mining, farming, and livestock-raising became more important, and in the 1980s the lumber industry boomed.[1] In 1990, 6.6% of the region's territory was considered altered by anthropic (man-made) action, with state levels varying from 0.9% in Amapá to 14.0% in Rondônia.[1]\nIn 1996 the North had 11.1 million inhabitants, only 7% of the national total.[1] However, its share of Brazil's total had grown rapidly in the 1970s and early 1980s as",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4926832318305969,
+      "rank": 2
+    },
+    {
+      "id": "29ea804d5d40bade254709e8372460224cc4ebe6202f1fadb8065658eb8fe261",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27291,
+      "end": 28896,
+      "text": "II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest level (89.7%) in Rio Grande do Sul, and the lowest (66.7%) in Santa Catarina.[1] Agriculture—much of which, such as rice production, is carried out by small farmers—has high levels of productivity.[1] There are also some important industries.[1]\nLocations\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland, as well as various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China, and the United States.[1] The national territory extends 4,395 kilometers (2,731 mi) from north to south (5°16'20\" N to 33°44'32\" S latitude), and 4,319 kilometers (2,684 mi) from east to west (34°47'30\" W to 73°59'32\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4720803499221802,
+      "rank": 3
+    },
+    {
+      "id": "a7212ce3e9309247755392302f0e50dab7934502096f9a43347f7f549d5a3b22",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 1201,
+      "end": 2794,
+      "text": "in south |\n| Environmental issues | deforestation in the Amazon basin, illegal wildlife trade, illegal poaching, air and water pollution, land degradation and water pollution caused by mining activities, wetland degradation and severe oil spills |\n| Exclusive economic zone | 3,830,955 km2 (1,479,140 mi2) |\nThe country of Brazil occupies roughly half of South America, bordering the Atlantic Ocean. Brazil covers a total area of 8,514,215 km2 (3,287,357 sq mi) which includes 8,456,510 km2 (3,265,080 sq mi) of land and 55,455 km2 (21,411 sq mi) of water. The highest point in Brazil is Pico da Neblina at 2,994 m (9,823 ft). Brazil is bordered by the countries of Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, and French Guiana.\nMuch of the climate is tropical, with the south being relatively temperate. The largest river in Brazil, and the second longest in the world, is the Amazon.\nSize and geographical location\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland and various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China and the United States.[1] The national territory extends 4,397.53 kilometers (2,732 mi) from north to south (5°16'10\" N to 33°45'03\" S latitude), and 4,320.53 kilometers (2,685 mi) from east to west (34°47'35\" W to 73°58'59\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.47099578380584717,
+      "rank": 4
+    },
+    {
+      "id": "5b874a494f87a32c9c37226e541fdb7db248f5a03e9c574a0eef1c7450ed5132",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 25861,
+      "end": 27499,
+      "text": "of US$4,666, while Minas Gerais reported only US$2,833.[1]\nOriginally, the principal biome in the Southeast was the Atlantic Forest, but by 1990 less than 10% of the original forest cover remained as a result of clearing for farming, ranching, and charcoal making.[1] Anthropic activity had altered 79.7% of the region, ranging from 75% in Minas Gerais to 91.1% in Espírito Santo.[1] The region has most of Brazil's industrial production.[1] The state of São Paulo alone accounts for half of the country's industries.[1] Agriculture, also very strong, has diversified and now uses modern technology.[1]\nSouth\n[edit]\nThe three states in the temperate South: Paraná, Rio Grande do Sul, and Santa Catarina—cover 577,214 square kilometers (222,864 sq mi), or 6.8% of the national territory.[1] The population of the South in 1991 was 23.1 million, or 14% of the country's total.[1] The region is almost as densely settled as the Southeast, but the population is more concentrated along the coast.[1] The major cities are Curitiba and Porto Alegre.[1] The inhabitants of the South enjoy relatively high living standards.[1] Because of its industry and agriculture, Paraná had the highest average income in 1994, US$3,674, while Santa Catarina, a land of small farmers and small industries, had slightly less, US$3,405.[1]\nIn addition to the Atlantic Forest and Araucaria moist forests, much of which were cleared in the post-World War II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.468874454498291,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "fe14720ea7e0e8d70f178f8d3cbf0aecd59d5c26d1850035632822859c16aea0",
+  "seconds": 0.019048399990424514
+}

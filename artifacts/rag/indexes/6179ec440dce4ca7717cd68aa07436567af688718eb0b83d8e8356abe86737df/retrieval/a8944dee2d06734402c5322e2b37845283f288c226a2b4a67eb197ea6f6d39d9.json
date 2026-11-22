@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Em que ano o Carnaval de Podence foi classificado como Património Cultural Imaterial da Humanidade pela UNESCO?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "460e45c6195c2eaaf76e7e6144b580ea2e9b6a504304e47bd570aadd68414eaf",
+      "document": "d0bc392269c183eaf3476188ad879175ab2d35f94553116c9e1afb421c21e94f",
+      "section": 0,
+      "start": 0,
+      "end": 1538,
+      "text": "Inscribed in 2019 (14.COM) on the Representative List of the Intangible Cultural Heritage of Humanity\nWinter festivities, Carnival of Podence is a social practice which initially functioned as a rite of passage for men. Now extended to women and children, it has been readjusted to its contemporary context. The festivity is associated with the celebration of the end of winter and the arrival of spring and takes place over three days in the streets of the village and in the houses of neighbours who visit each other. During the performance, the Caretos – modelled on the traditional masked character – dance around women with their cowbells, rhythmically moving their hips. Possibly connected symbolically to old fertility rites, this action is performed by those behind the mask as a way of interacting with others anonymously. The Caretos wear tinplate or leather masks, costumes covered with colourful wool fringes and small bells. On the Monday night, there is a theatrical play, when a group of men announce a fictional list of engaged couples, satirizing them and eliciting collective laughter. On Shrove Tuesday, some people mask themselves as ‘matrafonas’, a masked character from rural carnivals. On Tuesday afternoon, the ritual of the burning of a Shrovetide figure takes place, and the group of Caretos then goes around the homes of friends and relatives. Participation in the Carnival begins during childhood, and the activities of the Group of Caretos Association have considerably boosted opportunities for transmission.",
+      "title": "Winter festivities, Carnival of Podence",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-unesco",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "title": "Winter festivities, Carnival of Podence",
+          "language": "en",
+          "author": "UNESCO",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "retrieved_at": "2026-11-21T11:51:49.142711+00:00",
+          "raw_sha256": "2b975bcc2ce78f05d445494891b288342438598cad7a22e128eb0e4f78442358"
+        }
+      ],
+      "score": 0.5654433965682983,
+      "rank": 1
+    },
+    {
+      "id": "ed884a40a84e3f749943774bd7a290d2f415ed384d4116540790c63d55a97b6f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 64501,
+      "end": 67745,
+      "text": "time they visit houses of prominent men where they were being offered spirited drinks and gifts like certain amount of money to which they used for their entertainment or for the mass. The practice declined as the newer generation saw the practice as outdated.[179]\nEurope\n[edit]\nAlbania\n[edit]\nCarnivals have begun to be celebrated in Korça before 1940, a period in which cultural life in this city has been varied. Although a pagan holiday, the Carnival was later celebrated on Feast Day in February. In addition to the many carnival-wearing individuals, there were bands with guitars, bows, and butaphoric[check spelling] masks such as animal heads and humans. The Korça Carnival took a big hit after the creation of cultural societies such as the \"Korça Youth\". During this period carnivals were accompanied by mandolins, guitars and humorous songs. Carnival celebrations were discontinued after 1960, to resume in other social conditions after 1990. Korça is one of the first cities to revive the Carnival tradition by establishing the Carnival Association in 1992 as part of the National Carnival Association of Albania. On 10 April 1994, the first International Carnival Festival in Albania was organized in Korça. The following year, the second International Carnival Festival is even larger. Since this year and until 2008, the Korca Carnival group has been represented at a number of international festivals organized in various European countries.\nBelgium\n[edit]\nMany parts of Belgium celebrate Carnival, typically with costume parades, partying and fireworks. These areas include the province of Limburg with its cities Maasmechelen, Maaseik and Lanaken along the river Meuse, the cities of Aalst, Ninove, Binche, Eupen, Halle, Heist, Kelmis, Malmedy, and Stavelot.[180]\nThe Carnival of Binche dates at least to the 14th century. Parades are held over the three days before Lent; the most important participants are the Gilles, who wear traditional costumes on Shrove Tuesday and throw blood oranges to the crowd.[181] In 2003, the Carnival of Binche was recognised as one of the Masterpieces of the Oral and Intangible Heritage of Humanity.[182]\nThe Carnival of Aalst, celebrated during the three days preceding Ash Wednesday, received the same recognition in 2010.[183]\nBelgium's oldest parade is the Carnival Parade of Maaseik, also held on Laetare Sunday, which originated in 1865.[184]\nThe Carnival of Malmedy is locally called Cwarmê. Even if Malmedy is located in the east Belgium, near the German-speaking area, the Cwarmê is a pure Walloon and Latin carnival. The celebration takes place during the four days before Shrove Tuesday. The Cwarmê Sunday is the most important and interesting to see. All the old traditional costumes parade in the street. The Cwarmê is a \"street carnival\" and is not only a parade. People who are disguised pass through the crowd and perform a part of the traditional costume they wear. The famous traditional costumes at the Cwarmê of Malmedy are the Haguète, the Longuès-Brèsses, and the Long-Né.[185]\nSome Belgian cities hold Carnivals during Lent. One of the best-known is Stavelot, where the Carnival de la Laetare takes place on Laetare Sunday, the fourth Sunday of Lent. The participants",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5287514328956604,
+      "rank": 2
+    },
+    {
+      "id": "63334413256d02d1ed1a66ff2693a633f41e7428920ab0da74a90ecece731ccc",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 89876,
+      "end": 93187,
+      "text": "especially in Twente. While Dutch carnival is officially celebrated on the Sunday through Tuesday preceding Ash Wednesday, since the 1970s the feast has gradually started earlier and generally includes now the preceding weekend and sometimes even multiple weekends before that. Although traditions vary from town to town, Dutch carnival usually includes a parade, a \"Prince Carnival\" plus cortège (\"Council of 11\", sometimes with a Jester or Adjutant), sometimes also the handing over by the mayor of the symbolic keys of the town to Prince Carnival, the burning or burial of a symbolic figure, a peasant wedding (boerenbruiloft), and eating herring (haring happen) on Ash Wednesday.[citation needed]\nTwo main variants can be distinguished: the Rhineland carnaval, found in the province of Limburg, and the Bourgondische carnaval, found mainly in North Brabant. Maastricht, Limburg's capital, holds a street carnival that features elaborate costumes.[232]\nThe first known documentation dates from the late 8th century (Indiculus superstitionum et paganiarum), but carnaval was already mentioned during the First Council of Nicaea in 325 and by Caesarius of Arles (470–542) around 500 CE. In the Netherlands itself, the first documentation is found in 1383 in 's-Hertogenbosch. The oldest-known images of Dutch carnival festivities date from 1485, also in 's-Hertogenbosch.[citation needed]\nNormal daily life comes to a stop for about a week in the southern part of the Netherlands during the carnival, with roads temporary blocked and many local businesses closed for the week as a result of employees who are en masse taking the days off during and the day after the carnival.[233][234]\nNorth Macedonia\n[edit]\nThe most popular Carnivals in North Macedonia are in Vevčani and Strumica.[235]\nThe Vevčani Carnival (Macedonian: Вевчански Kарневал, translated Vevchanski Karneval) has been held for over 1,400 years, and takes place on 13 and 14 January (New Year's Eve and New Year's Day by the old calendar). The village becomes a live theatre where costumed actors improvise on the streets in roles such as the traditional \"August the Stupid\".[236]\nThe Strumica Carnival (Macedonian: Струмички Карневал, translated Strumichki Karneval) has been held since at least 1670, when the Turkish author Evlija Chelebija wrote while staying there, \"I came into a town located in the foothills of a high hillock and what I saw that night was masked people running house–to–house, with laughter, scream and song.\" The Carnival took an organized form in 1991; in 1994, Strumica became a member of FECC and in 1998 hosted the XVIII International Congress of Carnival Cities. The Strumica Carnival opens on a Saturday night at a masked ball where the Prince and Princess are chosen; the main Carnival night is on Tuesday, when masked participants (including groups from abroad) compete in various subjects. As of 2000, the Festival of Caricatures and Aphorisms has been held as part of Strumica's Carnival celebrations.[237]\nPoland\n[edit]\nThe Polish Carnival season includes Fat Thursday (Polish: Tłusty Czwartek), when pączki (doughnuts) are eaten, and Śledzik (Shrove Tuesday) or Herring Day. The Tuesday before the start of Lent is also often called Ostatki (literally \"leftovers\"), meaning the last day to party before the",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4996011257171631,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "7d80aa3cdbcc5564a0c14a8ebe0037a966d87fbea9c352d06a66f3558e688aa1",
+  "seconds": 0.04113100003451109
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é a região de Portugal Continental com maior precipitação média anual?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "35d3730c1e03069c6455fde9053b87bfcb12a4b13b4f6bc31c25c73ae2ac9222",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 14508,
+      "end": 17047,
+      "text": "|\n| Daily mean °C (°F) | 9.1 (48.4) | 9.9 (49.8) | 12.4 (54.3) | 14.0 (57.2) | 16.9 (62.4) | 20.4 (68.7) | 22.6 (72.7) | 22.9 (73.2) | 20.5 (68.9) | 16.8 (62.2) | 12.3 (54.1) | 9.8 (49.6) | 15.6 (60.1) |\n| Mean daily minimum °C (°F) | 4.7 (40.5) | 5.0 (41.0) | 7.2 (45.0) | 8.7 (47.7) | 11.2 (52.2) | 14.0 (57.2) | 15.8 (60.4) | 15.9 (60.6) | 14.2 (57.6) | 11.6 (52.9) | 7.9 (46.2) | 5.6 (42.1) | 10.2 (50.3) |\n| Record low °C (°F) | −10.2 (13.6) | −10.2 (13.6) | −12.9 (8.8) | −4.8 (23.4) | −2.2 (28.0) | −0.9 (30.4) | 1.5 (34.7) | 2.7 (36.9) | −0.8 (30.6) | −3.1 (26.4) | −10.9 (12.4) | −9.0 (15.8) | −12.9 (8.8) |\n| Average precipitation mm (inches) | 105.0 (4.13) | 73.4 (2.89) | 77.5 (3.05) | 75.5 (2.97) | 61.9 (2.44) | 21.3 (0.84) | 9.9 (0.39) | 13.6 (0.54) | 42.6 (1.68) | 109.2 (4.30) | 114.1 (4.49) | 115.5 (4.55) | 819.5 (32.27) |\n| Average relative humidity (%) | 85 | 82 | 79 | 76 | 72 | 65 | 57 | 56 | 63 | 76 | 83 | 85 | 73 |\n| Source: IPMA,[19][20] Portal do Clima (Humidity 1971-2000)[21] |  |  |  |  |  |  |  |  |  |  |  |  |  |\nClimate change\n[edit]\nClimate change in Portugal is causing rising temperatures and longer-lasting heat waves, decreases in average rainfall and increases in the number of extremely rainy days (causing droughts and floods), and rising sea levels which will threaten the country's many coastal populations.[22][23] Portugal is among the countries worst affected by wild fires.[24][23]\nIn 2023 Portugal emitted around 339 million tonnes of greenhouse gases (about 5 tonnes per person), equivalent to around 1% of global total emissions.[25] As a EU member state, Portugal is part of their joint plan to reduce emissions by a minimum of 55% by 2030, compared to the level of emissions in 1990. Portugal has committed to carbon neutrality and net zero by 2050.[26] As of 2023, oil made up 44% of Portugal's total energy supply. However the country phased out coal-fired generation in 2021 and has been developing renewable energies such as hydopower and wind power[27] and investing in public transport and electric vehicles.[28][29]\nUV Index table\n[edit]\nSource:[30]\n| Climate data for Continental Portugal |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |\n| Average ultraviolet index | 2 | 3 | 5 | 6 | 8 | 9 | 9 | 8 | 6 | 4 | 3 | 2 | 5 |\n| Source: weather-atlas[31] |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Climate data for the Azores |  |  |  |  |  |  |",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5841174721717834,
+      "rank": 1
+    },
+    {
+      "id": "06de5140e8c8c7956971009ec1d10d423e11b5ff699bb898daa92b6f5dce4669",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 11916,
+      "end": 14647,
+      "text": "°C (5 °F), particularly in the higher peaks of Serra da Estrela, and in southeastern parts in the summer, sometimes exceeding 45 °C (113 °F).\nThe official absolute extreme temperatures are −16 °C (3.2 °F) in Penhas da Saúde on 4 February 1954 and Miranda do Douro, and 47.4 °C (117.3 °F) in Amareleja in the Alentejo region, on 1 August 2003.[16] There are, however, unofficial records of 50.5 °C (122.9 °F) on 4 August 1881 in Riodades, São João da Pesqueira[17] and 70 °C (158.0 °F) on 6 July 1949 in Figueira da Foz in an apparent heat burst (see the Highest temperature recorded on Earth). Such temperatures are not validated since these were measured in enclosures that were much more susceptible to solar radiation and/or in enclosed gardens which tend to heat up a lot more than in the open where temperatures should be measured. There are also records of −17.5 °C (0.5 °F) from a Polytechnic Institute in Bragança, and below −20 °C (−4.0 °F) in Serra da Estrela, which have no official value since they were not recorded by IPMA.\nThe annual average rainfall in continental Portugal varies from around 3,000 mm (118.1 in) in a few mountain tops in the north at Peneda-Gerês National Park to around 450 mm (17.7 in) in inland parts of Alentejo. In Macaronesia however, Pico Island holds the record with upwards of 5,000 mm (196.9 in) in the higher altitudes and the Savage Islands around 200 mm (7.9 in). Portugal as a whole is amongst the sunniest areas in Europe, with around 2300–3200 hours of sunshine a year, an average of 4-6h in winter and 10-12h in the summer. The sea surface temperature is higher in the south coast where it varies from 15.5–16 °C (59.9–60.8 °F) in January to 21–23 °C (69.8–73.4 °F) in August, occasionally reaching 25 °C (77 °F); on the west coast the sea surface temperature is around 14–16 °C (57.2–60.8 °F) in winter and 18–20 °C (64–68 °F) in the summer.[18]\n| Climate data for Continental Portugal, 1991-2020 normals, 2003-present extremes |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |\n| Record high °C (°F) | 26.3 (79.3) | 26.9 (80.4) | 31.6 (88.9) | 36.9 (98.4) | 40.3 (104.5) | 46.6 (115.9) | 47.0 (116.6) | 47.4 (117.3) | 45.0 (113.0) | 38.5 (101.3) | 29.1 (84.4) | 26.4 (79.5) | 47.4 (117.3) |\n| Mean daily maximum °C (°F) | 13.4 (56.1) | 14.7 (58.5) | 17.6 (63.7) | 19.3 (66.7) | 22.5 (72.5) | 26.7 (80.1) | 29.5 (85.1) | 29.9 (85.8) | 26.8 (80.2) | 22.0 (71.6) | 16.8 (62.2) | 13.9 (57.0) | 21.1 (70.0) |\n| Daily mean °C (°F) | 9.1 (48.4) | 9.9 (49.8) | 12.4 (54.3) | 14.0 (57.2) | 16.9 (62.4) | 20.4 (68.7) | 22.6 (72.7) | 22.9 (73.2) | 20.5",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5790330171585083,
+      "rank": 2
+    },
+    {
+      "id": "506eb6c937db53df6e8b7593bc26d4fbf419e76a73f68a19e79426f36e9dc770",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 5922,
+      "end": 9126,
+      "text": "were a part of the Northern France Armoric Plate until the Bay of Biscay began to separate. Following the separation of the Iberian Abyssal Plain, Iberia and Europe began to drift progressively from North America, as the Mid-Atlantic fracture zone pulled the three plates away from the larger continent. Eventually, Iberia collided with southern France attaching the region into a peninsula of Europe (during the Cenozoic). Since the late Oligocene, the Iberian plate has been moving as part of the Eurasian plate, with the boundary between Eurasia and Africa situated along the Azores–Gibraltar fracture zone.[6][7][8][9][10][11][12][13][6][14]\nThe Iberian peninsula, defined by its coastline, is due to a fragment of the Variscan tectonic fracture zone, the Iberian-Hesperian Massif, which occupies the west-central part of the plateau.[4] This formation is crossed by the Central System, along an east-northeast to west-southwest alignment, parallel to the European Baetic Chain (an aspect of the Alpine Chain).[4] The Central Cordillera is itself divided into two blocks, while three main river systems drain the differing geomorphological terrains:[4]\n- the Northern Meseta (with a mean altitude of 800 metres (2,600 ft)) is drained by the Douro River (running east to west);\n- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela (the highest mountains in mainland Portugal at 1,993 m). A full list of rivers is available in List of rivers of Portugal.\nNo large natural lakes exist in Continental Portugal, and the largest inland water surfaces are dam-originated reservoirs, such as the Alqueva Reservoir, which is the largest artificial lake in Europe, with 83 kilometers in length and 250 square kilometres in area.[15] However, there are several small freshwater lakes in Portugal, the most notable of which are located in Serra da Estrela, Lake Comprida (Lagoa Comprida) and Lake Escura (Lagoa Escura), which were formed from ancient glaciers. Pateira de Fermentelos is a small natural lake near Aveiro, it is one of the largest natural lakes in the Iberian Peninsula and is rich in wildlife. In the Azores archipelago lakes were formed in the caldera of extinct volcanoes. Lagoa do Fogo and Lagoa das Sete Cidades (two small lakes connected by a narrow way) are among the site lakes in São Miguel Island.\nLagoons in the shores of the Atlantic exist. For instance, the Albufeira Lagoon and Óbidos Lagoon (near Foz do Arelho, Óbidos).\nArchipelagos\n[edit]\nIn addition to continental Europe, Portugal",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5733193755149841,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "471c07d69caf03f4e2ad3585a34174f8a08fd85cb162b4ad53c216c6700b0d36",
+  "seconds": 0.032659700023941696
+}

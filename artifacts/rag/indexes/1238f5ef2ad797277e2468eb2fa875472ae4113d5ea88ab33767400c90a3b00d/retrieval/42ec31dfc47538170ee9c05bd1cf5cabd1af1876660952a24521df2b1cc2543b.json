@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual é o país com menor índice de criminalidade?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "69868abdfe5ae467f92cc34113a24acb639364da030add2560cbce0791747791",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 94906,
+      "end": 95615,
+      "text": "declined to 10.9 in 1990 and 2.5 in 2010 (by which time, it was one of lowest in the world).[189] In 1970, only 37% of deliveries were held in official health facilities, while by 1985 such number had risen to 96% and by 2000 it was close to 100%.[190][168][172] According to a political analyst, \"almost all health data transport Portugal from the Third World to the First in two decades\".[168] In 1970, only 3.8% of teenagers were enrolled in high school; such number rose to 28% in 1990, 59% in 2000 and 71% in 2010.[191] The illiteracy rate was 26% in 1970 (by comparison, in Spain it was 9%s[168]) and declined to 11% in 1990 and 5% in 2010.[192] In housing, major improvements happened: in 1970 only 47%",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4408574104309082,
+      "rank": 1
+    },
+    {
+      "id": "6f526f9c6d2d3923dd2f9846dca9f135f036148b1c3d0a44b477f9d023007688",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27090,
+      "end": 27918,
+      "text": "Catarina, a land of small farmers and small industries, had slightly less, US$3,405.[1]\nIn addition to the Atlantic Forest and Araucaria moist forests, much of which were cleared in the post-World War II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest level (89.7%) in Rio Grande do Sul, and the lowest (66.7%) in Santa Catarina.[1] Agriculture—much of which, such as rice production, is carried out by small farmers—has high levels of productivity.[1] There are also some important industries.[1]\nLocations\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland, as well as various islands in the Atlantic Ocean.[1]",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.44005298614501953,
+      "rank": 2
+    },
+    {
+      "id": "b129c1d5d90b2ba1e420a2435c79ceaf1902e800858e13333edcfe47ba7f05eb",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 22193,
+      "end": 23030,
+      "text": "The average density is low, with concentrations in and around the cities of Brasília, Goiânia, Campo Grande, and Cuiabá.[1] Living standards are below the national average.[1] In 1994 they were highest in the Federal District, with per capita income of US$7,089 (the highest in the nation), and lowest in Mato Grosso, with US$2,268.[1]\nNortheast\n[edit]\nThe nine states that make up the Northeast are Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, and Sergipe.[1] The Fernando de Noronha archipelago (formerly the federal territory of Fernando de Noronha, now part of Pernambuco state) is also included in the Northeast.[1]\nThe Northeast, with 1,561,178 square kilometers (602,774 sq mi), covers 18.3% of the national terrest concentration of rural population, and its living standards are the lowest in",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.43893885612487793,
+      "rank": 3
+    },
+    {
+      "id": "f1c4f4724110c9d6b4f082726a41502c04474f62c13c19ebacc00ab928b52b0c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 12082,
+      "end": 12639,
+      "text": "Moldova | 254.18 |\n| World |  | 7,929.85 |\n| 2005 Export market shares |  |  |\n|---|---|---|\n| Rank | Country | Market share (% of value in US$) |\n|---|---|---|\n| 1 | France | 34.01% |\n| 2 | Italy | 18.03% |\n| 3 | Australia | 10.24% |\n| 4 | Spain | 9.18% |\n| 5 | Chile | 4.13% |\n| 6 | Germany | 3.25% |\n| 7 | Portugal | 3.17% |\n| 8 | United States | 3.00% |\n| 9 | South Africa | 2.90% |\n| 10 | New Zealand | 1.61% |\nSee also\n[edit]\nReferences\n[edit]\n- 1 2 \"O vinho na antiguidade clássica - Alguns apontamentos sobre Lousada\" (PDF) (in Portuguese). Oppidum.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.435857355594635,
+      "rank": 4
+    },
+    {
+      "id": "b4c5707d1b6a50fed02b8a982ef328c3767a031ebc4ae6368fd656e8643853bf",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 24657,
+      "end": 25453,
+      "text": "a result of interregional migration, as well as high rates of natural increase.[1] The largest population concentrations are in eastern Pará State and in Rondônia.[1] The major cities are Belém and Santarém in Pará, and Manaus in Amazonas.[1] Living standards are below the national average.[1] The highest per capita income, US$2,888, in the region in 1994, was in Amazonas, while the lowest, US$901, was in Tocantins.[1]\nSoutheast\n[edit]\nThe Southeast consists of the four states of Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo.[1] Its total area of 927,286 square kilometers (358,027 sq mi) corresponds to 10.9% of the national territory.[1] The region has the largest share of the country's population, 63 million in 1991, or 39% of the national total, primarily as a result of",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.42906653881073,
+      "rank": 5
+    },
+    {
+      "id": "2f6a92bdc37afc1b2d3ee272b2df9c12c857fca6513936d5ea7a753bc8f62524",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 94140,
+      "end": 94905,
+      "text": "has resumed in the mid-2010s.\nSome indicators can be provided to illustrate the major socio-economic development Portugal endured in the Third Republic. Portuguese GDP per capita was at 54% of the average of Northern and Central European countries in 1975[186] (up from 38% in 1960,[175] owing to the remarkable growth in the 1960s and early 1970s) more or less the same level it was 10 years later (owing to the crisis), from when it rose from 55% in 1985[187] to a virtually unprecedented 70% in 2000.[183][169] In 1970, there were 94 physicians by 100,000 inhabitants, while in 1990 there were 281, and in 2011 there were 405.[188][168] In 1970, infant mortality rate in Portugal was 55.5 per 1,000 live births (in France it was 18.2).[189] Infant mortality rate",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4288178086280823,
+      "rank": 6
+    },
+    {
+      "id": "e7fc29781264ca8c266cfcb19c7c53991038b2733ddc83ecd22f9efcc76799af",
+      "document": "1ae1992320817da4fad0584a1c7dd8a626fd125558bbd9373a2ad29abfb73f84",
+      "section": 0,
+      "start": 1512,
+      "end": 2224,
+      "text": "- Indonesia\n- Iran\n- Ireland\n- Israel\n- Italy\n- Kenya\n- Republic of Korea\n- Lithuania\n- Mexico\n- The Netherlands\n- Nigeria\n- Norway\n- Peru\n- Philippines\n- Poland\n- Portugal\n- Romania\n- Samoa\n- Slovakia\n- South Africa\n- Spain\n- Sweden\n- Switzerland\n- Taiwan\n- Thailand\n- Ukraine\n- United States\n- Vatican City\n- Venezuela\n- Vietnam\nJournals from Argentina:\n-\nDavarLogos This link opens in a new window[BC Libraries' Website | Google Scholar | Atla Religion Database | New Testament Abstracts]\n-\nHorizontes Decoloniales This link opens in a new window[BC Libraries' Website | Google Scholar | JSTOR]\n-\nIHS : Antiguos Jesuitas en Iberoamérica This link opens in a new window[BC Libraries' Website | Google Scholar |",
+      "title": "Open Access in Theology: List of Resources",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-bc-openaccess",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://libguides.bc.edu/OA_theological_resources",
+          "title": "Open Access in Theology: List of Resources",
+          "language": "en",
+          "author": "Boston College Libraries",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://libguides.bc.edu/OA_theological_resources",
+          "retrieved_at": "2026-11-21T11:54:26.909664+00:00",
+          "raw_sha256": "cd3e037ae5e0bdb6477cead39aa72ba96566fb70e3787bbeccb044a6fa565800"
+        }
+      ],
+      "score": 0.42821168899536133,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c1c7341edacf258ed8ea557be8b9ff6d9842ee9026e84786e620428cdb8c5254",
+  "seconds": 0.13199140003416687
+}

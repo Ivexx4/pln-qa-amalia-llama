@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual a importância da Associação Académica de Coimbra para a vida estudantil?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ba93f3b7af00183f7494ecec7a7eb7a20c25ffefcc77b90f3bdc9f024f034e59",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 1415,
+      "end": 3031,
+      "text": "includes a parade of the university students, sport activities, gala ball, and many other public events and traditions, such as the historical nighttime student fado serenade (Serenata Monumental) which happens in the stairs of the Old Cathedral of Coimbra for a crowd of thousands of students, tourists and other spectators.\nThe Ribbon Burning festivities are the big yearly celebration for the students and townspeople as well. The festivities run for a full week in May, beginning with the traditional nighttime fado serenade in the square of the Old Cathedral of Coimbra. The square is packed with students in their black capes and according to the ritual, studies are forgotten for a week of joy and all-night revelry. The high point of the festivities is the Cortejo, a parade beginning in Alta (upper Coimbra, the university historic centre and home to the Rector's Office and the famous University tower) with the graduating students burning their grelo. The parade progresses down the hills of the Alta towards the Baixa (downtown Coimbra, near the river) with dozens of elaborately decorated floats, each in the color of their respective faculties, carrying placards with ironic criticisms alluding to certain teachers, the educational system, national events and leaders. The parade is made up of thousands of \"newly liberated\" students set apart by their top hats and walking sticks.\nAfter the outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5379272699356079,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "4215aa3f7459d66b1540afa7e46d7a8bf734514d46a35d61b4ed982a4071a2a6",
+  "seconds": 0.019251600024290383
+}

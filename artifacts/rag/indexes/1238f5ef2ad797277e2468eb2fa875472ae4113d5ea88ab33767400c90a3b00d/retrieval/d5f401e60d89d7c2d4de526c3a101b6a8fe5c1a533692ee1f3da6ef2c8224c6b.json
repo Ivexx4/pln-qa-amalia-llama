@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual deus grego é conhecido como o deus do vinho e das festas?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "074aabf25ddb4b0ce29ef39054a363e8a81dc61b231a43a997720d5d6973b252",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 841,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5084270238876343,
+      "rank": 1
+    },
+    {
+      "id": "49a46e7b8f068594d33083ee776fc6a78e6ca53d1bf2dc4c6bee6e8c4cd7b303",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 17023,
+      "end": 17843,
+      "text": "residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and others. In addition, there were the dark powers of the underworld, such as the Erinyes (or Furies), said to pursue those guilty of crimes against blood-relatives.[29] In order to honor the Ancient Greek pantheon, poets composed the Homeric Hymns (a group of thirty-three songs).[30] Gregory Nagy (1992) regards \"the larger Homeric Hymns as simple preludes (compared with Theogony), each of which invokes one god.\"[31]:",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5070974230766296,
+      "rank": 2
+    },
+    {
+      "id": "370086c0341300f768b9db54617952a80934c979d6ba28219ead2ece23bf19f6",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 1558,
+      "end": 2432,
+      "text": "of gods, heroes, and mythic episodes are featured prominently in ancient vase paintings and the decoration of votive gifts and many other artifacts. Geometric designs on pottery of the eighth century BC depict scenes from the Epic Cycle as well as the adventures of Heracles. In the succeeding Archaic, Classical, and Hellenistic periods, Homeric and various other mythological scenes appear, supplementing the existing literary evidence.[3]\nGreek mythology has had an extensive influence on the culture, arts, and literature of Western civilization and remains part of Western heritage and language. Poets and artists from ancient times to the present have derived inspiration from Greek mythology and have discovered contemporary significance and relevance in the themes.[4]: 43\nSources\nGreek mythology is known today primarily from Greek literature and representations on",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5059273838996887,
+      "rank": 3
+    },
+    {
+      "id": "092bd579cc40951dcbfb8f63dca6ad813d8dd8f1aef4cf8ed038bcf9f01bff25",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 4893,
+      "end": 5714,
+      "text": "Zeus in Olympia, Greece. The date of the festival was determined according to a complicated formula whereby the midpoint of the festival would occur during the second full moon after the summer solstice—usually late August or early September.[11]: 26 [12]: 38 This \"came after the annual harvest but before the picking of the olives.\"[12] Heralds were sent from Elis to announce the dates.[11]: 26 [12]: 38 Competition at first was among only \"legitimate sons of free-born Greek parents.\"[12]: 49 However, after Macedonia, and then Rome, conquered Greece, the ten Olympic judges loosened the earlier standard and permitted anyone who spoke Greek to participate.[12]: 50 Tens of thousands of Greeks would make the difficult journey to attend the festival.[11]: 55 Some sources say as many as 40,000 attended.[13][14] These",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5037097334861755,
+      "rank": 4
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.49821531772613525,
+      "rank": 5
+    },
+    {
+      "id": "c5fc465a89f814ce248df5ce0eb0cdd41433f0e3a75e42d7a2f437f344b83369",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 50245,
+      "end": 51065,
+      "text": "popularity of the myths. The Matter of Rome, one of the major literary cycles of Medieval Europe, covered material from ancient Greek myths as well as stories from Greek and Roman history. With the revival of interest in classical literature in the Renaissance, the poetry of Ovid became a major influence on the imagination of poets, dramatists, musicians and artists.[3][95] From the early years of Renaissance, artists such as Leonardo da Vinci, Michelangelo, and Raphael, portrayed the pagan subjects of Greek mythology alongside more conventional Christian themes.[3][95] Through the medium of Latin and the works of Ovid, Greek myth influenced medieval and Renaissance poets such as Petrarch, Boccaccio and Dante in Italy.[3]\nIn Northern Europe, Greek mythology never took the same hold of the visual arts, but its",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.49759554862976074,
+      "rank": 6
+    },
+    {
+      "id": "28dd0b6e1c010c68811454ad7966d39e2ddb1c00d10a7032435c495b6880bf8d",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 0,
+      "end": 804,
+      "text": "Greek mythology\n| Mythology |\n|---|\nGreek mythology is the body of myths originally told by the ancient Greeks, and a genre of ancient Greek folklore, today absorbed alongside Roman mythology into the broader designation of classical mythology. These stories concern the origin and nature of the world, the lives of deities, and heroes and the significance of the ancient Greeks' cult and ritual practices. Modern scholars study the myths to shed light on the religious and political institutions of ancient Greece, and to better understand the nature of mythmaking itself.[1]\nThe Greek myths were initially propagated in an oral-poetic tradition most likely by Minoan and Mycenaean singers starting in the 18th century BC;[2] eventually the myths of the heroes of the Trojan War and its aftermath became",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.489679217338562,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "83bcddded61828118736e321bb1f3c85b545e96a57c7c06f537f1e10e7238b36",
+  "seconds": 0.10045800008811057
+}

@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "question": "Em que ano foi lançada a consola original PlayStation no Japão?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "268dc1fae5d13839ee33f018b505c40d98f2775fb982b9bafb4e4d437a3f02ea",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 55764,
+      "end": 57355,
+      "text": "a console using only optical media, but the unit had limited gaming capabilities and had a limited game library.[122] Nintendo had similarly worked with Sony to develop a CD-based SNES, known as the Super NES CD-ROM, but this deal fell through just prior to its public announcement, and as a result, Sony went on to develop the PlayStation console released in 1994, that exclusively used optical media.[123] Sony was able to capitalize on how the Japanese market handled game sales in Japan for the PlayStation, by producing only limited numbers of any new CD-ROM game with the ability to rapidly produce new copies of a game should it prove successful, a factor that could not easily be realized with ROM cartridges where due to how fast consumers' tastes changed, required nearly all cartridges expected to sell to be produced upfront. This helped Sony overtake Nintendo and Sega in the 1990s.[124] A key PlayStation game that adapted to the CD format was Final Fantasy VII, released in 1997; Square's developers wanted to transition the series from the series' 2D presentation to using 3D models, and though the series had been exclusive to Nintendo consoles previously, Square determined it would be impractical to use cartridges for distribution while the PlayStation's CD-ROM gave them the space for all the desired content including pre-rendered cutscenes.[125] Final Fantasy VII became a key game, as it expanded the idea of console role-playing games to console game consumers.[118][126] Since the PlayStation, all home gaming consoles have relied on optical media for physical game",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5886639356613159,
+      "rank": 1
+    },
+    {
+      "id": "a10e8d1d547e5bd349bbe3fde032d8948275bd7298e3b1bec3edf0ab891ddae9",
+      "document": "dbfc02e3fb8091f5a41ee4f5301216dfcb18292e96061f2870833a40bfbe9ef7",
+      "section": 0,
+      "start": 0,
+      "end": 1711,
+      "text": "History\nAbout Nintendo:\nThe worldwide pioneer in the creation of interactive entertainment, Nintendo Co., Ltd., of Kyoto, Japan, manufactures and markets hardware and software for its Nintendo Switch family of systems. Following the launch of the Nintendo Entertainment System™ in 1983, Nintendo has launched Game Boy™, Game Boy Advance, Super NES™, Nintendo 64™, Nintendo GameCube™, Wii™, Nintendo DS™, Nintendo 3DS™ family of systems, Wii U™, as well as the current-generation Nintendo Switch family of systems. It has also introduced industry icons that have become well-known; household names such as Mario™, Donkey Kong™, Metroid™, Zelda™ and Pokémon™.\nNintendo Australia Pty. Limited, based in Victoria, serves as headquarters for Nintendo in the Australia and New Zealand regions. Established in 1993, it is a wholly owned subsidiary of Nintendo Co. Ltd. of Kyoto, Japan.\nCommunity Involvement:\nNintendo Australia has a long-standing partnership with the Starlight Children’s Foundation, a non-profit organisation that provides support to seriously ill children and their families. Nintendo Australia supports Starlight by providing family-friendly games and sytems that are situated in Starlight Express rooms in every Children’s hospital in Australia. Nintendo staff participate in fundraising activities and provide much needed support during the Starlight Day charity event held annually throughout Australia.\n- 1993 – January, Nintendo established in Australia\n- 1997 – Nintendo 64 launched\n- 1999 – August, the launch of Pokémon cards\n- 2001 – June, Game Boy Advance launched\n- 2002 – May, Nintendo GameCube launched\n- 2003 – March, Game Boy Advance SP is launched\n- 2005 – February, Nintendo DS is",
+      "title": "History of Nintendo",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-nintendo",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://www.nintendo.com/au/about/history/",
+          "title": "History of Nintendo",
+          "language": "en",
+          "author": "Nintendo",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nintendo.com/au/about/history/",
+          "retrieved_at": "2026-11-21T11:52:19.199478+00:00",
+          "raw_sha256": "d81a35253cc5a33ae658bf459d15e61292e5879ceef047f3af6212b383902c59"
+        }
+      ],
+      "score": 0.5669358968734741,
+      "rank": 2
+    },
+    {
+      "id": "7765f7002d8e020be518922ac65120f40599d16eaf66de8dc4c94b7fe4fd56a5",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 48846,
+      "end": 50312,
+      "text": "developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to heavily rely on marketing the system as a \"16 bit\" system to differentiate it from the 8-bit NES. This ploy led to the use of processor bit size as a key factor in marketing video game consoles over the next decade, a period known as the \"bit wars\".[111]\nSega released its next console, the Mega Drive in Japan in 1988, and rebranded as the Sega Genesis for its North American launch in 1989. Sega wanted to challenge the NES's dominance in the United States with the Genesis, and the initial campaign focused on the 16-bit power of the Genesis over the NES as well as a new line of sports games developed for the console. Failing to make a significant dent in NES' dominance, Sega hired Tom Kalinske to president of Sega of America to run a new campaign. Among Kalinske's changes was a significant price reduction in the console, and the bundling of Sega's newest game Sonic the Hedgehog, featuring Sega's newest mascot of the same name, with the console. Kalinske's changes gave Genesis the edge over the NES by 1991 and led off the start of a console war between",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5633811950683594,
+      "rank": 3
+    },
+    {
+      "id": "c6d48ecfc844aeaa29949e5439820a6c9c3f2cb92a0383ee1630c0823dce36dc",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 17525,
+      "end": 19210,
+      "text": "least 82 by 1977, with more than 160 different models that year alone that were easily documented. A large number of these consoles were created in East Asia, and it is estimated that over 500 Pong-type home console models were made during this period.[25] As with the prior paddle-and-ball saturation in the arcade game field by 1975 due to consumer weariness, dedicated console sales dropped sharply in 1978, disrupted by the introduction of programmable systems and Handheld electronic games.[25]\nJust as dedicated consoles were waning in popularity in the West, they briefly surged in popularity in Japan. These TV geemu were often based on licensed designs from the American companies, manufactured by television manufacturers such as Toshiba and Sharp. Notably, Nintendo entered the video game market during this period alongside its current traditional and electronic toy product lines, producing the series of Color TV-Game consoles in partnership with Mitsubishi.[28]\nGrowth of video game arcades and the golden age\nAfter the ball-and-paddle market saturation in 1975, game developers began looking for new ideas for games, buoyed by the ability to use programmable microprocessors rather than analog components. Taito designer Tomohiro Nishikado, who had developed Gun Fight previously, was inspired by Atari's Breakout to create a shooting-based game, Space Invaders, first released in Japan in 1978.[31] Space Invaders introduced or popularized several important concepts in arcade video games, including play regulated by lives instead of a timer or set score, gaining extra lives through accumulating points, and the tracking of the high score achieved on the machine. It",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5586229562759399,
+      "rank": 4
+    },
+    {
+      "id": "9f1f9c8603361728a4c2f87ad077d0da9c1ef16efb2ae7cf4f724228f3b1542a",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 70084,
+      "end": 71663,
+      "text": "support for polygonal 3D graphics rendering. Atari attempted to re-enter the market with the 32-bit Atari Jaguar in 1993, but it lacked the game libraries offered by Nintendo, Sega or Sony. The 3DO Company released the 3DO Interactive Multiplayer in 1993, but it also suffered from a higher price compared to other consoles on the market. Sega has placed a great deal of emphasis on the 32-bit Sega Saturn, released in 1994, to follow the Genesis, and though initially fared well in sales with the PlayStation, soon lost ground to the PlayStation's larger range of popular games. Nintendo's next console after the SNES was the Nintendo 64, a 64-bit console with polygonal 3D rendering support. However, Nintendo opted to continue to use the ROM cartridge format, which caused it to lose sales against the PlayStation, and allowing Sony to become the dominant player in the console market by 2000.[146]\nFinal Fantasy VII, as previously described, was an industry landmark title, and introduced the concept of role-playing games to console players. The origin of music video games emerged with the PlayStation game PaRappa the Rapper in 1997, coupled with the success of arcade games like beatmania and Dance Dance Revolution.[147] Resident Evil and Silent Hill formed the basis of the current survival horror genre.[148] Nintendo had its own critical successes with GoldenEye 007 from Rare, the first first-person shooter for a console that introduced staple features for the genre, and The Legend of Zelda: Ocarina of Time, one of the most critically acclaimed games of all time.",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5478219389915466,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "360c6f5d871862f99379a521b070113d507993509877be446ca47606c779a06b",
+  "seconds": 0.023951300070621073
+}

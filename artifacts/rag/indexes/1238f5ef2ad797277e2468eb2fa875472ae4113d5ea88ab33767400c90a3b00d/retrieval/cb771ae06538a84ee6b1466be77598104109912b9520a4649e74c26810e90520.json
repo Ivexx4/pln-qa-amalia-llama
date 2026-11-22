@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual filósofo inglês é conhecido por argumentar que os direitos naturais precedem o governo?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ca2aa8478b70d8c9c93b0a8278f08492b5bcc97188f36b4297270b6e8c79ea99",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1620,
+      "end": 2431,
+      "text": "Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.48971205949783325,
+      "rank": 1
+    },
+    {
+      "id": "9939a6805cbd38b70bde9ab54921f149497aaa138b0d3fa8998c06a6d0392fc2",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 2770,
+      "end": 3638,
+      "text": "pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.46695083379745483,
+      "rank": 2
+    },
+    {
+      "id": "d36bacfe17921338fc5f6c312ecef2defd65c15734289e584b8a7d98e25dafb1",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 72259,
+      "end": 72994,
+      "text": "natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe desires to live and to procreate are counted by Thomas among those basic (natural) human values on which all human values are based. According to Thomas, all human tendencies are geared towards real human goods. In this case, the human nature in question is marriage, the total gift of oneself to another that ensures a family for children and a future for mankind.[196] He defined the dual inclination of the action of love: \"towards the good which a man wishes to someone (to himself or to another) and towards that to which he wishes some good\".[197]",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.464862585067749,
+      "rank": 3
+    },
+    {
+      "id": "6a9275f32b8b73f1b2bd8ef0c6c08578eede4ac4a3e2d50250f7715c8d9ea588",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 72995,
+      "end": 73797,
+      "text": "Concerning Human Law, Thomas concludes,\nthat just as, in the speculative reason, from naturally known indemonstrable principles, we draw the conclusions of the various sciences, the knowledge of which is not imparted to us by nature, but acquired by the efforts of reason, so to it is from the precepts of the natural law, as from general and indemonstrable principles, that human reason needs to proceed to the more particular determination of certain matters. These particular determinations, devised by human reason, are called human laws, provided the other essential conditions of law be observed.\nHuman law is positive law: the natural law applied by governments to societies.[189] Natural and human law is not adequate alone. The need for human behaviour to be directed made it necessary to have",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.45973336696624756,
+      "rank": 4
+    },
+    {
+      "id": "eb9d7679cacc788fa58c344862e1776dd5711c9af5bc6e97fe99931705f345eb",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 67499,
+      "end": 68337,
+      "text": "can come to know through the senses.[181]\nEthics\n[edit]\nThomas was aware that the Albigensians and the Waldensians challenged moral precepts concerning marriage and ownership of private property and that challenges could ultimately be resolved only by logical arguments based on self-evident norms. He accordingly argued, in the Summa Theologiae, that just as the first principle of demonstration is the self-evident principle of noncontradiction (\"the same thing cannot be affirmed and denied at the same time\"), the first principle of action is the self-evident Bonum precept (\"good is to be done and pursued and evil avoided\").[182]\nThis natural law precept prescribes doing and pursuing what reason knows is good while avoiding evil. Reason knows what is objectively good because good is naturally beneficial and evil is the contrary.",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4571589231491089,
+      "rank": 5
+    },
+    {
+      "id": "7e109a773fed8b337a4b6b42c707620b6ec55e169e6a0c77c24a4cb3f2902bde",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 71520,
+      "end": 72258,
+      "text": "and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.45711076259613037,
+      "rank": 6
+    },
+    {
+      "id": "9bb4269e9b9192f650ec7cfc9754e03c36b72542bcba6792cc7ade8fd57d58bb",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 43482,
+      "end": 44268,
+      "text": "essence is the same as God's existence. In Thomas's words, \"in itself the proposition 'God exists' is necessarily true, for in it subject and predicate are the same.\"[139]\nNature of sin\n[edit]\nFollowing Augustine of Hippo, Thomas defines sin as \"a word, deed, or desire, contrary to the eternal law.\"[140] The nature of law in Thomas's legal philosophy is analogous. Natural law is an instance or instantiation of eternal law. Because natural law is what human beings determine according to their own nature (as rational beings), disobeying reason is disobeying natural law and eternal law. Thus eternal law is logically prior to reception of either \"natural law\" (that determined by reason) or \"divine law\" (that found in the Old and New Testaments). In other words, God's will extends",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.45471274852752686,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "71b420627aa62ba84c662230ef158f63c04566d6aa923cd95e0bbad2e8c0bd9f",
+  "seconds": 0.08520749991293997
+}

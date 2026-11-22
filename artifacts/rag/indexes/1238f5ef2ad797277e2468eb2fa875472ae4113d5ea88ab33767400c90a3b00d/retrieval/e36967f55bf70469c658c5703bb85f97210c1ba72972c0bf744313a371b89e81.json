@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Qual é o país que apresenta maior procura por profissionais de ciência de dados?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e1cb9abf37005d5811dac94aa5ab0ee17b6eb44551ee186a7c207d341013eeb1",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 83545,
+      "end": 84392,
+      "text": "movement of troops, the path of jet fighters, the command and control of warships.[285]\nThis has led to new terms such as cyberwarfare and cyberterrorism. The United States Cyber Command was created in 2009[286] and many other countries have similar forces.\nThere are a few critics that question whether cyber security is as significant a threat as it is made out to be.[287][288][289]\nCareers\n[edit]\nCyber security is a fast-growing field of IT concerned with reducing organizations' risk of getting hacked or data breaches.[290] According to research from the Enterprise Strategy Group, 46% of organizations say that they have a \"problematic shortage\" of cyber security skills in 2016, up from 28% in 2015.[291] Commercial, government and non-governmental organizations all employ cybersecurity professionals. The fastest increases in demand for",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5054828524589539,
+      "rank": 1
+    },
+    {
+      "id": "cf59bad0585fa2f02fcbdeb73c88611ee60ac5675fa28b8e7f04358820002ecf",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 70855,
+      "end": 71714,
+      "text": "and maintains a European vulnerability database, while supervision of the entities covered by the directive rests with national competent authorities.[234][235]\nEurope\n[edit]\nOn 14 April 2016, the European Parliament and the Council of the European Union adopted the General Data Protection Regulation (GDPR). The GDPR, which came into force on 25 May 2018, grants individuals within the European Union (EU) and the European Economic Area (EEA) the right to the protection of personal data. The regulation requires that any entity that processes personal data incorporate data protection by design and by default. It also requires that certain organizations appoint a Data Protection Officer (DPO).\nThe IT Security Association TeleTrusT exist in Germany since June 1986, which is an international competence network for IT security.\nNational actions\n[edit]\nTo",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4954477548599243,
+      "rank": 2
+    },
+    {
+      "id": "5594c844e917af473ed65452889c8c2edadb56e40b9aba89c41f32840f0744f3",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 147909,
+      "end": 148725,
+      "text": "Analytics. Wiley. doi:10.1002/9781119271260.ch8. ISBN 978-1-119-27031-7.\n- ↑ Oltsik, Jon (18 March 2016). \"Cybersecurity Skills Shortage Impact on Cloud Computing\". Network World. Archived from the original on 23 March 2016. Retrieved 23 March 2016.\n- ↑ Robinson, Terry (30 May 2018). \"Why is a Degree in Cyber Security one of the Best?\". DegreeQuery.com. Archived from the original on 10 October 2021. Retrieved 10 October 2021.\n- ↑ de Silva, Richard (11 October 2011). \"Government vs. Commerce: The Cyber Security Industry and You (Part One)\". Defence IQ. Archived from the original on 24 April 2014. Retrieved 24 April 2014.\n- ↑ \"Department of Computer Science\". Archived from the original on 3 June 2013. Retrieved 30 April 2013.\n- ↑ \"About Cyber Security architect\". cisa.gov. 1 August 2021. Retrieved 1 January",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.48320960998535156,
+      "rank": 3
+    },
+    {
+      "id": "aa46673f3fe45f79cee49bbf65bfff7e706b1c9990417f446f144e7b4891f4ed",
+      "document": "d400b6ff21d9fe5755250d17f54d1a6c1fb6d0be5f2cc1ad292f584c45d95994",
+      "section": 0,
+      "start": 3979,
+      "end": 4851,
+      "text": "essential that increasing incomes per capita in India and China do not undermine efforts towards more sustainable consumption and production.\nAll countries must urgently transition away from their current overdependence on fossil-fuel energy.\nHigh quality data is essential for sustainable development\nConsidering future population trends in national development planning, informed by high-quality, timely and disaggregated data, is critical to achieving the Sustainable Development Goals (SDGs). Progress towards the Goals will be assessed using available data during the SDG Summit 2023, to be convened by the United Nations General Assembly in September.\nThe UN recommends that a national census be taken at least once every 10 years. In China, the most recent census was taken in November 2020. India’s planned 2021 census was delayed due to challenges associated with",
+      "title": "India to overtake China as most populous country",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-onu",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "title": "India to overtake China as most populous country",
+          "language": "en",
+          "author": "United Nations DESA",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "retrieved_at": "2026-11-21T11:50:50.547695+00:00",
+          "raw_sha256": "8fa6a7b30c8f33448b124055a696acc3a82a7f6e2d768923fb50c6b8614ba760"
+        }
+      ],
+      "score": 0.4757363796234131,
+      "rank": 4
+    },
+    {
+      "id": "146914044150a7b8d7e98be9bdb855cf7d935dda45c4bae1ffd6cafe3025a420",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 2696,
+      "end": 3567,
+      "text": "Science, Innovation & Technology released a report on cyberattacks over the previous 12 months.[12] They surveyed 2,263 UK businesses, 1,174 UK registered charities, and 554 education institutions. The research found that \"32% of businesses and 24% of charities overall recall any breaches or attacks from the last 12 months.\" These figures were much higher for \"medium businesses (59%), large businesses (69%), and high-income charities with £500,000 or more in annual income (56%).\"[12] Yet, although medium or large businesses are more often the target, small and midsize businesses (SMBs) have become increasingly vulnerable as they often \"do not have advanced tools to defend the business\" .[11] SMBs are most likely to be affected by malware, ransomware, phishing, man-in-the-middle attacks, and Denial-of Service (DoS) Attacks.[11]\nDomestic internet users are most",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4753592610359192,
+      "rank": 5
+    },
+    {
+      "id": "6611c0b4b6e7beb64da4349fad475d4b51a989a3c82849b95eb403fd6a9e2c06",
+      "document": "d400b6ff21d9fe5755250d17f54d1a6c1fb6d0be5f2cc1ad292f584c45d95994",
+      "section": 0,
+      "start": 2376,
+      "end": 3153,
+      "text": "is expected to nearly double in China and to increase by more than double in India.\nNevertheless, as a proportion of the total population, the growth of the older population in India will be much slower than in China.\nIn India, the number of adults of working age is projected to continue increasing both in number and as a proportion of the total population through mid-century, providing opportunities for faster economic growth over the next few decades. Meanwhile in China, projections indicate that the percentage of the population at ages 25-64 will peak in the coming years, closing the window of opportunity created by the changing age distribution.\nEarlier this spring, UN DESA released the World Social Report 2023: Leaving No One Behind In An Ageing World, examining",
+      "title": "India to overtake China as most populous country",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-onu",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "title": "India to overtake China as most populous country",
+          "language": "en",
+          "author": "United Nations DESA",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "retrieved_at": "2026-11-21T11:50:50.547695+00:00",
+          "raw_sha256": "8fa6a7b30c8f33448b124055a696acc3a82a7f6e2d768923fb50c6b8614ba760"
+        }
+      ],
+      "score": 0.47148048877716064,
+      "rank": 6
+    },
+    {
+      "id": "9890735d9fe3d7e21b4a0bda26abb0321af69db432daf3b69f8c02e19f9ab4b6",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 84393,
+      "end": 85365,
+      "text": "cyber security workers are in industries managing increasing volumes of consumer data such as finance, health care, and retail.[292] However, the use of the term cybersecurity is more prevalent in government job descriptions.[293]\nCybersecurity job titles and descriptions include:[294]\n- Security analyst\n- Analyzes and assesses vulnerabilities in the infrastructure (software, hardware, networks), investigates using available tools and countermeasures to remedy the detected vulnerabilities and recommends solutions and best practices. Analyzes and assesses damage to the data/infrastructure as a result of security incidents, examines available recovery tools and processes, and recommends solutions. Tests for compliance with security policies and procedures. May assist in the creation, implementation, or management of security solutions.\n- Security engineer\n- Performs security monitoring, security and data/logs analysis, and forensic analysis, to detect security",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4710172414779663,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ad58604a4104c8d0806ca46a23c8d241c495f17365a5b571ac91f0c89c304082",
+  "seconds": 0.11661929998081177
+}

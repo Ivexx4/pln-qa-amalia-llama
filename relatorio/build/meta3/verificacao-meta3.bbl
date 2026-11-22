@@ -1,0 +1,496 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{akiba_optuna_2019}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=2939d0d5b491018f7cc7812609071a79}{%
+           family={Akiba},
+           familyi={A\bibinitperiod},
+           given={Takuya},
+           giveni={T\bibinitperiod}}}%
+        {{hash=92311081bb41fd01eb1ce06f61805909}{%
+           family={Sano},
+           familyi={S\bibinitperiod},
+           given={Shotaro},
+           giveni={S\bibinitperiod}}}%
+        {{hash=a841fb8471f00b147fdd8954fb01c03f}{%
+           family={Yanase},
+           familyi={Y\bibinitperiod},
+           given={Toshihiko},
+           giveni={T\bibinitperiod}}}%
+        {{hash=db73c7d77457602e9a75d75bbe181aba}{%
+           family={Ohta},
+           familyi={O\bibinitperiod},
+           given={Takeru},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d18b784f7f35111bc05bcbd245a34ce7}{%
+           family={Koyama},
+           familyi={K\bibinitperiod},
+           given={Masanori},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{0da4c5b8107cb83a6bd4ba0c9b294621}
+      \strng{fullhash}{6a8f61fd5680dbd348b2b27b4a54d0d8}
+      \strng{fullhashraw}{6a8f61fd5680dbd348b2b27b4a54d0d8}
+      \strng{bibnamehash}{0da4c5b8107cb83a6bd4ba0c9b294621}
+      \strng{authorbibnamehash}{0da4c5b8107cb83a6bd4ba0c9b294621}
+      \strng{authornamehash}{0da4c5b8107cb83a6bd4ba0c9b294621}
+      \strng{authorfullhash}{6a8f61fd5680dbd348b2b27b4a54d0d8}
+      \strng{authorfullhashraw}{6a8f61fd5680dbd348b2b27b4a54d0d8}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of KDD}
+      \field{title}{Optuna: A Next-generation Hyperparameter Optimization Framework}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.1145/3292500.3330701
+      \endverb
+    \endentry
+    \entry{bge_m3}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=eb0dc0d2f495fc8ebd0b59b8bf65dbcc}{%
+           family={{BAAI}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{fullhash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{fullhashraw}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{bibnamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorbibnamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authornamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorfullhash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorfullhashraw}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{BGE-M3: Model Card}
+      \verb{urlraw}
+      \verb https://huggingface.co/BAAI/bge-m3
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/BAAI/bge-m3
+      \endverb
+    \endentry
+    \entry{trafilatura}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=29fc00eae874b61c649a86abbf310f25}{%
+           family={Barbaresi},
+           familyi={B\bibinitperiod},
+           given={Adrien},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{fullhash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{fullhashraw}{29fc00eae874b61c649a86abbf310f25}
+      \strng{bibnamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorbibnamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authornamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorfullhash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorfullhashraw}{29fc00eae874b61c649a86abbf310f25}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Trafilatura documentation}
+      \verb{urlraw}
+      \verb https://trafilatura.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://trafilatura.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{chroma}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=12f586b0171cf0f06960a27796d811d6}{%
+           family={{Chroma}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{fullhash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{fullhashraw}{12f586b0171cf0f06960a27796d811d6}
+      \strng{bibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorbibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authornamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorfullhash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorfullhashraw}{12f586b0171cf0f06960a27796d811d6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Chroma documentation}
+      \verb{urlraw}
+      \verb https://docs.trychroma.com/
+      \endverb
+      \verb{url}
+      \verb https://docs.trychroma.com/
+      \endverb
+    \endentry
+    \entry{rrf_2009}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=8d007d505d39a8bbd47859edd9f4e9b6}{%
+           family={Cormack},
+           familyi={C\bibinitperiod},
+           given={Gordon\bibnamedelima V.},
+           giveni={G\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=627d44a3dfae51306bbd69387cb26ecf}{%
+           family={Clarke},
+           familyi={C\bibinitperiod},
+           given={Charles\bibnamedelimb L.\bibnamedelimi A.},
+           giveni={C\bibinitperiod\bibinitdelim L\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=ba15bcbe35105437c49f4856ca902e75}{%
+           family={Buettcher},
+           familyi={B\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{fullhash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{fullhashraw}{45bd8b96ac405cb538d398359473efe1}
+      \strng{bibnamehash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{authorbibnamehash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{authornamehash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{authorfullhash}{45bd8b96ac405cb538d398359473efe1}
+      \strng{authorfullhashraw}{45bd8b96ac405cb538d398359473efe1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of SIGIR}
+      \field{title}{Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods}
+      \field{year}{2009}
+      \verb{doi}
+      \verb 10.1145/1571941.1572114
+      \endverb
+    \endentry
+    \entry{lewis_rag_2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=ecbe786a5668bf643d74bb24fe1c3cfe}{%
+           family={Lewis},
+           familyi={L\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{fullhash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{fullhashraw}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{bibnamehash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{authorbibnamehash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{authornamehash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{authorfullhash}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \strng{authorfullhashraw}{f238c3bfc4b30650dd17e65c4aadfc66}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Advances in Neural Information Processing Systems}
+      \field{title}{Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2005.11401
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2005.11401
+      \endverb
+    \endentry
+    \entry{lin_rouge_2004}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=bc6dfe0750848d77d639c1de6b9934e4}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Chin-Yew},
+           giveni={C\bibinithyphendelim Y\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{bibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorbibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authornamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Text Summarization Branches Out}
+      \field{title}{{ROUGE}: A Package for Automatic Evaluation of Summaries}
+      \field{year}{2004}
+      \field{pages}{74\bibrangedash 81}
+      \range{pages}{8}
+    \endentry
+    \entry{llama31_card}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6755d218d5f4e1cef9cce9cc39aeda9}{%
+           family={{Meta}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{fullhash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{fullhashraw}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{bibnamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorbibnamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authornamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorfullhash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorfullhashraw}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Llama 3.1 8B: Model Card}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+      \endverb
+    \endentry
+    \entry{nist_fractional}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=11756b698b3000879fd0247e9fa769f8}{%
+           family={{NIST/SEMATECH}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{fullhash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{fullhashraw}{11756b698b3000879fd0247e9fa769f8}
+      \strng{bibnamehash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{authorbibnamehash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{authornamehash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{authorfullhash}{11756b698b3000879fd0247e9fa769f8}
+      \strng{authorfullhashraw}{11756b698b3000879fd0247e9fa769f8}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{e-Handbook of Statistical Methods: Fractional factorial designs}
+      \verb{urlraw}
+      \verb https://www.itl.nist.gov/div898/handbook/pri/section3/pri334.htm
+      \endverb
+      \verb{url}
+      \verb https://www.itl.nist.gov/div898/handbook/pri/section3/pri334.htm
+      \endverb
+    \endentry
+    \entry{pypdf}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1a0ebfe0ed5c998094ef66304f3bf6ac}{%
+           family={{pypdf contributors}},
+           familyi={p\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{fullhash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{fullhashraw}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{bibnamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorbibnamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authornamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorfullhash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorfullhashraw}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \field{sortinit}{p}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{pypdf documentation}
+      \verb{urlraw}
+      \verb https://pypdf.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://pypdf.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{qwen25_card}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=4622c4bb7444dadba22813c2addff5e7}{%
+           family={{Qwen Team}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhashraw}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{bibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorbibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authornamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhashraw}{4622c4bb7444dadba22813c2addff5e7}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Qwen2.5-7B-Instruct: Model Card}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+      \endverb
+    \endentry
+    \entry{santos_albertina_2024}{misc}{}{}
+      \name{author}{8}{}{%
+        {{hash=0e443c6e6c71fdcaea1d34f80c7828a8}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Rodrigo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=60ebe5837c97aa9c72d385cb1f5e295f}{%
+           family={Rodrigues},
+           familyi={R\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=304f7071a38066558051be0e48ecd9f2}{%
+           family={Gomes},
+           familyi={G\bibinitperiod},
+           given={Luís},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b46215306b00bef8ab13b04703461abe}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5c1b45a759f9340c8c399bf3549fb40d}{%
+           family={Branco},
+           familyi={B\bibinitperiod},
+           given={António},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ede1ccd82bd2901311d022bef86b2fd2}{%
+           family={Cardoso},
+           familyi={C\bibinitperiod},
+           given={Henrique\bibnamedelima Lopes},
+           giveni={H\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=be3998b99fae4640d54c019c5b56187d}{%
+           family={Osório},
+           familyi={O\bibinitperiod},
+           given={Tomás\bibnamedelima Freitas},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=873aa05881bee968997e708969dd4bfb}{%
+           family={Leite},
+           familyi={L\bibinitperiod},
+           given={Bernardo},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{fullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{fullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{bibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorbibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authornamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorfullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{authorfullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{Fostering the Ecosystem of Open Neural Encoders for Portuguese with {Albertina PT-*} Family}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2403.01897
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+    \endentry
+    \entry{amalia_ollama}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=74fbc7af2a0d57bf236b6f258ab81fcd}{%
+           family={{TEEX}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{fullhash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{fullhashraw}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{bibnamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorbibnamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authornamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorfullhash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorfullhashraw}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ollama.com/teex/amalia}}
+      \field{title}{{AMALIA}: Modelo de Linguagem Aberto em Português ({q4\_K\_M})}
+      \field{year}{2024}
+    \endentry
+    \entry{zhang_bertscore_2020}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=733e3732b7e3ce5cf2b04cf5e9bd9cf1}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Tianyi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=68f7171bfe61e73c62ff3ffc4c84e5ab}{%
+           family={Kishore},
+           familyi={K\bibinitperiod},
+           given={Varsha},
+           giveni={V\bibinitperiod}}}%
+        {{hash=5d3c3a632d3c15054a532172777a7e40}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod}}}%
+        {{hash=68a0238356fbd88b34be8886f25938a7}{%
+           family={Weinberger},
+           familyi={W\bibinitperiod},
+           given={Kilian\bibnamedelima Q.},
+           giveni={K\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=bda57b6734e461152eada7e447798ca8}{%
+           family={Artzi},
+           familyi={A\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{fullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{fullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{bibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorbibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authornamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorfullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authorfullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{{BERTScore}: Evaluating Text Generation with {BERT}}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+      \verb{url}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

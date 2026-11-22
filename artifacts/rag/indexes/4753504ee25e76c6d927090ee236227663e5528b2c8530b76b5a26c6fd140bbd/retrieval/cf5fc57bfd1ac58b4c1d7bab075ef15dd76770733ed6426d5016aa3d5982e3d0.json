@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é o objetivo da autenticação multifator (MFA)?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2d91dc45b9aee3915f047e7cf676672dd8db3874ff9b6b45a0a73a6f3471b879",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 11929,
+      "end": 13704,
+      "text": "a Wi-Fi base station SSID to capture and modify internet traffic and transactions. The attacker can also use local network addressing and reduced network defenses to penetrate the target's firewall by breaching known vulnerabilities. Sometimes known as a Pineapple attack thanks to a popular device. See also Malicious association.\n- DNS spoofing is where attackers hijack domain name assignments to redirect traffic to systems under the attackers' control, in order to surveil traffic or launch other attacks.\n- SSL hijacking, typically coupled with another media-level MITM attack, is where the attacker spoofs the SSL authentication and encryption protocol by way of Certificate Authority injection in order to decrypt, surveil and modify traffic. See also TLS interception[25]\nMulti-vector, polymorphic attacks\n[edit]\nSurfacing in 2017, a new class of multi-vector,[26] polymorphic[27] cyber threats combine several types of attacks and change form to avoid cybersecurity controls as they spread.\nMulti-vector polymorphic attacks, as the name describes, are both multi-vectored and polymorphic.[28] Firstly, they are a singular attack that involves multiple methods of attack. In this sense, they are \"multi-vectored\" (i.e. the attack can use multiple means of propagation such as via the Web, email and applications). However, they are also multi-staged, meaning that \"they can infiltrate networks and move laterally inside the network.\"[28] The attacks can be polymorphic, meaning that the cyberattacks used such as viruses, worms or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5176917910575867,
+      "rank": 1
+    },
+    {
+      "id": "1a09a3422ee3cd18f32d49a9863fd187e040b396273539130de305a0c7e77942",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 31366,
+      "end": 33142,
+      "text": "security patches and updates and by hiring people with expertise in security. Large companies with significant threats can hire Security Operations Centre (SOC) Analysts. These are specialists in cyber defences, with their role ranging from \"conducting threat analysis to investigating reports of any new issues and preparing and testing disaster recovery plans.\"[73]\nWhilst no measures can completely guarantee the prevention of an attack, these measures can help mitigate the damage of possible attacks. The effects of data loss/damage can be also reduced by careful backing up and insurance.\nOutside of formal assessments, there are various methods of reducing vulnerabilities, including hardening systems.[74] Two factor authentication is a method for mitigating unauthorized access to a system or sensitive information.[75] It requires something you know: a password or PIN, and something you have: a card, dongle, cellphone, or another piece of hardware. This increases security as an unauthorized person needs both of these to gain access.\nProtecting against social engineering and direct computer access (physical) attacks can only happen by non-computer means, which can be difficult to enforce, relative to the sensitivity of the information. Training is often involved to help mitigate this risk by improving people's knowledge of how to protect themselves and by increasing people's awareness of threats.[76] However, even in highly disciplined environments (e.g., military organizations), social engineering attacks can still be difficult to foresee and prevent.\nInoculation, derived from inoculation theory, seeks to prevent social engineering and other fraudulent tricks and traps by instilling a resistance to persuasion attempts through exposure to similar or",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5063926577568054,
+      "rank": 2
+    },
+    {
+      "id": "ec99d4c0088d01502841007b5c78c4f42a64629edc2dd3b42189a970d7907cc0",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 17881,
+      "end": 19472,
+      "text": "which aims to study how social elements influence security changes and vice-versa.[37][38][39]\nIn early 2016, the FBI reported that such business email compromise (BEC) scams had cost US businesses more than $2 billion in about two years.[40]\nIn May 2016, the Milwaukee Bucks NBA team was the victim of this type of cyber scam with a perpetrator impersonating the team's president Peter Feigin, resulting in the handover of all the team's employees' 2015 W-2 tax forms.[41]\nSpoofing\n[edit]\nSpoofing is an act of pretending to be a valid entity through the falsification of data (such as an IP address or username), in order to gain access to information or resources that one is otherwise unauthorized to obtain. Spoofing is closely related to phishing.[42][43] There are several types of spoofing, including:\n- Email spoofing is where an attacker forges the sending (From, or source) address of an email.\n- IP address spoofing, where an attacker alters the source IP address in a network packet to hide their identity or impersonate another computing system.\n- MAC spoofing, where an attacker modifies the Media Access Control (MAC) address of their network interface controller to obscure their identity, or to pose as another.\n- Biometric spoofing, where an attacker produces a fake biometric sample to pose as another user.[44]\n- Address Resolution Protocol (ARP) spoofing, where an attacker sends spoofed address resolution protocol onto a local area network to associate their Media Access Control address with a different host's IP address. This causes data to be sent to the attacker",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5020380020141602,
+      "rank": 3
+    },
+    {
+      "id": "191cac930f49aef7929cc6ddaab3e0aa0ac0323e1250bda7f90ac252fd2e1f2d",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 115693,
+      "end": 117355,
+      "text": "Santin, Altair O.; Viegas, Eduardo K.; Stihler, Maicon (2017). A multi-domain role activation model (PDF). 2017 IEEE International Conference on Communications (ICC). IEEE Press. pp. 1–6. doi:10.1109/ICC.2017.7997247. ISBN 978-1-4673-8999-0. S2CID 6185138.\n- ↑ A.C. O'Connor & R.J. Loomis (2002). Economic Analysis of Role-Based Access Control (PDF). Research Triangle Institute. p. 145.\n- ↑ \"Studies prove once again that users are the weakest link in the security chain\". CSO Online. 22 January 2014. Retrieved 8 October 2018.\n- ↑ \"The Role of Human Error in Successful Security Attacks\". IBM Security Intelligence. 2 September 2014. Retrieved 8 October 2018.\n- ↑ \"90% of security incidents trace back to PEBKAC and ID10T errors\". Computerworld. 15 April 2015. Retrieved 8 October 2018.\n- ↑ \"Protect your online banking with 2FA\". NZ Bankers Association. 7 October 2018. Archived from the original on 21 January 2020. Retrieved 7 September 2019.\n- ↑ \"IBM Security Services 2014 Cyber Security Intelligence Index\" (PDF). PcSite. 2014. Retrieved 9 October 2020.[dead link]\n- ↑ Caldwell, Tracey (12 February 2013). \"Risky business: why security awareness is crucial for employees\". The Guardian. Retrieved 8 October 2018.\n- ↑ \"Developing a Security Culture\". CPNI – Centre for the Protection of National Infrastructure. Archived from the original on 9 October 2018. Retrieved 8 October 2018.\n- 1 2 \"Cyber Hygiene – ENISA\". Retrieved 27 September 2018.\n- 1 2 Kaljulaid, Kersti (16 October 2017). \"President of the Republic at the Aftenposten's Technology Conference\". Archived from the original on 14 June 2025. Retrieved 27 September 2018.\n- ↑ Kuchler, Hannah (27",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4972609877586365,
+      "rank": 4
+    },
+    {
+      "id": "e8ec5c8f2d2ef70ca361686c8efb2fd0613443b7e700d6dd3dcbfd2988faafb0",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 13466,
+      "end": 15143,
+      "text": "or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card details directly from users by deceiving the users.[29] Phishing is typically carried out by email spoofing, instant messaging, text message, or on a phone call. They often direct users to enter details at a fake website whose look and feel are almost identical to the legitimate one.[30] The fake website often asks for personal information, such as login details and passwords. This information can then be used to gain access to the individual's real account on the real website.\nPreying on a victim's trust, phishing can be classified as a form of social engineering. Attackers can use creative ways to gain access to real accounts. A common scam is for attackers to send fake electronic invoices[31] to individuals showing that they recently purchased music, apps, or others, and instructing them to click on a link if the purchases were not authorized. A more strategic type of phishing is spear-phishing which leverages personal or organization-specific details to make the attacker appear like a trusted source. Spear-phishing attacks target specific individuals, rather than the broad net cast by phishing attempts.[32]\nPrivilege escalation\n[edit]\nPrivilege escalation describes a situation where an attacker with limited access is able, without authorization, to elevate their privileges or access level.[33] For example, a standard computer user may be able to exploit a vulnerability in the system to gain access to restricted",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4966121315956116,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "8077a24a7645866d1565cef27ea80a2a67d86125892003253ad98d6121acab2f",
+  "seconds": 0.01913179992698133
+}

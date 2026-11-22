@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "question": "Em que período do ano letivo se realiza a Festa das Latas?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d0455a7e7a42caf601ed6e25db0fa5b2cc1182c8c199f53c4641e8efa4b0823a",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 0,
+      "end": 756,
+      "text": "Festa das Latas e Imposição de Insígnias, or simply Latada, is Coimbra's oldest student festival and marks the start of every academic year.\n1872\nThe name came from the racket\nThe Latadas are very old festivities, recorded since the mid-19th century. They took place on the day of each Faculty's last exam: at night, the freshmen took to the streets equipped with pots, tin cans, horns, pipes and chamber pots, to pester the classmates who had not yet finished the academic year.\nFrom the racket came the name, and from the prank came the tradition that precedes the Queima das Fitas.\n“Latas”, in the Coimbra press, 1872: the students “dragging them along the pavement, or banging them, or whistling and playing pipes, make up the most infernal charivari”.",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.6695347428321838,
+      "rank": 1
+    },
+    {
+      "id": "79539766fe0d5956100e615cde10c5d09e2cd0dbd8d387dbd0a9a0f0b482c417",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 2935,
+      "end": 3705,
+      "text": "These Latadas lasted until 1969, when they were interrupted by the Academic Mourning.\nIn 1981 the Students' Union organised the “Freshman Welcome Week”. It ran without any special event and met a mixed reception: many students, still familiar with the format of earlier decades, sharply criticised the new model and, carried by the revival of the Praxe, called for the old festivities. That is how the Festa das Latas e Imposição de Insígnias was born.\nProgramme of the Freshman Welcome, Coimbra, 5 to 9 January 1984, organised by the AAC.\nToday\nThe festival that welcomes you in\nToday the Latada is the festival that welcomes the freshmen of the University of Coimbra. For a week, sports events, cultural happenings and concert nights celebrate the arrival of those who",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.5844271183013916,
+      "rank": 2
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5644838809967041,
+      "rank": 3
+    },
+    {
+      "id": "c6367bead5ae3c9864b6a0ea233d0e1ba3d672745273bb9d5a01a7f21c050d58",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 4909,
+      "end": 5704,
+      "text": "manifestations of the burning of the ribbons including an open-air Catholic mass for the students,[5] a nighttime student serenade,[6] a student parade through the streets of Lisbon[7] and a music festival which have been always scheduled every year.[8]\nPorto\n[edit]\nPorto's Queima das Fitas traces its origins to the beginning of the 1940s, and is a major event in the first week of May, before the beginning of the study period preceding the school year's last exams. The week comprehends 12 events, starting with the Monumental Serenata on Sunday, reaching its peak with the Cortejo Académico on Tuesday, when students from the universities and other higher education institutions of the city march through the downtown streets till they reach the city hall, where they are greeted (and greet",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5487700700759888,
+      "rank": 4
+    },
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.535890519618988,
+      "rank": 5
+    },
+    {
+      "id": "75d5cd3e9f6fac234e78fcd40c418bf4c5fb4e3e837753919b0a5888fee625ae",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 1465,
+      "end": 2186,
+      "text": "cans, pots, horns and drums.\n1901\nEvery exam on the same day\nThe Latadas were a considerable nuisance to the city and caused conflict between students and the police. To curb the din, in 1901 the professors ruled that all exams would end on the same day, putting a stop to the successive Latadas that ran from May onwards.\nOver the years the students shifted the festival towards the fourth-years and the Latada Parade ceased to happen, but the freshmen's rise in rank remained, on the day of the Queima das Fitas.\n1950s\nThe turnip and the Insignia Ceremony\nIn the early 1950s the Latadas returned in a slightly different shape: they moved to the start of the academic year and became tied to the Insignia Ceremony, where",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.5349725484848022,
+      "rank": 6
+    },
+    {
+      "id": "ed1551436997f7f75b857808413c1c36dd123c8e7d416acf39f1594204af931a",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 2409,
+      "end": 3219,
+      "text": "hills of the Alta towards the Baixa (downtown Coimbra, near the river) with dozens of elaborately decorated floats, each in the color of their respective faculties, carrying placards with ironic criticisms alluding to certain teachers, the educational system, national events and leaders. The parade is made up of thousands of \"newly liberated\" students set apart by their top hats and walking sticks.\nAfter the outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended by the students as an act of protest (decided on May 8, 1969).[3] This was known as the luto académico (Portuguese for academic mourning). However, between 1945 and 1974, there were three",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5340850353240967,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0b30535600d50a8c5ebdabd8a26c848116bc202ea116a589e5202262a557aa1f",
+  "seconds": 0.0761871999129653
+}

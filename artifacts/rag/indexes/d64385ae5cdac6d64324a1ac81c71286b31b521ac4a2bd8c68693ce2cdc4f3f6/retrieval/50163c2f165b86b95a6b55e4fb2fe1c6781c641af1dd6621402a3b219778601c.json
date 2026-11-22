@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que peixe é tradicionalmente assado na brasa e comido no pão, especialmente durante as festas de verão e os Santos Populares?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ab01661a6c07587b45b27c855b35d9a590d833d80526d3ba52ef1661cfa11062",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 6643,
+      "end": 7563,
+      "text": "turbot, monkfish, octopus, squid, cuttlefish, crabs, shrimp and prawns, lobster, spiny lobster, and many other crustaceans, such as barnacles, hake, horse mackerel (scad), scabbard (especially in Madeira), and a great variety of other fish and shellfish, as well as molluscs, such as clams, mussels, oysters, scallops and periwinkles.\nCaldeirada is a range of different stews consisting of a variety of fish (turbot, monkfish, hake, mussels) and shellfish, resembling the Provençal bouillabaisse, or meats and game, together with multiple vegetable ingredients. These stews traditionally consist of (rapini) grelos,[20] and/or potatoes, tomatoes, peri-peri, bell peppers, parsley, garlic, onions, pennyroyal, and in some regions, coriander.\nRiver lamprey and eels are freshwater specialties. The Coimbra and Aveiro regions of central Portugal are renowned for eel stews[21] and lamprey seasonal dishes and festivals.[22]",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5718223452568054,
+      "rank": 1
+    },
+    {
+      "id": "11db49cb24f0a92a04528e0c1987b6fb23f88ccc7347815bd7bc9626302969fd",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 6004,
+      "end": 6871,
+      "text": "the year. Cod is almost always used dried and salted, because the Portuguese fishing tradition in the North Atlantic developed before the invention of refrigeration—therefore it needs to be soaked in water or sometimes milk before cooking. The simpler fish dishes are often flavoured with virgin olive oil and white wine vinegar.\nPortugal has been fishing and trading cod since the 15th century, and this cod trade accounts for its widespread use in the cuisine.[citation needed] Other popular seafoods includes fresh sardines (especially as sardinhas assadas),[19] sea bass, snapper, swordfish, mackerel, sole, brill, halibut, John Dory, turbot, monkfish, octopus, squid, cuttlefish, crabs, shrimp and prawns, lobster, spiny lobster, and many other crustaceans, such as barnacles, hake, horse mackerel (scad), scabbard (especially in Madeira), and a great variety of",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5479068756103516,
+      "rank": 2
+    },
+    {
+      "id": "a6034f85987f6620ba00b5a6b88241bf8b162c9944cc77d0449779f24b221a58",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 5445,
+      "end": 6209,
+      "text": "and this is reflected in the amount of fish and seafood eaten. The country has Europe's highest fish consumption per capita, and is among the top four in the world for this indicator.[16][17] Fish is served grilled, boiled (including poached and simmered), fried or deep-fried, stewed known as caldeirada (often in clay pot cooking), roasted, or even steamed.\nForemost amongst these is bacalhau (cod), which is the type of fish most consumed in Portugal. It is said that there are more than 365 ways to cook cod,[18] meaning at least one dish for each day of the year. Cod is almost always used dried and salted, because the Portuguese fishing tradition in the North Atlantic developed before the invention of refrigeration—therefore it needs to be soaked in water",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.539919912815094,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "a759c2e1a3e7b2da45d1f0b9cd03dda6c1a7fc3a49cccef984c982c70f37b11f",
+  "seconds": 0.08103060000576079
+}

@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Quem criou o Conselho de Estado após a Revolução de Abril?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2aa5e30218e44054feef49d706fa2c28a0da3ff4eea3034aa054bc2df1165f59",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 11298,
+      "end": 14536,
+      "text": "Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP) com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.5176185965538025,
+      "rank": 1
+    },
+    {
+      "id": "cdbdf16cefe5dcaedd2695f2566c9d3130a5e8b0ac89fc25531771a064af5ed7",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 8565,
+      "end": 11667,
+      "text": "1915, e no período do sidonismo.\nAssembleia Nacional | 1935\nApós o Golpe Militar de 28 de Maio de 1926, não foi eleita uma assembleia constituinte para elaborar e aprovar o texto constitucional e o Parlamento manteve-se encerrado até 1935.\nO projeto de Constituição foi elaborado pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, contando apenas com o apoio de uma pequena equipa. O projeto foi publicado nos jornais de 28 de maio de 1932 para efeitos de discussão e, novamente, com pequenas alterações, sob a forma de Decreto, a 21 de fevereiro de 1933. O texto foi depois submetido a plebiscito nacional, sendo que o voto era obrigatório e as abstenções foram consideradas como votos a favor.\nA Constituição previa um Parlamento monocameral – a Assembleia Nacional -, instituindo ainda a Câmara Corporativa como órgão de consulta, em representação dos interesses locais e socioeconómicos.\nEm 1934, a Assembleia Nacional foi eleita por sufrágio direto dos cidadãos maiores de 21 anos ou emancipados, embora com um colégio eleitoral muito restrito. Os analfabetos só podiam votar se pagassem impostos não inferiores a 100$00 e as mulheres no caso de possuírem curso especial, secundário ou superior.\nOs eleitos, incluindo as três primeiras mulheres Deputadas em Portugal, foram propostos pela União Nacional, organização política que se subordinava à orientação ideológica do regime.\nA primeira reunião do Parlamento teve lugar no dia 10 de janeiro de 1935, tendo-se procedido à eleição da Comissão de Verificação de Poderes e à aprovação do seu parecer. De seguida, foi eleita a Mesa, com José Alberto dos Reis a assumir a Presidência da Assembleia Nacional.\nNo seu discurso, deixava o mote do que seria a subordinação do Parlamento ao Governo:\n“É dever nosso, minhas senhoras e meus senhores, dar satisfação ao País e ao Governo, corresponder ao que um e outro esperam de nós (…).\nVamos trabalhar, meus senhores, numa casa onde se desencadearam por vezes tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.4688143730163574,
+      "rank": 2
+    },
+    {
+      "id": "669afface95d0fc8662feceb0aa4ed4ca8c83aafa6e02c29ca805e850475a57d",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 0,
+      "end": 3281,
+      "text": "\" />\nEste artigo apresenta uma síntese das aberturas do Parlamento nos quatro momentos inaugurais dos períodos da Monarquia Constitucional, 1.ª República, Estado Novo e Democracia.\nO início das assembleias constituintes foram momentos solenes e festivos, mas também de esperança das populações que acolhiam a elaboração de uma Constituição como uma oportunidade de ver os seus problemas resolvidos. Apenas a Assembleia Nacional de 1935 não teve poderes constituintes, uma vez que a Constituição de 1933, elaborada pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, foi plebiscitada.\nCortes Gerais e Extraordinárias da Nação Portuguesa | 1821\nA Revolução de 1820 esteve na origem do primeiro Parlamento português, as Cortes Constituintes, tendo como missão primordial a elaboração de uma Constituição.\nAs eleições em Portugal Continental (1) para a formação das Cortes Constituintes, denominadas Cortes Gerais e Extraordinárias da Nação Portuguesa, realizaram-se em dezembro de 1820 e os trabalhos do primeiro Parlamento português decorreram entre 24 de janeiro de 1821 e 4 de novembro de 1822.\nA Livraria do Convento das Necessidades foi o local escolhido para acolher as Cortes Constituintes.\nEsta assembleia constituinte, embora com a incumbência primeira de elaborar uma Constituição, designou desde logo um novo governo, a Regência, substituindo a Junta Provisional do Governo Supremo do Reino, que tinha dirigido o país desde o triunfo da Revolução. Legislou igualmente de forma soberana sobre os mais variados assuntos de natureza política, económica e social e impôs ao Rei D. João VI o seu regresso do Brasil – onde se havia refugiado com a corte após as invasões francesas - para prestar juramento das Bases da Constituição.\nInstituiu-se, assim, o primeiro sistema de governo parlamentar controlado por uma assembleia que viria a aprovar, em 23 de setembro, a Constituição de 1822.\nApós a sessão preparatória de 24 de janeiro para verificação dos mandatos dos Deputados, a sessão inaugural das Cortes Constituintes teve lugar dois dias depois, pelas 14h30, na Livraria do Convento das Necessidades, conforme descrito na ata da reunião:\n“Aos 26 dias do mês de janeiro de 1821, nesta Cidade de Lisboa, Paço e Sala das Cortes, reunidos os Senhores Deputados, cujos Diplomas e Poderes tinham sido verificados e havidos por legais na Sessão Preparatória do dia 24; e, achando-se presente em seus respetivos lugares a Junta Provisional do Governo Supremo do Reino, e a Preparatória das Cortes, abriu-se a Sessão pelas duas horas e meia da tarde”.\nO Presidente do Governo, Conde de Sampaio, dirigiu-se aos 74 Deputados presentes:\n“Ilustres Representantes da Nação Portuguesa: Chegou por fim o dia venturoso que os Portugueses tão ansiosamente desejavam, e que vai a coroar seus ardentes votos, e suas lisonjeiras esperanças; dia para sempre glorioso e memorável, que fará a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.4639033079147339,
+      "rank": 3
+    },
+    {
+      "id": "d3bf2cb4ab316e0c58204f82066812942ef92b06e5c59fac1ecbdfae1a5e9f89",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 5668,
+      "end": 8958,
+      "text": "eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo povo e pelas forças militares de terra e mar, e reunida para definir e exercer a consciente soberania, tendo em vista manter a integridade de Portugal, consolidar a paz e a confiança na justiça, e o bem-estar e progresso do Povo Português - proclama e decreta:\n1.° Fica para sempre abolida a monarquia e banida a dinastia de Bragança.\n2.° A forma de Governo de Portugal é a de República Democrática.\n3.° São declarados beneméritos da Pátria todos aqueles que para depor a monarquia heroicamente combateram até conquistar a vitória, consagrando-se para todo o sempre, com piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das Sessões, ouviram-se “vivas à República, às nações estrangeiras, a Portugal independente, à Pátria livre”. De seguida, a República foi proclamada na varanda do Palácio dos Cortes perante uma multidão que saudava o novo regime.\nA Constituição foi aprovada no dia 21 de agosto de 1911, consagrando uma organização política, em que o Congresso da República, composto por duas câmaras (Câmara dos Deputados e Senado), tinha a supremacia legislativa.\nO Presidente da República era eleito pelo Congresso para um mandato de quatro anos e tinha funções representativas, não tendo qualquer autoridade sobre o Congresso da República.\nO primeiro Presidente da República, Manuel de Arriaga, foi eleito pela Assembleia Nacional Constituinte na sessão de 24 de agosto de 1911.\nApesar de consagrar direitos e garantias individuais, a Constituição republicana não instituiu o sufrágio universal, pois não conferia direito de voto às mulheres, aos analfabetos e, em parte, aos militares.\nA Constituição de 1911 vigorou na prática até ao Golpe de 28 de Maio de 1926, que determinou a dissolução do Parlamento e instituiu uma ditadura militar.\nO primeiro texto constitucional teve várias alterações e esteve suspenso durante a ditadura de Pimenta de Castro, em 1915, e no período do sidonismo.\nAssembleia Nacional | 1935\nApós o Golpe Militar de 28 de Maio de 1926, não foi eleita uma assembleia constituinte para elaborar e aprovar o texto constitucional e o Parlamento manteve-se encerrado até 1935.\nO projeto de Constituição foi elaborado pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, contando apenas com o apoio de uma pequena",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.4587736129760742,
+      "rank": 4
+    },
+    {
+      "id": "a309c29bd73df4b66064361c0ebd107b248814cd0921f39be9915134d2604f11",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 14114,
+      "end": 15419,
+      "text": "votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria objeto de sete revisões constitucionais em 1982, 1989, 1992, 1997, 2001, 2004 e 2005.",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.4553626775741577,
+      "rank": 5
+    },
+    {
+      "id": "02f8f2db3586677d55667df1c4d010d3e870258d7b216544af2d53186e50fc87",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 79005,
+      "end": 82320,
+      "text": "and enduring legacy – a renewed civil law, the basis for an educational revolution, the principle of separation between State and Church, the overseas empire (only brought to an end in 1975), and a strong symbolic culture whose materializations (the national flag, the national anthem and the naming of streets) nobody has dared to alter and which still define the present-day collective identity of the Portuguese. The Republic's prime legacy was indeed that of memory.[146]\n28 May 1926 coup d'état\n[edit]\nBy the mid-1920s the domestic and international scenes began to favour another authoritarian solution, wherein a strengthened executive might restore political and social order. Since the opposition's constitutional route to power was blocked by the various means deployed by the PRP to protect itself, it turned to the army for support. The political awareness of the armed forces had grown during the war, and many of their leaders had not forgiven the PRP for sending them to a war they did not want to fight.[147]\nThey seemed to represent, to conservative forces, the last bastion of 'order' against the 'chaos' that was taking over the country. Links were established between conservative figures and military officers, who added their own political and corporative demands to the already complex equation. The 28 May 1926 coup d'état enjoyed the support of most army units and even of most political parties. As had been the case in December 1917, the population of Lisbon did not rise to defend the Republic, leaving it at the mercy of the army.[147]\nThere are few global and up-to-date studies of this turbulent third phase of the Republic's existence.[148][149][150] Nevertheless, much has been written about the crisis and fall of the regime and the 28 May movement.[144][151][152][153][154][155] The First Republic continues to be the subject of an intense debate. A historiographical balance sheet by Armando Malheiro da Silva (2000) identifies three main interpretations. For some historians the First Republic was a progressive and increasingly democratic regime. For others it was essentially a prolongation of the liberal and elitist regimes of the 19th century. A third group chooses to highlight the regime's revolutionary, Jacobin and dictatorial nature.[citation needed]\nEstado Novo (1933–1974)\n[edit]\nSalazar dictatorship\n[edit]\nPolitical chaos, several strikes, harsh relations with the Church, and considerable economic problems aggravated by a disastrous military intervention in the First World War led to the military 28 May 1926 coup d'état. This coup installed the \"Second Republic\", which started as the Ditadura Nacional (National Dictatorship) and became the Estado Novo (New State) in 1933, led by economist António de Oliveira Salazar. He transformed Portugal into a sort of Fascist regime that evolved into a single-party corporative regime. Portugal, although neutral, informally aided the Nationalists in the Spanish Civil War (1936–39).\nSalazar's policy after the war was to provide a certain level of liberalization in politics, in terms of organized opposition with more freedom of the press. Opposition parties were tolerated to an extent, but they were also controlled, limited, and manipulated, with the result that they split into factions and never formed a united",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.44666212797164917,
+      "rank": 6
+    },
+    {
+      "id": "16e2f33079fbc168de98ef0a13df186e1702c454cf4f026a8f993d592cc57d1b",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 70240,
+      "end": 73587,
+      "text": "All residents of religious institutions were expelled and their goods confiscated. The Jesuits were forced to forfeit their Portuguese citizenship.\nA series of anti-Catholic laws and decrees followed each other in rapid succession. On 3 November, a law legalizing divorce was passed and then there were laws to recognize the legitimacy of children born outside wedlock, authorize cremation, secularize cemeteries, suppress religious teaching in the schools and prohibit the wearing of the cassock. In addition, the ringing of church bells to signal times of worship was subjected to certain restraints, and the public celebration of religious feasts was suppressed. The government also interfered in the running of seminaries, reserving the right to appoint professors and determine curricula. This whole series of laws authored by Afonso Costa culminated in the law of Separation of Church and State, which was passed on 20 April 1911.\nConstitution\n[edit]\nA republican constitution was approved in 1911, inaugurating a parliamentary regime with reduced presidential powers and two chambers of parliament.[129] The Republic provoked important fractures within Portuguese society, notably among the essentially monarchist rural population, in the trade unions, and in the Church. Even the PRP had to endure the secession of its more moderate elements, who formed conservative republican parties like the Evolutionist Party and the Republican Union. In spite of these splits, the PRP, led by Afonso Costa, preserved its dominance, largely due to a brand of clientelist politics inherited from the monarchy.[130] In view of these tactics, a number of opposition forces were forced to resort to violence in order to enjoy the fruits of power. There are few recent studies of this period of the Republic's existence, known as the 'old' Republic. Nevertheless, an essay by Vasco Pulido Valente should be consulted (1997a), as should the attempt to establish the political, social, and economic context made by M. Villaverde Cabral (1988).\nThe PRP viewed the outbreak of the First World War as a unique opportunity to achieve a number of goals: putting an end to the twin threats of a Spanish invasion of Portugal and of foreign occupation of the African colonies and, at the internal level, creating a national consensus around the regime and even around the party.[131] These domestic objectives were not met, since participation in the conflict was not the subject of a national consensus and since it did not therefore serve to mobilise the population. Quite the opposite occurred: existing lines of political and ideological fracture were deepened by Portugal's intervention in the First World War.[132] The lack of consensus around Portugal's intervention in turn made possible the appearance of two dictatorships, led by General Pimenta de Castro (January–May 1915) and Sidónio Pais (December 1917 – December 1918).\nSidonismo, also known as Dezembrismo (\"Decemberism\"), aroused a strong interest among historians, largely as a result of the elements of modernity that it contained.[133][134][135][136][137][138] António José Telo has made clear the way in which this regime predated some of the political solutions invented by the totalitarian and fascist dictatorships of the 1920s and 1930s.[139] Sidónio Pais undertook the rescue of traditional",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.41139137744903564,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0f6a21b38abdbe369857de8962d3b09a4709a760d3a5ac8abf54d9555bd2c8a0",
+  "seconds": 0.07320729992352426
+}

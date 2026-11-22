@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Com quantos jogadores inicia cada equipa no futebol Sénior?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "eebd7e78f1aac0e86aadfcd0da8d16b19e7a4c3737588a6946fef0bebdd38401",
+      "document": "0f403dafd29f8fc99fcc07d5e4e7c2ce07fbae114c3b014d362c9f4b6bd90967",
+      "section": 0,
+      "start": 0,
+      "end": 765,
+      "text": "A match is played by two teams, each with a maximum of eleven players; one must be the goalkeeper. A match may not start or continue if either team has fewer than seven players (not including temporary dismissals or one-minute periods off the field of play in connection with the ‘Time-limited substitution protocol’ or the ‘Off-field treatment and assessment protocol’).\nIn principle, where a team is responsible for a match not continuing and/or being abandoned because it has fewer than seven players, the match will be forfeited by that team, subject to the relevant competition regulations.\nIf a team has fewer than seven players because one or more players has deliberately left the field of play, the referee is not obliged to stop play and the advantage may",
+      "title": "Law 3: The Players",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-ifab",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://www.theifab.com/laws/latest/the-players/",
+          "title": "Law 3: The Players",
+          "language": "en",
+          "author": "IFAB",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theifab.com/laws/latest/the-players/",
+          "retrieved_at": "2026-11-21T11:49:03.283921+00:00",
+          "raw_sha256": "e05607937f680cf958b863b58761fd241cf426253891e5b5f5bbef0f0bb557e9"
+        }
+      ],
+      "score": 0.5982346534729004,
+      "rank": 1
+    },
+    {
+      "id": "0d5048b003ea4d5d6a0f635dc807a8e9c27789a32db23e9877f0dd40324364b3",
+      "document": "0f403dafd29f8fc99fcc07d5e4e7c2ce07fbae114c3b014d362c9f4b6bd90967",
+      "section": 0,
+      "start": 766,
+      "end": 1497,
+      "text": "be played, but the match must not resume after the ball has gone out of play if a team does not have the minimum number of seven players.\nIf the competition rules state that all players and substitutes must be named before kick-off and a team starts a match with fewer than eleven players, only the players and substitutes named on the team list may take part in the match upon their arrival.\n3.2 Number of substitutions\nOfficial competitions\nThe number of substitutes, up to a maximum of five, which may be used in any match played in an official competition will be determined by FIFA, the confederation or the national football association. For men’s and women’s competitions involving the 1st teams of clubs in the top division",
+      "title": "Law 3: The Players",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-ifab",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://www.theifab.com/laws/latest/the-players/",
+          "title": "Law 3: The Players",
+          "language": "en",
+          "author": "IFAB",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theifab.com/laws/latest/the-players/",
+          "retrieved_at": "2026-11-21T11:49:03.283921+00:00",
+          "raw_sha256": "e05607937f680cf958b863b58761fd241cf426253891e5b5f5bbef0f0bb557e9"
+        }
+      ],
+      "score": 0.5585885047912598,
+      "rank": 2
+    },
+    {
+      "id": "873ee136663b365826a7c6159fbaeded6f87064c077a1d0f05ec0cf3b2aa0883",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 717,
+      "end": 1453,
+      "text": "| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5562611818313599,
+      "rank": 3
+    },
+    {
+      "id": "9ad65d4b9c545d5abe86037461f38c5ebfee926c616700414cf7a7b6603a370b",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 42078,
+      "end": 42940,
+      "text": "Games, the IOC allowed professional players to compete. Since 1992, male competitors must be under 23 years old, although since 1996, three players over the age of 23 have been allowed per squad.[172] A women's tournament was added in 1996; in contrast to the men's event, full international sides without age restrictions play the women's Olympic tournament.[173]\nAfter the World Cup, the most important international football competitions are the continental championships, which are organised by each continental confederation and contested between national teams. These are the European Championship (UEFA), the Copa América (CONMEBOL), the Africa Cup of Nations (CAF), the Asian Cup (AFC), the Gold Cup (CONCACAF) and the Nations Cup (OFC).[174] These competitions are not strictly limited to members of the continental confederations, with guest teams from",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5452359318733215,
+      "rank": 4
+    },
+    {
+      "id": "51d4c4d335afae2f1fac89a7ee79e811fcd3757fccb164643c232006685e7bd4",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 23178,
+      "end": 23979,
+      "text": "maintained by the IFAB.[115] In addition to the seventeen laws, numerous IFAB decisions and other directives contribute to the regulation of association football.[116][117] Within the United States, Major League Soccer used a distinct ruleset during the 1990s,[118] and the NFHS and NCAA still use rulesets that are comparable to, but different from, the IFAB Laws.[119]\nPlayers, equipment, and officials\nEach team consists of a maximum of eleven players (excluding substitutes), one of whom must be the goalkeeper. Competition rules may state a minimum number of players required to constitute a team, which is usually seven. Goalkeepers are the only players allowed to play the ball with their hands or arms, provided they do so within the penalty area in front of their own goal. Though there are a",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5432804822921753,
+      "rank": 5
+    },
+    {
+      "id": "389600ebb3f1db494d4cb549e5f92fb9bf383136c078129b733a0444f92e170c",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 44690,
+      "end": 45375,
+      "text": "in which the teams gain points throughout the season depending on results, usually three points for a win, one for a draw and zero for a defeat. Teams are put into tables, placed in order according to points accrued. In the Old World (Africa, Asia and Europe), it is common for each team to play every other team in its league at home and away in each season, in a round-robin tournament. At the end of a season, which typically runs from August to May, the top team is declared the champion. The top few teams may be promoted to a higher division, and one or more of the teams finishing at the bottom are relegated to a lower division.[182]\nSome exceptions to this system occur in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.531755805015564,
+      "rank": 6
+    },
+    {
+      "id": "a41fb3717758025d5846e5224e98002f51ea33179c5dc898d1a97803c6052668",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 24808,
+      "end": 25606,
+      "text": "may be replaced by substitutes during the course of the game. The maximum number of substitutions permitted in most competitive international and domestic league games is five in 90 minutes,[124] with each team being allowed one more if the game should go into extra-time; the permitted number may vary in other competitions or in friendly matches. Common reasons for a substitution include injury, tiredness, ineffectiveness, a tactical switch, or timewasting at the end of a finely poised game. In standard adult matches, a player who has been substituted may not take further part in a match.[125] IFAB recommends \"that a match should not continue if there are fewer than seven players in either team\". Any decision regarding points awarded for abandoned games is left to the individual football",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5311261415481567,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "7f4c3b237864ab07eb6d349f85c51d5aaaab2009283b4fee42a73f55c57a21e7",
+  "seconds": 0.07101590000092983
+}

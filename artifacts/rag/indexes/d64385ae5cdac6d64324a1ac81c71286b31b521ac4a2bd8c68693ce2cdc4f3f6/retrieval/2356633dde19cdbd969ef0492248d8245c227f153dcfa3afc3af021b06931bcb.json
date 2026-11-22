@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o órgão responsável pela filtração do sangue?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "db643f855a4c69192a348c421acaa8653f87d0eb35536aa12c9218c0b2a57f5b",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 20792,
+      "end": 21574,
+      "text": "arterioles until it reaches tissue. Here, blood passes from small arteries into capillaries, then small veins and the process begins again. Blood carries oxygen, waste products, and hormones from one place in the body to another. Blood is filtered at the kidneys and liver.\nThe body consists of a number of body cavities, separated areas which house different organ systems. The brain and central nervous system reside in an area protected from the rest of the body by the blood brain barrier. The lungs sit in the pleural cavity. The intestines, liver, and spleen sit in the abdominal cavity.\nHeight, weight, shape and other body proportions vary individually and with age and sex. Body shape is influenced by the distribution of bones, muscle and fat tissue.[58]\nPhysiology\n[edit]",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.6029003262519836,
+      "rank": 1
+    },
+    {
+      "id": "0792b56bdac2138f50a42ebbf8d63c4cc4c3b352f5694b520ef82df6fd08ca9c",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 4893,
+      "end": 5672,
+      "text": "within the body. These cavities include the abdomen (which contains the stomach, for example) and pleura, which contains the lungs.\nHeart\n[edit]\nThe heart is an organ located in the thoracic cavity between the lungs and slightly to the left. It is surrounded by the pericardium, which holds it in place in the mediastinum and serves to protect it from blunt trauma, infection and help lubricate the movement of the heart via pericardial fluid.[12] The heart works by pumping blood around the body allowing oxygen, nutrients, waste, hormones and white blood cells to be transported.\nThe heart is composed of two atria and two ventricles. The primary purpose of the atria is to allow uninterrupted venous blood flow to the heart during ventricular systole. This allows enough blood",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.5986480116844177,
+      "rank": 2
+    },
+    {
+      "id": "70975829d09c28420e11622ceb3cef6f4608fd40709069470f91b2924a8fee0b",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 8439,
+      "end": 9237,
+      "text": "(arteries, veins and capillaries). The heart propels the circulation of the blood, which serves as a \"transportation system\" to transfer oxygen, fuel, nutrients, waste products, immune cells and signaling molecules (i.e. hormones) from one part of the body to another. Paths of blood circulation within the human body can be divided into two circuits: the pulmonary circuit, which pumps blood to the lungs to receive oxygen and leave carbon dioxide, and the systemic circuit, which carries blood from the heart off to the rest of the body. The blood consists of fluid that carries cells in the circulation, including some that move from tissue to blood vessels and back, as well as the spleen and bone marrow.[25][26][27]\nDigestive system\n[edit]\nThe digestive system consists of the mouth including",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.587378740310669,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "af897642cdd07567235e0845895bf98b244474dd07897e405643aaeb55824bdf",
+  "seconds": 0.13122930005192757
+}

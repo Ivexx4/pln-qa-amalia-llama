@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Diga uma diferença entre a igreja Catolica  e a Envagelica?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0e50f5b62029db9da8ba1ae065bc122ea247ce64f2325443869a25e7681997a4",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 415,
+      "end": 1317,
+      "text": "geralmente compreendido entre 18 %vol. e 22 %vol., uma enorme versatilidade em que se destaca a grande diversidade de cores e de enquadramento ao nível da doçura, assim com uma longa persistência aromática e gustativa na maioria dos vinhos. Existe um conjunto de designações que possibilitam a identificação dos diferentes tipos de Vinho do Porto.\nAs tonalidades dos diferentes tipos de Vinho do Porto tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.11944482857168237,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "6fd6c0d6ef98fe723e454113f6b2b058d3d91738d287d27b245482f52185c449",
+  "seconds": 0.005343900062143803
+}

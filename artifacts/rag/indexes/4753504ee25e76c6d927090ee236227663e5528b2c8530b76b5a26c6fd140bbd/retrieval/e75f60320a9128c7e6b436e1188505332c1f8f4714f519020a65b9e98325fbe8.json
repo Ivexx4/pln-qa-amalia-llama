@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Que peixe é tradicionalmente assado na brasa e comido no pão, especialmente durante as festas de verão e os Santos Populares?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a7f46650bf2e4b1381e048a4186907e90b8cdd7f2a0f2d1d760624d04a8e57cc",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 7076,
+      "end": 8734,
+      "text": "mussels) and shellfish, resembling the Provençal bouillabaisse, or meats and game, together with multiple vegetable ingredients. These stews traditionally consist of (rapini) grelos,[20] and/or potatoes, tomatoes, peri-peri, bell peppers, parsley, garlic, onions, pennyroyal, and in some regions, coriander.\nRiver lamprey and eels are freshwater specialties. The Coimbra and Aveiro regions of central Portugal are renowned for eel stews[21] and lamprey seasonal dishes and festivals.[22] Arganil and Penacova have popular dishes such as arroz de lampreia and lampreia à bordalesa.[23][24]\nSardines used to be preserved in brine for sale in rural areas. Later, sardine canneries developed all along the Portuguese coast. Ray fish is dried in the sun in Northern Portugal. Canned tuna is widely available in continental Portugal. Tuna used to be plentiful in the waters of the Algarve. They were trapped in fixed nets when they passed the Portuguese southern coast on their way to spawn in the Mediterranean, and again when they returned to the Atlantic. Portuguese writer Raul Brandão, in his book Os Pescadores, describes how the tuna was hooked from the raised net into the boats, and how the fishermen would amuse themselves riding the larger fish around the net.[citation needed] Fresh tuna, however, is usually eaten in Madeira and the Algarve where tuna steaks are an important item in local cuisine. Canned sardines or tuna, served with boiled potatoes, black-eyed peas, collard greens and hard-boiled eggs constitute a convenient meal when there is no time to prepare anything more elaborate.\nMeat and poultry\n[edit]\nEating meat and poultry on a daily",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5797191262245178,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "1c5634228576e51f48b12ff75949c2ce19a89526c9419a0846449176dfa5722d",
+  "seconds": 0.016380100045353174
+}

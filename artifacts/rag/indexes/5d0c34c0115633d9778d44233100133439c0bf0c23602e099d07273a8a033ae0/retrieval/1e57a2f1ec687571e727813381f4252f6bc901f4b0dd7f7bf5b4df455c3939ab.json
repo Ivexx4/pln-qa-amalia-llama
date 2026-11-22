@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantos afluentes tem o Rio Mondego?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "02a460658f5778c711b04664eac9de9684500e3279e2def36859dd59eacb55e8",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 25825,
+      "end": 29066,
+      "text": "Oruro in central Bolivia. It is celebrated in honor of the miners' patron saint, Vírgen de Socavon (the Virgin of the Tunnels).[71] Over 50 parade groups dance, sing, and play music over a five kilometre-long course. Participants dress up as demons, devils, angels, Incas, and Spanish conquistadors. Dances include caporales and tinkus. The parade runs from morning until late at night, 18 hours a day, for three days before Ash Wednesday. It was declared the 2001 \"Masterpieces of Oral Heritage and Intangible Heritage of Humanity\" by UNESCO.[72] Throughout the country, celebrations are held involving traditional rhythms and water parties. In Santa Cruz de la Sierra, on the east side of the country, tropical weather allows a Brazilian-type Carnival, with Comparsas dancing traditional songs in matching uniforms.[73]\nBrazil\n[edit]\nThe Carnival in Brazil (Portuguese: Carnaval) is a major part of Brazilian culture. The first expression of this festivity took place in Rio de Janeiro in 1641, with the préstitos, very similar to musical processions that were held on public streets when John IV of Portugal was crowned King.\nRio de Janeiro\n[edit]\nThe street carnival of Rio de Janeiro is designated by Guinness World Records as the largest carnival in the world, with approximately two million people each day.[74]\nSamba schools are large, social entities with thousands of members and a theme for their song and parade each year. In Rio Carnival, samba schools parade in the Sambadrome (sambódromo in Portuguese). Some of the most famous include GRES Estação Primeira de Mangueira, GRES Portela, GRES Acadêmicos do Salgueiro, GRES Imperatriz Leopoldinense, GRES Beija-Flor de Nilópolis, GRES Mocidade Independente de Padre Miguel, and recently, Unidos da Tijuca and GRES União da Ilha do Governador. Local tourists pay $500–950, depending on the costume, to buy a samba costume and dance in the parade. Blocos are small informal groups with a definite theme in their samba, usually satirizing the political situation. About 30 schools in Rio gather hundreds of thousands of participants. More than 440 blocos operate in Rio. Bandas are samba musical bands, also called \"street carnival bands\", usually formed within a single neighborhood or musical background. The Carnival industry chain amassed in 2012 almost US$1 billion in revenues.[75]\nRecife, Pernambuco\n[edit]\nRecife is marked by the parade of the largest carnival block in the world, the Galo da Madrugada. This parade happens on the first Saturday of Carnival (Zé Pereira's Saturday), passes through downtown Recife, and has as symbol a giant rooster that is positioned on the Duarte Coelho Bridge. In this block, there is a great variety of musical genres, but Frevo is the most common one; it is typical of both Recife and Olinda, and is considered an Intangible Heritage of Humanity by Unesco.[citation needed]\nSalvador, Bahia\n[edit]\nSalvador has large Carnival celebrations, including the Axé, a typical Bahia music. A truck with giant speakers and a platform, where musicians play songs of local genres such as Axé, samba-reggae, and Arrocha, drives through town with a crowd following while dancing and singing. It was originally staged by two Salvador musicians, Dodo &",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.06554236060271151,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "e66f18ed98b58c19159309c5ad0aab823f106f8160b6bc712b6d806789afefdc",
+  "seconds": 0.007383299991488457
+}

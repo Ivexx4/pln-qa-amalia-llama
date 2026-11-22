@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e1651b35bbc71b7b0a65e8391f7b93462d07f4601611f5113689ee6baec37fc7",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47404,
+      "end": 48239,
+      "text": "on a knock-out basis. These include the domestic cup, which may be open to all eligible teams in a country's league system—both professional and amateur—and is organised by the national federation.[190]\nSome countries' top divisions feature highly-paid star players; in smaller countries, lower divisions, and many women's clubs, players may be part-timers with a second job, or amateurs. The top five European leagues – Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues had a total wage cost in excess of €600 million.[192] These leagues also generated a combined €17.2 billion in revenue in the 2021–22 season from television contracts, matchday tickets, sponsorships, and other",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.641015887260437,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "a5b8296afe09cbc5aae35ee44dd34af950bf268e2aefb3c7c71f9ac7491e1168",
+  "seconds": 0.06114139989949763
+}

@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "question": "Em que mês do ano se realiza tradicionalmente a Queima das Fitas de Coimbra?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "833f4c720d25d2c14228aeb8ac0f24c4142b2961aff779ec9cc0a94574bfa512",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 1632,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy, Economics, Psychology and Education Sciences and Sports Sciences and Physical Education. During this period, a series of concerts and performances are held, turning Coimbra in a lively and vibrant city. It also includes a parade of the university students, sport activities, gala ball, and many other public events and traditions, such as the historical nighttime student fado serenade (Serenata Monumental) which happens in the",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.6338258385658264,
+      "rank": 1
+    },
+    {
+      "id": "f34fa46566bb35d7b9ba25bd7cecbe329dabb949996250197caf670253724c27",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 0,
+      "end": 1606,
+      "text": "With a diverse programme of activities, stunning landscapes and the iconic University of Coimbra as a backdrop, this vibrant city is a welcoming destination for all ages and interests, whatever the season.\nIn March and April, Coimbra blooms with the arrival of spring. The historic gardens, such as the Jardim Botânico, or Jardins da Quinta das Lágrimas, become perfect settings for peaceful walks, while the Mondego River invites you to enjoy outdoor activities. It is also during this season that the city experiences one of its most emblematic moments: the Queima das Fitas, in May. This student event, full of tradition and energy, celebrates Coimbra's connection to its University, filling the streets with joy, concerts and parades that reflect the city's young and dynamic soul.\nThe long summer days further highlight the city's rich heritage. University of Coimbra, Portugal dos Pequenitos(little children's Portugal), Monastery of Santa Clara-a-Nova and other monuments are unmissable on any itinerary: in June while the terreiro da Old Cathedral receives the oldest Medieval Fair of the country, Praça do Comércio welcomes the Book Fair, an anchor event of the city of knowledge.\nAt the beginning of July, Coimbra comes alive on the occasion of City Festivals e is filled with visitors to celebrate its much-revered patron saint: Queen Saint Elizabeth. To close the summer, rock festivals such as the Luna Fest or the Brew! Coimbra, a craft beer festival that, at the end of the season, combines unique flavors with good music and socializing. Warm evenings are perfect for exploring the terraces",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.6215975880622864,
+      "rank": 2
+    },
+    {
+      "id": "ba93f3b7af00183f7494ecec7a7eb7a20c25ffefcc77b90f3bdc9f024f034e59",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 1415,
+      "end": 3031,
+      "text": "includes a parade of the university students, sport activities, gala ball, and many other public events and traditions, such as the historical nighttime student fado serenade (Serenata Monumental) which happens in the stairs of the Old Cathedral of Coimbra for a crowd of thousands of students, tourists and other spectators.\nThe Ribbon Burning festivities are the big yearly celebration for the students and townspeople as well. The festivities run for a full week in May, beginning with the traditional nighttime fado serenade in the square of the Old Cathedral of Coimbra. The square is packed with students in their black capes and according to the ritual, studies are forgotten for a week of joy and all-night revelry. The high point of the festivities is the Cortejo, a parade beginning in Alta (upper Coimbra, the university historic centre and home to the Rector's Office and the famous University tower) with the graduating students burning their grelo. The parade progresses down the hills of the Alta towards the Baixa (downtown Coimbra, near the river) with dozens of elaborately decorated floats, each in the color of their respective faculties, carrying placards with ironic criticisms alluding to certain teachers, the educational system, national events and leaders. The parade is made up of thousands of \"newly liberated\" students set apart by their top hats and walking sticks.\nAfter the outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5575010776519775,
+      "rank": 3
+    },
+    {
+      "id": "6790a9ac393d55ac49dd5248e3847d6014e862a8852eaf91a644dc03e13bfd3b",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 1416,
+      "end": 3001,
+      "text": "Fest or the Brew! Coimbra, a craft beer festival that, at the end of the season, combines unique flavors with good music and socializing. Warm evenings are perfect for exploring the terraces of downtown and attending open-air events.\nAutumn covers Coimbra with warm tones and creates a welcoming atmosphere to explore its historical heritage. The streets of the historic center, with their ancient architecture, gain a special charm, ideal for peaceful walks. It is also the season of autumn. Festival of Cans and Imposition of Insignia, a student celebration full of traditions and parades that reinforce the academic and cultural spirit of the city. The cooler days also mark the beginning of the season of major events in Convento São Francisco . For food lovers, seasonal dishes and convent sweets make autumn a delight in Coimbra, celebrated to the fullest at the event Coimbra Gastronomic Region.\nCoimbra becomes a magical destination in winter, especially for families. The city shines with Christmas lights, while themed markets, videomapping and the Christmas park Coimbra Magic Land create a unique atmosphere. This emblematic event brings together concerts, children's attractions and lots of entertainment, making Coimbra a charming place to celebrate the most beautiful season of the calendar. To end the year, the city offers a End of the year vibrant, with live concerts, fireworks and lots of music to welcome the new year.\nCoimbra is a great place to visit at any time of the year. Take our suggestions!\nUC Exploratório is an interactive center for all ages that makes",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.5486520528793335,
+      "rank": 4
+    },
+    {
+      "id": "83f96ed18dbe1f7c9701bbc5b4214553baadbba14547b28384c309c23dc629d8",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 9857,
+      "end": 11208,
+      "text": "\"Semana Académica de Lisboa - Lisboa | Guia para visitar em 2023 - oGuia\". www.guiadacidade.pt (in Portuguese). Retrieved 2023-05-26.\n- ↑ \"Cortejo académico em Lisboa\" (in European Portuguese). Retrieved 2023-05-26.\n- ↑ \"Primeira edição da Queima das Fitas de Lisboa começa quarta-feira em Carcavelos\". www.dn.pt (in European Portuguese). 2019-05-14. Retrieved 2023-05-26.\n- ↑ \"Assassinos de Marlon usavam coletes à prova de bala\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Morte de Marlon em festa académica no Porto sem culpados\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Mãe de Marlon Correia assinala dez anos da morte do filho: \"Mais um ano sem respostas\"\". www.jn.pt. Retrieved 2023-05-26.\nExternal links\n[edit]\n- (in Portuguese) About Queima das Fitas, from Associação Académica de Coimbra's webpage.\n- Universidade de Coimbra\n- (in Portuguese) Associação Académica de Coimbra\n- (in Portuguese) Coimbra's Municipality\n- (in Portuguese) Rádio Universidade de Coimbra (radio channel)\n- (in Portuguese) Queima das Fitas history\n- (in Portuguese) FAP - Federação Académica do Porto\n- (in Portuguese) Queima das Fitas do Porto - FAP\n- (in Portuguese) Informação sobre todas as semanas académicas de Portugal\n- (in English) Pictures and opinions about Queima das Fitas (Coimbra) - travelblog.org",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5416769981384277,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "2fc2457555cb4bc64b34af50c2db0d5ee3d86c1b33820f18d8688c86f33bbb8d",
+  "seconds": 0.019773900043219328
+}

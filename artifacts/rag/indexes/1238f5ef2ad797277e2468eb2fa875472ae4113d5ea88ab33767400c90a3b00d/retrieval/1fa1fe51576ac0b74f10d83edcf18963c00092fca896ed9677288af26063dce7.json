@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o primeiro console de videojogos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "59652bed8b14134749285d8071836ef82798c6cec1663a59b3004ec16e68a8ee",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 0,
+      "end": 747,
+      "text": "History of video games\n| Part of a series on the |\n| History of video games |\n|---|\nThe history of video games began in the 1950s and 1960s as computer scientists began designing simple games and simulations on minicomputers and mainframes. Spacewar! was developed by Massachusetts Institute of Technology (MIT) student hobbyists in 1962 as one of the first such games on a video display. The first consumer video game hardware was released in the early 1970s. The first home video game console was the Magnavox Odyssey, and the first arcade video games were Computer Space and Pong. After its home console conversions, numerous companies sprang up to capture Pong's success in both the arcade and the home by cloning the game, causing a series of",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6716470718383789,
+      "rank": 1
+    },
+    {
+      "id": "aa0dc63440f511279c6ff60951bfe285069d7ca9316e0e5c822b256d472dc18c",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 4143,
+      "end": 4973,
+      "text": "games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6692221164703369,
+      "rank": 2
+    },
+    {
+      "id": "5beb5f4e9254ca42c8bf072b9df0f010e4be517a6d9ab3786044f88f9b03ad5a",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 75049,
+      "end": 75847,
+      "text": "PlayStation games in a backward compatible mode alongside PS2 games. Nintendo followed the Nintendo 64 with the GameCube in 2001, its first console to use optical discs, though specially formatted for the system. However, a new player entered the console picture at this point, Microsoft with its first Xbox console, also released in 2001. Microsoft had feared that Sony's PS2 would become a central point of electronic entertainment in the living room and squeeze out the PC in the home, and after having recently developing the DirectX set of libraries to standardize game hardware interfaces for Windows-based computers, used this same approach to create the Xbox.[155]\nThe PS2 remained the leading platform for the first part of the decade, and remains the best-selling home console of all time",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6377007961273193,
+      "rank": 3
+    },
+    {
+      "id": "c0aa2f980a9366665d9106d34a920d54db0d002a99378c3aa1b0170e1c7e41c5",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 21634,
+      "end": 22450,
+      "text": "game hardware for arcade and home consoles based on discrete component circuitry and application-specific integrated circuits (ASICs) with only limited consumer lifespans drove engineers to find alternatives. Microprocessors had dropped far enough in price by 1975 to make these a viable option for developing programmable consoles that could load in game software from a form of swappable media.[37]\nThe Fairchild Channel F by Fairchild Camera and Instrument was released in 1976. It is the first home console to use programmable ROM cartridges - allowing players to swap games - as well as being the first home console to use a microprocessor which reads instructions from the ROM cartridge. Atari and Magnavox followed suit in 1977 and 1978, respectively, with the release of the Atari Video Computer System (VCS,",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6226274371147156,
+      "rank": 4
+    },
+    {
+      "id": "9ee5476372a01c91d1f447acc446260ee8baa842b387e6207d3dddc93d16f28e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 64575,
+      "end": 65394,
+      "text": "E. Cheese's is a similar type of business for families and young children.[31]\nHandhelds come of age\nIn 1989, Nintendo released the cartridge-based Game Boy, the first major handheld game console since the Microvision 10 years earlier. Included with the system was Tetris, which became one of the best-selling video games of all time, drawing many that would not normally play video games to the handheld.[137] Several rival handhelds made their debut in the early 1990s, including the Game Gear and Atari Lynx (the first handheld with color LCD display). Although these systems were more technologically advanced and intended to match the performance of home consoles, they were hampered by higher battery consumption and less third-party developer support. While some of the other systems remained in production until",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.618982195854187,
+      "rank": 5
+    },
+    {
+      "id": "99c2061d74afe0b50b3188d827faea1f95e7477787cc808d06e18da53c270e48",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 13397,
+      "end": 14210,
+      "text": "getting their approval, he, along with William Harrison and William Rusch, refined Baer's concept into the \"Brown Box\" prototype of a home video game console that could play a simple table tennis game. The three patented the technology, and Sanders, not in the commercialization business, sold licenses to the patents to Magnavox to commercialize. With Baer's help, Magnavox developed the Magnavox Odyssey, the first commercial home console, in 1972.\nConcurrently, Nolan Bushnell and Ted Dabney had the idea of making a coin-operated system to run Spacewar! By 1971, the two had developed Computer Space with Nutting Associates, the first arcade video game.[24] Bushnell and Dabney struck out on their own and formed Atari. Bushnell, inspired by the table tennis game on the Odyssey, hired Allan Alcorn to develop",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6139721870422363,
+      "rank": 6
+    },
+    {
+      "id": "febc479e20e690add65a1f396333a8f6314006dfb5ed2778793af8e62a83b3a3",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 76644,
+      "end": 77458,
+      "text": "Xbox 360 in 2005 and Sony's PlayStation 3 (PS3) in 2006, followed by Nintendo's Wii later that year. The Xbox 360 and PS3 showed a convergence with personal computer hardware: both consoles shipped with support for high-definition graphics, higher-density optical media like Blu-rays, internal hard drives for storage of games, and had built-in Internet connectivity. Microsoft and Sony also had developed online digital services, Xbox Live and PlayStation Network that helped players connect to friends online, matchmake for online games, and purchase new games and content from online stores. In contrast, the Wii was designed as part of a new blue ocean strategy by Nintendo after poor sales of the GameCube. Instead of trying to compete feature for feature with Microsoft and Sony, Nintendo designed the Wii to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6086501479148865,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "015fef10f929fd193916f95fd6e59d1cc3363675be288882caad9d2906217ca4",
+  "seconds": 0.07243290008045733
+}

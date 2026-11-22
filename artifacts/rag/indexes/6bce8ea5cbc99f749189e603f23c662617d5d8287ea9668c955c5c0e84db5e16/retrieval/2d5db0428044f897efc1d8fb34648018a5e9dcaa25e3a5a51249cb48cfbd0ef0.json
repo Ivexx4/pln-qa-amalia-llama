@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Onde viviam os principais deuses do panteão grego?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ca91e2b1a1836440bbd867b9aac2c807864efc7ba4d972bf134d71aea0b8bcc3",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 16597,
+      "end": 17424,
+      "text": "prayers and called to witness oaths. Natural fissures were popularly regarded as entrances to the subterranean house of Hades and his predecessors, home of the dead.[27]: 45 Influences from other cultures always afforded new themes.\nGreek pantheon\nAccording to Classical-era mythology, after the overthrow of the Titans, the new pantheon of gods and goddesses was confirmed. Among the principal Greek gods were the Olympians, residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.6352266669273376,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "6d12f8ba8b3aad49ece76580fc9ed0064b1e8689a51cee7a547aacecfb55759d",
+  "seconds": 0.06391389993950725
+}

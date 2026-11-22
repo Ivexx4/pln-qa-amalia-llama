@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o maior rio do Brasil e da América do Sul?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "65a9db298fb9b8badab949bfead4695e86a99c544b58a9831374f01d3e38dfdc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 10518,
+      "end": 11295,
+      "text": "(South-east Atlantic)\n- Atlântico Sul (South Atlantic)\nThe Amazon River is the widest and second longest river (behind the Nile) in the world. This huge river drains the greater part of the world's rainforests. Another major river, the Paraná, has its source in Brazil. It forms the border of Paraguay and Argentina, then winds its way through Argentina and into the Atlantic Ocean, along the southern coast of Uruguay.\nSoil and vegetation\n[edit]\nBrazil's tropical soils produce almost 210 million tons of grain crops per year,[7] from about 70 million hectares of crops.[8] The country also has the 5th largest arable land area in the world.[9] Burning also is used traditionally to remove tall, dry, and nutrient-poor grass from pasture at the end of the dry season.[1] Until",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6764754056930542,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "480301b9c6f01b4f06995a4073bce32e9b91c929155584648e7e431b7a74a0e6",
+  "seconds": 0.037606599973514676
+}

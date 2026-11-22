@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual o animal com maior esperança de vida?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ebf6b21d68a651eed6653d145285161f1998af11233e86082c0deacba640115c",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 9829,
+      "end": 13195,
+      "text": "ago, during the Late Cambrian or Early Ordovician periods.[51] Vertebrates such as the lobe-finned fish Tiktaalik started to move on to land in the late Devonian, about 375 million years ago.[52][53]\nAnimals occupy virtually all of earth's habitats and microhabitats, with faunas adapted to salt water, hydrothermal vents, fresh water, hot springs, swamps, forests, pastures, deserts, air, and the interiors of other organisms.[54] Animals are however not particularly heat tolerant; very few of them can survive at constant temperatures above 50 °C (122 °F)[55] or in the most extreme cold deserts of continental Antarctica.[56]\nThe collective global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62] and one of the smallest species (Myxobolus szekeli) is no more than 8.5 μm when fully grown.[63]\n- The blue whale is the largest animal that has ever lived; it can be up to 33.6 metres (110 ft) long.\nNumbers and habitats of major phyla\nThe following table lists estimated numbers of described extant species for the major animal phyla,[64] along with their principal habitats (terrestrial, fresh water,[65] and marine),[66] and free-living or parasitic ways of life.[67] Species estimates shown here are based on numbers described scientifically; much larger estimates have been calculated based on various means of prediction, and these can vary wildly. For instance, around 25,000–27,000 species of nematodes have been described, while published estimates of the total number of nematode species include 10,000–20,000; 500,000; 10 million; and 100 million.[68] Using patterns within the taxonomic hierarchy, the total number of animal species—including those not yet described—was calculated to be about 7.77 million in 2011.[69][70][a]\n| Phylum | Example | Species | Land | Sea | Freshwater | Free-living | Parasitic |\n|---|---|---|---|---|---|---|---|\n| Arthropoda |  | 1,257,000[64] | Yes 1,000,000 (insects)[72] | Yes >40,000 (Malac- ostraca)[73] | Yes 94,000[65] | Yes[66] | Yes >45,000[b][67] |\n| Mollusca |  | 85,000[64] 107,000[74] | 35,000[74] | 60,000[74] | 5,000[65] 12,000[74] | Yes[66] | >5,600[67] |\n| Chordata |  | >70,000[64][75] | 23,000[76] | 13,000[76] | 18,000[65] 9,000[76] | Yes | 40 (catfish)[77][67] |\n| Platyhelminthes |  | 29,500[64] | Yes[78] | Yes[66] | 1,300[65] | Yes[66] 3,000–6,500[79] | >40,000[67] 4,000–25,000[79] |\n| Nematoda |  | 25,000[64] | Yes (soil)[66] | 4,000[68] | 2,000[65] | 11,000[68] | 14,000[68] |\n| Annelida |  | 17,000[64] | Yes (soil)[66] | Yes[66] | 1,750[65] | Yes | 400[67] |\n| Cnidaria |",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5590266585350037,
+      "rank": 1
+    },
+    {
+      "id": "d0e8aced5f8c789f39997c2050023f83711cbab4ae28e09b533b3b117bff5904",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 3316,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members have a bilaterally symmetric and significantly cephalised body plan, and the vast majority of bilaterians belong to two large clades: the protostomes, which include organisms such as arthropods, molluscs, flatworms, annelids and nematodes; and the deuterostomes, which include echinoderms, hemichordates and chordates, the last of which contains the vertebrates. The much smaller basal phylum Xenacoelomorpha have an uncertain position within Bilateria.\nAnimals are first represented in the fossil record in the Ediacaran period, with most modern animal phyla appearing as marine species in the Cambrian explosion, which began around 539 million years ago (Mya), and most classes during the Ordovician radiation 485.4 Mya. Common to all living animals, 6,331 groups of genes have been identified that may have arisen from a single common ancestor that lived about 650 Mya during the Cryogenian period.\nHistorically, Aristotle divided animals into those with blood and those without. Carl Linnaeus created the first hierarchical biological classification for animals in 1758 with his Systema Naturae, which Jean-Baptiste Lamarck expanded into 14 phyla by 1809. In 1874, Ernst Haeckel divided the animal kingdom into the multicellular Metazoa (now synonymous with Animalia) and the Protozoa, single-celled organisms no longer considered animals. In modern times, the biological classification of animals relies on advanced techniques, such as molecular phylogenetics, which are effective at demonstrating the evolutionary relationships between taxa.\nHumans make use of many other animal species for food (including meat, eggs, and dairy products), for materials (such as leather, fur, and wool), as pets and as working animals for transportation, and services. Dogs, the",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5544641017913818,
+      "rank": 2
+    },
+    {
+      "id": "6e9d0df1ea43eaa9930b78ee168255aad0d07c6a944013a8d1b0c62e4489feff",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 3115,
+      "end": 6570,
+      "text": "many other animal species for food (including meat, eggs, and dairy products), for materials (such as leather, fur, and wool), as pets and as working animals for transportation, and services. Dogs, the first domesticated animal, have been used in hunting, in security and in warfare, as have horses, pigeons and birds of prey; while other terrestrial and aquatic animals are hunted for sports, trophies or profits. Non-human animals are also an important element of human culture, having appeared in cave arts and totems since the earliest times, and are frequently featured in mythology, religion, arts, literature, heraldry, politics, and sports.\nEtymology\nThe word animal comes from the Latin noun animal of the same meaning, which is itself derived from Latin animalis 'having breath or soul'.[3] The biological definition includes all members of the kingdom Animalia.[4] In colloquial usage, the term animal is often used to refer only to nonhuman animals.[5][6][7][8] The term metazoa is derived from Ancient Greek μετα meta 'after' (in biology, the prefix meta- stands for 'later') and ζῷᾰ zōia 'animals', plural of ζῷον zōion 'animal'.[9] A metazoan is any member of the group Metazoa.[10]\nCharacteristics\nAnimals have several characteristics that they share with other living things. Animals are eukaryotic, multicellular, and aerobic, as are plants and fungi.[11] Unlike plants and algae, which produce their own food,[12] animals cannot produce their own food,[13][14] a feature they share with fungi. Animals ingest organic material and digest it internally.[15]\nStructural features\nAnimals have structural characteristics that set them apart from all other living things, such as cells being surrounded by an extracellular matrix[16] composed of collagen[17] and elastic glycoproteins,[16][17] motility to spontaneously move their bodies during at least part of their life cycle,[18] and a blastula stage during embryonic development.[19]\nTypically, there is an internal digestive chamber with either one opening (in Ctenophora, Cnidaria, and flatworms) or two openings (in most bilaterians).[20]\nDevelopment\nDevelopment in Bilateria and Cnidaria is controlled by Hox genes, which signal the times and places to develop structures such as body segments and limbs.[21][22]\nDuring development, the animal extracellular matrix forms a relatively flexible framework upon which cells can move about and be reorganised into specialised tissues and organs, making the formation of complex structures possible, and allowing cells to be differentiated.[19] The extracellular matrix may be calcified, forming structures such as shells, bones, and spicules.[23] In contrast, the cells of other multicellular organisms (primarily algae, plants, and fungi) are held in place by cell walls, and so develop by progressive growth.[24]\nReproduction\nNearly all animals make use of some form of sexual reproduction.[25] They produce haploid gametes by meiosis; the smaller, motile gametes are spermatozoa and the larger, non-motile gametes are ova.[26] These fuse to form zygotes,[27] which develop via mitosis into a hollow sphere, called a blastula. In sponges, blastula larvae swim to a new location, attach to the seabed, and develop into a new sponge.[28] In most other groups, the blastula undergoes more complicated rearrangement.[29] It first invaginates to form a gastrula with a digestive chamber and two separate germ layers, an external ectoderm and",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5375185012817383,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "210f8e0ebe74bfe31d7d2d322fbd991942bed84ad889a730015992e16ee1ae06",
+  "seconds": 0.06776710005942732
+}

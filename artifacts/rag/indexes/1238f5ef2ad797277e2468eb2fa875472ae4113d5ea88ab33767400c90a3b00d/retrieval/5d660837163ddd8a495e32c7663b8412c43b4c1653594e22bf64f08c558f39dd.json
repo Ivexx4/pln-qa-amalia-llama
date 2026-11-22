@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Quem foi o primeiro Rei de Portugal?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "190402d568b3bb5bf7745e0dc843b909bf4564e807b6bfe609063aea3e4e9b77",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 52201,
+      "end": 52945,
+      "text": "was peace under the first two Spanish kings, Philip II and Philip III. They maintained Portugal's status, gave positions to Portuguese nobles in the Spanish courts, and Portugal maintained an independent law, currency and government. It was proposed to move the Spanish capital to Lisbon. Later, Philip IV tried to make Portugal a Spanish province, and Portuguese nobles lost power.\nBecause of this, as well as the general strain on the finances of the Spanish throne as a result of the Thirty Years' War, the Duke of Braganza, one of the native noblemen and a descendant of King Manuel I, was proclaimed King of Portugal as John IV on 1 December 1640, and a war of independence against Spain was launched. The governors of Ceuta did not accept",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5830966234207153,
+      "rank": 1
+    },
+    {
+      "id": "811e49d7d7e9d5f3074d1e0716ca7a842e4e2c3a0c5399f6f58f73977e4533dd",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 34222,
+      "end": 34987,
+      "text": "early times, fishing and overseas commerce have been the main economic activities.\nIn 1383, John I of Castile, husband of Beatrice of Portugal and son-in-law of Ferdinand I of Portugal, claimed the throne of Portugal. A faction of petty noblemen and commoners, led by John of Aviz (later King John I of Portugal) and commanded by General Nuno Álvares Pereira defeated the Castilians in the Battle of Aljubarrota. With this battle, the House of Aviz became the ruling house of Portugal.\nThe new ruling dynasty would proceed to push Portugal to the limelight of European politics and culture, creating and sponsoring works of literature, like the Crónicas d'el Rei D. João I by Fernão Lopes, the first riding and hunting manual Livro da ensinança de bem cavalgar toda",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.548659086227417,
+      "rank": 2
+    },
+    {
+      "id": "e0b03cf7601219b19a824ff9931fc742dbd3d8dcbf3b656965213d480e011adc",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 790,
+      "end": 1570,
+      "text": "1095, Portugal broke away from the Kingdom of Galicia. Afonso Henriques, son of the count Henry of Burgundy, proclaimed himself king of Portugal in 1139. The Algarve (the southernmost province of Portugal) was conquered from the Moors in 1249, and in 1255 Lisbon became the capital. Portugal's land boundaries have remained almost unchanged since then. During the reign of King John I, the Portuguese defeated the Castilians in a war over the throne (1385) and established a political alliance with England (by the Treaty of Windsor in 1386), the longest-lasting diplomatic treaty in recorded history.\nFrom the late Middle Ages, in the 15th and 16th centuries, Portugal ascended to the status of a world power during Europe's \"Age of Discovery\" as it built up a vast empire. Signs",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5473284125328064,
+      "rank": 3
+    },
+    {
+      "id": "a3100fcd402a215f4b25e372158fbb4b45ddff6f63a57a4719b4d11e13f19ee9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 33398,
+      "end": 34221,
+      "text": "papal bull Manifestis Probatum of Pope Alexander III officially recognised Afonso I as king. After the Battle of São Mamede, the first capital of Portugal was Guimarães, from which the first king ruled. Later, when Portugal was already officially independent, he ruled from Coimbra.\nAffirmation of Portugal\n[edit]\nThe Algarve, the southernmost region of Portugal, was finally conquered from the Moors in 1249, and in 1255 the capital shifted to Lisbon.[75] Spain finally completed its Reconquista until 1492, almost 250 years later.[76] Portugal's land boundaries have been notably stable for the rest of the country's history. The border with Spain has remained almost unchanged since the 13th century. The Treaty of Windsor (1386) created an alliance between Portugal and England that remains in effect to this day. Since",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5451958179473877,
+      "rank": 4
+    },
+    {
+      "id": "935f8d95f339ad0afe3955f914323f9b5abf004ee829c35b4399b5abc3ed9cd4",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 67351,
+      "end": 68134,
+      "text": "the coast of Dahomey, was also under Portuguese rule. In addition, Portugal still ruled the Asian territories of Portuguese India, Portuguese Timor and Portuguese Macau.\nOn 1 February 1908, King Dom Carlos I of Portugal and his heir apparent and his eldest son, Prince Royal Dom Luís Filipe, Duke of Braganza, were assassinated in Lisbon in the Terreiro do Paço by two Portuguese republican activist revolutionaries, Alfredo Luís da Costa and Manuel Buíça. Under his rule, Portugal had been declared bankrupt twice – first on 14 June 1892, and then again on 10 May 1902 – causing social turmoil, economic disturbances, angry protests, revolts and criticism of the monarchy. His second and youngest son, Manuel II of Portugal, became the new king, but was eventually overthrown by the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5450539588928223,
+      "rank": 5
+    },
+    {
+      "id": "fc56ccd13830c7326764ab57884200d02423535be29e80a17d51e84ef7fb0c81",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 7324,
+      "end": 8170,
+      "text": "Sessões, ouviram-se “vivas à República, às nações estrangeiras, a Portugal independente, à Pátria livre”. De seguida, a República foi proclamada na varanda do Palácio dos Cortes perante uma multidão que saudava o novo regime.\nA Constituição foi aprovada no dia 21 de agosto de 1911, consagrando uma organização política, em que o Congresso da República, composto por duas câmaras (Câmara dos Deputados e Senado), tinha a supremacia legislativa.\nO Presidente da República era eleito pelo Congresso para um mandato de quatro anos e tinha funções representativas, não tendo qualquer autoridade sobre o Congresso da República.\nO primeiro Presidente da República, Manuel de Arriaga, foi eleito pela Assembleia Nacional Constituinte na sessão de 24 de agosto de 1911.\nApesar de consagrar direitos e garantias individuais, a Constituição republicana não",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.5399720668792725,
+      "rank": 6
+    },
+    {
+      "id": "9d9f33c97a36437f816a217de795f0e15a2f881973e80982d691d3fd65f887c7",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 31856,
+      "end": 32644,
+      "text": "the next year. Alfonso took Castile for himself and Garcia recovered his kingdom of Portugal and Galicia. In 1073, Alfonso VI gathered all power, and beginning in 1077, styled himself Imperator totius Hispaniæ (Emperor of All Hispania). When the emperor died, the Crown was left to his daughter Urraca, while his illegitimate daughter Teresa inherited the County of Portugal; in 1095, Portugal broke away from the Kingdom of Galicia. Its territories, consisting largely of mountains, moorland and forests, were bounded on the north by the Minho River, and on the south by the Mondego River.\nFoundation of the Kingdom of Portugal\n[edit]\nAt the end of the 11th century, the Burgundian knight Henry became count of Portugal and defended its independence by merging the County of Portugal and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5349255800247192,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "673d409dab231d328150bcbec42b661e41985284ef334e3179e3d704157386da",
+  "seconds": 0.08048759994562715
+}

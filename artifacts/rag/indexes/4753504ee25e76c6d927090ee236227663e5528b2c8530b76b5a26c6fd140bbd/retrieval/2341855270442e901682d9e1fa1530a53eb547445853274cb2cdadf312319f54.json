@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em qual circuito se realizou o Grande Prémio de Mónaco em 2023?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9f5e60db2d0a30c79e9a7236c292968bb53f0303ec1b350febae025f73e2a066",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 66782,
+      "end": 68192,
+      "text": "1954–1994 or 2010–2011 iterations.\n- ↑ A mandatory two-pit stop rule was enforced for the 2025 Monaco Grand Prix.[122]\n- ↑ This number varies around each track. It is defined as the minimum amount of laps required for the total race distance to exceed 305 km, with the exception of the Monaco Grand Prix, for which it is set at 260km.[123]\n- ↑ From 2019 to 2024, an additional point was awarded to the car which set the fastest lap, if that car finished inside the top 10.\n- ↑ De facto status of the territories is shown.\n- ↑ The Bahrain Grand Prix was originally scheduled for 12 April at the Bahrain International Circuit but was postponed and moved to the Sepang International Circuit in Malaysia following the outbreak of the Iran war.[217]\n- ↑ The event will not be held in 2027, 2029 and 2031 under the rotational contract.\n- ↑ The event will not be held in 2028 and 2030 under the rotational contract.\n- ↑ The event will move to a purpose built city track in Qiddiya City in 2028.\n- ↑ The Monaco Grand Prix, run over 260 km (160 mi), is the only exception to this rule.[244]\n- ↑ The Portuguese Grand Prix featured on the 2020 calendar following the cancellation of events due to the COVID-19 pandemic. It featured on the 2021 calendar for reasons unrelated to the pandemic.\nReferences\n- ↑ La Stampa (1946-09-01) (in Italian). CSI Piemonte. Editrice La Stampa S.p.A. 1 September 1946. p. 3.{{cite book}}:",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6178303360939026,
+      "rank": 1
+    },
+    {
+      "id": "60b105daa5c4fbdea3abe9629907f2194e7078437af3c768849609895b723443",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 96459,
+      "end": 97968,
+      "text": "season\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"French Grand Prix: Adding to the history of F1's oldest race\". pirelli.com (in Italian). Retrieved 23 August 2025.\n- ↑ \"Since 2004: How Bahrain's International Circuit put Middle East on global F1 map with its first race\". The Times of India. 26 July 2025. Retrieved 23 August 2025.\n- ↑ \"Which country has hosted the most F1 races?\". motorsport.com. Retrieved 23 August 2025.\n- ↑ \"Monaco announce cancellation of 2020 F1 race due to coronavirus\". Formula 1®. Retrieved 23 August 2025.\n- ↑ \"His Serene Highness Prince Rainier of Monte Carlo awarded the first FIA Gold Medal for Motor Sport\". Fédération Internationale de l'Automobile. 14 October 2004. Archived from the original on 15 November 2007. Retrieved 23 April 2014.\n- ↑ \"Singapore confirms 2008 night race\". formula1.com. 11 May 2007. Archived from the original on 17 May 2010. Retrieved 30 August 2009.\n- ↑ \"Abu Dhabi confirms 5 pm race start\". autosport.com. 29 October 2009. Archived from the original on 26 June 2019. Retrieved 30 October 2009.\n- ↑ \"Bahrain switches to night race for 2014\". formula1.com. Retrieved 23 August 2025.\n- ↑ \"Malaysia start time under review\". BBC Sport. 6 April 2009. Archived from the original on 30 May 2020. Retrieved 25 April 2014.\n- ↑ \"Formula 1 renews Abu Dhabi Grand Prix contract until 2030\". Formula 1. 9 December 2021. Archived from the original on 12 June 2022. Retrieved 2 February 2024.\n- ↑ \"Melbourne In The Formula 1 Driver's Seat Until 2037\".",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5620508193969727,
+      "rank": 2
+    },
+    {
+      "id": "8c45b7e92de1d54f266e38b82cde657db20e6820d27bef8d81e6a3120e5297df",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 42729,
+      "end": 44273,
+      "text": "has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been run during the day, until the inaugural Singapore Grand Prix hosted the first Formula One night race in 2008,[209] which was followed by the day–night Abu Dhabi Grand Prix in 2009[210] and the Bahrain Grand Prix, which was converted to a night race in 2014.[211] Other Grands Prix in Asia have had their start times adjusted to benefit the European television audience.[212]\nContracted Grands Prix\nThe following twenty-three Grands Prix have contracts to be hosted at the listed circuits for the 2026 season:\nThe following Grands Prix are contracted for the 2027 season:\nThe African Grand Prix is to be hosted for the first time in Rwanda, approximately 40 kilometres south of the capital Kigali, in the early 2030s on a 10 year contract.[241]\nCircuits\nFormula One races are held on Grade One tracks, the highest grade-rating issued by the FIA for tracks.[242] Under the current regulations, circuit layouts and lap distances may vary considerably, provided that each Grand Prix covers a total race distance of 305 km (190 mi).[243][j] Most tracks are run in a clockwise direction, but a few are run anticlockwise.[245]\nA typical circuit features a stretch of straight road on which the starting grid is situated, with the pit lane normally located right next to it.[246] The pit lane is home to each team's garage, where cars are stored and",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5577541589736938,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "39ddc0d9e85877dc30fbc34b36819dc2424dede5140e68ae4d453c4f96e4971a",
+  "seconds": 0.06898920005187392
+}

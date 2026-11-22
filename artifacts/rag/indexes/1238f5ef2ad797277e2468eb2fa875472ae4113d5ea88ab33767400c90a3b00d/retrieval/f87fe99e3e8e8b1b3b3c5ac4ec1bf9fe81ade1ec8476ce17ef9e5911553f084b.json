@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "895a30525bd8c43df14fde79375be7ce4cced4a9aa4a156c9772123055b951e9",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 14065,
+      "end": 14910,
+      "text": "strings made from materials such as nylon, kevlar, or polyester.[56]\nNatural gut\nThe first type of tennis strings available were natural gut strings, introduced by Babolat. They were the only type used until synthetic strings were introduced in the 1950s. Natural gut strings are still used frequently by players such as Roger Federer. They are made from cow intestines, and provide increased power, and are easier on the arm than most strings.[57]\nSynthetic\nMost synthetic strings are made from monofilament or multifiliament nylon strings. Monofilament strings are cheap to buy, and are used widely by many recreational level players for their all round performance, while multifilament strings are created to mimic natural gut more closely by weaving together fibres, but are generally more expensive than their monofilament counterparts.[56]",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4474027156829834,
+      "rank": 1
+    },
+    {
+      "id": "cd3cdde02dce8952a128783a4659119e43cb574c37c8ee39d98ac8070cdc098c",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 88563,
+      "end": 89442,
+      "text": "as an additional saving.[302]\nIn countries with incentives to fight against global warming and contamination and promote vehicle fuel efficiency, the pay-back period can be immediate, and all-combustion-engine vehicles can cost more than hybrids because they generate more pollution.\nToyota and Honda have halved the incremental cost of electric hybrids and see cost parity in the future (even without incentives).[303]\nRaw materials shortage\n[edit]\nThe rare-earth element dysprosium, as well as many others, are required to fabricate many of the advanced electric motors and battery systems in hybrid propulsion systems.[304][305]\nHowever, some rare-earth elements and other minerals crucial to the manufacturing of lithium-ion batteries, such as lithium and nickel, face supply shortages. This has prompted key industry figures, such as Jim Farley and Elon Musk, to voice their",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.44131016731262207,
+      "rank": 2
+    },
+    {
+      "id": "c29c263ede15c265a9b1dd542f8dd82ae3fabf57cb25464b76e77de3e121e8bc",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 15673,
+      "end": 16511,
+      "text": "hybrid strings is Roger Federer, using natural gut strings in his mains and polyester strings in his crosses.[60]\nBalls\nTennis balls were originally made of cloth strips stitched together with thread and stuffed with feathers.[61] Modern tennis balls are made of hollow vulcanized rubber with a felt coating. Traditionally white, the predominant colour was gradually changed to optic yellow in the latter part of the 20th century to allow for improved visibility. Tennis balls must conform to certain criteria for size, weight, deformation, and bounce to be approved for regulation play. The International Tennis Federation (ITF) defines the official diameter as 65.41–68.58 mm (2.575–2.700 in). Balls must weigh between 56.0 and 59.4 g (1.98 and 2.10 oz).[62] Tennis balls were traditionally manufactured in the United States and Europe.",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.43765902519226074,
+      "rank": 3
+    },
+    {
+      "id": "455658e497464128220ca8ca94ca05526b00c79e5c995fd56366a9d4291bb066",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 18914,
+      "end": 19660,
+      "text": "directly citing it.[52] The patent was issued in the U.S. and the system was not prototyped or commercialized.\nIn 1988, Alfa Romeo built three prototypes of the Alfa 33 Hybrid,[53] equipped with the tried and tested Alfasud boxer engine (1,500cc, 95 HP) combined with a three-phase asynchronous electric motor (16 HP, 6.1 kgm of torque) supplied by Ansaldo of Genoa. The design was realistic and already mass production-oriented, with minimal modifications to the standard body and a weight increase of only 150 kg (110 for the batteries, 20 for the electric engine and 10 for power electronics). The Alfa Romeo 33 Ibrida was able to travel up to 60 km/h in full electric mode, with a 5 km range, very good performance for the time.\nIn 1989, Audi",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.41852957010269165,
+      "rank": 4
+    },
+    {
+      "id": "3ff5824d0f03c9e6bf65cd572f6fc7867dead1f6fc1ec77ad8e7893dbcec96ff",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 85388,
+      "end": 86181,
+      "text": "lithium-ion batteries is much lower than aviation fuel, it effectively increase the range compared to pure electric aircraft. By May 2018, there were over 30 projects, and short-haul hybrid-electric airliners are envisioned by 2032. The most advanced are the Zunum Aero 10-seater, the Airbus E-Fan X demonstrator, the VoltAero Cassio, the UTC modified Bombardier Dash 8, and the Ampaire Electric EEL.\nHybrid premium and showroom cost parity\n[edit]\n| Fuel use in vehicle designs |  |\n|---|---|\n| Vehicle type | Fuel used |\n|---|---|\n| Combustion-only vehicle (ICE) | Exclusively uses petroleum or other fuel. |\n| Micro hybrid electric vehicle (μHEV) | Exclusively uses petroleum or other fuel, but can shut off engine to consume less. |\n| Mild hybrid electric vehicle (MHEV, BAHV) | Exclusively",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4123659133911133,
+      "rank": 5
+    },
+    {
+      "id": "e200bd18599ae1ff358a24fd05e64ecc3751dffa18a989a7824b1b1a5a8da616",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 1973,
+      "end": 2717,
+      "text": "fluid including about 3.2 litres (0.70 imp gal; 0.85 US gal) of blood plasma and about 8.4 litres (1.8 imp gal; 2.2 US gal) of interstitial fluid, and about 23 litres (5.1 imp gal; 6.1 US gal) of fluid inside cells.[1] The content, acidity and composition of the water inside and outside cells is carefully maintained. The main electrolytes in body water outside cells are sodium and chloride, whereas within cells it is potassium and other phosphates.[2]\nCells\n[edit]\nThe body contains trillions of cells, the fundamental unit of life. At maturity, there are roughly 30 trillion cells, and 38 trillion bacteria in the body,[3][4] an estimate arrived at by totaling the cell numbers of all the organs of the body and cell types. The skin of the",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.39361709356307983,
+      "rank": 6
+    },
+    {
+      "id": "dba8bc6496374ce6d7c1bf46891f1350a8a813197263886ccb8f9c6ad69aa078",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 21,
+      "start": 0,
+      "end": 818,
+      "text": "19\nAPPENDIX I\nTHE BALL\nFor all measurements in Appendix I, SI units shall take precedence.\na. The ball shall have a uniform outer surface consisting of a fabric cover except for\nthe Stage 3 (Red) foam ball. If there are any seams, they shall be stitchless.\nb. The ball shall conform to one of types specified in the table immediately below or\nin the table under paragraph (d).\nTYPE 1\n(FAST)\nTYPE 2\n(MEDIUM)1\nTYPE 3\n(SLOW)2\nHIGH\nALTITUDE3\nMASS (WEIGHT) 56.0-59.4 grams\n(1.975-2.095\nounces)\n56.0-59.4 grams\n(1.975-2.095\nounces)\n56.0-59.4 grams\n(1.975-2.095\nounces)\n56.0-59.4 grams\n(1.975-2.095\nounces)\nSIZE 6.54-6.86 cm\n(2.57-2.70 inches)\n6.54-6.86 cm\n(2.57-2.70 inches)\n7.00-7.30 cm\n(2.76-2.87 inches)\n6.54-6.86 cm\n(2.57-2.70 inches)\nREBOUND 138-151 cm\n(54-60 inches)\n135-147 cm\n(53-58 inches)\n135-147 cm\n(53-58 inches)",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 22,
+      "label": "Página 22",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.3934783339500427,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "5468d2df2df4f00a3dd5ca2915ff902e7acc669661b59fb37ae8f544e135e43e",
+  "seconds": 0.11845930002164096
+}

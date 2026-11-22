@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Qual o prémio mais valorizado no mundo da cinema?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "tfidf",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "54104132bd4a08ba3c2ea72f6df6f050eebae911f63eb353d9e3def1bbc9cd79",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 41687,
+      "end": 42519,
+      "text": ": définition de CERVOISE, subst. fém. | La langue française\". 6 February 2019.\n- ↑ GOUGENHEIM, Georges (14 January 2010). Les mots français dans l'histoire et dans la vie. Place des éditeurs. ISBN 9782258084179 – via Google Books.\n- ↑ Aquino, Bruno (25 March 2019). Uma Viagem pelo Mundo da Cerveja Artesanal portuguesa. Leya. ISBN 9789897801129.\n- ↑ \"Museu da Cerveja – Museu da Cerveja\".\n- ↑ \"Priberam Dicionário\".\n- ↑ IGESPAR, ed. (2011). \"Séc. XVI\" (in Portuguese). Lisbon, Portugal: IGESPAR-Instituto de Gestão do Património Arquitectónico e Arqueológico. Retrieved 23 June 2011.\n- ↑ \"História\". 23 January 2015.\n- ↑ The National Dish of Portugal. wetravelportugal.com. Accessed 28 March 2021.\n- ↑ \"Sabores e segredos: receituários conventuais portugueses da Época Moderna\" (PDF). digitalis-dsp.uc.pt. Retrieved 13 July 2020.\n-",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.11192624948880259,
+      "rank": 1
+    },
+    {
+      "id": "2b351c5bf73dcef86f82b3238d0da4e1e3fa63bb4b0e49fde1b3626bb34dc5cb",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 41288,
+      "end": 42066,
+      "text": "de hereges: inquisição e cultura material. Coimbra University Press. ISBN 9789892603070. Retrieved 11 July 2020.\n- ↑ Registed cheeses from Portugal in the DOOR database of the European Union. Retrieved 26 March 2014\n- ↑ \"Coffee Countries: How a Cup of Joe is Enjoyed Around the World?\". huffingtonpost.ca. The Huffington Post. 24 October 2016.\n- ↑ \"EC wine evaluation Portugal\" (PDF).\n- ↑ \"Cervoise : définition de CERVOISE, subst. fém. | La langue française\". 6 February 2019.\n- ↑ GOUGENHEIM, Georges (14 January 2010). Les mots français dans l'histoire et dans la vie. Place des éditeurs. ISBN 9782258084179 – via Google Books.\n- ↑ Aquino, Bruno (25 March 2019). Uma Viagem pelo Mundo da Cerveja Artesanal portuguesa. Leya. ISBN 9789897801129.\n- ↑ \"Museu da Cerveja – Museu da",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.10908934483241833,
+      "rank": 2
+    },
+    {
+      "id": "dd1c943ca686fd4feeb30659f7451212b625dfd9f8503a7012070aacda5f2cb6",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 2894,
+      "end": 3669,
+      "text": "a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09962117608426656,
+      "rank": 3
+    },
+    {
+      "id": "fbb8e5117fe1cfda2db1cbff290a00f3f7327c21904b208e08a0bed28cb5a0b7",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 4083,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo,",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09223669604095713,
+      "rank": 4
+    },
+    {
+      "id": "76c93e03d11e0eb1c477994f22bbd963bd2fba39a1e97bd49dd465c7e790e965",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3670,
+      "end": 4492,
+      "text": "convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.07441368102619758,
+      "rank": 5
+    },
+    {
+      "id": "6fec576538b7bb0ae99b86d683cafeb01df73b600c355668caa01c0dccb59066",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 5668,
+      "end": 6540,
+      "text": "eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.07130681186213902,
+      "rank": 6
+    },
+    {
+      "id": "712f48d884e618b0f32eeeaeb43c63e96550dd6d62b628c870165fc0005f7694",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 2954,
+      "end": 3736,
+      "text": "Os Vinhos do Porto enquadrados no \"estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.\nBranco\nO Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida a elaboração.\nNos Vinhos do Porto brancos, além da doçura, existem igualmente variações na forma de vinificação, que se repercutem no perfil final do vinho. Existem vinhos com aromas florais e frutados mais frescos e outros com um perfil mais tradicional, com aromas de fruta madura e de frutos secos.\nO Vinho do Porto “Branco Leve Seco” corresponde a um Vinho do Porto branco",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.06929605541605323,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "faac7a93d111ba5f85acb49ec7f7eee88fa10f4b665ed177b17b04cb7fa16b67",
+  "seconds": 0.010690400027669966
+}

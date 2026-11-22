@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que país nasceu Francisco de Goya?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1a188f248bd9577ce61842c3fb2823ff4d06581303c3d8788ad3285de812d471",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 3257,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n| Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death, Thomas was canonized as a saint by Pope John XXII.\nThomas has been described as \"the most influential thinker of the medieval period\"[12] and is generally considered to be one of the",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.43117785453796387,
+      "rank": 1
+    },
+    {
+      "id": "611b4513eaa9a3cfe096f32e6b56dd31de9a7ded84919519ded96dfc843b18b5",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 3075,
+      "end": 6311,
+      "text": "Thomas was canonized as a saint by Pope John XXII.\nThomas has been described as \"the most influential thinker of the medieval period\"[12] and is generally considered to be one of the Catholic Church's greatest theologians and philosophers.[13] As one of the 38 Doctors of the Church, he is known by multiple titles, including Doctor Angelicus (\"Angelic Doctor\"), Doctor Communis (\"Universal Doctor\"), and Doctor Humanitatis (\"Doctor of Humanity\").[a]\nBiography\n[edit]\nEarly life (1225–1244)\n[edit]\nThomas Aquinas was most likely born in the family castle of Roccasecca,[14] near Aquino, controlled at that time by the Kingdom of Sicily (in present-day Lazio, Italy), c. 1225.[15] He was born to the most powerful branch of the d'Aquino family, and his father, Landulf VI of Aquino, Lord of Roccasecca, was a miles in the service of Frederick II, Holy Roman Emperor and a man of means.[16] Thomas's mother, Theodora Galluccio, Countess of Teano, belonged to the Rossi branch of the Neapolitan Caracciolo family.[17] Thomas' father was of Lombard descent, while his mother was of Norman origin.[18]\nLandulf's brother Sinibald was abbot of Monte Cassino, the oldest Benedictine monastery. Thomas was the youngest of nine children.[19] While his brothers all pursued military careers,[20] the family intended for him to follow his uncle into the abbacy;[21] this would have been a normal career path for a younger son of Southern Italian nobility.[22]\nAt the age of five, Thomas began his early education at Monte Cassino. After the military conflict between Frederick II and Pope Gregory IX spilt into the abbey in early 1239, Landulf and Theodora had Thomas enrolled at the studium generale in Naples (known today as the University of Naples Federico II).[23] There, his teacher in arithmetic, geometry, astronomy, and music was Petrus de Ibernia.[24] According to his biographer Guglielmo Tocco,[25][26] Martin of Dacia was his teacher of grammar and logic.[27] It was at this university that Thomas was presumably introduced to Aristotle, Averroes and Maimonides, all of whom would influence his theological philosophy.[28] Peter of Ireland was teaching the recently translated works of Aristotle as commented on by the Andalusian philosopher Averroes.[27] During his study at Naples, Thomas also came under the influence of John of St. Julian, a Dominican preacher in Naples, who was part of the active effort by the Dominican Order to recruit devout followers.[29]\nAt the age of nineteen, Thomas resolved to join the Dominican Order. His change of heart, however, did not please his family.[30] In an attempt to prevent Theodora's interference in Thomas's choice, the Dominicans arranged to move Thomas to Rome, and from Rome, to Paris.[31] However, while on his journey to Rome, per Theodora's instructions, his brothers seized him as he was drinking from a spring and brought him back to his parents at the castle of Monte San Giovanni Campano.[31]\nThomas was held prisoner for almost one year in the family castles at Monte San Giovanni and Roccasecca in an attempt to prevent him from assuming the Dominican habit and to push him into renouncing his new aspiration.[28] Political concerns prevented the Pope from ordering Thomas's",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4135793447494507,
+      "rank": 2
+    },
+    {
+      "id": "eba49d80457c54b9795ac86d7a9a97255d6b8cd6738995cd7f1f3f8d1aa188f2",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 33984,
+      "end": 37346,
+      "text": "the festivals has grown apart from its original religious synchronization with the period of Lent. With National Independence Day on 27 February and the birthday of Juan Pablo Duarte, its founding father, on 26 January, the Carnival celebrations fill February regardless of the Lenten calendar.[90]\nEcuador\n[edit]\nIn Ecuador, the celebrations began before the arrival of Catholicism. The Huarangas Indians (from the Chimbos nation) used to celebrate the second moon of the year with a festival at which they threw flour, flowers, and perfumed water. This Indigenous tradition merged with the Catholic celebration of Carnival.[91]\nA common feature of Ecuadorian Carnival is the diablitos (little devils) who play with water. As with snowball fights, the practice of throwing or dumping water on unsuspecting victims is revered by children and teenagers although feared by some adults. Throwing water balloons, sometimes even eggs and flour both to friends and strangers is fun, but can also upset the uninformed.[92]\nAlthough the government as well as school authorities forbid such games, they are widely practiced. Historians tell of a bishop in 1867 who threatened excommunication for the sin of playing Carnival games.[citation needed]\nFestivals differ across the country. Locals wear disguises with colorful masks and dance. Usually, the celebrations begin with the election of Taita Carnival (Father Carnival) who heads the festivities and leads the parades in each city.[93]\nThe most famed Carnival festivities are in Guaranda (Bolivar province) and Ambato (Tungurahua province). In Ambato, the festivities are called Fiesta de las Flores y las Frutas (Festival of the Flowers and Fruits). Other cities have revived Carnival traditions with colorful parades, such as in Azogues (Cañar Province). In Azogues and the Southern Andes in general, Taita Carnival is always an Indigenous Cañari. Recently, a celebration has gained prominence in the northern part of the Andes in the Chota Valley in Imbabura which is a zone of a strong Afro-Ecuadorian population and so the Carnival is celebrated with bomba del chota music.[94]\nLatacunga celebrates Carnival in three manners:[95] Carnival with water where people play with water, religious Carnival where people make religious festivity, and Carnival parade in the city in which people march on the Latacunga streets wearing masks while they dance with music bands.[citation needed]\nFrench Guiana\n[edit]\nThe Carnival of French Guiana has roots in Creole culture. Everyone participates – mainland French, Brazilians (Guiana has a frontier with Brazil), and Chinese as well as Creoles.[96]\nIts duration is variable, determined by movable religious festivals: Carnival begins at Epiphany and ends on Ash Wednesday, and so typically lasts through most of January and February. During this period, from Friday evening until Monday morning the entire country throbs to the rhythm of masked balls and street parades.[97]\nFriday afternoons are for eating galette des rois (the cake of kings) and drinking champagne. The cake may be flavoured with frangipani, guava, or coconut.[citation needed]\nOn Sunday afternoons, major parades fill the streets of Cayenne, Kourou, and Saint-Laurent du Maroni. Competing groups prepare for months. Dressed to follow the year's agreed theme, they march with Carnival floats, drums, and",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.41025030612945557,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1088fcdaea9bfa00f90bc8474c7c009a616129a62891d1e0c4ce6f3e4b6bda56",
+  "seconds": 0.03390839998610318
+}

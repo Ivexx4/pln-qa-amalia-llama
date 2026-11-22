@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual o animal mais rápido do mundo?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "de5c0fac6241df98108e6b92a853b22e2b7690b6eb0aa315e019f2477e53c504",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10720,
+      "end": 12407,
+      "text": "is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62] and one of the smallest species (Myxobolus szekeli) is no more than 8.5 μm when fully grown.[63]\n- The blue whale is the largest animal that has ever lived; it can be up to 33.6 metres (110 ft) long.\nNumbers and habitats of major phyla\nThe following table lists estimated numbers of described extant species for the major animal phyla,[64] along with their principal habitats (terrestrial, fresh water,[65] and marine),[66] and free-living or parasitic ways of life.[67] Species estimates shown here are based on numbers described scientifically; much larger estimates have been calculated based on various means of prediction, and these can vary wildly. For instance, around 25,000–27,000 species of nematodes have been described, while published estimates of the total number of nematode species include 10,000–20,000; 500,000; 10 million; and 100 million.[68] Using patterns within the taxonomic hierarchy, the total number of animal species—including those not yet described—was calculated to be about 7.77 million in 2011.[69][70][a]\n| Phylum | Example",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5198583602905273,
+      "rank": 1
+    },
+    {
+      "id": "81e79723ce9d344f38c8f01c62606362eacec83d432f08bf07f73e14e73e892d",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 9179,
+      "end": 10910,
+      "text": "other biological processes such as locomotion.[47][48] Of the 550 gigatons of carbon biomass on Earth, animals account for 2 gigatons.[49] Some benthic animals living close to hydrothermal vents and cold seeps on the dark sea floor consume organic matter produced through chemosynthesis (via oxidising inorganic compounds such as hydrogen sulfide) by archaea and bacteria.[50]\nAnimals originated in the ocean; all extant animal phyla, except for Micrognathozoa and Onychophora, feature at least some marine species. However, several lineages of arthropods begun to colonise land around the same time as land plants, between 510 and 471 million years ago, during the Late Cambrian or Early Ordovician periods.[51] Vertebrates such as the lobe-finned fish Tiktaalik started to move on to land in the late Devonian, about 375 million years ago.[52][53]\nAnimals occupy virtually all of earth's habitats and microhabitats, with faunas adapted to salt water, hydrothermal vents, fresh water, hot springs, swamps, forests, pastures, deserts, air, and the interiors of other organisms.[54] Animals are however not particularly heat tolerant; very few of them can survive at constant temperatures above 50 °C (122 °F)[55] or in the most extreme cold deserts of continental Antarctica.[56]\nThe collective global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5195353031158447,
+      "rank": 2
+    },
+    {
+      "id": "9189e5f4413d6bbc73dcd1e6c21635123bd76445922d2b1ad1c3177905f48a56",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 1547,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5174288749694824,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4a745a191241645f95ffe6f2ebffcb8c380cd23aa527fa9b2da25024a8fa3dd9",
+  "seconds": 0.05963820009492338
+}

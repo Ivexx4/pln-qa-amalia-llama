@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano foi fundada a Universidade de Coimbra?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d6bb3571586da35a9f471052a4593025960541e1d5f3f81f370ab33654bdf183",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 9638,
+      "end": 11208,
+      "text": "de Coimbra (1945-1974). Anál. Social, jul. 2008, no.188, p.551-576. ISSN 0003-2573.\n- ↑ \"Alameda da Universidade cheia em benção das fitas em Lisboa\". SIC Notícias (in Portuguese). 2023-05-20. Retrieved 2023-05-26.\n- ↑ \"Semana Académica de Lisboa - Lisboa | Guia para visitar em 2023 - oGuia\". www.guiadacidade.pt (in Portuguese). Retrieved 2023-05-26.\n- ↑ \"Cortejo académico em Lisboa\" (in European Portuguese). Retrieved 2023-05-26.\n- ↑ \"Primeira edição da Queima das Fitas de Lisboa começa quarta-feira em Carcavelos\". www.dn.pt (in European Portuguese). 2019-05-14. Retrieved 2023-05-26.\n- ↑ \"Assassinos de Marlon usavam coletes à prova de bala\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Morte de Marlon em festa académica no Porto sem culpados\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Mãe de Marlon Correia assinala dez anos da morte do filho: \"Mais um ano sem respostas\"\". www.jn.pt. Retrieved 2023-05-26.\nExternal links\n[edit]\n- (in Portuguese) About Queima das Fitas, from Associação Académica de Coimbra's webpage.\n- Universidade de Coimbra\n- (in Portuguese) Associação Académica de Coimbra\n- (in Portuguese) Coimbra's Municipality\n- (in Portuguese) Rádio Universidade de Coimbra (radio channel)\n- (in Portuguese) Queima das Fitas history\n- (in Portuguese) FAP - Federação Académica do Porto\n- (in Portuguese) Queima das Fitas do Porto - FAP\n- (in Portuguese) Informação sobre todas as semanas académicas de Portugal\n- (in English) Pictures and opinions about Queima das Fitas (Coimbra) - travelblog.org",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.22814248402503848,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "ed5aa5e0153ec6be5ee19e36622bd969c5e843e9099fa425df6f6c35e300e592",
+  "seconds": 0.006750800064764917
+}

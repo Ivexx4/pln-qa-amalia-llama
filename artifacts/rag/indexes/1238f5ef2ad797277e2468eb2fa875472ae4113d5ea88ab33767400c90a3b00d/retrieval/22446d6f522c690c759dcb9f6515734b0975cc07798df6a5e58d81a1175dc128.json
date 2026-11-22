@@ -1,0 +1,224 @@
+{
+  "identity": {
+    "question": "A que tipo de motor pertence o motor Wankel?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "tfidf",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c41f5c5cc20a55a34e8f5ef0513cda84dc369728d29548332e5356f90dff3172",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 13743,
+      "end": 14536,
+      "text": "viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.11802490302718588,
+      "rank": 1
+    },
+    {
+      "id": "3e09e131d98c023502cba585dbfa85ad5199cb22d6dab5a470818d3cf031f048",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 1705,
+      "end": 2585,
+      "text": "a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.10957202004782501,
+      "rank": 2
+    },
+    {
+      "id": "1b1171c890527de9d3df719ad907f310eb82063c884c329011099bd54bdd82f3",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 6645,
+      "end": 7440,
+      "text": "for battery-only operation. These vehicles have a split power path allowing greater flexibility in the drivetrain by interconverting mechanical and electrical power, at some cost in complexity.\n- A mild hybrid is a vehicle that cannot be driven solely on its electric motor, because the electric motor does not have enough power to propel the vehicle on its own.[21][22] Mild hybrids include only some of the features found in hybrid technology, and usually achieve limited fuel consumption savings, up to 15 percent in urban driving and 8 to 10 percent overall cycle.[21][22] A mild hybrid is essentially a conventional vehicle with an oversized starter motor, allowing the engine to be turned off whenever the car is coasting, braking, or stopped, yet restart quickly and cleanly. The motor is",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.10179473583722704,
+      "rank": 3
+    },
+    {
+      "id": "b40a7bec1feb48ecc09503e3a42766c09499453568ef5c59e0599b3de04af403",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 817,
+      "end": 1704,
+      "text": "tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito velhos.\nEm termos de doçura, o Vinho do Porto pode ser: muito doce, doce, meio-seco, seco ou extra seco. A doçura do vinho constitui uma opção de elaboração, condicionada pelo momento de interrupção da fermentação.\nOs Vinhos do Porto podem ser enquadrados em diversos estilos consoante a forma de elaboração e o tipo de envelhecimento.\nEstilo Ruby\nSão vinhos em que se procura minimizar",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.09828940936178657,
+      "rank": 4
+    },
+    {
+      "id": "a2e2fb18e1ddfb59c216cce3b8e7166a6545db36511920e53c9d111bf1e74bac",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12898,
+      "end": 13742,
+      "text": "com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09803997025144404,
+      "rank": 5
+    },
+    {
+      "id": "8cea9a0eabd2b7b9b79d275429b772b27f05a4e51606dbe8209f10bed39317ef",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 4844,
+      "end": 5667,
+      "text": "1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a primeira Constituição republicana.\nA lei eleitoral determinava que apenas os cidadãos alfabetizados e os chefes de família maiores de 21 anos poderiam votar.\nAproveitando o facto de a lei não especificar que apenas os cidadãos do sexo masculino tinham capacidade eleitoral, Carolina Beatriz Ângelo, médica, republicana, sufragista e chefe de família foi a primeira mulher a votar em Portugal.\nÀ exceção de um Deputado",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09544249526753674,
+      "rank": 6
+    },
+    {
+      "id": "fbb8e5117fe1cfda2db1cbff290a00f3f7327c21904b208e08a0bed28cb5a0b7",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 4083,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo,",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.0953752201061792,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b3f017bf73e0ab39333d5a75d81bd34dce199be7627e33db36fa9a0bb7faec00",
+  "seconds": 0.00428909994661808
+}

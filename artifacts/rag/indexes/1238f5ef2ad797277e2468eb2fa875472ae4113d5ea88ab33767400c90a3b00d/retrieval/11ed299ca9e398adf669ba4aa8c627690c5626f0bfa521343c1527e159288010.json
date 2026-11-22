@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual país europeu lidera em consumo de cerveja per capita?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "62515eef0060e9ad65c80a99e8ab41d36f4c7c4669af85945aaf6ad2aca55f8c",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 24820,
+      "end": 25663,
+      "text": "liqueurs, such as Licor Beirão and Ginjinha, are very popular alcoholic beverages in Portugal. In the south, particularly the Algarve, a distilled spirit called medronho, which is made from the fruit of the strawberry tree.\nBeer was already consumed in Pre-Roman times, namely by the Lusitanians who drank beer much more than wine. The Latinised word ‘cerveja’ (from cerevisia < cervesia) derives from an older Celtic term used in Gaul.[63][64] During the Reconquista, many knights from Northern Europe preferred beer to the local wine.[65] The ‘Biergarten’ culture, called Cervejaria in Portugal, is widespread in all regions and several local brands are popular with locals and visitors alike. Lisbon has a Beer Museum focusing on Portuguese and Lusophone countries' beer traditions.[66]\nPastries and sweets\n[edit]\nPortuguese sweets have had",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.530667781829834,
+      "rank": 1
+    },
+    {
+      "id": "f1c4f4724110c9d6b4f082726a41502c04474f62c13c19ebacc00ab928b52b0c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 12082,
+      "end": 12639,
+      "text": "Moldova | 254.18 |\n| World |  | 7,929.85 |\n| 2005 Export market shares |  |  |\n|---|---|---|\n| Rank | Country | Market share (% of value in US$) |\n|---|---|---|\n| 1 | France | 34.01% |\n| 2 | Italy | 18.03% |\n| 3 | Australia | 10.24% |\n| 4 | Spain | 9.18% |\n| 5 | Chile | 4.13% |\n| 6 | Germany | 3.25% |\n| 7 | Portugal | 3.17% |\n| 8 | United States | 3.00% |\n| 9 | South Africa | 2.90% |\n| 10 | New Zealand | 1.61% |\nSee also\n[edit]\nReferences\n[edit]\n- 1 2 \"O vinho na antiguidade clássica - Alguns apontamentos sobre Lousada\" (PDF) (in Portuguese). Oppidum.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5090503692626953,
+      "rank": 2
+    },
+    {
+      "id": "f18c24fa8bb971e3978e943f0e02b6f798c703058fbfeaee8032325f3b37c70c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 11480,
+      "end": 12081,
+      "text": "Wines produced in Vinho Verde region with a distinctive method.\n- Vinho: Wine\nExport\n[edit]\nWine has been one of the most noted Portuguese exports. The country is the seventh largest exporter of the product worldwide, by value.[citation needed]\n| Top ten wine exporting countries in 2005 |  |  |\n|---|---|---|\n| Rank | Country | 1000 tonnes |\n|---|---|---|\n| 1 | Italy | 1,552.10 |\n| 2 | France | 1,367.86 |\n| 3 | Spain | 1,364.75 |\n| 4 | Australia | 695.51 |\n| 5 | Portugal | 534.47 |\n| 6 | Chile | 422.42 |\n| 7 | South Africa | 349.28 |\n| 8 | United States | 345.92 |\n| 9 | Germany | 284.50 |\n| 10 |",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.48746418952941895,
+      "rank": 3
+    },
+    {
+      "id": "fd04477d34886131621f7528c8dce224582cb6c4fe6e22b4aa76a4d5c292e342",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 97014,
+      "end": 97845,
+      "text": "| 2025 | 11,424,031 | +2.52% |\n| Source: INE[198][199][200] |  |  |\nSee also\n[edit]\nNotes\n[edit]\n- ↑ Thomas Dawson's The Good Hus-wifes Handmaid for the Kitchen from 1594 includes a meatball receipt for \"farts of Portingale\".[19]\nReferences\n[edit]\n- ↑ \"Portugal Seeks Balance of Emigration, Immigration\". Migrationinformation.org. 2002-08-09. Retrieved 2024-12-19.\n- ↑ \"Portugal – Origin and meaning of the name Portugal by Online Etymology Dictionary\". Etymonline.com.\n- ↑ \"Origem e significado das palavras Portugal e Galiza\" (PDF). agal-gz.org.\n- ↑ Winicius, Marcos. \"Documentos danca portuguesa\" – via www.academia.edu.\n- 1 2 Magarinhos, Luís (January 2011). \"Origem e significado dos nomes de Portugal e da Galiza\". Actas do III Congreso Internacional Sobre a Cultura Celta: Os Celtas da Europa Atlántica. 15, 16 e 17 de Abril",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4797252416610718,
+      "rank": 4
+    },
+    {
+      "id": "3a8721dd7ada5c4b274b465f692f8335caa85f1a47c78eacbe3c506fa2e073fb",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 45672,
+      "end": 46487,
+      "text": "by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal U.[168]\nThe growth of the European hybrid market has been driven substantially by European Union fleet-average CO2 emissions regulations, which impose mandatory targets on each manufacturer with financial penalties for non-compliance under Regulation (EU) 2019/631. From January 2025, new passenger cars registered in the EU must emit on average 15% less CO2 than the targets applicable in 2021, equating to a fleet-wide ceiling of 93.6 g CO2/km under the WLTP cycle; from 2030 the target tightens to 55% below 2021 levels (49.5 g CO2/km).[169]\nChina\n[edit]\nChina is the world's largest plug-in vehicle market and the",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.47768455743789673,
+      "rank": 5
+    },
+    {
+      "id": "082f06a959011962e6c4765ecb33d5380477a0c56ba9b428b48017ee8052baaf",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 44021,
+      "end": 44864,
+      "text": "electric vehicles alone accounting for 34.5% of new EU passenger car registrations across the year, a total of 3,408,907 units registered in the first eleven months of 2025, led by Spain (+26%), France (+24.2%), Germany (+8.7%), and Italy (+7.9%).[162] Plug-in hybrids (PHEVs) averaged a 9% share of new EU registrations in 2025, up 2 percentage points from 2024, with the full-year European PHEV total reaching 1,283,160 units, a 34.2% year-on-year increase and the technology's strongest annual growth rate in four years.[163]\nMild hybrid electric vehicles (MHEVs) were most prevalent in Italy, where they accounted for 31% of new registrations in 2025, and Poland (26%), reflecting those markets' preference for lower-cost electrification. Full hybrid (HEV) shares were highest in France and Poland at 22% each.[164] In France, MHEVs gained",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.47713619470596313,
+      "rank": 6
+    },
+    {
+      "id": "2b351c5bf73dcef86f82b3238d0da4e1e3fa63bb4b0e49fde1b3626bb34dc5cb",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 41288,
+      "end": 42066,
+      "text": "de hereges: inquisição e cultura material. Coimbra University Press. ISBN 9789892603070. Retrieved 11 July 2020.\n- ↑ Registed cheeses from Portugal in the DOOR database of the European Union. Retrieved 26 March 2014\n- ↑ \"Coffee Countries: How a Cup of Joe is Enjoyed Around the World?\". huffingtonpost.ca. The Huffington Post. 24 October 2016.\n- ↑ \"EC wine evaluation Portugal\" (PDF).\n- ↑ \"Cervoise : définition de CERVOISE, subst. fém. | La langue française\". 6 February 2019.\n- ↑ GOUGENHEIM, Georges (14 January 2010). Les mots français dans l'histoire et dans la vie. Place des éditeurs. ISBN 9782258084179 – via Google Books.\n- ↑ Aquino, Bruno (25 March 2019). Uma Viagem pelo Mundo da Cerveja Artesanal portuguesa. Leya. ISBN 9789897801129.\n- ↑ \"Museu da Cerveja – Museu da",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4752488136291504,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "7d3cfc3ddbdc45109d7c60efb8ff17890fc4dfc7ae5b8778637f4f8ce1919dfa",
+  "seconds": 0.1264286000514403
+}

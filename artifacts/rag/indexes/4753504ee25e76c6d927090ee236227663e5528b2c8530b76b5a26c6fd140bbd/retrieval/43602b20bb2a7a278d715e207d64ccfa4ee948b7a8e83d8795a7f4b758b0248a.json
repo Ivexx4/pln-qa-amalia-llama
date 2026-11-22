@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é a designação de uma falha de segurança para a qual ainda não existe correção disponível do fabricante?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7600b34a41d247f48c4d776ad31affd2b59a251e4b85141aa2c93536b3ae21f4",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 1584,
+      "end": 3342,
+      "text": "perfect subset of information security and therefore does not completely align with the security convergence schema.\nVulnerabilities and attacks\n[edit]\nA vulnerability refers to a flaw in the structure, execution, functioning, or internal oversight of a computer or system that compromises its security. Most of the vulnerabilities that have been discovered are documented in the Common Vulnerabilities and Exposures (CVE) database.[7] An exploitable vulnerability is one for which at least one working exploit exists.[8] A threat is an action or event that potentially affects hardware, software, or data negatively. A threat actor is a person or entity that performs a threat (the term hacker is more commonly used in popular media), likely by exploiting some vulnerability. Vulnerabilities can be researched, reverse-engineered, hunted, or exploited using automated tools or customized scripts.[9][10]\nVarious people or parties are vulnerable to cyberattacks; however, different groups are likely to experience different types of attacks more than others.[11]\nIn April 2023, the United Kingdom Department for Science, Innovation & Technology released a report on cyberattacks over the previous 12 months.[12] They surveyed 2,263 UK businesses, 1,174 UK registered charities, and 554 education institutions. The research found that \"32% of businesses and 24% of charities overall recall any breaches or attacks from the last 12 months.\" These figures were much higher for \"medium businesses (59%), large businesses (69%), and high-income charities with £500,000 or more in annual income (56%).\"[12] Yet, although medium or large businesses are more often the target, small and midsize businesses (SMBs) have become increasingly vulnerable as they often \"do",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5593322515487671,
+      "rank": 1
+    },
+    {
+      "id": "415bb5435c325a37a8b813ab9d0243c7de1a154b853aa77a36ce61ebe382d40b",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 29795,
+      "end": 31588,
+      "text": "of security afforded to an asset can only be determined when its value is known.[64]\nVulnerability management\n[edit]\nVulnerability management is the cycle of identifying, fixing or mitigating vulnerabilities,[65] especially in software and firmware. Vulnerability management is integral to computer security and network security.\nVulnerabilities can be discovered with a vulnerability scanner, which analyzes a computer system in search of known vulnerabilities,[66] such as open ports, insecure software configuration, and susceptibility to malware. In order for these tools to be effective, they must be kept up to date with every new update the vendor releases. Typically, these updates will scan for the new vulnerabilities that were introduced recently.\nBeyond vulnerability scanning, many organizations contract outside security auditors to run regular penetration tests against their systems to identify vulnerabilities. In some sectors, this is a contractual requirement.[67]\nReducing vulnerabilities\n[edit]\nThe act of assessing and reducing vulnerabilities to cyberattacks is commonly referred to as information technology security assessments. They aim to assess systems for risk and to predict and test for their vulnerabilities. While formal verification of the correctness of computer systems is possible,[68][69] it is not yet common. Operating systems formally verified include seL4,[70] and SYSGO's PikeOS[71][72] – but these make up a very small percentage of the market.\nIt is possible to reduce an attacker's chances by keeping systems up to date with security patches and updates and by hiring people with expertise in security. Large companies with significant threats can hire Security Operations Centre (SOC) Analysts. These are specialists in cyber defences, with their",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5095711350440979,
+      "rank": 2
+    },
+    {
+      "id": "d542cdd77421d5f63a8ebfa1ed8df895b20d8933d9e0b6910b8610fb11b8a548",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 0,
+      "end": 1813,
+      "text": "Computer security\n| Part of a series on |\n| Hacking |\n|---|\n| Operating systems |\n|---|\n| Common features |\n| List |\nComputer security (also cybersecurity, digital security, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.[1][2]\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet,[3] and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches.[4][5] Estimates of global information security spending in 2026 range from US$244 billion to US$308 billion.[6]\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not completely align with the security convergence schema.\nVulnerabilities and attacks\n[edit]\nA vulnerability refers to a flaw in the structure, execution, functioning, or",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5016287565231323,
+      "rank": 3
+    },
+    {
+      "id": "fe41b6f5139ffae2ae0b33d61fdab374710fabd9c1848e53a493bc9003a538e8",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 49839,
+      "end": 51567,
+      "text": "of all organizations did not increase security training for their business in 2015.[136]\nNot all attacks are financially motivated, however: security firm HBGary Federal had a serious series of attacks in 2011 from hacktivist group Anonymous in retaliation for the firm's CEO claiming to have infiltrated their group,[137][138] and Sony Pictures was hacked in 2014 with the apparent dual motive of embarrassing the company through data leaks and crippling the company by wiping workstations and servers.[139][140]\nAutomobiles\n[edit]\nVehicles are increasingly computerized, with engine timing, cruise control, anti-lock brakes, seat belt tensioners, door locks, airbags and advanced driver-assistance systems on many models. Additionally, connected cars may use WiFi and Bluetooth to communicate with onboard consumer devices and the cell phone network.[141] Self-driving cars are expected to be even more complex. All of these systems carry some security risks, and such issues have gained wide attention.[142][143][144]\nSimple examples of risk include a malicious compact disc being used as an attack vector,[145] and the car's onboard microphones being used for eavesdropping. However, if access is gained to a car's internal controller area network, the danger is much greater[141] – and in a widely publicized 2015 test, hackers remotely carjacked a vehicle from 10 miles away and drove it into a ditch.[146][147]\nManufacturers are reacting in numerous ways, with Tesla in 2016 pushing out some security fixes over the air into its cars' computer systems.[148] In the area of autonomous vehicles, in September 2016 the United States Department of Transportation announced some initial safety standards, and called for states",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5004721283912659,
+      "rank": 4
+    },
+    {
+      "id": "5dee4d886353f5c83fd0010ec1f7fc44e90776990c899aec0c0843bc8d023d59",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 37472,
+      "end": 39141,
+      "text": "capable of enforcing privilege separation are access control lists (ACLs) and role-based access control (RBAC).\nAn access-control list (ACL), with respect to a computer file system, is a list of permissions associated with an object. An ACL specifies which users or system processes are granted access to objects, as well as what operations are allowed on given objects.\nRole-based access control is an approach to restricting system access to authorized users,[93][94][95] used by the majority of enterprises with more than 500 employees,[96] and can implement mandatory access control (MAC) or discretionary access control (DAC).\nA further approach, capability-based security has been mostly restricted to research operating systems. Capabilities can, however, also be implemented at the language level, leading to a style of programming that is essentially a refinement of standard object-oriented design. An open-source project in the area is the E language.\nUser security training\n[edit]\nThe end-user is widely recognized as the weakest link in the security chain[97] and it is estimated that more than 90% of security incidents and breaches involve some kind of human error.[98][99] Among the most commonly recorded forms of errors and misjudgment are poor password management, sending emails containing sensitive data and attachments to the wrong recipient, the inability to recognize misleading URLs and to identify fake websites and dangerous email attachments. A common mistake that users make is saving their user id/password in their browsers to make it easier to log in to banking sites. This is a gift to attackers who have obtained access to a machine by",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.48782217502593994,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "c3db9fb4d0b0150789a86a24d691a80976d78d53313ce99c8beb2f7ed4464c15",
+  "seconds": 0.015861400053836405
+}

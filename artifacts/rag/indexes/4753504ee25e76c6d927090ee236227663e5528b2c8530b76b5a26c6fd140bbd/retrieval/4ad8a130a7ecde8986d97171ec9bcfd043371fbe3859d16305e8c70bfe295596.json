@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "No campeonato do mundo FIBA 1950, qual a seleção que se recusou a entrar num jogo contra a Espanha?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e18b615540ffaf2a99bd579f2c6f68c331fb4c01b28ed64803f89fa7dcc4ec76",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 58496,
+      "end": 60072,
+      "text": "large number of African countries threatened the IOC with a boycott to force them to ban South Africa and Rhodesia, because of their segregationist rule. New Zealand was also one of the African boycott targets, because its national rugby union team had toured apartheid-ruled South Africa. The IOC conceded in the first two cases but refused to ban New Zealand on the grounds that rugby was not an Olympic sport.[200] Fulfilling their threat, twenty African countries were joined by Guyana and Iraq in a withdrawal from the Montreal Games, after a few of their athletes had already competed.[200][201]\nThe Republic of China (Taiwan) was excluded from the 1976 Games by order of Pierre Trudeau, the prime minister of Canada. Trudeau's action was widely condemned as having brought shame on Canada for having succumbed to political pressure to keep the Chinese delegation from competing under its name.[202] The ROC refused a proposed compromise that would have still allowed them to use the ROC flag and anthem as long as the name was changed.[203] Athletes from Taiwan did not participate again until the 1984 Los Angeles Olympics, when they returned under the name of Chinese Taipei and with a special flag and anthem.[204]\nIn 1980 and 1984, the Cold War opponents boycotted each other's Games. The United States and sixty-five other countries boycotted the Moscow Olympics in 1980 because of the Soviet invasion of Afghanistan. This boycott reduced the number of nations participating to 80, the lowest number since 1956.[205] The Soviet Union and 15 other nations countered",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4583444595336914,
+      "rank": 1
+    },
+    {
+      "id": "a1c03fb9d5f6c7e1214f3fb2fa45875bca337d7932f75188481ec7be4fa72da3",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 18506,
+      "end": 20140,
+      "text": "31 teams.\nInternational basketball\nFIBA (International Basketball Federation) was formed in 1932 by eight founding nations: Argentina, Czechoslovakia, Greece, Italy, Latvia, Portugal, Romania, and Switzerland. At this time, the organization only oversaw amateur players. Its acronym, derived from the French Fédération Internationale de Basket-ball Amateur, was thus \"FIBA\". Men's basketball was first included at the Berlin 1936 Summer Olympics, although a demonstration tournament was held in 1904. The United States defeated Canada in the first final, played outdoors. This competition has usually been dominated by the United States, whose team has won all but three titles. The first of these came in a controversial final game in Munich in 1972 against the Soviet Union, in which the ending of the game was replayed three times until the Soviet Union finally came out on top.[45] In 1950, the first FIBA World Championship for men, now known as the FIBA Basketball World Cup, was held in Argentina. Three years later, the first FIBA World Championship for women, now known as the FIBA Women's Basketball World Cup, was held in Chile. Women's basketball was added to the Olympics in 1976, which were held in Montreal, Quebec, Canada with teams such as the Soviet Union, Brazil, and Australia rivaling the American squads.\nIn 1989, FIBA allowed professional NBA players to participate in the Olympics for the first time. Prior to the 1992 Summer Olympics, only European and South American teams were allowed to field professionals in the Olympics. The United States' dominance continued with the introduction of the original Dream",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.4521059989929199,
+      "rank": 2
+    },
+    {
+      "id": "6cebb61e6c634fd6740737d03bc758b6880d6c09c9bb9595a6d1326dca2ddb40",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 57070,
+      "end": 58681,
+      "text": "return until \"open competition\" was instituted.[194][196] Günther Sabetzki became president of the IIHF in 1975 and helped to resolve the dispute with the CAHA. In 1976, the IIHF agreed to allow \"open competition\" between all players in the World Championships. However, NHL players were still not allowed to play in the Olympics until 1988, because of the IOC's amateur-only policy.[197]\nControversies\nBoycotts\nAustralia, France, Greece, Switzerland and the United Kingdom are the only countries to be represented at every Olympic Games since their inception in 1896. While countries sometimes miss an Olympics due to a lack of qualified athletes, some choose to boycott a celebration of the Games for various reasons. The Olympic Council of Ireland withdrew from the 1936 Berlin Games, because the IOC insisted its team needed to be restricted to the Irish Free State rather than representing the entire island of Ireland.[198]\nThere were three boycotts of the 1956 Melbourne Olympics: the Netherlands, Spain, and Switzerland refused to attend because of the repression of the Hungarian Revolution by the Soviet Union but did send an equestrian delegation to Stockholm; Cambodia, Egypt, Iraq, and Lebanon boycotted the Games because of the Suez Crisis; and the People's Republic of China boycotted the Games due to the participation of the Republic of China, composed of athletes coming from Taiwan.[199]\nIn 1972 and 1976 a large number of African countries threatened the IOC with a boycott to force them to ban South Africa and Rhodesia, because of their segregationist rule. New Zealand was also one of the",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.44763660430908203,
+      "rank": 3
+    },
+    {
+      "id": "e1b6f77a66accddee87b8e46423c016f7172998dadcb3324b116c1f3d5f24c60",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 59871,
+      "end": 61481,
+      "text": "in 1980 because of the Soviet invasion of Afghanistan. This boycott reduced the number of nations participating to 80, the lowest number since 1956.[205] The Soviet Union and 15 other nations countered by boycotting the Los Angeles Olympics of 1984. Although a boycott led by the Soviet Union depleted the field in certain sports, 140 National Olympic Committees took part, which was a record at the time.[5] The fact that Romania, a Warsaw Pact country, opted to compete despite Soviet demands led to a warm reception of the Romanian team by the United States. When the Romanian athletes entered during the opening ceremonies, they received a standing ovation from the spectators, who comprised mostly U.S. citizens. The boycotting nations of the Eastern Bloc staged their own alternate event, the Friendship Games, in July and August.[206][207]\nThere had been growing calls for boycotts of Chinese goods and the 2008 Olympics in Beijing in protest of China's human rights record, and in response to Tibetan disturbances. Ultimately, no nation supported a boycott.[208][209] In August 2008, the government of Georgia called for a boycott of the 2014 Winter Olympics, set to be held in Sochi, Russia, in response to Russia's participation in the 2008 South Ossetia war.[210][211] Continuing human rights violations in China have led to \"diplomatic boycotts\", where athletes still compete at the Games but diplomats do not attend, of the 2022 Winter Olympics in Beijing by several countries, most notably the United States and United Kingdom.[212][213]\nPolitics\nThe Olympic Games have been used as a platform to",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.42443376779556274,
+      "rank": 4
+    },
+    {
+      "id": "b3f3771643b37a49a00ecd8b666e3dfaaf5e35d9e8637f1d41f58738e62daf77",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 64149,
+      "end": 65822,
+      "text": "the gold. While Čáslavská's countrymen supported her actions and her outspoken opposition to communism (she had publicly signed and supported Ludvik Vaculik's \"Two Thousand Words\" manifesto), the new regime responded by banning her from both sporting events and international travel for many years and made her an outcast from society until the fall of communism.\nCurrently, the government of Iran has taken steps to avoid any competition between its athletes and those from Israel. Arash Miresmaeili, an Iranian judoka, did not compete in a match against an Israeli during the 2004 Summer Olympics in Athens. Although he was officially disqualified for being overweight, Miresmaeli was awarded US$125,000 in prize money by the Iranian government, an amount paid to all Iranian gold medal winners. He was officially cleared of intentionally avoiding the bout, but his receipt of the prize money raised suspicion.[220]\nAfter the 2022 Russian invasion of Ukraine, the IOC Executive Board recommended \"no participation of Russian and Belarusian athletes and officials, urges International Sports Federations and organisers of sports events worldwide to do everything in their power to ensure that no athlete or sports official from Russia or Belarus be allowed to take part under the name of Russia or Belarus\".[221] In 2023, the IOC announced that Russian and Belarusian athletes could participate in the Olympics under certain conditions: they must not represent their country or any associated organisation, and those actively supporting the 2022 Russian invasion of Ukraine would be barred from competing. This decision aimed to allow athletes to compete and enhance their",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.41744595766067505,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "0125aa55d28aaab3656e2f9200934aaad278f10700ad8456196a809c10da457b",
+  "seconds": 0.01665929995942861
+}

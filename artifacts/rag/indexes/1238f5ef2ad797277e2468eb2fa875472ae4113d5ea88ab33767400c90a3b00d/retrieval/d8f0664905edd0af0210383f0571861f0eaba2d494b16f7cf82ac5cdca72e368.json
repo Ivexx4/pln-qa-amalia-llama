@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Qual é o nome do protagonista principal da série \"The Legend of Zelda\"?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d969e509932f5916e4e8c447206563ce1841679b90b552c2853cc446c288da8d",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 47629,
+      "end": 48431,
+      "text": "in 1985, established Mario as Nintendo's mascot as well as the first of the Super Mario franchise.[28] Sega also introduced its first mascot characters, the Opa-Opa ship from Fantasy Zone in 1986 and later replaced by Alex Kidd via Alex Kidd in Miracle World in 1986, though neither gained the popular recognition that Mario had obtained.[106] Other key Nintendo franchises were born out of the games The Legend of Zelda and Metroid, both released in 1986. The formulative center of turn-based computer role-playing games were launched with Dragon Quest (1986) from Chunsoft and Enix, Final Fantasy (1987) from Square, and Phantasy Star (1987) from Sega. Capcom's Mega Man (1987), and Konami's Castlevania (1986) and Metal Gear (1987) also have ongoing franchises, with Metal Gear also considered to be",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.468782901763916,
+      "rank": 1
+    },
+    {
+      "id": "3b6ec4b25dbb6e9004f2e3e3a4fe67bd2a89d9ba97e103977dd550dcc991ef33",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 24153,
+      "end": 24978,
+      "text": "perhaps a chieftain-vassal of the kingdom of Argos. Some scholars suggest the story of Heracles is an allegory for the sun's yearly passage through the twelve constellations of the zodiac.[41] Others point to earlier myths from other cultures, showing the story of Heracles as a local adaptation of hero myths already well established. Traditionally, Heracles was the son of Zeus and Alcmene, granddaughter of Perseus.[42] His fantastic solitary exploits, with their many folk-tale themes, provided much material for popular legend. According to Burkert (2002), \"He is portrayed as a sacrificer, mentioned as a founder of altars, and imagined as a voracious eater himself; it is in this role that he appears in comedy.[19]\nWhile his tragic end provided much material for tragedy—Heracles is regarded by Thalia Papadopoulou as",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4203892946243286,
+      "rank": 2
+    },
+    {
+      "id": "3add82c75f3a4d87ff46f07389ada40b81d5ebbae14f834718a8fdadefa461e7",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 24979,
+      "end": 25824,
+      "text": "\"a play of great significance in examination of other Euripidean dramas.\"[43][19]: 211 In art and literature, Heracles was represented as an enormously strong man of moderate height; his characteristic weapon was the bow but frequently also the club. Vase paintings demonstrate the unparalleled popularity of Heracles, his fight with the lion being depicted many hundreds of times.[19]: 211\nHeracles also entered Etruscan and Roman mythology and cult, and the exclamation \"mehercule\" became as familiar to the Romans[clarification needed] as \"Herakleis\" was to the Greeks.[19]: 211 In Italy he was worshipped as a god of merchants and traders, although others also prayed to him for his characteristic gifts of good luck or rescue from danger.[42]\nHeracles attained the highest social prestige through his appointment as official ancestor of the",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4168260097503662,
+      "rank": 3
+    },
+    {
+      "id": "ee803dbb5314c8b0d32fbe7a0d0bf9f34ef69462c8b23a70c20e78c44841bb40",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 26695,
+      "end": 27469,
+      "text": "their exploits are solitary, fantastic and border on fairy tale, as they slay monsters such as the Chimera and Medusa. Bellerophon's adventures are commonplace types, similar to the adventures of Heracles and Theseus. Sending a hero to his presumed death is also a recurrent theme of this early heroic tradition, used in the cases of Perseus and Bellerophon.[45]\nArgonauts\nThe only surviving Hellenistic epic, the Argonautica of Apollonius of Rhodes (epic poet, scholar, and director of the Library of Alexandria) tells the myth of the voyage of Jason and the Argonauts to retrieve the Golden Fleece from the mythical land of Colchis. In the Argonautica, Jason is impelled on his quest by king Pelias, who receives a prophecy that a man with one sandal would be his nemesis.",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4128410816192627,
+      "rank": 4
+    },
+    {
+      "id": "f0f4f4633cf557563c2311901e3e9eccd50d4e717923d3aa75d3a2d3f1546218",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 842,
+      "end": 1788,
+      "text": "pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides,",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.40329957008361816,
+      "rank": 5
+    },
+    {
+      "id": "1ff59c1a5568d9207ca545893197d222c92f00c1b28a5278f7e4770aa80f1bc2",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 20023,
+      "end": 20827,
+      "text": "Tempest (1981), and Galaga (1981). Pac-Man, released in 1980, became a popular culture icon, and a new wave of games appeared that focused on identifiable characters and alternate mechanics such as navigating a maze or traversing a series of platforms. Aside from Pac-Man and its sequel, Ms. Pac-Man (1982), the most popular games in this vein during the golden age were Donkey Kong (1981) and Q*bert (1982).[31] Games like Pac-Man, Donkey Kong and Q*bert also introduced the concept of narratives and characters to video games, which led companies to adopt these later as mascots for marketing purposes.[34][35]\nAccording to trade publication Vending Times, revenues generated by coin-operated video games on location in the United States jumped from $308 million in 1978 to $968 million in 1979 to $2.8",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.40166425704956055,
+      "rank": 6
+    },
+    {
+      "id": "29a8d08f084a69f5e5d1b144adf6cb4be5359f4627dfb5548473b297da8a165e",
+      "document": "dbfc02e3fb8091f5a41ee4f5301216dfcb18292e96061f2870833a40bfbe9ef7",
+      "section": 0,
+      "start": 1712,
+      "end": 2376,
+      "text": "launched\n- 2005 – November, Game Boy Micro is launched\n- 2006 – June, Nintendo DS Lite is launched\n- 2006 – December, Wii is launched\n- 2009 – April, Nintendo DSi launched\n- 2010 – Celebrates Mario’s 25th Anniversary\n- 2010 – April, Nintendo DSi XL is launched\n- 2011 – Celebrates The Legend of Zelda’s 25th Anniversary\n- 2011 – March, Nintendo 3DS is launched\n- 2012 – August, Nintendo 3DS XL is launched\n- 2012 – November, Wii U is launched\n- 2013 – Celebrates the Year of Luigi\n- 2013 – Nintendo 2DS is launched, coinciding with the launch of Pokémon X & Pokémon Y\n- 2014 – June, the first amiibo is launched\n- 2014 – November, New Nintendo 3DS and New Nintendo",
+      "title": "History of Nintendo",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-nintendo",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://www.nintendo.com/au/about/history/",
+          "title": "History of Nintendo",
+          "language": "en",
+          "author": "Nintendo",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nintendo.com/au/about/history/",
+          "retrieved_at": "2026-11-21T11:52:19.199478+00:00",
+          "raw_sha256": "d81a35253cc5a33ae658bf459d15e61292e5879ceef047f3af6212b383902c59"
+        }
+      ],
+      "score": 0.4002947211265564,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f0afa167e189ca2461d0fd448acf480a77602da68a980acd625c7772d712f31b",
+  "seconds": 0.09177880000788718
+}

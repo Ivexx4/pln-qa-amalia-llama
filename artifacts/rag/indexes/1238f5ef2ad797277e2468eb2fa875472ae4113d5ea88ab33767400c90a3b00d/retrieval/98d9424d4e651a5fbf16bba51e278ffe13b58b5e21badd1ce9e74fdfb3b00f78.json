@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o nome da parte onde o tenista segura a raquete?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f7ec61a282a390a36d64bed23e551f559f52597032881dc2d4bf1c6474ffbd5c",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 38883,
+      "end": 39649,
+      "text": "and the western. For a number of years, the small, frail 1920s player Bill Johnston was considered by many to have had the best forehand of all time, a stroke that he hit shoulder-high using a western grip. Few top players used the western grip after the 1920s, but in the latter part of the 20th century, as shot-making techniques and equipment changed radically, the western forehand made a strong comeback and is now used by many modern players. No matter which grip is used, most forehands are generally executed with one hand holding the racket, but there have been fine players with two-handed forehands. In the 1940s and 50s, the Ecuadorian/American player Pancho Segura used a two-handed forehand to achieve a devastating effect against larger, more powerful",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.02666666666666667,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "5505010db4f631c90a666ec1c1e5b7e63919f485cfefcc7c644359411ff2b9cc",
+  "seconds": 0.03226449992507696
+}

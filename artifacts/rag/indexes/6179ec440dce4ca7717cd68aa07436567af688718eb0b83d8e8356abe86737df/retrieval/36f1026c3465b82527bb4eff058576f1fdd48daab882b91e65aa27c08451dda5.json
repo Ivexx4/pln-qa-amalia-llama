@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Que conceito é central na filosofia de Nietzsche?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "648e776595c24363afc5a9f71d11eb0d6ae797ff7ff600c661d5ed56ee883a87",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3429,
+      "end": 6774,
+      "text": "philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7] This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by several general features: it is a form of rational inquiry, it aims to be systematic, and it tends to critically reflect on its own methods and presuppositions.[11] It requires thinking attentively, long and carefully, about the provocative, vexing, and enduring problems central to the human condition.[12]\nThe philosophical pursuit of wisdom involves asking general and fundamental questions. It often does not result in straightforward answers but may help a person to better understand the topic, examine their life, dispel confusion, and overcome prejudices and self-deceptive ideas associated with common sense.[13] For example, Socrates stated that \"the unexamined life is not worth living\" to highlight the role of philosophical inquiry in understanding one's own existence.[14][15] According to Bertrand Russell,[16]\nthe man who has no tincture of philosophy goes through life imprisoned in the prejudices derived from common sense, from the habitual beliefs of his age or his nation, and from convictions which have grown up in his mind without the cooperation or consent of his deliberate reason.\nAcademic definitions\nAttempts to provide more precise definitions of philosophy are controversial[17] and are studied in metaphilosophy.[18] Some approaches argue that there is a set of essential features shared by all parts of philosophy. Others see only weaker family resemblances or contend that it is merely an empty blanket term.[19] Precise definitions are often only accepted by theorists belonging to a certain philosophical movement and are revisionist according to Søren Overgaard et al. in that many presumed parts of philosophy would not deserve the title \"philosophy\" if they were true.[20]\nSome definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole or as the attempt to answer the big questions.[21] Such an approach is pursued by Immanuel Kant, who holds that the task of philosophy is united by four questions: \"What can I know?\", \"What should I do?\", \"What may I hope?\", and \"What is the human being?\"[22] Both approaches have the problem that they are usually either too wide, by including non-philosophical disciplines, or",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.565740704536438,
+      "rank": 1
+    },
+    {
+      "id": "279469ab6d6356d78b3cfe7e9c101484314ea222925c04a1b84c653a4a1dfb70",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 0,
+      "end": 3638,
+      "text": "Philosophy\n| Part of a series on |\n| Philosophy |\n|---|\nPhilosophy (from Ancient Greek philosophía, lit. 'love of wisdom') is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, reason, language, and value. It is a rational and critical inquiry that reflects on its methods and assumptions.\nHistorically, many of the individual sciences, such as physics and psychology, formed part of philosophy. However, they are considered separate academic disciplines in the modern sense of the term. Influential traditions in the history of philosophy include Western, Arabic–Persian, Indian, and Chinese philosophy. Western philosophy originated in Ancient Greece and covers a wide area of philosophical subfields. A central topic in Arabic–Persian philosophy is the relation between reason and revelation. Indian philosophy combines the spiritual problem of how to reach enlightenment with the exploration of the nature of reality and the ways of arriving at knowledge. Chinese philosophy focuses principally on practical issues about right social conduct, government, and self-cultivation.\nMajor branches of philosophy are epistemology, ethics, logic, and metaphysics. Epistemology studies what knowledge is and how to acquire it. Ethics investigates moral principles and what constitutes right conduct. Logic is the study of correct reasoning and explores how good arguments can be distinguished from bad ones. Metaphysics examines the most general features of reality, existence, objects, and properties. Other subfields are aesthetics, philosophy of language, philosophy of mind, philosophy of mathematics, philosophy of science, philosophy of religion, philosophy of history, and political philosophy. Within each branch, there are competing schools of philosophy that promote different principles, theories, or methods.\nPhilosophers use a great variety of methods to arrive at philosophical knowledge. They include conceptual analysis, reliance on common sense and intuitions, use of thought experiments, analysis of ordinary language, description of experience, and critical questioning. Many scientific academic disciplines have associated philosophical subfields, like philosophy of physics and philosophy of biology, examining their fundamental concepts, methods, assumptions, and implications. Philosophy is related to and informs many other fields, such as law, business, and journalism, providing an interdisciplinary perspective and addressing their ethical questions.\nEtymology\nThe word philosophy comes from the Ancient Greek term φιλοσοφία (philosophía), meaning 'love of wisdom', from φίλος (phílos, 'loving, friend of') and σοφία (sophía, 'wisdom').[2][a] Some sources say that the term was coined by the pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5518559813499451,
+      "rank": 2
+    },
+    {
+      "id": "d736dd83f6b4d81519c4f9480d7737c8fba52ba8370724107e9a04c9018e9692",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 72699,
+      "end": 75882,
+      "text": "laws of nature “regarded formally” (B163, 165). So Kant concludes on this basis that the understanding is the true law-giver of nature. In his words: “all appearances in nature, as far as their combination is concerned, stand under the categories, on which nature (considered merely as nature in general) depends, as the original ground of its necessary lawfulness (as nature regarded formally)” (B165). Or more strongly: “we ourselves bring into the appearances that order and regularity that we call nature, and moreover we would not be able to find it there if we, or the nature of our mind, had not originally put it there. […] The understanding is thus not merely a faculty for making rules through the comparison of the appearances: it is itself the legislation for nature, i.e., without understanding there would not be any nature at all” (A125–126).\n5. Morality and freedom\nHaving examined two central parts of Kant’s positive project in theoretical philosophy from the Critique of Pure Reason, transcendental idealism and the transcendental deduction, let us now turn to his practical philosophy in the Critique of Practical Reason. Since Kant’s philosophy is deeply systematic, this section begins with a preliminary look at how his theoretical and practical philosophy fit together (see also section 7).\n5.1 Theoretical and practical autonomy\nThe fundamental idea of Kant’s philosophy is human autonomy. So far we have seen this in Kant’s constructivist view of experience, according to which our understanding is the source of the general laws of nature. “Autonomy” literally means giving the law to oneself, and on Kant’s view our understanding provides laws that constitute the a priori framework of our experience. Our understanding does not provide the matter or content of our experience, but it does provide the basic formal structure within which we experience any matter received through our senses. Kant’s central argument for this view is the transcendental deduction, according to which it is a condition of self-consciousness that our understanding constructs experience in this way. So we may call self-consciousness the highest principle of Kant’s theoretical philosophy, since it is (at least) the basis for all of our a priori knowledge about the structure of nature.\nKant’s moral philosophy is also based on the idea of autonomy. He holds that there is a single fundamental principle of morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.544477641582489,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "c6e0efe0f3558736b8fc62b8135c2ef4210b1a2332adc2c2fba0ac9c19674a43",
+  "seconds": 0.03899030003231019
+}

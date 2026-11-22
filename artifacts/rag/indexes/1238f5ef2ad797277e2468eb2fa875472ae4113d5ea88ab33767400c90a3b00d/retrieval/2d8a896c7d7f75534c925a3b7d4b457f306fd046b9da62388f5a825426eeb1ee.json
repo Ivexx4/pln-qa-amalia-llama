@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ee803dbb5314c8b0d32fbe7a0d0bf9f34ef69462c8b23a70c20e78c44841bb40",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 26695,
+      "end": 27469,
+      "text": "their exploits are solitary, fantastic and border on fairy tale, as they slay monsters such as the Chimera and Medusa. Bellerophon's adventures are commonplace types, similar to the adventures of Heracles and Theseus. Sending a hero to his presumed death is also a recurrent theme of this early heroic tradition, used in the cases of Perseus and Bellerophon.[45]\nArgonauts\nThe only surviving Hellenistic epic, the Argonautica of Apollonius of Rhodes (epic poet, scholar, and director of the Library of Alexandria) tells the myth of the voyage of Jason and the Argonauts to retrieve the Golden Fleece from the mythical land of Colchis. In the Argonautica, Jason is impelled on his quest by king Pelias, who receives a prophecy that a man with one sandal would be his nemesis.",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4499516487121582,
+      "rank": 1
+    },
+    {
+      "id": "990133a850ff630237d12e163e972e7a6abb9c5e408a6094ae1ff036f1be54c0",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 30497,
+      "end": 31262,
+      "text": "under the names of Dictys Cretensis and Dares Phrygius.[54]\nThe Trojan War cycle, a collection of epic poems, starts with the events leading up to the war: Eris and the golden apple of Kallisti, the Judgement of Paris, the abduction of Helen, the sacrifice of Iphigenia at Aulis. To recover Helen, the Greeks launched a great expedition under the overall command of Menelaus's brother, Agamemnon, king of Argos, or Mycenae, but the Trojans refused to return Helen. The Iliad, which is set in the tenth year of the war, tells of the quarrel between Agamemnon and Achilles, who was the finest Greek warrior, and the consequent deaths in battle of Achilles' beloved comrade Patroclus and Priam's eldest son, Hector. After Hector's death, the Trojans were joined by two",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4451456069946289,
+      "rank": 2
+    },
+    {
+      "id": "62ccfe9603da3719594e2bd6ce60e51a81eaa9090513942413f57d339b251ea8",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 32016,
+      "end": 32808,
+      "text": "killed by sea-serpents. At night the Greek fleet returned, and the Greeks from the horse opened the gates of Troy. In the total sack that followed, Priam and his remaining sons were slaughtered; the Trojan women passed into slavery in various cities of Greece. The adventurous homeward voyages of the Greek leaders (including the wanderings of Odysseus and Aeneas (the Aeneid), and the murder of Agamemnon) were told in two epics, the Returns (the lost Nostoi) and Homer's Odyssey.[52] The Trojan cycle also includes the adventures of the children of the Trojan generation (e.g., Orestes and Telemachus).[53]\nThe Trojan War provided a variety of themes and became a main source of inspiration for Ancient Greek artists (e.g. metopes on the Parthenon depicting the sack of Troy); this artistic",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.44025200605392456,
+      "rank": 3
+    },
+    {
+      "id": "33b1f087db2b0d511b28b95c937184b7833527abf8db10b536ecf806588548a7",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 29705,
+      "end": 30496,
+      "text": "from the tale known to us through tragedy (e.g. Sophocles' Oedipus Rex) and later mythological accounts.[7]: 311\nTrojan War and aftermath\nGreek mythology culminates in the Trojan War, fought between Greece and Troy, and its aftermath. In Homer's works, such as the Iliad, the chief stories have already taken shape and substance, and individual themes were elaborated later, especially in Greek drama. The Trojan War also elicited great interest in the Roman culture because of the story of Aeneas, a Trojan hero whose journey from Troy led to the founding of the city that would one day become Rome, as recounted in Virgil's Aeneid (Book II of Virgil's Aeneid contains the best-known account of the sack of Troy).[52][53] Finally there are two pseudo-chronicles written in Latin that passed",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4391831159591675,
+      "rank": 4
+    },
+    {
+      "id": "3dc42523f99a48d26deff5e71dd704abdfbdf5d0063949770af1144309939b2a",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 31263,
+      "end": 32015,
+      "text": "exotic allies, Penthesilea, queen of the Amazons, and Memnon, king of the Ethiopians and son of the dawn-goddess, Eos.[53] Achilles killed both of these, but Paris then managed to kill Achilles with an arrow in the heel. Achilles' heel was the only part of his body which was not invulnerable to damage by human weaponry. Before they could take Troy, the Greeks had to steal from the citadel the wooden image of Pallas Athena (the Palladium). Finally, with Athena's help, they built the Trojan Horse. Despite the warnings of Priam's daughter Cassandra, the Trojans were persuaded by Sinon, a Greek who feigned desertion, to take the horse inside the walls of Troy as an offering to Athena; the priest Laocoon, who tried to have the horse destroyed, was",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4383184313774109,
+      "rank": 5
+    },
+    {
+      "id": "6dd5c9afcba2992d6f7f938b175a878ce6a8883b4466d9b27f7bce5f5a6ace1a",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 33645,
+      "end": 34368,
+      "text": "Some of the more famous heroes noted for their inclusion in the Trojan War were:\nOn the Trojan side:\nOn the Greek side:\n- Ajax (there were two Ajaxes)\n- Achilles\n- King Agamemnon\n- Menelaus\n- Odysseus\n- Diomedes\nGreek and Roman conceptions of myth\nMythology was at the heart of everyday life in Ancient Greece.[15]: 15 Greeks regarded mythology as a part of their history. They used myth to explain natural phenomena, cultural variations, traditional enmities, and friendships. It was a source of pride to be able to trace the descent of one's leaders from a mythological hero or a god. Few ever doubted that there was truth behind the account of the Trojan War in the Iliad and Odyssey. According to Victor Davis Hanson, a",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.43260765075683594,
+      "rank": 6
+    },
+    {
+      "id": "e4c6773f81982c6de5854384ebfe7a55b5f2973b960b7c3dc0a671895e0f7314",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 13366,
+      "end": 14174,
+      "text": "The Romans intensely exploited the Aljustrel (Vipasca) and Santo Domingo mines in the Iberian Pyrite Belt which extends to Seville.[39]\nWhile the south of what is now Portugal was relatively easily occupied by the Romans, the conquest of the north was achieved only with difficulty due to resistance from Serra da Estrela by Celts and Lusitanians led by Viriatus, who managed to resist Roman expansion for years.[38] Viriatus, a shepherd from Serra da Estrela who was expert in guerrilla tactics, waged relentless war against the Romans, defeating several successive Roman generals, until he was assassinated in 140 BC by traitors bought by the Romans. Viriatus has long been hailed as the first truly heroic figure in proto-Portuguese history. Nonetheless, he was responsible for raids into the more settled",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.42925018072128296,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "e4e73d27377b4217131a779db3e1c73881d6e890ae66a0a6d820509458a2ca6e",
+  "seconds": 0.1002861000597477
+}

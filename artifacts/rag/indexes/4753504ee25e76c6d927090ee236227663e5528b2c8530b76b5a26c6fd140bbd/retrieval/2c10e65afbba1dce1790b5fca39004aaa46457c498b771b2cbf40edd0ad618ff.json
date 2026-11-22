@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "O que é encriptação?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d542cdd77421d5f63a8ebfa1ed8df895b20d8933d9e0b6910b8610fb11b8a548",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 0,
+      "end": 1813,
+      "text": "Computer security\n| Part of a series on |\n| Hacking |\n|---|\n| Operating systems |\n|---|\n| Common features |\n| List |\nComputer security (also cybersecurity, digital security, or information technology (IT) security) is a subdiscipline within the field of information security. It focuses on protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, as well as to the disruption or misdirection of the services they provide.[1][2]\nThe growing significance of computer security reflects the increasing dependence on computer systems, the Internet,[3] and evolving wireless network standards. This reliance has expanded with the proliferation of smart devices, including smartphones, televisions, and other components of the Internet of things (IoT).\nAs digital infrastructure becomes more embedded in everyday life, cybersecurity has emerged as a critical concern. The complexity of modern information systems—and the societal functions they underpin—has introduced new vulnerabilities. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches.[4][5] Estimates of global information security spending in 2026 range from US$244 billion to US$308 billion.[6]\nAlthough many aspects of computer security involve digital security, such as electronic passwords and encryption, physical security measures, such as metal locks, are still used to prevent unauthorized tampering. IT security is not a perfect subset of information security and therefore does not completely align with the security convergence schema.\nVulnerabilities and attacks\n[edit]\nA vulnerability refers to a flaw in the structure, execution, functioning, or",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.604151725769043,
+      "rank": 1
+    },
+    {
+      "id": "19940964fe3b7012d88030e0261e0ae0800a4b2b4ef47d0dbf9612bd4fc10c71",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 91429,
+      "end": 93152,
+      "text": "motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n- Data integrity is the accuracy and consistency of stored data, indicated by an absence of any alteration in data between two updates of a data record.[307]\n- Encryption is used to protect the confidentiality of a message. Cryptographically secure ciphers are designed to make any practical attempt of breaking them infeasible. Symmetric-key ciphers are suitable for bulk encryption using shared keys, and public-key encryption using digital certificates can provide a practical solution for the problem of securely communicating when no key is shared in advance.\n- Endpoint security software aids networks in preventing malware infection and data theft at network entry points made vulnerable by the prevalence of potentially infected devices such as laptops, mobile devices, and USB drives.[308]\n- Firewalls serve as a gatekeeper system between networks, allowing only traffic that matches defined rules. They often include detailed logging, and may include intrusion detection and intrusion prevention features. They are near-universal between company local area networks and the Internet, but can also be used internally to impose traffic rules between networks if network segmentation is configured.\n- A hacker is someone who seeks to breach defenses and exploit weaknesses in a computer system or network.\n- Honey pots are computers that are intentionally left vulnerable to attack by crackers. They can be used to catch crackers and to identify their techniques.\n- Intrusion-detection",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5942802429199219,
+      "rank": 2
+    },
+    {
+      "id": "b8f58b5c763be8b6632038be4bc9e4691fdd791ddb47d0dc3fffbe8be6124441",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 7613,
+      "end": 9243,
+      "text": "by an attacker using various methods.\nUnlike malware, direct-access attacks, or other forms of cyberattacks, eavesdropping attacks are unlikely to negatively affect the performance of networks or devices, making them difficult to notice.[19] In fact, \"the attacker does not need to have any ongoing connection to the software at all. The attacker can insert the software onto a compromised device, perhaps by direct insertion or perhaps by a virus or other malware, and then come back some time later to retrieve any data that is found or trigger the software to send the data at some determined time.\"[20]\nUsing a virtual private network (VPN), which encrypts data between two points, is one of the most common forms of protection against eavesdropping. Using the best form of encryption possible for wireless networks is best practice, as well as using HTTPS instead of an unencrypted HTTP.[21]\nPrograms such as Carnivore and NarusInSight have been used by the Federal Bureau of Investigation (FBI) and the NSA to eavesdrop on the systems of internet service providers. Even machines that operate as a closed system (i.e., with no contact with the outside world) can be eavesdropped upon by monitoring the faint electromagnetic transmissions generated by the hardware. TEMPEST is a specification by the NSA referring to these attacks.\nMalware\n[edit]\nMalicious software (malware) is any software code or computer program \"intentionally written to harm a computer system or its users.\"[22] Once present on a computer, it can leak sensitive details such as personal information, business information and passwords, can give control",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5922499895095825,
+      "rank": 3
+    },
+    {
+      "id": "e8ec5c8f2d2ef70ca361686c8efb2fd0613443b7e700d6dd3dcbfd2988faafb0",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 13466,
+      "end": 15143,
+      "text": "or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card details directly from users by deceiving the users.[29] Phishing is typically carried out by email spoofing, instant messaging, text message, or on a phone call. They often direct users to enter details at a fake website whose look and feel are almost identical to the legitimate one.[30] The fake website often asks for personal information, such as login details and passwords. This information can then be used to gain access to the individual's real account on the real website.\nPreying on a victim's trust, phishing can be classified as a form of social engineering. Attackers can use creative ways to gain access to real accounts. A common scam is for attackers to send fake electronic invoices[31] to individuals showing that they recently purchased music, apps, or others, and instructing them to click on a link if the purchases were not authorized. A more strategic type of phishing is spear-phishing which leverages personal or organization-specific details to make the attacker appear like a trusted source. Spear-phishing attacks target specific individuals, rather than the broad net cast by phishing attempts.[32]\nPrivilege escalation\n[edit]\nPrivilege escalation describes a situation where an attacker with limited access is able, without authorization, to elevate their privileges or access level.[33] For example, a standard computer user may be able to exploit a vulnerability in the system to gain access to restricted",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5690573453903198,
+      "rank": 4
+    },
+    {
+      "id": "7980991e97563cbce2c96325d52e54a47bef461f279b0e3b5d54c754250caf91",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 89977,
+      "end": 91661,
+      "text": "software can be run in software containers which can even provide their own set of system libraries, limiting the software's, or anyone controlling it, access to the server's versions of the libraries.\n- Authentication techniques can be used to ensure that communication end-points are who they say they are.\n- Automated theorem proving and other verification tools can be used to enable critical algorithms and code used in secure systems to be mathematically proven to meet their specifications.\n- Backups are one or more copies kept of important computer files. Typically, multiple copies will be kept at different locations so that if a copy is stolen or damaged, other copies will still exist.\n- Capability and access control list techniques can be used to ensure privilege separation and mandatory access control. Capabilities vs. ACLs discusses their use.\n- Chain of trust techniques can be used to attempt to ensure that all software loaded has been certified as authentic by the system's designers.\n- Confidentiality is the nondisclosure of information except to another authorized person.[306]\n- Cryptographic techniques can be used to defend data in transit between systems, reducing the probability that the data exchange between systems can be intercepted or modified.\n- Cyber attribution, is an attribution of cybercrime, i.e., finding who perpetrated a cyberattack.\n- Cyberwarfare is an Internet-based conflict that involves politically motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n-",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5543105602264404,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "29c1d16620fbfc28e3b687246a77c01f6386d72cf9b446fad84087827c1bfcc4",
+  "seconds": 0.01877930003684014
+}

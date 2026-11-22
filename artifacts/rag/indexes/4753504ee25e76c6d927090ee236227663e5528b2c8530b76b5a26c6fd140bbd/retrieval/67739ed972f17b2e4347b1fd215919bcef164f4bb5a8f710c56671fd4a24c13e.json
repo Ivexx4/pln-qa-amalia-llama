@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Onde é que o ténis teve origem?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "hybrid",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "3764243f5794b26e2acd727a1b49b54dc0b5df9eee057f0e1a3fb573c0014d58",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2576,
+      "end": 4112,
+      "text": "played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin lay in 12th-century northern France, where a ball was struck with the palm of the hand.[11] Louis X of France was a keen player of jeu de paume (\"game of the palm\"), which evolved into real tennis, and became notable as the first person to construct indoor tennis courts in the modern style. Louis was unhappy with playing tennis outdoors and accordingly had indoor, enclosed courts made in Paris \"around the end of the 13th century\".[12] In due course this design spread across royal palaces all over Europe.[12] In June 1316 at Vincennes, Val-de-Marne, and following a particularly exhausting game, Louis drank a large quantity of cooled wine and subsequently died of either pneumonia or pleurisy, although there was also suspicion of poisoning.[13] Because of the contemporary accounts of his death, Louis X is history's first tennis player known by name.[13] Another of the early enthusiasts of the game was King Charles V of France, who had a court set up at the Louvre Palace.[14]\nThe word tennis probably comes from the French term tenez, which can be translated as \"hold!\", \"receive!\" or \"take!\", an interjection used as a call from the server to his opponent.[15] It was popular in England and France, although the game was only played indoors, where the ball could be hit off the wall. Henry VIII of England was",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "a5b6c4727fc8bac2414117ef3a24b36b0b59eace6ae8fb86cbc5a6a7a8b4f201",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 9989,
+      "end": 11479,
+      "text": "do Parlamento teve lugar no dia 10 de janeiro de 1935, tendo-se procedido à eleição da Comissão de Verificação de Poderes e à aprovação do seu parecer. De seguida, foi eleita a Mesa, com José Alberto dos Reis a assumir a Presidência da Assembleia Nacional.\nNo seu discurso, deixava o mote do que seria a subordinação do Parlamento ao Governo:\n“É dever nosso, minhas senhoras e meus senhores, dar satisfação ao País e ao Governo, corresponder ao que um e outro esperam de nós (…).\nVamos trabalhar, meus senhores, numa casa onde se desencadearam por vezes tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "35c0c160ec215b20be883bc7a3818da7ccc82527b14994b3a94c1447c048b503",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 1201,
+      "end": 2790,
+      "text": "be played by anyone who can hold a racket, including wheelchair users and those who are blind or with low vision, and is played by people at every level of society and across all ages. The original forms of tennis developed in France during the late Middle Ages.[3] The modern form of tennis originated in Birmingham, England, in the late 19th century as lawn tennis.[4] It had close connections to various field (lawn) games such as croquet and bowls as well as to the older racket sport today called real tennis.[5]\nThe rules of modern tennis have changed little since the 1890s. The two exceptions are the server needing to have one foot on the ground at all times prior to 1961,[6][7] and the adoption of the tiebreak in the 1970s.[8] In 2006, professional tennis adopted electronic review technology coupled with a point-challenge system known as Hawk-Eye[9][10], which has increasingly been succeeded by fully automated Electronic Line Calling (ELC Live) systems.\nTennis has millions of recreational players and is a popular spectator sport worldwide.[9] The four Grand Slam tournaments, also known as \"majors\", are especially popular and are considered the epitome of competitive tennis. The four Grand Slam tournaments are the Australian Open, played on hardcourts; the French Open, played on red clay courts; Wimbledon, played on grass courts; and the US Open, also played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "98daf2bf6f2831de0baf29e2e9d21ed3292ec4bfe6d75b2b5bcbeab3c98f596d",
+  "seconds": 0.023655100027099252
+}

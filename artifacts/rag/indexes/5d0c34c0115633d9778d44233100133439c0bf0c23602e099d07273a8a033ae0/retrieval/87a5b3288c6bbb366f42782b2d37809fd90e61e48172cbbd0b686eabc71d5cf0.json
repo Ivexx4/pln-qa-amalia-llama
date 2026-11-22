@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Em que país e cidade foram acolhidos os primeiros Jogos Olímpicos da Era Moderna?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "303d7162873d98aeca275af249821d518fb346e5315c864f0cd08f447aa94ad5",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 3196,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6271196603775024,
+      "rank": 1
+    },
+    {
+      "id": "59fa5edbc806d68f2daf4191618de8157ece92fa96fd4ea64c93bfca14e196b5",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 0,
+      "end": 2959,
+      "text": "History of the IOC\nFREQUENTLY ASKED QUESTIONS\n- Baron Pierre de Coubertin was the founder of the modern Olympic Games. Inspired by the ancient Olympic Games held in Olympia, Greece, which ended in 393 AD, Frenchman Pierre de Coubertin decided to pursue his project to revive the Olympic Games. A man who devoted his life to education, history and sociology, in 1894 he founded the International Olympic Committee (IOC) to help build a peaceful and better world by educating young people through sport. The first Olympic Games of the modern era were held in 1896 in Athens. Born in Paris in 1863, Pierre de Frédy, Baron de Coubertin, came from an aristocratic family. He was a very keen sportsman, who enjoyed boxing, fencing, horse-riding and rowing. He firmly believed that sport was the key to developing mental energy. He was behind the creation of the five-ring Olympic symbol in 1913, the Olympic Charter and protocol, the athletes’ oath and the main components of the Games opening and closing ceremonies. It was also he who said: “The important thing in life is not the triumph but the fight; the essential thing is not to have won, but to have fought well.” Between 1896 and 1925, he was IOC President. He died in Geneva, Switzerland, on 2 September 1937. In accordance with his last wishes, his heart was laid to rest in Olympia, Greece, in the marble stele which commemorates the revival of the Olympic Games. Learn more: Educational series: The modern Olympic Games, p. 4 Pierre de Coubertin's writings\n- The history of the Games goes back around 3,000 years, to the Peloponnese in Ancient Greece. Sports contests organised at Olympia took place every four years and acquired the name Olympic Games. We do not know exactly when they started, but the date of 776 BC is often cited in written sources. The exact reasons for the birth of the Games are still unknown, as history has become mixed up with mythology. The four-year interval between the Ancient Games editions was named an “Olympiad”, and was used for dating purposes at the time: time was counted in Olympiads rather than years. In 1894, Pierre de Coubertin launched his plan to revive the Olympic Games, and in 1896 the first Games of the modern era were held in Athens. Learn more: Factsheet: the Olympic Games of Antiquity Education series: The Olympic Games in Antiquity\n- Women competed for the first time at the 1900 Games in Paris. Of a total of 997 athletes, 22 women competed in five sports: tennis, sailing, croquet, equestrianism and golf. The IOC is committed to gender equality in sport. The Olympic Charter, Chapitre 1, Rule 2.8, states that the IOC's role is: “to encourage and support the promotion of women in sport at all levels and in all structures with a view to implementing the principle of equality of men and women.” With the addition of women’s boxing to the Olympic programme, the 2012 Games in London were the first in which women competed in all the sports on",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.6008567810058594,
+      "rank": 2
+    },
+    {
+      "id": "6f176c175cf595268246a3a733c5285bb8968a306f6bbcb5159a085d03f2acb7",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 8526,
+      "end": 11757,
+      "text": "in the form of subsidies from their hometowns and wealthy sponsors. See, e.g., Finley and Pleket,[11]: 24, 76–82 and Perrottet[12]: 13–14 The Games were held every four years, and this period, known as an Olympiad, was used by Greeks as one of their units of time measurement. The Games were part of a cycle known as the Panhellenic Games, which included the Pythian Games, the Nemean Games, and the Isthmian Games.[27]\nThe Olympic Games reached the height of their success in the 6th and 5th centuries BC, but then gradually declined in importance as the Romans gained power and influence in Greece. While there is no scholarly consensus as to when the Games officially ended, the most commonly held date is 393 AD, when the emperor Theodosius I decreed that all pagan cults and practices be eliminated.[b] Another date commonly cited is 426 AD, when his successor, Theodosius II, ordered the destruction of all Greek temples.[28]\nModern Games\nForerunners\nVarious uses of the term \"Olympic\" to describe athletic events in the modern era have been documented since the 17th century. The first such event was the Cotswold Games or \"Cotswold Olimpick Games\", an annual meeting near Chipping Campden, England, involving various sports. It was first organised by the lawyer Robert Dover between 1612 and 1642, with several later celebrations leading up to the present day. The British Olympic Association, in its bid for the 2012 Olympic Games in London, mentioned these games as \"the first stirrings of Britain's Olympic beginnings\".[29]\nL'Olympiade de la République, a national Olympic festival held annually from 1796 to 1798 in Revolutionary France also attempted to emulate the ancient Olympic Games.[30] The competition included several disciplines from the ancient Greek Olympics. The 1796 Games also marked the introduction of the metric system into sport.[30]\nIn 1834 and 1836, the Olympic Games were held in Ramlösa, Sweden, and in Stockholm in 1843, organised by Gustaf Johan Schartau and others. The Games were attended by 25,000 spectators at most.[31]\nIn 1850, an Olympian Class was started by William Penny Brookes at Much Wenlock, in Shropshire, England. In 1859, Brookes changed the name to the Wenlock Olympian Games. This annual sports festival continues to this day.[32]: 144 The Wenlock Olympian Society was founded by Brookes on 15 November 1860.[33]: 28\nBetween 1862 and 1867, Liverpool held an annual Grand Olympic Festival. Devised by John Hulley and Charles Pierre Melly, these games were the first to be wholly amateur in nature and international in outlook, although only 'gentlemen amateurs' could compete.[34][35] The programme of the first modern Olympiad in Athens in 1896 was almost identical to that of the Liverpool Olympics.[36] In 1865 Hulley, Brookes and E. G. Ravenstein founded the National Olympian Association in Liverpool, a forerunner of the British Olympic Association. Its articles of foundation provided the framework for the International Olympic Charter.[33]: 24 In 1866, a national Olympic Games in Great Britain was organised at London's Crystal Palace.[37]\nRevival\nGreek interest in reviving the Olympic Games began with the Greek War of Independence from the Ottoman Empire in 1821.",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5802181959152222,
+      "rank": 3
+    },
+    {
+      "id": "c7ebd3c6d8b84c4587d6a0678a6414b4a9ecd5cdb0b4d2b073cb334f75d10c7d",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 2767,
+      "end": 6122,
+      "text": "Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories are often allowed to field their own teams. This growth has created numerous challenges and controversies, including boycotts, doping, match fixing, bribery, and terrorism. Every two years, the Olympics and its media exposure provide athletes with the chance to attain national and international fame. The Games also provide an opportunity for the host city and country to showcase themselves to the world.\nThe Olympic Games have become a significant global event, fostering international cooperation and cultural exchange.[8] At the same time, hosting the Olympic Games can also bring significant economic benefits and challenges to the host city, affecting infrastructure, tourism and local communities.[9]\nAncient Olympics\nThe \"Ancient Olympic Games\" (Ancient Greek: τὰ Ὀλύμπια, ta Olympia)[10] were religious and athletic festivals held every four years at the sanctuary of Zeus in Olympia, Greece. The date of the festival was determined according to a complicated formula whereby the midpoint of the festival would occur during the second full moon after the summer solstice—usually late August or early September.[11]: 26 [12]: 38 This \"came after the annual harvest but before the picking of the olives.\"[12] Heralds were sent from Elis to announce the dates.[11]: 26 [12]: 38 Competition at first was among only \"legitimate sons of free-born Greek parents.\"[12]: 49 However, after Macedonia, and then Rome, conquered Greece, the ten Olympic judges loosened the earlier standard and permitted anyone who spoke Greek to participate.[12]: 50 Tens of thousands of Greeks would make the difficult journey to attend the festival.[11]: 55 Some sources say as many as 40,000 attended.[13][14] These Games featured mainly athletic but also combat sports such as wrestling and the pankration, horse and chariot racing events. It has been widely written that during the Games, all conflicts among the participating city-states were postponed until the Games were finished. This cessation of hostilities was known as the Olympic peace or truce.[15] This idea is a modern myth because the Greeks never suspended",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5734611749649048,
+      "rank": 4
+    },
+    {
+      "id": "50e25006a1ad6e084c2c68ea7d4fdcaf17184ee304f53105c7012d769f66c160",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 11321,
+      "end": 14549,
+      "text": "Ravenstein founded the National Olympian Association in Liverpool, a forerunner of the British Olympic Association. Its articles of foundation provided the framework for the International Olympic Charter.[33]: 24 In 1866, a national Olympic Games in Great Britain was organised at London's Crystal Palace.[37]\nRevival\nGreek interest in reviving the Olympic Games began with the Greek War of Independence from the Ottoman Empire in 1821. It was first proposed by poet and newspaper editor Panagiotis Soutsos in his poem \"Dialogue of the Dead\", published in 1833.[33]: 1 Evangelos Zappas, a wealthy Greek-Romanian philanthropist, first wrote to King Otto of Greece, in 1856, offering to fund a permanent revival of the Olympic Games.[33]: 14 Zappas sponsored the first Olympic Games in 1859, which was held in an Athens city square. Athletes participated from Greece and the Ottoman Empire. Zappas funded the restoration of the ancient Panathenaic Stadium so that it could host all future Olympic Games.[33]: 14\nThe stadium hosted the Olympics in 1870 and 1875.[33]: 2, 13–23, 81 Thirty thousand spectators attended that Games in 1870, though no official attendance records are available for the 1875 Games.[33]: 44 In 1890, after attending the Olympian Games of the Wenlock Olympian Society, Baron Pierre de Coubertin, who aimed to promote international peace and friendship through sports,[2] was inspired to found the International Olympic Committee (IOC).[38] Coubertin built on the ideas and work of Brookes and Zappas with the aim of establishing internationally rotating Olympic Games that would occur every four years.[38] He presented these ideas during the first Olympic Congress of the newly created International Olympic Committee. This meeting was held from 16 to 23 June 1894, at the University of Paris. On the last day of the Congress, it was decided that the first Olympic Games to come under the auspices of the IOC would take place in Athens in 1896.[39] The IOC elected the Greek writer Demetrius Vikelas as its first president.[33]: 100–105\n1896 Games\nThe first Games held under the auspices of the IOC were hosted in the Panathenaic Stadium in Athens in 1896. The Games brought together 14 nations and 241 athletes who competed in 43 events.[40] Zappas and his cousin Konstantinos Zappas had left the Greek government a trust to fund future Olympic Games. This trust was used to help finance the 1896 Games.[33]: 117 [41][42] George Averoff contributed generously for the refurbishment of the stadium in preparation for the Games.[33]: 128 The Greek government also provided funding, which was expected to be recouped through the sale of tickets and from the sale of the first Olympic commemorative stamp set.[33]: 128\nGreek officials and the public were enthusiastic about the experience of hosting an Olympic Games.[43] This feeling was shared by many of the athletes, who even demanded that Athens be the permanent Olympic host city. The IOC intended for subsequent Games to be rotated to various host cities around the world. The second Olympics was held in Paris.[44]\nChanges and adaptations\nAfter the success of the 1896 Games, the Olympics entered a period of stagnation which threatened its survival.",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5585988759994507,
+      "rank": 5
+    },
+    {
+      "id": "c9ee9b7fc9cc58d09aff64978a9929ce292e39892d2108e61db8c0501a602eed",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 14163,
+      "end": 17262,
+      "text": "This feeling was shared by many of the athletes, who even demanded that Athens be the permanent Olympic host city. The IOC intended for subsequent Games to be rotated to various host cities around the world. The second Olympics was held in Paris.[44]\nChanges and adaptations\nAfter the success of the 1896 Games, the Olympics entered a period of stagnation which threatened its survival. The Olympic Games held at the Paris Exposition in 1900 and the Louisiana Purchase Exposition at St. Louis in 1904 failed to attract much participation or notice.[45] The Games rebounded with the 1906 Intercalated Games (so-called because they were the second Olympics to take place within the third Olympiad), which were held in Athens. These Games attracted a broad international field of participants and generated a great deal of public interest, marking the beginning of a rise in both the popularity and the size of the Olympics. The 1906 Games were officially recognised by the IOC at the time (although not any longer), and no Intercalated Games have been held since.[46]\nWinter Games\nThe Winter Olympics was created to feature snow and ice sports that were logistically impossible to hold during the Summer Games. Figure skating (in 1908 and 1920) and ice hockey (in 1920) were featured as Olympic events at the Summer Olympics.[47] The IOC desired to expand this list of sports to encompass other winter activities. At the 1921 Olympic Congress in Lausanne, it was decided to hold a winter version of the Olympic Games. A winter sports week (it was actually 11 days) was held in 1924 in Chamonix, France, in connection with the Paris Games held three months later; this event became the first Winter Olympic Games.[48] Although, it was intended that the same country host both the Winter and Summer Games in a given year, this idea was quickly abandoned. The IOC mandated that the Winter Games be celebrated every four years in the same year as their summer counterpart.[49] This tradition was upheld until the 1992 Games in Albertville, France; after that, beginning with the 1994 Games, the Winter Olympics were held every four years, two years after each Summer Olympics.[31]: 405 This allowed the IOC to space out the logistical and financial costs of the two events from one another, and generate advertising revenue from the Games every two years instead of four.[50]\nParalympics\nIn 1948, Sir Ludwig Guttmann, determined to promote the rehabilitation of soldiers after World War II, organised a multi-sport event between several hospitals to coincide with the 1948 London Olympics. Originally known as the Stoke Mandeville Games, Guttmann's event became an annual sports festival. Over the next 12 years, Guttmann and others continued their efforts to use sports as an avenue to healing.\nIn 1960, Guttmann brought 400 athletes to Rome to compete in the \"Parallel Olympics\", which ran in parallel with the Summer Olympics and came to be known as the first Paralympics. Since then, the Paralympics have been held in every Olympic year and, starting with the 1988 Summer Games in Seoul, the host city",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5576216578483582,
+      "rank": 6
+    },
+    {
+      "id": "b558f8441de8d871fdd543987ac48c5f1805e5119aa982963df19c255a43e9eb",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 2610,
+      "end": 5620,
+      "text": "2.8, states that the IOC's role is: “to encourage and support the promotion of women in sport at all levels and in all structures with a view to implementing the principle of equality of men and women.” With the addition of women’s boxing to the Olympic programme, the 2012 Games in London were the first in which women competed in all the sports on the programme. Since 1991, any new sport seeking to join the Olympic programme must have women’s competitions. At the 2028 Games in Los Angeles, women are expected to account for 50.5 per cent of all participants. Learn more: Factsheet: Women in the Olympic Movement Reference documents on the history of sports at the Summer Games Reference documents on the history of sports at the Winter Games\n- The first Winter Games were held in Chamonix (France), in 1924. Initially called the “International Winter Sports Week”, this event was renamed the “1st Olympic Winter Games” only in 1926 at the IOC Session in Lisbon. The decision to create a separate Winter Games cycle was taken at the 1925 IOC Session in Prague. Learn more: Factsheet: The Olympic Winter Games \"The Olympic Winter Games' Foundation and Evolution\" by Annette R. Hofmann\n- At the time, the programme featured only individual events: running, boxing, wrestling, pankration, equestrianism, and the pentathlon (running, discus, javelin, long jump, wrestling). Learn more: Educational series: The Olympic Games in Antiquity (pp. 8-10) Ancient Olympic Games - The Sports Events\n- At its 1986 Session in Lausanne, the IOC decided to introduce this change. From 1924 to 1992, the Summer and Winter Games were each held in the same year, every four years. This four years period is called \"Olympiad\". The last Summer and Winter Games held in the same year were in Barcelona (Summer) and Albertville (Winter) in 1992. Since then, the Summer and Winter Games are each still held every four years but the Summer Games are celebrated during the first year of an Olympiad and the Winter Games held in the third year. Learn more: Factsheet: The Games of the Olympiad Factsheet: The Olympic Winter Games \"The Olympic Winter Games' Foundation and Evolution\" by Annette R. Hofmann\n- To respect the ancient origins of the Olympic Games, which were held every four years at Olympia. The four-year interval between the Ancient Games editions was named an “Olympiad”, and was used for dating purposes at the time: time was counted in Olympiads rather than years. In 1894, Pierre de Coubertin launched his plan to revive the Olympic Games, and in 1896 the first Games of the modern era were held in Athens. Today, an Olympiad begins on the first of January of the first year and ends on the thirty-first of December of the fourth year. Learn more: Factsheet: The Games of the Olympiad Factsheet: the Olympic Games of Antiquity\n- The IOC headquarters have been in Lausanne, on the shores of Lake Geneva, since 1915. It was Pierre de Coubertin who chose this city. He explained later that not only did he see Lausanne",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.5544286966323853,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "652edc30326404a3f619ad9644f79ad898ff894764e728ab267f141fb0e9a3ba",
+  "seconds": 0.08085589995607734
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que país se encontra o Festival de Jazz de Montreux?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d3ed4a19acd5a9eba0d8ed6ca4cb4274effa74ca5b8afdaad0c71552cc5d821f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 72029,
+      "end": 75504,
+      "text": "in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen went from one café to another accompanied by their relatives and friends just before departing to Icelandic fishing grounds.[190]\nIn the French West Indies, it occurs between the Sunday of Epiphany and Ash Wednesday;[191] this dates back to the arrival of French colonists in the islands.[192]\nGermany and Austria\n[edit]\nGermany\n[edit]\nThe earliest written record of Carnival in Germany was in 1296 in Speyer.[193] The first worldwide Carnival parade took place in Cologne in 1823.[48] The most active Carnival week begins on the Thursday before Ash Wednesday, with parades during the weekend, and finishes the night before Ash Wednesday, with the main festivities occurring around Rosenmontag (Rose Monday). This time is also called the \"Fifth Season\". Shrove Tuesday, called Fastnacht or Veilchendienstag, is celebrated in some cities.\nParties feature self-made and more fanciful costumes and occasional masks. The parties become more exuberant as the weeks progress and peak after New Year, in January and February. The final Tuesday features all-night parties, dancing, hugging, and smooching. Some parties are for all, some for women only and some for children. Fasnachtsküchle (similar to Kreppel or donuts) are the traditional Fasching food and are baked or fried.[citation needed]\nIn Germany, Rheinischer Karnival and Schwäbische Fastnacht are distinct; first is less formal and more political, second is much more traditional.[194]\n\"Rhenish Carnival\" (Rheinischer Karneval, Fasnacht, Fasnet, Fastabend, Fastelovend, Fasteleer, Fasching)\n[edit]\nThe \"Rheinische\" Carnival is held in the west of Germany, mainly in the states of North Rhine-Westphalia and Rhineland-Palatinate, but also in Hesse (including Upper Hesse). Similar forms of the festival occur in Bavaria, and other states. Some cities are more famous for celebrations such as parades and costume balls. The Cologne Carnival, as well as those in Mainz, Eschweiler and Düsseldorf, are the largest and most famous. Other cities have their own, often less well-known celebrations, parades, and parties, such as Aachen, Bonn, Worms am Rhein, Speyer, Kaiserslautern, Frankfurt, Darmstadt, Duisburg,",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46036309003829956,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "3a28c2eb6488dffa0b5e584b6c07492589fc05184bf13f027d54fe84d7ca07a6",
+  "seconds": 0.0848894000519067
+}

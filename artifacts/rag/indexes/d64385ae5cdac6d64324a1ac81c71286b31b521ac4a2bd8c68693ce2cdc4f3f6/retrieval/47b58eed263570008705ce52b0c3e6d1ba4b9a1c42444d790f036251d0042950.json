@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que país e cidade se organizaram os Jogos Olímpicos de Inverno de 2022?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "74ed158497fa7bd48918af984f62b78b3a4d26a7ef5de1e96142ade6b90863f0",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 2953,
+      "end": 3793,
+      "text": "Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5708776116371155,
+      "rank": 1
+    },
+    {
+      "id": "e524a9ee84112667f56781d488ce90b24bfd912f36f1b7880b226e94ea89cf40",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 87247,
+      "end": 87990,
+      "text": "nation and host city.[302]\nBy 2032, the Olympic Games will have been hosted by 47 cities in 23 countries. As of 2021, since the 1988 Summer Olympics in Seoul, South Korea, the Olympics have been held in Asia or Oceania four times, a sharp increase compared to the previous 92 years of modern Olympic history. The 2016 Games in Rio de Janeiro were the first Olympics for a South American country. No bids from countries in Africa have succeeded, although Egypt (thrice) and South Africa (in 2004) have tried.[305]\nSee also\nNotes\n- ↑ English and French are the official languages of the Olympic Movement.\n- ↑ However, Theodosius' decree contains no specific reference to Olympia.[28]\n- ↑ The 1988 Winter Olympics were in Calgary, Canada, and the",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5648790597915649,
+      "rank": 2
+    },
+    {
+      "id": "74f23d091ca67f1de6c4ee629f627e0257de7c2df3bbddfde85a31cd34454e76",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 84261,
+      "end": 85050,
+      "text": "competed in all 28 Summer Olympics. Athletes competing under the Olympic flag, Mixed Teams and the Refugee Team have competed at six Summer Olympics Games.\nA total of 119 NOCs (110 of the current 207 NOCs, and nine obsolete NOCs) have participated in at least one edition of the Winter Olympics. Competitors from 12 nations—Austria, Canada, Finland, France, Great Britain, Hungary, Italy, Norway, Poland, Sweden, Switzerland, and the United States—have participated in all 23 Winter Games to date.\nHost nations and cities\nThe host city for an Olympic Games had historically been chosen seven to eight years ahead of their celebration. Beginning with the 2024 and 2028 Olympics selection process in 2017, the IOC has proceeded to announce the winning bid with a longer lead-in time in order",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5544360876083374,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "d245f04447a4af0e1545649915c1f31e9bef2e3a88dc3557d4ea8f9288f44d59",
+  "seconds": 0.11441639997065067
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quantos dias dura o Carnaval de Veneza?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1f2a15c9fa40df494fd9df5b378327d0e3d8eba0a59ba9275ac6f2b1dc21eddc",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 53524,
+      "end": 54365,
+      "text": "political situation. The 'Calls' groups, basically formed by drummers playing the tamboril, perform candombe rhythmic figures. The carnival in Uruguay have escolas de samba too, and the biggest samba parades are in Artigas and in Montevideo. Revelers wear their festival clothing. Vedettes, exuberant women wearing elegant, bright dresses, are also part of the parades.[citation needed]. Each group has its own theme.\nEuropean archetypes (Pierrot, Harlequin, and Columbina) merge with African ancestral elements (the Old Mother or Mama Vieja, the Medicine Man or Gramillero and the Magician or Escobero) in the festival.[148]\nVenezuela\n[edit]\nCarnival in Venezuela covers two days, 40 days before Easter. It is a time when youth in many rural towns have water fights (including the use of water balloons and water guns). Any pedestrian risks",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5888345837593079,
+      "rank": 1
+    },
+    {
+      "id": "3a7edcdf51d6893bc7587a42a014ca7d3367d3504ea8fb866e4ba823c1dd5731",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 52664,
+      "end": 53523,
+      "text": "lasts more than 40 days, generally beginning towards the end of January and running through mid March. Celebrations in Montevideo are the largest. The festival is performed in the European parade style with elements from Bantu and Angolan Benguela cultures imported with slaves in colonial times. The main attractions of Uruguayan Carnival include two colorful parades called Desfile de Carnaval (Carnival Parade) and Desfile de Llamadas (Calls Parade, a candombe-summoning parade).[146]\nDuring the celebration, theaters called tablados are built in many places throughout the cities, especially in Montevideo.[147] Traditionally formed by men and now starting to be open to women, the different Carnival groups (Murgas, Lubolos, or Parodistas) perform a kind of popular opera at the tablados, singing and dancing songs that generally relate to the social and",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5716757774353027,
+      "rank": 2
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5652665495872498,
+      "rank": 3
+    },
+    {
+      "id": "cd9d84b00c36961aeef1f6e7ff4bb6b7143a76cdb43015b69959ceed571ea129",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 82304,
+      "end": 83166,
+      "text": "rituals. Carnival in Italy is traditionally celebrated on Fat Tuesday, but the weekend prior features activities as well.\nCarnival traditions vary across Italy. In the Ambrosian rite regions around Milan, Carnival ends on the first Sunday of Lent. The Carnival of Venice and Carnival of Viareggio are particularly renowned, featuring sophisticated masquerades and parades. In Sardinia, a distinct carnival form survives, possibly rooted in pre-Christian winter rituals of awakening the earth. These Carnivals include masquerades and parades.\nThe Carnival in Venice was first documented in 1296, with a proclamation by the Venetian Senate announcing a public festival the day before the start of Lent. Its subversive nature is reflected in Italy's many laws over the centuries attempting to restrict celebrations and the wearing of masks. Carnival celebrations in",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5533195734024048,
+      "rank": 4
+    },
+    {
+      "id": "fdef628202db3521d45ba568fda5c4c660561f0a4950d5e208058e96a5607908",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 83167,
+      "end": 83962,
+      "text": "Venice were halted after the city fell under Austrian control in 1798, but were revived in the late 20th century.[210]\nThe Carnival of Viareggio is the second-most popular in Italy. It lasts a month with night and day celebrations, floats, parades, district celebrations, masked dances, and other shows. The first masquerade took place in 1873, in response to the upper classes' dissatisfaction with having to pay hefty taxes. Thousands of travelers go to Italy for parades, Carnival masks and costumes, concerts, and music.In 2001, the town built a new \"Carnival citadel\" dedicated to Carnival preparations and entertainment.[211]\nThe Carnival of Ivrea is famous for its \"Battle of the Oranges\" fought with fruit between the people on foot and the troops of the tyrant on carts, to remember the",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5382895469665527,
+      "rank": 5
+    },
+    {
+      "id": "514a73fc46e84ee5075e8bbe0d7f8c40dc9ea8d28dfeb4752a4932896b3a2523",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 106568,
+      "end": 107396,
+      "text": "Carnival of Vilanova i la Geltrú has a documented history from 1790[272] and is one of the richest in the variety of its acts and rituals. It adopts an ancient style in which satire, the grotesque body[4] (particularly cross-dressing and displays of exaggerated bellies, noses, and phalli), and, above all, active participation are valued over glamorous, media-friendly spectacles that Vilanovins mock as \"thighs and feathers\".[273] It is best known for Les Comparses, a tumultuous dance held on Sunday in which thousands of dancers in traditional dresses and Mantons de Manila (Manila Shawls), organized into groups of couples march in the street forming lines while throwing tons of hard candies at one another. Vilanovinians organize several rituals during the week. On Dijous Gras, Vilanovin children are excused from school",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5374397039413452,
+      "rank": 6
+    },
+    {
+      "id": "e8bbd254cb8775f4a2e0cc880d882a1d579f4b22ed662e0d28960ca92b93d7f0",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 84805,
+      "end": 85622,
+      "text": "It is used by around five million Catholics in the greater part of the Archdiocese of Milan (excluding Monza, Treviglio and Trezzo sull'Adda), in some parishes of the Diocese of Como, Bergamo, Novara, Lodi, in the Diocese of Lugano, Canton of Ticino, Switzerland, less prominently in some Western Rite orthodox parishes and on special occasions of other jurisdictions.[214] In the most part of the Archdiocese of Milan, the Carnival lasts four more days, ending on the Saturday after Ash Wednesday, because of the Ambrosian Rite.[215]\nIn Sardinia, the Carnival (in Sardinian language Carrasecare or Carrasegare[216]) varies greatly from the one in the mainland of Italy. the majority of the Sardinian celebrations features not only feasts and parades but also crude fertility rites such as bloodsheds to fertilize the",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5346377491950989,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "397471f3716a604faefba05e5c6e4059b7591d0c226d75c00bc60c3c3398b78e",
+  "seconds": 0.10851609997916967
+}

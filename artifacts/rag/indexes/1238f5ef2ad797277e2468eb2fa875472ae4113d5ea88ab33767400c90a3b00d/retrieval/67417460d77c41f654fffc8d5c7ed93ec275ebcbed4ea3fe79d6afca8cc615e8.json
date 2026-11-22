@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Como se chama o carro que combina um motor a combustão com um motor elétrico?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "18354fdf28fd657470053bc43508b96e5914c28c1fee39bc5e3d740a05131d74",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 0,
+      "end": 859,
+      "text": "Hybrid electric vehicle\nA hybrid electric vehicle (HEV) is a type of hybrid vehicle that couples a conventional internal combustion engine (ICE) with one or more electric engines into a combined propulsion system. The presence of the electric powertrain, which has inherently better energy conversion efficiency, is intended to achieve either better fuel economy or better acceleration performance than a conventional vehicle. There is a variety of HEV types and the degree to which each functions as an electric vehicle (EV) also varies. The most common form of HEV is hybrid electric passenger cars, although hybrid electric trucks (pickups, tow trucks[2] and tractors), buses, motorboats,[3] and aircraft also exist.\nModern HEVs use energy recovery technologies such as motor–generator units and regenerative braking to recycle the vehicle's kinetic energy",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.655085563659668,
+      "rank": 1
+    },
+    {
+      "id": "76759305ede8f1dab41b980ea75b1a643acae053784073d8d1739007dba7a838",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 5802,
+      "end": 6644,
+      "text": "than a pure parallel.[19] Examples of power-split (referred to by some as \"series-parallel\") hybrid powertrains include 2007 models of Ford, General Motors, Lexus, Nissan, and Toyota.[19][20]\nIn each of the hybrids above it is common to use regenerative braking to recharge the batteries.\nType of hybridization\n[edit]\n- Full hybrid, sometimes also called a strong hybrid, is a vehicle that can run entirely on its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508 RXH HYbrid4, Ford Escape Hybrid, and Ford Fusion Hybrid are examples of full hybrids, as these cars can be moved forward on battery power alone. A large, high-capacity battery pack is needed",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6353827714920044,
+      "rank": 2
+    },
+    {
+      "id": "44ebc72a9a6fa16b6ed766a9f8bc9e00caba137352a13097135fd251842c7633",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 9116,
+      "end": 9993,
+      "text": "electric motor and an internal combustion engine; and of an all-electric vehicle, also having a plug to connect to the electrical grid. PHEVs have a much larger all-electric range as compared to conventional petrol-electric hybrids, and also eliminate the \"range anxiety\" associated with all-electric vehicles, because the combustion engine works as a backup when the batteries are depleted.[21][23][24]\nFlex-fuel hybrid\n[edit]\nIn December 2018, Toyota do Brasil announced the development of the world's first commercial hybrid electric car with flex-fuel engine capable of running with electricity and ethanol fuel or petrol. The flexible fuel hybrid technology was developed in partnership with several Brazilian federal universities, and a prototype was tested for six months using a Toyota Prius as development mule.[25] Toyota announced plans to start series production of",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6178698539733887,
+      "rank": 3
+    },
+    {
+      "id": "cc7c88024aca94a635c643e44858a8491c3bd9cc7cbee2c6dc8e5bdd788d279a",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 8292,
+      "end": 9115,
+      "text": "Another example is the 2005–2007 Chevrolet Silverado Hybrid, a full-size pickup truck.[22] Chevrolet was able to get a 10% improvement on the Silverado's fuel efficiency by shutting down and restarting the engine on demand and using regenerative braking. General Motors has also used its mild BAS Hybrid technology in other models such as the Saturn Vue Green Line, the Saturn Aura Greenline, the 2008-2009 Chevrolet Malibu Hybrid and the 2013–2014 Chevrolet Malibu Eco.[22]\nPlug-in hybrids (PHEVs)\n[edit]\nA plug-in hybrid electric vehicle (PHEV), also known as a plug-in hybrid, is a hybrid electric vehicle with rechargeable batteries that can be restored to full charge by connecting a plug to an external electric power source. A PHEV shares the characteristics of both a conventional hybrid electric vehicle, having an",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6175748705863953,
+      "rank": 4
+    },
+    {
+      "id": "85df433d6bb2a8c424cbf782aa0ccee357a6e997b0de80248814b8b778560701",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 4154,
+      "end": 5008,
+      "text": "Civic, Accord, as well as the GM Belted Alternator/Starter (BAS Hybrid) system found in the Chevrolet Malibu hybrids are examples of production parallel hybrids.[19] The internal combustion engine of many parallel hybrids can also act as a generator for supplemental recharging. As of 2013[update], commercialized parallel hybrids use a full size combustion engine with a single, small (<20 kW) electric motor and small battery pack as the electric motor is designed to supplement the main engine, not to be the sole source of motive power from launch. But after 2015 parallel hybrids with over 50 kW are available, enabling electric driving at moderate acceleration. Parallel hybrids are more efficient than comparable non-hybrid vehicles especially during urban stop-and-go conditions where the electric motor is permitted to contribute,[19] and during",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6155433058738708,
+      "rank": 5
+    },
+    {
+      "id": "627b7259c75aa5ec799308493404b2c54c52e48173ce0db4a51793b50da933e1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 860,
+      "end": 1684,
+      "text": "to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6123864650726318,
+      "rank": 6
+    },
+    {
+      "id": "890614412fe99beb9be5e819027d1834c3a840f53c32c8d3710fd04b14a751a5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 3340,
+      "end": 4153,
+      "text": "million units.[1] The Prius nameplate had sold more than 6 million hybrids up to January 2017.[17] Global Lexus hybrid sales achieved the 1 million unit milestone in March 2016.[18] As of January 2017[update], the conventional Prius is the all-time best-selling hybrid car in both Japan and the U.S., with sales of over 1.8 million in Japan and 1.75 million in the U.S.[17][9]\nClassification\n[edit]\nTypes of powertrain\n[edit]\nHybrid electric vehicles can be classified according to the way in which power is supplied to the drivetrain:\n- In parallel hybrids, the ICE and the electric motor are both connected to the mechanical transmission and can simultaneously transmit power to drive the wheels, usually through a conventional transmission. Honda's Integrated Motor Assist (IMA) system as found in the Insight,",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5994901657104492,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ad863177cb0d335716abea878df5b49a8e52aaa1fe1dd3313b2b2a22311b8cb3",
+  "seconds": 0.11004980001598597
+}

@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f129d88c57424714dc50dd5e9028f092da97090ecd06dbfe7a85004efd6b17e2",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 71599,
+      "end": 73341,
+      "text": "and gathering treats for the Fastelavn feast. One popular custom is the fastelavnsris, a switch that children use to flog their parents to wake them up on Fastelavns Sunday.[188]\nNorway\n[edit]\nIn Norway, students having seen celebrations in Paris introduced Carnival processions, masked balls, and Carnival balls to Christiana in the 1840s and 1850s. From 1863, the artist federation Kunstnerforeningen held annual Carnival balls in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5383126735687256,
+      "rank": 1
+    },
+    {
+      "id": "a017014ec7429b6ed4ee964997a0853ab4cd2557fd294b132843a9147ec45f51",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 105571,
+      "end": 107187,
+      "text": "Calaverades (\"Baron of mocturnal debaucheries\"), and Senyor de l'alt Plàtan florit, dels barraquers i gamberrades i artista d'honor dalt del llit (\"Lord of the tall blooming Banana, of the voyeurs and punks and the artist of honor upon the bed\").[270]\nThe King presides over a period of misrule in which conventional social rules may be broken and reckless behavior is encouraged. Festivities are held in the open air, beginning with a cercavila, a ritual procession throughout the town to call everyone to attend. Rues of masked revelers dance alongside. On Thursday, Dijous Gras (Fat Thursday) is celebrated, also called 'omelette day' (el dia de la truita), on which coques (de llardons, butifarra d'ou, butifarra), and omelettes are eaten. The festivities end on Ash Wednesday with elaborate funeral rituals marking the death of King Carnival, who is typically burned on a pyre in what is called the \"burial of the sardine\" (enterrament de la sardina), or, in Vilanova, as l'enterro.[271]\nThe Carnival of Vilanova i la Geltrú has a documented history from 1790[272] and is one of the richest in the variety of its acts and rituals. It adopts an ancient style in which satire, the grotesque body[4] (particularly cross-dressing and displays of exaggerated bellies, noses, and phalli), and, above all, active participation are valued over glamorous, media-friendly spectacles that Vilanovins mock as \"thighs and feathers\".[273] It is best known for Les Comparses, a tumultuous dance held on Sunday in which thousands of dancers in traditional dresses and Mantons de Manila (Manila Shawls), organized into groups of",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5366005301475525,
+      "rank": 2
+    },
+    {
+      "id": "0356e7675b4c7c56933083d024b8021d8d64feb2caf86e0f148ef0586819cfd7",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 15699,
+      "end": 17353,
+      "text": "traditions of Caribbean Carnival; however, the Carnivals now celebrated at Notting Hill, Leeds, Yorkshire, and other places became divorced from their religious origin and became secular events that take place in the summer months.[citation needed]\nTheories\n[edit]\nInterpretations of Carnival present it as a social institution that degrades or \"uncrowns\" the higher functions of thought, speech, and the soul by translating them into the grotesque body, which serves to renew society and the world,[4] as a release for impulses that threaten the social order that ultimately reinforces social norms,[50] as a social transformation,[51] or as a tool for different groups to focus attention on conflicts and incongruities by embodying them in \"senseless\" acts.[52]\nFurthermore, some cultures use Carnival as a method of empowering themselves in spite of social conflicts. For example, when the Caribbean Carnival was established as a result of French settlers, even the slaves had their version of the masquerade, where they would reverse roles to mock those of higher social status.[53] Along with empowering individuals for a period of time, despite their typical status, Carnival brings communities together. In a day where all are meant to perform a \"mask\" that differs from their typical identity, all members of a society are able to connect through their theatricality and satire.[54]\nMircea Eliade, historian of religions, writes: \"Any new year is a revival of time at its beginning, a repetition of the cosmogony. Ritual fights between two groups of extras, the presence of the dead, Saturnalia and orgies, are all elements which indicate that at",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5249364972114563,
+      "rank": 3
+    },
+    {
+      "id": "2fb6e2098e6299d29927ca7ffa82ce5b24daa1cf3506a2c3a49211d5e0885f83",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 1684,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great indulgence before Lent (which is a time stressing the opposite), with drinking, overeating, and various other activities of indulgence being performed. For example, pancakes, donuts, and other desserts are prepared and eaten for a final time. During Lent, dairy and animal products are eaten less, if at all, and individuals make a Lenten sacrifice, thus giving up a certain object of desire (e.g. sweets), with the money that would go to purchase what was sacrificed being donated at the church as alms for the poor.[6]\nAs such, during the season of Shrovetide, it is customary for Christians to ponder what Lenten sacrifices they will make for the coming Lent.[7] The traditions of carrying Shrovetide rods and consuming Shrovetide buns after attending church are celebrated.[8][9] On the final day",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5240108370780945,
+      "rank": 4
+    },
+    {
+      "id": "0acd051e3fd854e0c49f9734ab1a4515570fbe100e6a72bb92b5cd4e51bdba34",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 86555,
+      "end": 88303,
+      "text": "begins on the night before Ash Wednesday, when an effigy of winter (usually named Morė) is burnt. A major element symbolizes the defeat of winter in the Northern Hemisphere. It is a staged battle between Lašininis (\"porky\") personifying winter and Kanapinis (\"hempen man\") personifying spring. Devils, witches, goats, the grim reaper, and other joyful and frightening characters appear in costumes during the celebrations.[227]\nEating pancakes is an important part of the celebration. Eating pancakes during Užgavėnės is a traditional practice symbolizing the sun's return and the anticipation of a bountiful harvest, aligning with the festival's theme of bidding farewell to winter and welcoming spring.[227]\nLuxembourg\n[edit]\nIn Luxembourg, the pre-Lenten holiday season is known as Fuesend. Throughout the Grand-Duchy, parades and parties are held.[228]\nPétange is the home of the Grand-Duchy's largest pre-Lenten Karneval celebration. Annually hosting a cavalcade with roughly 1,200 participants and thousand of celebrants, the official name is Karneval Gemeng Péiteng or \"Kagepe\" (the initials in Luxembourgish are pronounced \"Ka\", \"Ge\" and \"Pe\").[citation needed]\nThe town of Remich holds a three-day-long celebration, notable for two special events in addition to its parades. The first is the Stréimännchen, which is the burning of a male effigy from the Remich Bridge that crosses the Moselle River separating the Grand Duchy from Germany. The Stréimännchen symbolizes the burning away of winter. The other special event at the Remich Fuesend celebrations is the Buergbrennen or bonfire that closes the celebration.[229]\nLike Remich, the town of Esch-sur-Alzette holds a three-day celebration. Other major Fuesend parades in Luxembourg are",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5202911496162415,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "1ee19a09b6ea2a4bba002904925493e5163a53dda759d9976735d6aa7848e289",
+  "seconds": 0.017606900073587894
+}

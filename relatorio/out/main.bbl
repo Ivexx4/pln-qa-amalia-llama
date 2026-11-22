@@ -1,0 +1,1498 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{bge_m3}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=eb0dc0d2f495fc8ebd0b59b8bf65dbcc}{%
+           family={{BAAI}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{fullhash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{fullhashraw}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{bibnamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorbibnamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authornamehash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorfullhash}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \strng{authorfullhashraw}{eb0dc0d2f495fc8ebd0b59b8bf65dbcc}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{BGE-M3: Model Card}
+      \verb{urlraw}
+      \verb https://huggingface.co/BAAI/bge-m3
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/BAAI/bge-m3
+      \endverb
+    \endentry
+    \entry{trafilatura}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=29fc00eae874b61c649a86abbf310f25}{%
+           family={Barbaresi},
+           familyi={B\bibinitperiod},
+           given={Adrien},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{fullhash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{fullhashraw}{29fc00eae874b61c649a86abbf310f25}
+      \strng{bibnamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorbibnamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authornamehash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorfullhash}{29fc00eae874b61c649a86abbf310f25}
+      \strng{authorfullhashraw}{29fc00eae874b61c649a86abbf310f25}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Trafilatura documentation}
+      \verb{urlraw}
+      \verb https://trafilatura.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://trafilatura.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{nhs_bexiga}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ed9b988abfc61d76585170a0df2374ff}{%
+           family={{Cambridge University Hospitals NHS Foundation Trust}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{fullhash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{fullhashraw}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{bibnamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorbibnamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authornamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorfullhash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorfullhashraw}{ed9b988abfc61d76585170a0df2374ff}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.cuh.nhs.uk/patient-information/bladder-care-and-management/}}
+      \field{note}{Consultado em linha}
+      \field{title}{Bladder care and management}
+    \endentry
+    \entry{chen_attacks_2024}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=8e9b10b44c5e205aab5dfdfe783b0cc5}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jinyin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=f81d05521928281f744788f167da6764}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Ximin},
+           giveni={X\bibinitperiod}}}%
+        {{hash=44c87eb0ab2ec9f6b8a3d556f0a7baf2}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Haibin},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{location}{1}{%
+        {Singapore}%
+      }
+      \list{publisher}{1}{%
+        {Springer Nature Singapore}%
+      }
+      \strng{namehash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{fullhash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{fullhashraw}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{bibnamehash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{authorbibnamehash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{authornamehash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{authorfullhash}{2aece6c19666a90b635ef50a7ba7a335}
+      \strng{authorfullhashraw}{2aece6c19666a90b635ef50a7ba7a335}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-981-97-0424-8}
+      \field{title}{Attacks, {Defenses} and {Testing} for {Deep} {Learning}}
+      \field{urlday}{13}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.1007/978-981-97-0425-5
+      \endverb
+      \verb{file}
+      \verb PDF:C\:\\Users\\ivoro\\OneDrive\\Documentos\\LIVROS E ARTIGOS IA\\storage\\B583AGNF\\2024 - Chen et al. - Attacks, Defenses and Testing for Deep Learning.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-981-97-0425-5
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-981-97-0425-5
+      \endverb
+      \keyw{aprendizado\_profundo,ataques\_adversarios,seguranca\_da\_informacao,testes\_de\_software}
+    \endentry
+    \entry{chroma}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=12f586b0171cf0f06960a27796d811d6}{%
+           family={{Chroma}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{fullhash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{fullhashraw}{12f586b0171cf0f06960a27796d811d6}
+      \strng{bibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorbibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authornamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorfullhash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorfullhashraw}{12f586b0171cf0f06960a27796d811d6}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Chroma documentation}
+      \verb{urlraw}
+      \verb https://docs.trychroma.com/
+      \endverb
+      \verb{url}
+      \verb https://docs.trychroma.com/
+      \endverb
+    \endentry
+    \entry{wiki_rag_repo}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f266e284154dc4ec465fb022297daa27}{%
+           family={{kkuwaran}},
+           familyi={k\bibinitperiod}}}%
+      }
+      \strng{namehash}{f266e284154dc4ec465fb022297daa27}
+      \strng{fullhash}{f266e284154dc4ec465fb022297daa27}
+      \strng{fullhashraw}{f266e284154dc4ec465fb022297daa27}
+      \strng{bibnamehash}{f266e284154dc4ec465fb022297daa27}
+      \strng{authorbibnamehash}{f266e284154dc4ec465fb022297daa27}
+      \strng{authornamehash}{f266e284154dc4ec465fb022297daa27}
+      \strng{authorfullhash}{f266e284154dc4ec465fb022297daa27}
+      \strng{authorfullhashraw}{f266e284154dc4ec465fb022297daa27}
+      \field{sortinit}{k}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://github.com/kkuwaran/wiki-RAG}}
+      \field{note}{Repositório de código aberto consultado como referência de apoio ao desenvolvimento do módulo RAG}
+      \field{title}{{wiki-RAG}: Open-Source Retrieval-Augmented Generation Repository}
+    \endentry
+    \entry{lin_rouge_2004}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=bc6dfe0750848d77d639c1de6b9934e4}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Chin-Yew},
+           giveni={C\bibinithyphendelim Y\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{bibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorbibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authornamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Text Summarization Branches Out}
+      \field{title}{{ROUGE}: A Package for Automatic Evaluation of Summaries}
+      \field{year}{2004}
+      \field{pages}{74\bibrangedash 81}
+      \range{pages}{8}
+    \endentry
+    \entry{llama31_card}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=b6755d218d5f4e1cef9cce9cc39aeda9}{%
+           family={{Meta}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{fullhash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{fullhashraw}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{bibnamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorbibnamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authornamehash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorfullhash}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \strng{authorfullhashraw}{b6755d218d5f4e1cef9cce9cc39aeda9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Llama 3.1 8B: Model Card}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+      \endverb
+    \endentry
+    \entry{pypdf}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=1a0ebfe0ed5c998094ef66304f3bf6ac}{%
+           family={{pypdf contributors}},
+           familyi={p\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{fullhash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{fullhashraw}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{bibnamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorbibnamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authornamehash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorfullhash}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \strng{authorfullhashraw}{1a0ebfe0ed5c998094ef66304f3bf6ac}
+      \field{sortinit}{p}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{pypdf documentation}
+      \verb{urlraw}
+      \verb https://pypdf.readthedocs.io/
+      \endverb
+      \verb{url}
+      \verb https://pypdf.readthedocs.io/
+      \endverb
+    \endentry
+    \entry{qwen25_card}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=4622c4bb7444dadba22813c2addff5e7}{%
+           family={{Qwen Team}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhashraw}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{bibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorbibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authornamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhashraw}{4622c4bb7444dadba22813c2addff5e7}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Qwen2.5-7B-Instruct: Model Card}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+      \endverb
+    \endentry
+    \entry{santos_albertina_2024}{misc}{}{}
+      \name{author}{8}{}{%
+        {{hash=0e443c6e6c71fdcaea1d34f80c7828a8}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Rodrigo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=60ebe5837c97aa9c72d385cb1f5e295f}{%
+           family={Rodrigues},
+           familyi={R\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=304f7071a38066558051be0e48ecd9f2}{%
+           family={Gomes},
+           familyi={G\bibinitperiod},
+           given={Luís},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b46215306b00bef8ab13b04703461abe}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5c1b45a759f9340c8c399bf3549fb40d}{%
+           family={Branco},
+           familyi={B\bibinitperiod},
+           given={António},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ede1ccd82bd2901311d022bef86b2fd2}{%
+           family={Cardoso},
+           familyi={C\bibinitperiod},
+           given={Henrique\bibnamedelima Lopes},
+           giveni={H\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=be3998b99fae4640d54c019c5b56187d}{%
+           family={Osório},
+           familyi={O\bibinitperiod},
+           given={Tomás\bibnamedelima Freitas},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=873aa05881bee968997e708969dd4bfb}{%
+           family={Leite},
+           familyi={L\bibinitperiod},
+           given={Bernardo},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{fullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{fullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{bibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorbibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authornamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorfullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{authorfullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{Fostering the Ecosystem of Open Neural Encoders for Portuguese with {Albertina PT-*} Family}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2403.01897
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+    \endentry
+    \entry{stallings_cryptography_2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0599c551bf066f66e0e9c44815384cb4}{%
+           family={Stallings},
+           familyi={S\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Pearson}%
+      }
+      \strng{namehash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{fullhash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{fullhashraw}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{bibnamehash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{authorbibnamehash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{authornamehash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{authorfullhash}{0599c551bf066f66e0e9c44815384cb4}
+      \strng{authorfullhashraw}{0599c551bf066f66e0e9c44815384cb4}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{edition}{Seventh edition, global edition}
+      \field{isbn}{978-1-292-15858-7}
+      \field{shorttitle}{Cryptography and network security}
+      \field{title}{Cryptography and network security: principles and practice}
+      \field{year}{2017}
+    \endentry
+    \entry{amalia_ollama}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=74fbc7af2a0d57bf236b6f258ab81fcd}{%
+           family={{TEEX}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{fullhash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{fullhashraw}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{bibnamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorbibnamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authornamehash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorfullhash}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \strng{authorfullhashraw}{74fbc7af2a0d57bf236b6f258ab81fcd}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://ollama.com/teex/amalia}}
+      \field{title}{{AMALIA}: Modelo de Linguagem Aberto em Português ({q4\_K\_M})}
+      \field{year}{2024}
+    \endentry
+    \entry{zhang_bertscore_2020}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=733e3732b7e3ce5cf2b04cf5e9bd9cf1}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Tianyi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=68f7171bfe61e73c62ff3ffc4c84e5ab}{%
+           family={Kishore},
+           familyi={K\bibinitperiod},
+           given={Varsha},
+           giveni={V\bibinitperiod}}}%
+        {{hash=5d3c3a632d3c15054a532172777a7e40}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod}}}%
+        {{hash=68a0238356fbd88b34be8886f25938a7}{%
+           family={Weinberger},
+           familyi={W\bibinitperiod},
+           given={Kilian\bibnamedelima Q.},
+           giveni={K\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=bda57b6734e461152eada7e447798ca8}{%
+           family={Artzi},
+           familyi={A\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{fullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{fullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{bibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorbibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authornamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorfullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authorfullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{{BERTScore}: Evaluating Text Generation with {BERT}}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+      \verb{url}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+
+\refsection{1}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{fonte-filosofia-yale-antiga}{online}{}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Ancient Greek and Roman Philosophy}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://guides.library.yale.edu/ancient-philosophy
+      \endverb
+      \verb{url}
+      \verb https://guides.library.yale.edu/ancient-philosophy
+      \endverb
+    \endentry
+    \entry{fonte-animais-wiki}{online}{}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Animal}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Animal
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Animal
+      \endverb
+    \endentry
+    \entry{fonte-futebol-wiki}{online}{}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{title}{Association football}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Association_football
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Association_football
+      \endverb
+    \endentry
+    \entry{fonte-basket-wiki}{online}{}{}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labeltitlesource}{title}
+      \field{title}{Basketball}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Basketball
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Basketball
+      \endverb
+    \endentry
+    \entry{fonte-festas-wiki}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Carnival}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Carnival
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Carnival
+      \endverb
+    \endentry
+    \entry{fonte-mitologia-penn-classical}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Classical Mythology: Overview}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://guides.library.upenn.edu/Greek_Roman_mythology/overview
+      \endverb
+      \verb{url}
+      \verb https://guides.library.upenn.edu/Greek_Roman_mythology/overview
+      \endverb
+    \endentry
+    \entry{fonte-mitologia-michigan-classics}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Classical Studies: Ancient Greek Resources}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://guides.lib.umich.edu/classics
+      \endverb
+      \verb{url}
+      \verb https://guides.lib.umich.edu/classics
+      \endverb
+    \endentry
+    \entry{fonte-mitologia-bc-classics}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Classical Studies: Getting Started}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://libguides.bc.edu/classical
+      \endverb
+      \verb{url}
+      \verb https://libguides.bc.edu/classical
+      \endverb
+    \endentry
+    \entry{fonte-coimbra-visitportugal-traditions}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Coimbra - Songs and Traditions}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.visitportugal.com/en/NR/exeres/906C5990-7ED9-45B0-A211-3DF7DD863D06
+      \endverb
+      \verb{url}
+      \verb https://www.visitportugal.com/en/NR/exeres/906C5990-7ED9-45B0-A211-3DF7DD863D06
+      \endverb
+    \endentry
+    \entry{fonte-coimbra-visitcoimbra-seasons}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Coimbra at any time of the year}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/
+      \endverb
+      \verb{url}
+      \verb https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/
+      \endverb
+    \endentry
+    \entry{fonte-cyber-wiki}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Computer security}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Computer_security
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Computer_security
+      \endverb
+    \endentry
+    \entry{fonte-paises-wiki}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Countries by population: United Nations}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)
+      \endverb
+    \endentry
+    \entry{fonte-pintura-tate}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Cubism}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.tate.org.uk/art/art-terms/c/cubism
+      \endverb
+      \verb{url}
+      \verb https://www.tate.org.uk/art/art-terms/c/cubism
+      \endverb
+    \endentry
+    \entry{fonte-cyber-cisa}{online}{}{}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labeltitlesource}{title}
+      \field{title}{Cybersecurity Framework}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.nist.gov/cyberframework
+      \endverb
+      \verb{url}
+      \verb https://www.nist.gov/cyberframework
+      \endverb
+    \endentry
+    \entry{fonte-animais-adw-educacao}{online}{}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{title}{Education Resources}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://animaldiversity.org/teach/
+      \endverb
+      \verb{url}
+      \verb https://animaldiversity.org/teach/
+      \endverb
+    \endentry
+    \entry{fonte-motores-doe}{online}{}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{title}{Electric Vehicles}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://afdc.energy.gov/vehicles/electric
+      \endverb
+      \verb{url}
+      \verb https://afdc.energy.gov/vehicles/electric
+      \endverb
+    \endentry
+    \entry{fonte-coimbra-latas-history}{online}{}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{Festa das Latas: About the festival}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://festadaslatas.pt/en/sobre
+      \endverb
+      \verb{url}
+      \verb https://festadaslatas.pt/en/sobre
+      \endverb
+    \endentry
+    \entry{fonte-f1-official}{online}{}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{FIA Formula One World Championship -- Technical Regulations}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.fia.com/regulation/category/110/technical-regulations
+      \endverb
+      \verb{url}
+      \verb https://www.fia.com/regulation/category/110/technical-regulations
+      \endverb
+    \endentry
+    \entry{fonte-basket-fiba-downloads}{online}{}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{FIBA Resource Hub: Downloads}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://about.fiba.basketball/en/services/resource-hub/downloads
+      \endverb
+      \verb{url}
+      \verb https://about.fiba.basketball/en/services/resource-hub/downloads
+      \endverb
+    \endentry
+    \entry{fonte-f1-fia-regulations}{online}{}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{Formula 1 Technical Regulations}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.fia.com/regulations/sport/formula-1-technical-regulations
+      \endverb
+      \verb{url}
+      \verb https://www.fia.com/regulations/sport/formula-1-technical-regulations
+      \endverb
+    \endentry
+    \entry{fonte-f1-wiki}{online}{}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{Formula One}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Formula_One
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Formula_One
+      \endverb
+    \endentry
+    \entry{fonte-gastronomia-turismo}{online}{}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{title}{Gastronomia do Centro de Portugal}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.visitportugal.com/pt-pt/node/73762
+      \endverb
+      \verb{url}
+      \verb https://www.visitportugal.com/pt-pt/node/73762
+      \endverb
+    \endentry
+    \entry{fonte-brasil-wiki}{online}{}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{title}{Geography of Brazil}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Geography_of_Brazil
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Geography_of_Brazil
+      \endverb
+    \endentry
+    \entry{fonte-portugal-wiki}{online}{}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{title}{Geography of Portugal}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Geography_of_Portugal
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Geography_of_Portugal
+      \endverb
+    \endentry
+    \entry{fonte-mitologia-met}{online}{}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{title}{Greek Gods}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.theoi.com/greek-mythology/greek-gods.html
+      \endverb
+      \verb{url}
+      \verb https://www.theoi.com/greek-mythology/greek-gods.html
+      \endverb
+    \endentry
+    \entry{fonte-mitologia-wiki}{online}{}{}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labeltitlesource}{title}
+      \field{title}{Greek mythology}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Greek_mythology
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Greek_mythology
+      \endverb
+    \endentry
+    \entry{fonte-cinema-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of film}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/History_of_film
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/History_of_film
+      \endverb
+    \endentry
+    \entry{fonte-jogos-nintendo}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of Nintendo}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.nintendo.com/au/about/history/
+      \endverb
+      \verb{url}
+      \verb https://www.nintendo.com/au/about/history/
+      \endverb
+    \endentry
+    \entry{fonte-pintura-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of painting}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/History_of_painting
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/History_of_painting
+      \endverb
+    \endentry
+    \entry{fonte-historia-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of Portugal}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/History_of_Portugal
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/History_of_Portugal
+      \endverb
+    \endentry
+    \entry{fonte-olimpicos-ioc}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of the Ancient Olympic Games}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.olympics.com/ioc/ancient-olympic-games/history
+      \endverb
+      \verb{url}
+      \verb https://www.olympics.com/ioc/ancient-olympic-games/history
+      \endverb
+    \endentry
+    \entry{fonte-olimpicos-ioc-history}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of the IOC}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.olympics.com/ioc/history
+      \endverb
+      \verb{url}
+      \verb https://www.olympics.com/ioc/history
+      \endverb
+    \endentry
+    \entry{fonte-jogos-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{History of video games}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/History_of_video_games
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/History_of_video_games
+      \endverb
+    \endentry
+    \entry{fonte-animais-nhm}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Hope the blue whale: history}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html
+      \endverb
+      \verb{url}
+      \verb https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html
+      \endverb
+    \endentry
+    \entry{fonte-anatomia-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Human body}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Human_body
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Human_body
+      \endverb
+    \endentry
+    \entry{fonte-motores-wiki}{online}{}{}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labeltitlesource}{title}
+      \field{title}{Hybrid electric vehicle}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Hybrid_electric_vehicle
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Hybrid_electric_vehicle
+      \endverb
+    \endentry
+    \entry{fonte-filosofia-stanford}{online}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{title}{Immanuel Kant}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://plato.stanford.edu/entries/kant/
+      \endverb
+      \verb{url}
+      \verb https://plato.stanford.edu/entries/kant/
+      \endverb
+    \endentry
+    \entry{fonte-cinema-academy}{online}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{title}{In the beginning: cinema's murky origin story}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.bfi.org.uk/sight-and-sound/features/origins-cinema-early-inventors-pioneers
+      \endverb
+      \verb{url}
+      \verb https://www.bfi.org.uk/sight-and-sound/features/origins-cinema-early-inventors-pioneers
+      \endverb
+    \endentry
+    \entry{fonte-paises-onu}{online}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{title}{India to overtake China as most populous country}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects
+      \endverb
+      \verb{url}
+      \verb https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects
+      \endverb
+    \endentry
+    \entry{fonte-tenis-itf}{online}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{title}{ITF Rules of Tennis 2026}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf
+      \endverb
+    \endentry
+    \entry{fonte-futebol-ifab}{online}{}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{title}{Law 3: The Players}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.theifab.com/laws/latest/the-players/
+      \endverb
+      \verb{url}
+      \verb https://www.theifab.com/laws/latest/the-players/
+      \endverb
+    \endentry
+    \entry{fonte-futebol-ifab-laws}{online}{}{}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labeltitlesource}{title}
+      \field{title}{Laws of the Game}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.footballrules.com/about/laws-of-the-game/
+      \endverb
+      \verb{url}
+      \verb https://www.footballrules.com/about/laws-of-the-game/
+      \endverb
+    \endentry
+    \entry{fonte-historia-parlamento}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html
+      \endverb
+      \verb{url}
+      \verb https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html
+      \endverb
+    \endentry
+    \entry{fonte-basket-fiba}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{Official Basketball Rules}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://about.fiba.basketball/en/our-sport/official-basketball-rules
+      \endverb
+      \verb{url}
+      \verb https://about.fiba.basketball/en/our-sport/official-basketball-rules
+      \endverb
+    \endentry
+    \entry{fonte-olimpicos-wiki}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{Olympic Games}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Olympic_Games
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Olympic_Games
+      \endverb
+    \endentry
+    \entry{fonte-teologia-bc-openaccess}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{Open Access in Theology: List of Resources}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://libguides.bc.edu/OA_theological_resources
+      \endverb
+      \verb{url}
+      \verb https://libguides.bc.edu/OA_theological_resources
+      \endverb
+    \endentry
+    \entry{fonte-anatomia-openstax}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{Overview of Anatomy and Physiology}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology
+      \endverb
+      \verb{url}
+      \verb https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology
+      \endverb
+    \endentry
+    \entry{fonte-cyber-owasp-top10}{online}{}{}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeltitlesource}{title}
+      \field{title}{OWASP Top 10}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://owasp.org/projects/top-ten
+      \endverb
+      \verb{url}
+      \verb https://owasp.org/projects/top-ten
+      \endverb
+    \endentry
+    \entry{fonte-filosofia-wiki}{online}{}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{title}{Philosophy}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Philosophy
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Philosophy
+      \endverb
+    \endentry
+    \entry{fonte-gastronomia-wiki}{online}{}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{title}{Portuguese cuisine}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Portuguese_cuisine
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Portuguese_cuisine
+      \endverb
+    \endentry
+    \entry{fonte-vinhos-wiki}{online}{}{}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeltitlesource}{title}
+      \field{title}{Portuguese wine}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Portuguese_wine
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Portuguese_wine
+      \endverb
+    \endentry
+    \entry{fonte-coimbra-wiki}{online}{}{}
+      \field{sortinit}{Q}
+      \field{sortinithash}{ce69a400a872ddd02ee7fdb3b38c6abd}
+      \field{labeltitlesource}{title}
+      \field{title}{Queima das Fitas}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Queima_das_Fitas
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Queima_das_Fitas
+      \endverb
+    \endentry
+    \entry{fonte-portugal-turismo}{online}{}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{title}{Serra da Estrela}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.visitportugal.com/pt-pt/content/serra-da-estrela
+      \endverb
+      \verb{url}
+      \verb https://www.visitportugal.com/pt-pt/content/serra-da-estrela
+      \endverb
+    \endentry
+    \entry{fonte-tenis-wiki}{online}{}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{title}{Tennis}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Tennis
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Tennis
+      \endverb
+    \endentry
+    \entry{fonte-brasil-ulisboa-geografia}{online}{}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{title}{The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://researchportal.ulisboa.pt/pt/publications/the-presence-of-brazil-and-brazilian-geography-in-portuguese-geog/
+      \endverb
+      \verb{url}
+      \verb https://researchportal.ulisboa.pt/pt/publications/the-presence-of-brazil-and-brazilian-geography-in-portuguese-geog/
+      \endverb
+    \endentry
+    \entry{fonte-teologia-vaticano}{online}{}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{title}{The Sacraments of the Church}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html
+      \endverb
+      \verb{url}
+      \verb https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html
+      \endverb
+    \endentry
+    \entry{fonte-teologia-wiki}{online}{}{}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labeltitlesource}{title}
+      \field{title}{Thomas Aquinas}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Thomas_Aquinas
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Thomas_Aquinas
+      \endverb
+    \endentry
+    \entry{fonte-vinhos-ivdp}{online}{}{}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labeltitlesource}{title}
+      \field{title}{Vinhos do Porto: Introdução}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/
+      \endverb
+      \verb{url}
+      \verb https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/
+      \endverb
+    \endentry
+    \entry{fonte-festas-unesco}{online}{}{}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{labeltitlesource}{title}
+      \field{title}{Winter festivities, Carnival of Podence}
+      \field{urlday}{21}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463
+      \endverb
+      \verb{url}
+      \verb https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "De onde provém a maior parte do hidrogénio para aplicações em células de combustível?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "690e4f36b7a319e346e01e3729aa50717c8659032c832019aeb38320f966a8b1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66930,
+      "end": 67697,
+      "text": "garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.6117644309997559,
+      "rank": 1
+    },
+    {
+      "id": "d871f23e3fb76d0203d1d43fb17c798c5adb75027d5356ad82cdb7cd4850b606",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66163,
+      "end": 66929,
+      "text": "and also from the pedal powered generator just like in an internal combustion engine vehicle that uses the engine to charge the battery. It is quite likely that such vehicles are considered hybrids since power to the electric motor is coming from two sources (i.e. pedal power via a generator and battery power).\n- Liquefied petroleum gas\nHyundai introduced in 2009 the Hyundai Elantra LPI Hybrid, which is the first mass production hybrid electric vehicle to run on liquefied petroleum gas (LPG).[75]\nHydrogen\n[edit]\nHydrogen can be used in cars in two ways: a source of combustible heat, or a source of electrons for an electric motor. The burning of hydrogen is not being developed in practical terms; it is the hydrogen fuel-cell electric vehicle (HFEV) which is",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5769866704940796,
+      "rank": 2
+    },
+    {
+      "id": "749ddcac58f6974aa8960a1e4e1879d1643ea48639093e183f0911cea29f5aa5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 62753,
+      "end": 63566,
+      "text": "gained while additional cost and weight may be limited to the addition of larger batteries and starter motors. There is no standard terminology for such vehicles, although they may be termed mild hybrids.\nEngines and fuel sources\n[edit]\nPetrol\n[edit]\nPetrol engines are used in most hybrid electric designs and will likely remain dominant for the foreseeable future.[citation needed] While petroleum-derived petrol is the primary fuel, it is possible to mix in varying levels of ethanol created from renewable energy sources. Like most modern ICE powered vehicles, HEVs can typically use up to about 15% bioethanol. Manufacturers may move to flexible fuel engines, which would increase allowable ratios, but no plans are in place at present.\nDiesel\n[edit]\nThe most prominent example of a full hybrid diesel system",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5664287805557251,
+      "rank": 3
+    },
+    {
+      "id": "627b7259c75aa5ec799308493404b2c54c52e48173ce0db4a51793b50da933e1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 860,
+      "end": 1684,
+      "text": "to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5550804734230042,
+      "rank": 4
+    },
+    {
+      "id": "e55da5df190afa9f474197e843d69aee6a5e1aaeb596c047faba0b50e9cd332e",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 67698,
+      "end": 68465,
+      "text": "to the ionized water molecule.\nAn HFEV is an all-electric car featuring an open-source battery in the form of a hydrogen tank and the atmosphere. HFEVs may also comprise closed-cell batteries for the purpose of power storage from regenerative braking, but this does not change the source of the motivation. It implies the HFEV is an electric car with two types of batteries. Since HFEVs are purely electric, and do not contain any type of heat engine, they are not hybrids.\nSolar power\n[edit]\nSome vehicles like mostly cars and occasionally other vehicles combine the solar photovoltaic cell propulsion system with an electric battery that is charged by the solar panel or sometimes like plug-in hybrid vehicles can also be charged from the power grid. These types of",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5500932931900024,
+      "rank": 5
+    },
+    {
+      "id": "7f4550f636434561ca52fd0b5898fe3e75577a0ec8e95919d9287c1d36ae5814",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 8741,
+      "end": 9620,
+      "text": "Herbivores, as primary consumers, eat the plant material directly to digest and absorb the nutrients, while carnivores and other animals on higher trophic levels indirectly acquire the nutrients by eating the herbivores or other animals that have eaten the herbivores. Animals oxidise carbohydrates, lipids, proteins and other biomolecules in cellular respiration, which allows the animal to grow and to sustain basal metabolism and fuel other biological processes such as locomotion.[47][48] Of the 550 gigatons of carbon biomass on Earth, animals account for 2 gigatons.[49] Some benthic animals living close to hydrothermal vents and cold seeps on the dark sea floor consume organic matter produced through chemosynthesis (via oxidising inorganic compounds such as hydrogen sulfide) by archaea and bacteria.[50]\nAnimals originated in the ocean; all extant animal phyla, except",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5228099822998047,
+      "rank": 6
+    },
+    {
+      "id": "e8e536791ce9173f1148c9007a7a5b36167ca5119b3a904f60ae570001174e19",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 27662,
+      "end": 28443,
+      "text": "Injected) is the world's first hybrid vehicle to be powered by an internal combustion engine built to run on liquefied petroleum gas (LPG) as a fuel. It is a mild hybrid, and the first hybrid to adopt advanced lithium polymer (Li–Poly) batteries.[75][76]\nThe Mercedes-Benz S400 BlueHybrid was unveiled in the 2009 Chicago Auto Show,[77] and sales began in the U.S. in October 2009.[78][79] The S400 BlueHybrid is a mild hybrid and the first hybrid car to adopt a lithium-ion battery.[77][80] The hybrid technology in the S400 was co-developed by Daimler AG and BMW.[22][77]\nSales of the Honda CR-Z began in Japan in February 2010, followed by the U.S. and European markets later in the year, becoming Honda's third hybrid electric car in the market.[74][82] Honda also launched the",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5223426222801208,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "55bb7510f795ff23ee5ab0eb6a01ff9a0f949b12c39117916bb5cc0f87c6a89e",
+  "seconds": 0.08195389993488789
+}

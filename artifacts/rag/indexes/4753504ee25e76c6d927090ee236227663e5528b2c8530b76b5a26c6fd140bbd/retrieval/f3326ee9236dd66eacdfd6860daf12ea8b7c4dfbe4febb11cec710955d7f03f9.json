@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Quem foi responsável pela construção do Palácio da Pena em Sintra?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "23b4a94c61b4e0e43a2c4b2de0d3cd87fdc3287bea0e561ce9d53b09c906e924",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 53329,
+      "end": 54918,
+      "text": "overpowered by Luís de Vasconcelos e Sousa, 3rd Count of Castelo Melhor. In a palace coup organized by the King's wife, Maria Francisca of Savoy, and his brother, Pedro, Duke of Beja, King Afonso VI was declared mentally incompetent and exiled first to the Azores, and then to the Royal Palace of Sintra, outside Lisbon. After Afonso's death, Pedro came to the throne as King Pedro II. Pedro's reign saw the consolidation of national independence, imperial expansion, and investment in domestic production.\nPedro II's son, John V, saw a reign characterized by the influx of gold into the coffers of the royal treasury, supplied largely by the royal fifth (a tax on precious metals), that was received from the Portuguese colonies of Brazil and Maranhão. Disregarding traditional Portuguese institutions of governance, John V acted as an absolute monarch, nearly depleting the country's tax revenues on ambitious architectural works, most notably Mafra Palace, and on commissions and additions for his sizeable art and literary collections.\nOwing to his craving for international diplomatic recognition, John also spent large sums on the embassies he sent to the courts of Europe, the most famous being those he sent to Paris in 1715 and Rome in 1716.\nOfficial estimates – and most estimates made so far – place the number of Portuguese migrants to Colonial Brazil during the gold rush of the 18th century at 600,000.[116] This represented one of the largest movements of European populations to their colonies in the Americas during colonial times. From 1709, John V prohibited emigration,",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.39850884675979614,
+      "rank": 1
+    },
+    {
+      "id": "0cb384bed15447cc68ff5c0df707ce86730c64499505bb8267ead973d3e12de9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 56061,
+      "end": 57643,
+      "text": "in the Portuguese colonies in India; reorganized the army and the navy; restructured the University of Coimbra; and ended discrimination against different Christian sects in Portugal.\nBut Sebastião de Melo's greatest reforms were economic and financial, with the creation of several companies and guilds to regulate every commercial activity. He demarcated the region for production of port to ensure the wine's quality, and this was the first attempt to control wine quality and production in Europe. He ruled with a strong hand by imposing strict law on all classes of Portuguese society, from the high nobility to the poorest working class, along with a widespread review of the country's tax system. These reforms gained him enemies in the upper classes, especially among the high nobility, who despised him as a social upstart.\nDisaster fell upon Portugal in the morning of 1 November 1755, when Lisbon was struck by a violent earthquake with an estimated Richter scale magnitude of 9. The city was razed to the ground by the earthquake and the subsequent tsunami and fires. De Melo survived by a stroke of luck and immediately embarked on rebuilding the city, with his famous quote: \"What now? We bury the dead and feed the living.\"\nDespite the natural disaster, Lisbon's population suffered no epidemics and within less than one year the city was being rebuilt. The new Lisbon downtown was designed to resist subsequent earthquakes. Architectural models were built for tests, and the effects of an earthquake were simulated by marching troops around the models. The buildings",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.36598944664001465,
+      "rank": 2
+    },
+    {
+      "id": "a4a624d044968edc773b9444db2e6b4088741b521adc6c248b0c68347e4f0084",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 57430,
+      "end": 59058,
+      "text": "The new Lisbon downtown was designed to resist subsequent earthquakes. Architectural models were built for tests, and the effects of an earthquake were simulated by marching troops around the models. The buildings and big squares of the Pombaline Downtown of Lisbon still remain as one of Lisbon's tourist attractions: they represent the world's first Earthquake-resistant structures.[117] Sebastião de Melo also made an important contribution to the study of seismology by designing an inquiry that was sent to every parish in the country.\nFollowing the earthquake, Joseph I gave his prime minister even more power, and Sebastião de Melo became a powerful, progressive dictator. As his power grew, his enemies increased in number, and bitter disputes with the high nobility became frequent. In 1758, Joseph I was wounded in an attempted assassination. The Távora family and the Duke of Aveiro were implicated and executed after a quick trial. The Jesuits were expelled from the country and their assets confiscated by the crown. Sebastião de Melo showed no mercy and prosecuted every person involved, even women and children. This was the final stroke that broke the power of the aristocracy and ensured the victory of the minister against his enemies. Based upon his swift resolve, Joseph I made his loyal minister Count of Oeiras in 1759.\nFollowing the Távora affair, the new Count of Oeiras knew no opposition. Made \"Marquis of Pombal\" in 1770, he effectively ruled Portugal until Joseph I's death in 1779. However, historians also argue that Pombal's \"enlightenment\" and economic progress, while far-reaching, was primarily",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.3633852005004883,
+      "rank": 3
+    },
+    {
+      "id": "4288791f4ac9e85e403b2e1d07e08f045e8814bc1b676550608ecd90ecf73c94",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 35621,
+      "end": 37231,
+      "text": "the Ordenações Manuelinas, which took advantage of the printing press to reach every corner of the kingdom. The Avis Dynasty also sponsored works of architecture like the Mosteiro da Batalha (literally, the Monastery of the Battle) and led to the creation of the manueline style of architecture in the 16th century.\nNaval exploration and Portuguese Empire (15th–16th centuries)\n[edit]\nDuring the 15th and 16th centuries, Portugal became a leading European power that ranked with England, France and Spain in terms of economic, political and cultural influence. Though not dominant in European affairs, Portugal did have an extensive colonial trading empire throughout the world backed by a powerful thalassocracy. Portugal was a pioneer in, and major beneficiary of, the Atlantic slave trade, leading to nearly four centuries of Slavery in Portugal.\nThe beginnings of the Portuguese Empire can be traced to 25 July 1415, when the Portuguese Armada set sail for the rich Islamic trading center of Ceuta in North Africa. The Armada was accompanied by King John I, his sons Prince Duarte (a future king), Prince Pedro, and Prince Henry the Navigator, and the legendary Portuguese hero Nuno Álvares Pereira.[82] On 21 August 1415, Ceuta was conquered by Portugal, and the long-lived Portuguese Empire was founded.[83]\nThe conquest of Ceuta was facilitated by a major civil war that had been engaging the Muslims of the Maghreb (North Africa) since 1411.[83] This civil war prevented a re-capture of Ceuta from the Portuguese, when the king of Granada Muhammed IX, the Left-Handed, laid siege to Ceuta and attempted",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.36191511154174805,
+      "rank": 4
+    },
+    {
+      "id": "3764243f5794b26e2acd727a1b49b54dc0b5df9eee057f0e1a3fb573c0014d58",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2576,
+      "end": 4112,
+      "text": "played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin lay in 12th-century northern France, where a ball was struck with the palm of the hand.[11] Louis X of France was a keen player of jeu de paume (\"game of the palm\"), which evolved into real tennis, and became notable as the first person to construct indoor tennis courts in the modern style. Louis was unhappy with playing tennis outdoors and accordingly had indoor, enclosed courts made in Paris \"around the end of the 13th century\".[12] In due course this design spread across royal palaces all over Europe.[12] In June 1316 at Vincennes, Val-de-Marne, and following a particularly exhausting game, Louis drank a large quantity of cooled wine and subsequently died of either pneumonia or pleurisy, although there was also suspicion of poisoning.[13] Because of the contemporary accounts of his death, Louis X is history's first tennis player known by name.[13] Another of the early enthusiasts of the game was King Charles V of France, who had a court set up at the Louvre Palace.[14]\nThe word tennis probably comes from the French term tenez, which can be translated as \"hold!\", \"receive!\" or \"take!\", an interjection used as a call from the server to his opponent.[15] It was popular in England and France, although the game was only played indoors, where the ball could be hit off the wall. Henry VIII of England was",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.3584100008010864,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "b123aed5b5927d807d0d197ffef28ffc15fff40908075ea7bef03a8f58312aeb",
+  "seconds": 0.022715000086463988
+}

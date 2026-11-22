@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual foi o atleta mais velho a ganhar uma medalha olímpica e qual a sua idade?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e2f9b07472a61af12ede3eafa7b8147614b5092bc10af4e5f01e6f95f706eaf4",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 6535,
+      "end": 7313,
+      "text": "was Heracles who first called the Games \"Olympic\" and established the custom of holding them every four years.[19] The myth continues that after Heracles completed his twelve labours, he built the Olympic Stadium as an honour to Zeus. Following its completion, he walked in a straight line for 200 steps and called this distance a \"stadion\" (Ancient Greek: στάδιον, Latin: stadium, \"stage\"), which later became a unit of distance. The most widely accepted inception date for the Ancient Olympics is 776 BC; this is based on inscriptions, found at Olympia, listing the winners of a footrace held every four years starting in 776 BC.[2] For the first thirteen Olympics, the stadion footrace was the only event contested,[12]: 145 [21] and victory in that sprint was so valued that",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5758898854255676,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "3fff5661707386bf8cd48d011eee2e7b8a74850c53a93ebda6621424c74a171c",
+  "seconds": 0.04718200000934303
+}

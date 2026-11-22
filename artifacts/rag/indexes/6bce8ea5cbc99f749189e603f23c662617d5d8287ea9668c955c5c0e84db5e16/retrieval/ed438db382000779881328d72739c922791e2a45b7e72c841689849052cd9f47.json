@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "question": "Qual é o conceito de \"pós-modernidade\" na filosofia?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "22704b7933e94394bc61aa70008b63d7f9ddc9fdc8fafbaa8006155ecfde5b63",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 11668,
+      "end": 12487,
+      "text": "do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "cfc0f25e7a4cfe6a4a20e101c1c0349f1adc428a66a08331385923af97773954",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 108362,
+      "end": 109293,
+      "text": "on 26 December 2021. Retrieved 6 November 2023.\n- Shiraev, Eric (2010). A History of Psychology: A Global Perspective: A Global Perspective. SAGE. ISBN 978-1-4129-7383-0. Retrieved 19 July 2023.\n- Kane, Robert (2013). \"7.1 Incompatibilism\". In Sider, Theodore; Hawthorne, John; Zimmerman, Dean W. (eds.). Contemporary Debates in Metaphysics. John Wiley & Sons. ISBN 978-1-118-71232-0. Retrieved 10 November 2023.\n- Silverman, Hugh J.; Welton, Donn (1988). Postmodernism and Continental Philosophy. State University of New York Press. ISBN 978-0-88706-521-7. Retrieved 15 November 2023.\n- Simpson, John A. (2002). \"Philosophy\". Oxford English Dictionary: Version 3.0: Upgrade Version. Oxford University Press. ISBN 978-0-19-521889-3.\n- Singer, Marcus G. (1974). \"The Many Methods of Sidgwick's Ethics\". Monist. 58 (3): 420–448. doi:10.5840/monist197458326.\n- Singh, Rana P. B. (2014). \"3. Rethinking Development in India\". In Simon,",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "52b3c82a90671047091eb070e32c2a49af5617afe6fbee162370d4613a842b27",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 108810,
+      "end": 109794,
+      "text": "(1988). Postmodernism and Continental Philosophy. State University of New York Press. ISBN 978-0-88706-521-7. Retrieved 15 November 2023.\n- Simpson, John A. (2002). \"Philosophy\". Oxford English Dictionary: Version 3.0: Upgrade Version. Oxford University Press. ISBN 978-0-19-521889-3.\n- Singer, Marcus G. (1974). \"The Many Methods of Sidgwick's Ethics\". Monist. 58 (3): 420–448. doi:10.5840/monist197458326.\n- Singh, Rana P. B. (2014). \"3. Rethinking Development in India\". In Simon, David; Narman, Anders (eds.). Development as Theory and Practice: Current Perspectives on Development and Development Co-operation. Routledge. ISBN 978-1-317-87658-8. Retrieved 14 November 2023.\n- Slingerland, Edward (2007). Effortless Action: Wu-wei As Conceptual Metaphor and Spiritual Ideal in Early China. Oxford University Press. ISBN 978-0-19-987457-6. Retrieved 30 June 2023.\n- Smart, Ninian (2008). World Philosophies (Rev. 2nd ed.). Routledge. ISBN 978-0-415-41188-2.\n- Smith, David Woodruff",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "e85359f79dd44d66dc9c065b8ca63f11a953c13ca71a308017f8e05f0dfaf28e",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12063,
+      "end": 12897,
+      "text": "país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP)",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "45bbd567ff69e95e69bca80db7ffa049214179af5c459e77b2f1ca226b0ccb44",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 4493,
+      "end": 5249,
+      "text": "e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte | 1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "a1e33b9f76bcdebeedc0304dd5bd7ae0b28fd77eea9716413fa037ec65bcc877",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3220,
+      "end": 4045,
+      "text": "learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7] This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "139d2a50455a69237745649eb69108cf0ad05c150cd070a84aeebad740c33d84",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 105971,
+      "end": 106923,
+      "text": "\"Modernism: Islamic Modernism\". Encyclopedia of Religion. Macmillan Reference USA. ISBN 978-0-02-865733-2. Archived from the original on 23 November 2023. Retrieved 10 November 2023.\n- Santinello, Giovanni; Piaia, Gregorio (2010). Models of the History of Philosophy: Volume II: From Cartesian Age to Brucker. Springer Science & Business Media. ISBN 978-90-481-9507-7. Retrieved 30 June 2023.\n- Sartwell, Crispin (2022). \"Beauty\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Lead Section, 1. Objectivity and Subjectivity. Archived from the original on 26 February 2022. Retrieved 21 July 2023.\n- Sayre-McCord, Geoff (2023). \"Metaethics\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Archived from the original on 12 July 2023. Retrieved 1 November 2023.\n- Scharfstein, Ben-Ami (1998). A Comparative History of World Philosophy: From the Upanishads to Kant. State University",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "edf19efd67ce377b2a53500760d8987f3f661231442b373890110b1afc985feb",
+  "seconds": 0.08194849989376962
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Diga uma diferença entre a igreja Catolica  e a Envagelica?",
+    "index": "6b5a81d22cb17bc10b704e953fa67fca186468ffe617aad1018c0e883983aa90",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "33a56c80b23110a3622b3c91cc712ea6d74b2a1e520c49f146f125beae734e47",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 1619,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5006316304206848,
+      "rank": 1
+    },
+    {
+      "id": "f2e69c0f508d2a8a22a162db89fe39fcea30ed9d2d19fe26d6de96349d9814fd",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 13143,
+      "end": 14685,
+      "text": "can embody multiple meanings and functions. For example, Easter begins with the resurrection of Jesus, followed by a liminal period, and ends with rebirth[clarification needed]. Carnival reverses this as King Carnival comes to life, and a liminal period follows before his death. Both feasts are calculated by the lunar calendar. Both Jesus and King Carnival may be seen as expiatory figures who make a gift to the people with their deaths. In the case of Jesus, the gift is eternal life in heaven, and in the case of King Carnival, the acknowledgement that death is a necessary part of the cycle of life.[45]\nHoly Week processions in Spain include crowds who vociferously insult the figure of Jesus. Irreverence, parody, degradation, and laughter at a tragicomic effigy of God can be seen as intensifications of the sacred order.[46] In 1466, in festivities sponsored by Pope Paul II, Jews were forced to race naked through the streets of the city of Rome. Clement IX stopped these practices and in their place assessed a heavy tax on the Jews to help pay for the costs of the city's Carnival celebrations.[47]\nSome of the best-known traditions, including carnal parades and masquerade balls, were first recorded in medieval Italy. The Carnival of Venice was, for a long time, the most famous Carnival (although Napoleon abolished it in 1797 and only in 1979 was the tradition restored). From Italy, Carnival traditions spread to Spain, Portugal, and France, and from France to New France in North America. From Spain and Portugal, it spread",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.48551326990127563,
+      "rank": 2
+    },
+    {
+      "id": "b60a33d0ff225e51efd72fe66f77e4accfaf9ac86cf561679a9b6d050b81fe60",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 6573,
+      "end": 8185,
+      "text": "of pre-Christian cult, there is in fact no evidence that they existed much before 1200.\"[31] Because Lent was a period of fasting, \"Carnival therefore represented a last period of feasting and celebration before the spiritual rigors of Lent.\"[30] Meat was plentiful during this part of the Christian calendar and it was consumed during Carnival as people abstained from meat consumption during the following liturgical season, Lent.[30] This strong opposition between Lent and Carnival was reflected in medieval literary culture, notably in the 13th century French poem La bataille de Caresme et de Charnage (The Fight Between Carnival and Lent), which stages an allegorical conflict between festive excess and lenten austerity.\nDuring Carnival, also known as Shrovetide, people confessed (shrived) their sins in preparation for Lent as well. Shakespeare's 1601 play The Merchant of Venice mentions Christians who painted their faces to celebrate the season:\nWhat, are there masques? Hear you me, Jessica:\nLock up my doors, and when you hear the drum\nAnd the vile squealing of the wry-neck'd fife,\nClamber not you up to the casements then,\nNor thrust your head into the public street\nTo gaze on Christian fools with varnish'd faces.[32]\nTraditionally, a Carnival feast was the last opportunity for common people to eat well, as there was typically a food shortage at the end of the winter as stores ran out. Until spring produce was available, people were limited to the minimum necessary meals during this period. On what nowadays is called vastenavond (the days before fasting), all the remaining winter stores",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.48339855670928955,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "5af0b2c40089ee38d7be221c6bc2e9c5e265baa03b19eabae54e3b318d863490",
+  "seconds": 0.06957759999204427
+}

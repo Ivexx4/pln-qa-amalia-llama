@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Como se designa um programa que aparenta ser legítimo, mas executa ações maliciosas quando instalado?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b7a41e12979c5635a599d7492600ab20322b34714ad9288065eaf75af9e5df3c",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 9027,
+      "end": 12356,
+      "text": "program \"intentionally written to harm a computer system or its users.\"[22] Once present on a computer, it can leak sensitive details such as personal information, business information and passwords, can give control of the system to the attacker, and can corrupt or delete data permanently.[23][24]\nTypes of malware\n[edit]\n- Viruses are a specific type of malware, and are normally a malicious code that hijacks software with the intention to \"do damage and spread copies of itself.\" Copies are made with the aim of spreading to other programs on a computer.[22]\n- Worms are similar to viruses, however viruses can only function when a user runs (opens) a compromised program. Worms are self-replicating malware that spread between programs, apps and devices without the need for human interaction.[22]\n- Trojan horses are programs that pretend to be helpful or hide themselves within desired or legitimate software to \"trick users into installing them.\" Once installed, a RAT (Remote Access Trojan) can create a secret backdoor on the affected device to cause damage.[22]\n- Spyware is a type of malware that secretly gathers information from an infected computer and transmits the sensitive information back to the attacker. One of the most common forms of spyware is keyloggers, which record all of a user's keyboard inputs/keystrokes, to \"allow hackers to harvest usernames, passwords, bank account and credit card numbers.\"[22]\n- Scareware, as the name suggests, is a form of malware that uses social engineering (manipulation) to scare, shock, trigger anxiety, or suggest the perception of a threat in order to manipulate users into buying or installing unwanted software. These attacks often begin with a \"sudden pop-up with an urgent message, usually warning the user that they've broken the law or their device has a virus.\"[22]\n- Ransomware is when malware installs itself onto a victim's machine, encrypts their files, and then turns around and demands a ransom (usually in Bitcoin or other cryptocurrencies) to return that data to the user.\nMan-in-the-middle attacks\n[edit]\nMan-in-the-middle attacks (MITM) involve a malicious attacker trying to intercept, surveil or modify communications between two parties by spoofing one or both party's identities and injecting themselves in-between.[25] Types of MITM attacks include:\n- IP address spoofing is where the attacker hijacks routing protocols to reroute the targets traffic to a vulnerable network node for traffic interception or injection.\n- Message spoofing (via email, SMS or OTT messaging) is where the attacker spoofs the identity or carrier service while the target is using messaging protocols like email, SMS or OTT (IP-based) messaging apps. The attacker can then monitor conversations, launch social attacks or trigger zero-day-vulnerabilities to allow for further attacks.\n- WiFi SSID spoofing is where the attacker simulates a Wi-Fi base station SSID to capture and modify internet traffic and transactions. The attacker can also use local network addressing and reduced network defenses to penetrate the target's firewall by breaching known vulnerabilities. Sometimes known as a Pineapple attack thanks to a popular device. See also Malicious association.\n- DNS spoofing is where attackers hijack domain name assignments to redirect traffic to systems",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.6256617307662964,
+      "rank": 1
+    },
+    {
+      "id": "c477972e7873e1326d370f34c607e5309d12bf48e52a8cb9dd878b07220614ec",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 6104,
+      "end": 9431,
+      "text": "To understand why attackers may carry out these attacks, see the 'attacker motivation' section.\nPhysical access attacks\n[edit]\nA direct-access attack is when an unauthorized user (an attacker) gains physical access to a computer, typically to copy data from it or steal information.[17] Attackers may also compromise security by making operating system modifications, installing software worms, keyloggers, covert listening devices or using wireless microphones. Even when the system is protected by standard security measures, these may be bypassed by booting another operating system or tool from a CD-ROM or other bootable media. Disk encryption and the Trusted Platform Module standard are designed to prevent these attacks.\nDirect service attackers are related in concept to direct memory attacks which allow an attacker to gain direct access to a computer's memory.[18] The attacks \"take advantage of a feature of modern computers that allows certain devices, such as external hard drives, graphics cards, or network cards, to access the computer's memory directly.\"[18]\nEavesdropping\n[edit]\nEavesdropping is the act of surreptitiously listening to a private computer conversation (communication), usually between hosts on a network. It typically occurs when a user connects to a network where traffic is not secured or encrypted and sends sensitive business data to a colleague, which, when listened to by an attacker, could be exploited.[19] Data transmitted across an open network can be intercepted by an attacker using various methods.\nUnlike malware, direct-access attacks, or other forms of cyberattacks, eavesdropping attacks are unlikely to negatively affect the performance of networks or devices, making them difficult to notice.[19] In fact, \"the attacker does not need to have any ongoing connection to the software at all. The attacker can insert the software onto a compromised device, perhaps by direct insertion or perhaps by a virus or other malware, and then come back some time later to retrieve any data that is found or trigger the software to send the data at some determined time.\"[20]\nUsing a virtual private network (VPN), which encrypts data between two points, is one of the most common forms of protection against eavesdropping. Using the best form of encryption possible for wireless networks is best practice, as well as using HTTPS instead of an unencrypted HTTP.[21]\nPrograms such as Carnivore and NarusInSight have been used by the Federal Bureau of Investigation (FBI) and the NSA to eavesdrop on the systems of internet service providers. Even machines that operate as a closed system (i.e., with no contact with the outside world) can be eavesdropped upon by monitoring the faint electromagnetic transmissions generated by the hardware. TEMPEST is a specification by the NSA referring to these attacks.\nMalware\n[edit]\nMalicious software (malware) is any software code or computer program \"intentionally written to harm a computer system or its users.\"[22] Once present on a computer, it can leak sensitive details such as personal information, business information and passwords, can give control of the system to the attacker, and can corrupt or delete data permanently.[23][24]\nTypes of malware\n[edit]\n- Viruses are a specific type of malware, and are normally a malicious code that",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.574787437915802,
+      "rank": 2
+    },
+    {
+      "id": "af4ad8f9953ef15bbaffb84cda550f60ed39025536f5a88d9e36183a1a5e19d9",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 88575,
+      "end": 91849,
+      "text": "(malware).\n- Applications are executable code, so general corporate practice is to restrict or block users the power to install them; to install them only when there is a demonstrated need (e.g. software needed to perform assignments); to install only those which are known to be reputable (preferably with access to the computer code used to create the application), and to reduce the attack surface by installing as few as possible. They are typically run with least privilege, with a robust process in place to identify, test and install any released security patches or updates for them.\n- For example, programs can be installed into an individual user's account, which limits the program's potential access, as well as being a means control which users have specific exceptions to policy. In Linux, FreeBSD, OpenBSD, and other Unix-like operating systems there is an option to further restrict an application using chroot or other means of restricting the application to its own 'sandbox'. For example. Linux provides namespaces, and Cgroups to further restrict the access of an application to system resources.\n- Generalized security frameworks such as SELinux or AppArmor help administrators control access.\n- Java and other languages which compile to Java byte code and run in the Java virtual machine can have their access to other applications controlled at the virtual machine level.\n- Some software can be run in software containers which can even provide their own set of system libraries, limiting the software's, or anyone controlling it, access to the server's versions of the libraries.\n- Authentication techniques can be used to ensure that communication end-points are who they say they are.\n- Automated theorem proving and other verification tools can be used to enable critical algorithms and code used in secure systems to be mathematically proven to meet their specifications.\n- Backups are one or more copies kept of important computer files. Typically, multiple copies will be kept at different locations so that if a copy is stolen or damaged, other copies will still exist.\n- Capability and access control list techniques can be used to ensure privilege separation and mandatory access control. Capabilities vs. ACLs discusses their use.\n- Chain of trust techniques can be used to attempt to ensure that all software loaded has been certified as authentic by the system's designers.\n- Confidentiality is the nondisclosure of information except to another authorized person.[306]\n- Cryptographic techniques can be used to defend data in transit between systems, reducing the probability that the data exchange between systems can be intercepted or modified.\n- Cyber attribution, is an attribution of cybercrime, i.e., finding who perpetrated a cyberattack.\n- Cyberwarfare is an Internet-based conflict that involves politically motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n- Data integrity is the accuracy and consistency of stored data, indicated by an absence of any alteration in data between two updates of a data record.[307]\n- Encryption is used to protect",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.541953444480896,
+      "rank": 3
+    },
+    {
+      "id": "dbc864d301e3f90a352e5c46f70d5e7606cf0ed23b838ceefb67459f93c94256",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 17881,
+      "end": 21256,
+      "text": "which aims to study how social elements influence security changes and vice-versa.[37][38][39]\nIn early 2016, the FBI reported that such business email compromise (BEC) scams had cost US businesses more than $2 billion in about two years.[40]\nIn May 2016, the Milwaukee Bucks NBA team was the victim of this type of cyber scam with a perpetrator impersonating the team's president Peter Feigin, resulting in the handover of all the team's employees' 2015 W-2 tax forms.[41]\nSpoofing\n[edit]\nSpoofing is an act of pretending to be a valid entity through the falsification of data (such as an IP address or username), in order to gain access to information or resources that one is otherwise unauthorized to obtain. Spoofing is closely related to phishing.[42][43] There are several types of spoofing, including:\n- Email spoofing is where an attacker forges the sending (From, or source) address of an email.\n- IP address spoofing, where an attacker alters the source IP address in a network packet to hide their identity or impersonate another computing system.\n- MAC spoofing, where an attacker modifies the Media Access Control (MAC) address of their network interface controller to obscure their identity, or to pose as another.\n- Biometric spoofing, where an attacker produces a fake biometric sample to pose as another user.[44]\n- Address Resolution Protocol (ARP) spoofing, where an attacker sends spoofed address resolution protocol onto a local area network to associate their Media Access Control address with a different host's IP address. This causes data to be sent to the attacker rather than the intended host.\nTampering\n[edit]\nTampering describes a malicious modification or alteration of data. It is an intentional but unauthorized act resulting in the modification of a system, components of systems, its intended behavior, or data. So-called Evil Maid attacks and security services planting of surveillance capability into routers are examples.[45]\nHTML smuggling\n[edit]\nHTML smuggling allows an attacker to smuggle a malicious code inside a particular HTML or web page.[46] HTML files can carry payloads concealed as benign, inert data in order to defeat content filters. These payloads can be reconstructed on the other side of the filter.[47]\nWhen a target user opens the HTML, the malicious code is activated; the web browser then decodes the script, which then unleashes the malware onto the target's device.[46]\nInformation security practices\n[edit]\nInformation security (InfoSec) and cybersecurity are closely related but not identical. While cybersecurity addresses external and malicious threats related to the exposure to the internet, information security also covers internal policies, roles, and controls. Employee behavior can have a big impact on information security in organizations. Cultural concepts can help different segments of the organization work effectively or work against effectiveness toward information security within an organization. Information security culture is the \"...totality of patterns of behavior in an organization that contributes to the protection of information of all kinds.\"[48]\nAndersson and Reimers (2014) found that employees often do not see themselves as part of their organization's information security effort and often take actions that impede organizational changes.[49] Indeed, the Verizon Data Breach",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5169404745101929,
+      "rank": 4
+    },
+    {
+      "id": "5e0d2d07a00fabcc0cc8605532b24699e4bd8898decd8c37797dbdea152ef216",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 11929,
+      "end": 15331,
+      "text": "a Wi-Fi base station SSID to capture and modify internet traffic and transactions. The attacker can also use local network addressing and reduced network defenses to penetrate the target's firewall by breaching known vulnerabilities. Sometimes known as a Pineapple attack thanks to a popular device. See also Malicious association.\n- DNS spoofing is where attackers hijack domain name assignments to redirect traffic to systems under the attackers' control, in order to surveil traffic or launch other attacks.\n- SSL hijacking, typically coupled with another media-level MITM attack, is where the attacker spoofs the SSL authentication and encryption protocol by way of Certificate Authority injection in order to decrypt, surveil and modify traffic. See also TLS interception[25]\nMulti-vector, polymorphic attacks\n[edit]\nSurfacing in 2017, a new class of multi-vector,[26] polymorphic[27] cyber threats combine several types of attacks and change form to avoid cybersecurity controls as they spread.\nMulti-vector polymorphic attacks, as the name describes, are both multi-vectored and polymorphic.[28] Firstly, they are a singular attack that involves multiple methods of attack. In this sense, they are \"multi-vectored\" (i.e. the attack can use multiple means of propagation such as via the Web, email and applications). However, they are also multi-staged, meaning that \"they can infiltrate networks and move laterally inside the network.\"[28] The attacks can be polymorphic, meaning that the cyberattacks used such as viruses, worms or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card details directly from users by deceiving the users.[29] Phishing is typically carried out by email spoofing, instant messaging, text message, or on a phone call. They often direct users to enter details at a fake website whose look and feel are almost identical to the legitimate one.[30] The fake website often asks for personal information, such as login details and passwords. This information can then be used to gain access to the individual's real account on the real website.\nPreying on a victim's trust, phishing can be classified as a form of social engineering. Attackers can use creative ways to gain access to real accounts. A common scam is for attackers to send fake electronic invoices[31] to individuals showing that they recently purchased music, apps, or others, and instructing them to click on a link if the purchases were not authorized. A more strategic type of phishing is spear-phishing which leverages personal or organization-specific details to make the attacker appear like a trusted source. Spear-phishing attacks target specific individuals, rather than the broad net cast by phishing attempts.[32]\nPrivilege escalation\n[edit]\nPrivilege escalation describes a situation where an attacker with limited access is able, without authorization, to elevate their privileges or access level.[33] For example, a standard computer user may be able to exploit a vulnerability in the system to gain access to restricted data; or even become root and have full unrestricted access to a system. The severity of attacks can range from attacks simply sending an unsolicited email to a ransomware attack on large",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.50240558385849,
+      "rank": 5
+    },
+    {
+      "id": "a623fa91e5add5839222b4c8a81b3117413ef426d44f461e762b5a4f410756d8",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 3134,
+      "end": 6566,
+      "text": "with £500,000 or more in annual income (56%).\"[12] Yet, although medium or large businesses are more often the target, small and midsize businesses (SMBs) have become increasingly vulnerable as they often \"do not have advanced tools to defend the business\" .[11] SMBs are most likely to be affected by malware, ransomware, phishing, man-in-the-middle attacks, and Denial-of Service (DoS) Attacks.[11]\nDomestic internet users are most likely to be affected by untargeted cyberattacks.[13] These are where attackers indiscriminately target as many devices, services, or users as possible. They do this using techniques that take advantage of the openness of the Internet. These strategies mostly include phishing, ransomware, water holing and scanning.[13]\nTo secure a computer system, it is important to understand the attacks that can be made against it, and these threats can typically be classified into one of the following categories:\nBackdoor\n[edit]\nA backdoor in a computer system, a cryptosystem or an algorithm, is any secret method of bypassing normal authentication or security controls. These weaknesses may exist for many reasons, including original design or poor configuration.[14] Due to the nature of backdoors, they are of greater concern to companies and databases as opposed to individuals.\nBackdoors may be added by an authorized party to allow some legitimate access or by an attacker for malicious reasons. Criminals often use malware to install backdoors, giving them remote administrative access to a system.[15] Once they have access, cybercriminals can \"modify files, steal personal information, install unwanted software, and even take control of the entire computer.\"[15]\nBackdoors can be difficult to detect, as they often remain hidden within source code or system firmware and may require intimate knowledge of the operating system to identify.\nDenial-of-service attack\n[edit]\nDenial-of-service attacks (DoS) are designed to make a machine or network resource unavailable to its intended users.[16] Attackers can deny service to individual victims, such as by deliberately entering an incorrect password enough consecutive times to cause the victim's account to be locked, or they may overload the capabilities of a machine or network and block all users at once. While a network attack from a single IP address can be blocked by adding a new firewall rule, many forms of distributed denial-of-service (DDoS) attacks are possible, where the attack comes from a large number of points. In this case, defending against these attacks is much more difficult. Such attacks can originate from the zombie computers of a botnet or from a range of other possible techniques, including distributed reflective denial-of-service (DRDoS), where innocent systems are fooled into sending traffic to the victim.[16] With such attacks, the amplification factor makes the attack easier for the attacker because they have to use little bandwidth themselves. To understand why attackers may carry out these attacks, see the 'attacker motivation' section.\nPhysical access attacks\n[edit]\nA direct-access attack is when an unauthorized user (an attacker) gains physical access to a computer, typically to copy data from it or steal information.[17] Attackers may also compromise security by making operating system modifications, installing software worms, keyloggers, covert listening devices or using wireless microphones.",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4982258677482605,
+      "rank": 6
+    },
+    {
+      "id": "d57875f98b69b3303ed5a27350bc4b552e1512e69c5d90602c3ee03deffd60af",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 91429,
+      "end": 94646,
+      "text": "motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n- Data integrity is the accuracy and consistency of stored data, indicated by an absence of any alteration in data between two updates of a data record.[307]\n- Encryption is used to protect the confidentiality of a message. Cryptographically secure ciphers are designed to make any practical attempt of breaking them infeasible. Symmetric-key ciphers are suitable for bulk encryption using shared keys, and public-key encryption using digital certificates can provide a practical solution for the problem of securely communicating when no key is shared in advance.\n- Endpoint security software aids networks in preventing malware infection and data theft at network entry points made vulnerable by the prevalence of potentially infected devices such as laptops, mobile devices, and USB drives.[308]\n- Firewalls serve as a gatekeeper system between networks, allowing only traffic that matches defined rules. They often include detailed logging, and may include intrusion detection and intrusion prevention features. They are near-universal between company local area networks and the Internet, but can also be used internally to impose traffic rules between networks if network segmentation is configured.\n- A hacker is someone who seeks to breach defenses and exploit weaknesses in a computer system or network.\n- Honey pots are computers that are intentionally left vulnerable to attack by crackers. They can be used to catch crackers and to identify their techniques.\n- Intrusion-detection systems are devices or software applications that monitor networks or systems for malicious activity or policy violations.\n- A microkernel is an approach to operating system design which has only the near-minimum amount of code running at the most privileged level – and runs other elements of the operating system such as device drivers, protocol stacks and file systems, in the safer, less privileged user space.\n- Pinging. The standard ping application can be used to test if an IP address is in use. If it is, attackers may then try a port scan to detect which services are exposed.\n- A port scan is used to probe an IP address for open ports to identify accessible network services and applications.\n- A key logger is spyware that silently captures and stores each keystroke that a user types on the computer's keyboard.\n- Social engineering is the use of deception to manipulate individuals to breach security.\n- Logic bombs is a type of malware added to a legitimate program that lies dormant until it is triggered by a specific event.\n- A unikernel is a computer program that runs on a minimalistic operating system where a single application is allowed to run (as opposed to a general purpose operating system where many applications can run at the same time). This approach to minimizing the attack surface is adopted mostly in cloud environments where software is deployed in virtual machines.\n- Zero trust security means that no one is trusted by default from inside or outside the",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4934108853340149,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "e670dce6ec3da4cbb5ec7e4aed6d15b0306c6f7d08ed44e505f63e8f14842dc1",
+  "seconds": 0.055671699927188456
+}

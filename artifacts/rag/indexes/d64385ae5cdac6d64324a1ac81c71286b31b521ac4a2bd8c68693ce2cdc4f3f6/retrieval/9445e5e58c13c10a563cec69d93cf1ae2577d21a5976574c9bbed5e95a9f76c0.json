@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Em que país nasceu Gustav Klimt?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "3029b7624794dcfab5a5c0b9a76c914e922d50ec684f17af8745dcd7e2a0ae5d",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 1250,
+      "end": 2033,
+      "text": "Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan university town.[1]\nKant was born into an artisan family of modest means. His father was a master harness maker, and his mother was the daughter of a harness maker, though she was better educated than most women of her social class. Kant’s family was never destitute, but his father’s trade was in decline during Kant’s youth and his parents at times had to rely",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.562960147857666,
+      "rank": 1
+    },
+    {
+      "id": "b7fcf2e182cc5346f96056405ac3abd74aee4fc339798f3af94a900bb78b3cd0",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 653,
+      "end": 1452,
+      "text": "of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore, scientific knowledge, morality, and religious belief are mutually consistent and secure because they all rest on the same foundation of human autonomy, which is also the final end of nature according to the teleological worldview of reflecting judgment that Kant introduces to unify the theoretical and practical parts of his philosophical system.\n1. Life and works\nImmanuel Kant was born April 22, 1724 in Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5444709658622742,
+      "rank": 2
+    },
+    {
+      "id": "55af0534f8e87a14297fd2e380e4708204d7105f44fc66767b2c092b49b7bf37",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 72580,
+      "end": 73439,
+      "text": "that dominated much of the avant-garde art being made in Western, Eastern and Northern Europe. Expressionist works were painted largely between World War I and World War II, mostly in France, Germany, Norway, Russia, Belgium, and Austria. Expressionist artists are related to both Surrealism and Symbolism and are each uniquely and somewhat eccentrically personal. Fauvism, Die Brücke, and Der Blaue Reiter are three of the best known groups of Expressionist and Symbolist painters.[74]\nArtists as interesting and diverse as Marc Chagall, whose painting I and the Village, (above) tells an autobiographical story that examines the relationship between the artist and his origins, with a lexicon of artistic Symbolism. Gustav Klimt, Egon Schiele, Edvard Munch, Emil Nolde, Chaïm Soutine, James Ensor, Oskar Kokoschka, Ernst Ludwig Kirchner, Max Beckmann, Franz",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.43139368295669556,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "c047400dbd9404d21ef1c5498262d3d2d7ee2b68ad7ff6c0867dcabe0f7e004c",
+  "seconds": 0.10367510002106428
+}

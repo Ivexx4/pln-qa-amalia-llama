@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é o primeiro princípio na obra \"Uma Teoria da Justiça\" de John Rawls?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "07bdba9104c8d22026b60c651023cea890b8e9f701ee47ed054361e1051c9aae",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 80214,
+      "end": 81735,
+      "text": "Summa Theologiae Thomas states his position on the nature of the soul; defining it as \"the first principle of life\".[210] The soul is not corporeal, or a body; it is the act of a body. Because the intellect is incorporeal, it does not use the bodily organs, as \"the operation of anything follows the mode of its being\".[211]\nAccording to Thomas, the soul is not matter, not even incorporeal or spiritual matter. If it were, it would not be able to understand universals, which are immaterial. A receiver receives things according to the receiver's own nature, so for the soul (receiver) to understand (receive) universals, it must have the same nature as universals. Yet, any substance that understands universals may not be a matter-form composite. So, humans have rational souls, which are abstract forms independent of the body. But a human being is one existing, single material substance that comes from body and soul: that is what Thomas means when he writes that \"something one in nature can be formed from an intellectual substance and a body\", and \"a thing one in nature does not result from two permanent entities unless one has the character of substantial form and the other of matter.\"[212]\nEconomics\n[edit]\nThomas addressed most economic questions within the framework of justice, which he contended was the highest of the moral virtues.[213] He says that justice is \"a habit whereby man renders to each his due by a constant and perpetual will.\"[214] He argued that this concept of justice has its roots in",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5587050914764404,
+      "rank": 1
+    },
+    {
+      "id": "45803b318e97f6ee858bc5764436107ec11b7e9206e72f9062286a23761d6bc2",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 66741,
+      "end": 68337,
+      "text": "to its act.\"[180] However, he believed that human beings have the natural capacity to know many things without special divine revelation, even though such revelation occurs from time to time, \"especially in regard to such (truths) as pertain to faith.\"[181] But this is the light that is given to man by God according to man's nature:\nNow every form bestowed on created things by God has power for a determined act[uality], which it can bring about in proportion to its own proper endowment; and beyond which it is powerless, except by a superadded form, as water can only heat when heated by the fire. And thus the human understanding has a form, viz. intelligible light, which of itself is sufficient for knowing certain intelligible things, viz. those we can come to know through the senses.[181]\nEthics\n[edit]\nThomas was aware that the Albigensians and the Waldensians challenged moral precepts concerning marriage and ownership of private property and that challenges could ultimately be resolved only by logical arguments based on self-evident norms. He accordingly argued, in the Summa Theologiae, that just as the first principle of demonstration is the self-evident principle of noncontradiction (\"the same thing cannot be affirmed and denied at the same time\"), the first principle of action is the self-evident Bonum precept (\"good is to be done and pursued and evil avoided\").[182]\nThis natural law precept prescribes doing and pursuing what reason knows is good while avoiding evil. Reason knows what is objectively good because good is naturally beneficial and evil is the contrary.",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5577770471572876,
+      "rank": 2
+    },
+    {
+      "id": "f5b958f0688b848063aad79d8a0f20849f92e613ff4e21dd62da858d70ec6556",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 70920,
+      "end": 72440,
+      "text": "object of the theological virtues is God Himself, Who is the last end of all, as surpassing the knowledge of our reason. On the other hand, the object of the intellectual and moral virtues is something comprehensible to human reason. Therefore the theological virtues are specifically distinct from the moral and intellectual virtues.[190]\nThomas Aquinas wrote \"[Greed] is a sin against God, just as all mortal sins, in as much as man condemns things eternal for the sake of temporal things.\"[191]\nFurthermore, in his Treatise on Law, Thomas distinguished four kinds of law: eternal, natural, human, and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5514963269233704,
+      "rank": 3
+    },
+    {
+      "id": "4d0a734aa56fa75636952a42380125191f311078185d5762a75fc35149fd1f14",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 68135,
+      "end": 69725,
+      "text": "This natural law precept prescribes doing and pursuing what reason knows is good while avoiding evil. Reason knows what is objectively good because good is naturally beneficial and evil is the contrary. To explain goods that are naturally self-evident, Thomas divides them into three categories: substantial goods of self-preservation desired by all; the goods common to both animals and humans, such as procreation and education of offspring; and goods characteristic of rational and intellectual beings, such as living in community and pursuing the truth about God.[183]\nTo will such natural goods to oneself and to others is to love. Accordingly, Thomas states that the love precept obligating loving God and neighbour are \"the first general principles of the natural law, and are self-evident to human reason, either through nature or through faith. Wherefore all the precepts of the decalogue are referred to these, as conclusions to general principles.\"[184][185]\nTo so focus on lovingly willing good is to focus natural law on acting virtuously. In his Summa Theologiae, Thomas wrote:\nVirtue denotes a certain perfection of a power. Now a thing's perfection is considered chiefly in regard to its end. But the end of power is act. Wherefore power is said to be perfect, according as it is determinate to its act.[186]\nThomas emphasized that \"Synderesis is said to be the law of our mind, because it is a habit containing the precepts of the natural law, which are the first principles of human actions.\"[187][188]\nAccording to Thomas,\nall acts of virtue are prescribed by the natural",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5322238802909851,
+      "rank": 4
+    },
+    {
+      "id": "19fb38fa749d522bcfd3bb688ecdbd38c480c13dbfe65d70cd1becb0c70a6ec1",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 81557,
+      "end": 83090,
+      "text": "virtues.[213] He says that justice is \"a habit whereby man renders to each his due by a constant and perpetual will.\"[214] He argued that this concept of justice has its roots in natural law. Joseph Schumpeter, in his History of Economic Analysis, concluded that \"All the economic questions put together matters less to him than did the smallest point of theological or philosophical doctrine, and it is only where economic phenomena raise questions of moral theology that he touches upon them at all.\"[215]\nModern Western views concerning capitalism, unfair labor practice, living wage, price gouging, monopolies, fair trade practices, and predatory pricing, inter alia, are remnants of the inculcation of Aquinas' interpretation of natural moral law.[216]\nJust price\n[edit]\nThomas Aquinas distinguished the just, or natural, price of a good from that price which manipulates another party. He determines the just price from a number of things. First, the just price must be relative to the worth of the good. Thomas held that the price of a good measures its quality: \"the quality of a thing that comes into human use is measured by the price given for it\".[217] The price of a good, measured by its worth, is determined by its usefulness to man. This worth is subjective because each good has a different level of usefulness to every man. The price should reflect the current value of a good according to its usefulness to man. \"Gold and silver are costly not only on account of the usefulness of the vessels and other like things",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5272557139396667,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "8fd50f66cf98e9a512841698ce297ce28926ad4bbe699991be34bc53398d4031",
+  "seconds": 0.01531250006519258
+}

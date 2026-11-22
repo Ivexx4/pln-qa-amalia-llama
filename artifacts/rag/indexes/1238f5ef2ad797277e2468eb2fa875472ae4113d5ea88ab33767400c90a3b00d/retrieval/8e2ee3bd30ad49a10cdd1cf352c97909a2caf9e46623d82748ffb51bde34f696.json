@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "question": "Qual a diferença entre a antropologia e pneumatologia?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1fe7e1f16d80411be6a26f27dbd281d9bb90aa080f954fb3a763a59b4936f544",
+      "document": "d1c97bf3608f37e44605ce0dcb3cbe7f810b3e65cc19c44753dd89418ebc3e92",
+      "section": 0,
+      "start": 0,
+      "end": 798,
+      "text": "1.1 Overview of Anatomy and Physiology\nLearning Objectives\nBy the end of this section, you will be able to:\n- Compare and contrast anatomy and physiology, including their specializations and methods of study\n- Discuss the fundamental relationship between anatomy and physiology\nHuman anatomy is the scientific study of the body’s structures. Some of these structures are very small and can only be observed and analyzed with the assistance of a microscope. Other larger structures can readily be seen, manipulated, measured, and weighed. The word “anatomy” comes from a Greek root that means “to cut apart.” Human anatomy was first studied by observing the exterior of the body and observing the wounds of soldiers and other injuries. Later, physicians were allowed to dissect bodies of the dead to",
+      "title": "Overview of Anatomy and Physiology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-openstax",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "title": "Overview of Anatomy and Physiology",
+          "language": "en",
+          "author": "OpenStax",
+          "license": "Consultar a licença da edição",
+          "specialist": true,
+          "location": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "retrieved_at": "2026-11-21T11:48:20.253135+00:00",
+          "raw_sha256": "6744da90284a0148aaad68a4278cc87f76491377d9832130a6acd696e03b6da1"
+        }
+      ],
+      "score": 0.4727780222892761,
+      "rank": 1
+    },
+    {
+      "id": "55b83cf7ffb3aee22a18b2fc9d007d461215e80f5253397f5b9af46ffddf77fd",
+      "document": "d1c97bf3608f37e44605ce0dcb3cbe7f810b3e65cc19c44753dd89418ebc3e92",
+      "section": 0,
+      "start": 2448,
+      "end": 3234,
+      "text": "blood vessels, and other structures work together to serve a particular body region. In contrast, systemic anatomy is the study of the structures that make up a discrete body system—that is, a group of structures that work together to perform a unique body function. For example, a systemic anatomical study of the muscular system would consider all of the skeletal muscles of the body.\nWhereas anatomy is about structure, physiology is about function. Human physiology is the scientific study of the chemistry and physics of the structures of the body and the ways in which they work together to support the functions of life. Much of the study of physiology centers on the body’s tendency toward homeostasis. Homeostasis is the state of steady internal conditions maintained by living",
+      "title": "Overview of Anatomy and Physiology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-openstax",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "title": "Overview of Anatomy and Physiology",
+          "language": "en",
+          "author": "OpenStax",
+          "license": "Consultar a licença da edição",
+          "specialist": true,
+          "location": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "retrieved_at": "2026-11-21T11:48:20.253135+00:00",
+          "raw_sha256": "6744da90284a0148aaad68a4278cc87f76491377d9832130a6acd696e03b6da1"
+        }
+      ],
+      "score": 0.46731770038604736,
+      "rank": 2
+    },
+    {
+      "id": "72bc6a45e0b36754ce58f1fabc5bc763fdbf159e590fb102234c825d30661715",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 23942,
+      "end": 24840,
+      "text": "categories may be misinterpreted, leading to disputes.[63] The most contentious disputes are between fine art and erotic images, which define the legal distinction of which images are permitted or prohibited.\nHistory of anatomy\n[edit]\nIn Ancient Greece, the Hippocratic Corpus described the anatomy of the skeleton and muscles.[64] The 2nd century physician Galen of Pergamum compiled classical knowledge of anatomy into a text that was used throughout the Middle Ages.[65] In the Renaissance, Andreas Vesalius (1514–1564) pioneered the modern study of human anatomy by dissection, writing the influential book De humani corporis fabrica.[66][67] Anatomy advanced further with the invention of the microscope and the study of the cellular structure of tissues and organs.[68] Modern anatomy uses techniques such as magnetic resonance imaging, computed tomography, fluoroscopy and ultrasound imaging",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.43234604597091675,
+      "rank": 3
+    },
+    {
+      "id": "2d61036e61e8f33b1383e8fad9d1c5797484433eb4ce225727ebea0e3dd4d1ba",
+      "document": "d1c97bf3608f37e44605ce0dcb3cbe7f810b3e65cc19c44753dd89418ebc3e92",
+      "section": 0,
+      "start": 1632,
+      "end": 2447,
+      "text": "is the study of structures that can be observed only with the use of a microscope or other magnification devices (Figure 1.2 b). Microscopic anatomy includes cytology, the study of cells and histology, the study of tissues. As the technology of microscopes has advanced, anatomists have been able to observe smaller and smaller structures of the body, from slices of large structures like the heart, to the three-dimensional structures of large molecules in the body.\nAnatomists take two general approaches to the study of the body’s structures: regional and systemic. Regional anatomy is the study of the interrelationships of all of the structures in a specific body region, such as the abdomen. Studying regional anatomy helps us appreciate the interrelationships of body structures, such as how muscles, nerves,",
+      "title": "Overview of Anatomy and Physiology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-openstax",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "title": "Overview of Anatomy and Physiology",
+          "language": "en",
+          "author": "OpenStax",
+          "license": "Consultar a licença da edição",
+          "specialist": true,
+          "location": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "retrieved_at": "2026-11-21T11:48:20.253135+00:00",
+          "raw_sha256": "6744da90284a0148aaad68a4278cc87f76491377d9832130a6acd696e03b6da1"
+        }
+      ],
+      "score": 0.4315077066421509,
+      "rank": 4
+    },
+    {
+      "id": "6ec10bef1d6b37297c41e43741b7ff73d4ca31cba547daf87bc48ba9006623a0",
+      "document": "d1c97bf3608f37e44605ce0dcb3cbe7f810b3e65cc19c44753dd89418ebc3e92",
+      "section": 0,
+      "start": 799,
+      "end": 1631,
+      "text": "augment their knowledge. When a body is dissected, its structures are cut apart in order to observe their physical attributes and their relationships to one another. Dissection is still used in medical schools, anatomy courses, and in pathology labs. In order to observe structures in living people, however, a number of imaging techniques have been developed. These techniques allow clinicians to visualize structures inside the living body such as a cancerous tumor or a fractured bone.\nLike most scientific disciplines, anatomy has areas of specialization. Gross anatomy is the study of the larger structures of the body, those visible without the aid of magnification (Figure 1.2 a). Macro- means “large,” thus, gross anatomy is also referred to as macroscopic anatomy. In contrast, micro- means “small,” and microscopic anatomy",
+      "title": "Overview of Anatomy and Physiology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-openstax",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "title": "Overview of Anatomy and Physiology",
+          "language": "en",
+          "author": "OpenStax",
+          "license": "Consultar a licença da edição",
+          "specialist": true,
+          "location": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-1-overview-of-anatomy-and-physiology",
+          "retrieved_at": "2026-11-21T11:48:20.253135+00:00",
+          "raw_sha256": "6744da90284a0148aaad68a4278cc87f76491377d9832130a6acd696e03b6da1"
+        }
+      ],
+      "score": 0.4214298725128174,
+      "rank": 5
+    },
+    {
+      "id": "bda8b2dcd71872ec905f74a329d6b167cd5c19ad26cecbf014a0b245bcca0bef",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 782,
+      "end": 1619,
+      "text": "learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4148266911506653,
+      "rank": 6
+    },
+    {
+      "id": "1b2af4812c8c2605a2857ca070e0a449476b42f363aedc3d2a3eff23a309fdb5",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 25693,
+      "end": 26572,
+      "text": "the concept of the milieu interieur (internal environment), which Walter Cannon (1871–1945) later said was regulated to a steady state in homeostasis. In the 20th century, the physiologists Knut Schmidt-Nielsen and George Bartholomew extended their studies to comparative physiology and ecophysiology.[72] Most recently, evolutionary physiology has become a distinct subdiscipline.[73]\nSee also\n[edit]\n- Anatomical model – Three-dimensional representation of human or animal anatomy\n- Body image – Aesthetic perception of one's own body\n- Cell physiology – Study of cell activity\n- Comparative anatomy – Study of similarities and differences in the anatomy of different species\n- Comparative physiology – Study of the diversity of functional characteristics of organisms\n- Development of the human body\n- Glossary of medicine\n- Human physical appearance – Look, outward phenotype",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.41350215673446655,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "223db422147256fc0feb8f2e730648001ff0774b73844f02f12f8d0eef4a91d6",
+  "seconds": 0.0981797999702394
+}

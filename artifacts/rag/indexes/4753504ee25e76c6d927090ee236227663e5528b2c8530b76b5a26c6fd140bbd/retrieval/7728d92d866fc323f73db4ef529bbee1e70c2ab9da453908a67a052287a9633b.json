@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o mamífero que dorme menos horas por dia?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "212f264cd5084f549e9bf7aff5eb940a9b1911b0ed0f4f338a833ef626158dbb",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 5947,
+      "end": 7796,
+      "text": "Reproduction\nNearly all animals make use of some form of sexual reproduction.[25] They produce haploid gametes by meiosis; the smaller, motile gametes are spermatozoa and the larger, non-motile gametes are ova.[26] These fuse to form zygotes,[27] which develop via mitosis into a hollow sphere, called a blastula. In sponges, blastula larvae swim to a new location, attach to the seabed, and develop into a new sponge.[28] In most other groups, the blastula undergoes more complicated rearrangement.[29] It first invaginates to form a gastrula with a digestive chamber and two separate germ layers, an external ectoderm and an internal endoderm.[30] In most cases, a third germ layer, the mesoderm, also develops between them.[31] These germ layers then differentiate to form tissues and organs.[32]\nRepeated instances of mating with a close relative during sexual reproduction generally leads to inbreeding depression within a population due to the increased prevalence of harmful recessive traits.[33][34] Animals have evolved numerous mechanisms for avoiding close inbreeding.[35]\nSome animals are capable of asexual reproduction, which often results in a genetic clone of the parent. This may take place through fragmentation; budding, such as in Hydra and other cnidarians; or parthenogenesis, where fertile eggs are produced without mating, such as in aphids.[36][37]\nEcology\nAnimals are categorised into ecological groups depending on their trophic levels and how they consume organic material. Such groupings include carnivores (further divided into subcategories such as piscivores, insectivores, ovivores, etc.), herbivores (subcategorised into folivores, graminivores, frugivores, granivores, nectarivores, algivores, etc.), omnivores, fungivores, scavengers/detritivores,[38] and parasites.[39]\nInteractions between animals of each biome",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4764600992202759,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "5e6f9d70869751739149276480a1c68044116f40ae3a3e03a1790710534657c6",
+  "seconds": 0.023151899920776486
+}

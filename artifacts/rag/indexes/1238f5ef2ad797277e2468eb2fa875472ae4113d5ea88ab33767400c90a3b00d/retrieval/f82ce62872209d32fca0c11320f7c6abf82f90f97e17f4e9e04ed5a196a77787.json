@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Em que ano estreou o filme \"Pulp Fiction\"?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b3c41c108b9d0299b945cbe717dfac5bdd0462e0517732a28aa701711fcf5ec3",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 85354,
+      "end": 86149,
+      "text": "the cinema and on home video.\nFilmmakers associated with the Danish film movement Dogme 95 introduced a manifesto aimed to purify filmmaking. Its first few films gained worldwide critical acclaim, after which the movement slowly faded out.\nScorsese's Goodfellas was released in 1990. It is considered by many as one of the greatest movies to be made, particularly in the gangster genre. It is also considered by many to be the highest point of Scorsese's career.\nMajor American studios began to create their own \"independent\" production companies to finance and produce non-mainstream fare. One of the most successful independents of the 1990s, Miramax Films, was bought by Disney the year before the release of Tarantino's runaway hit Pulp Fiction in 1994. The same year marked the beginning of",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5237371325492859,
+      "rank": 1
+    },
+    {
+      "id": "3715ac6a861cf91cc9efa09ff98211170b172c8e416e8a9f9e35efaf8ccfac7f",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 72453,
+      "end": 73234,
+      "text": "(1967), The Graduate (1967), 2001: A Space Odyssey (1968), Rosemary's Baby (1968), Midnight Cowboy (1969), Easy Rider (1969) and The Wild Bunch (1969). Bonnie and Clyde is often considered the beginning of the so-called New Hollywood.\nIn Japanese cinema, Academy Award-winning director Akira Kurosawa produced Yojimbo (1961), which like his previous films also had a profound influence around the world. The influence of this film is most apparent in Sergio Leone's A Fistful of Dollars (1964) and Walter Hill's Last Man Standing (1996). Yojimbo was also the origin of the \"Man with No Name\" trend.\n1970s\n[edit]\nThe New Hollywood was the period following the decline of the studio system during the 1950s and 1960s and the end of the production code, (which was replaced in 1968 by",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4731682538986206,
+      "rank": 2
+    },
+    {
+      "id": "65eadf22cb964a2daa7a4d09092792a46dbfc4f08c90a050b8649bf2a70383df",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 74081,
+      "end": 74917,
+      "text": "and in Hitchcock's Psycho. 1971 marked the release of controversial films like Straw Dogs, A Clockwork Orange, The French Connection and Dirty Harry. This sparked heated controversy over the perceived escalation of violence in cinema.\nDuring the 1970s, a new group of American filmmakers emerged, such as Martin Scorsese, Francis Ford Coppola, Steven Spielberg, George Lucas, Woody Allen, Terrence Malick, and Robert Altman. This coincided with the increasing popularity of the auteur theory in film literature and the media, which posited that a film director's films express their personal vision and creative insights. The development of the auteur style of filmmaking helped to give these directors far greater control over their projects than would have been possible in earlier eras. This led to some great critical and commercial",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.46793508529663086,
+      "rank": 3
+    },
+    {
+      "id": "d47bc216430b352da7cf59aaaf7db04b2a6a80420cfb7ea8c534e325e3b4086b",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 71674,
+      "end": 72452,
+      "text": "an apocalyptic nuclear exchange (like the 1962 close-call with the USSR during the Cuban Missile Crisis) prompted a reaction within the film community as well. Films like Stanley Kubrick's Dr. Strangelove and Fail Safe with Henry Fonda were produced in a Hollywood that was once known for its overt patriotism and wartime propaganda.\nIn documentary film the sixties saw the blossoming of Direct Cinema, an observational style of film making as well as the advent of more overtly partisan films like In the Year of the Pig about the Vietnam War by Emile de Antonio. By the late 1960s however, Hollywood filmmakers were beginning to create more innovative and ground-breaking films that reflected the social revolution taken over much of the western world such as Bonnie and Clyde",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.46160268783569336,
+      "rank": 4
+    },
+    {
+      "id": "6bec4ec304ce0c764a303005e1cb64408c4976d4d34fc294ea1e0e8776227534",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 87845,
+      "end": 88607,
+      "text": "The success of Gladiator led to a revival of interest in epic cinema, and Moulin Rouge! renewed interest in musical cinema. Home theatre systems became increasingly sophisticated, as did some of the special edition DVDs designed to be shown on them. The Lord of the Rings trilogy was released on DVD in both the theatrical version and in a special extended version intended only for home cinema audiences.\nIn 2001, the Harry Potter film series began, and by its end in 2011, it had become the highest-grossing film franchise of all time until the Marvel Cinematic Universe passed it in 2015.\nDue to advances in film projection technology, feature films were now able to be released simultaneously to IMAX cinema, the first was in 2002's Disney animation Treasure",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4599721431732178,
+      "rank": 5
+    },
+    {
+      "id": "7e24425f270fd2f243335433b83867aca3d962f57827c3f7a7d911a064418e93",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 74918,
+      "end": 75788,
+      "text": "successes, like Scorsese's Taxi Driver, Coppola's The Godfather films, William Friedkin's The Exorcist, Altman's Nashville, Allen's Annie Hall and Manhattan, Malick's Badlands and Days of Heaven, and Polish immigrant Roman Polanski's Chinatown. It also, however, resulted in some failures, including Peter Bogdanovich's At Long Last Love and Michael Cimino's hugely expensive Western epic Heaven's Gate, which helped to bring about the demise of its backer, United Artists.\nThe financial disaster of Heaven's Gate marked the end of the visionary \"auteur\" directors of the \"New Hollywood\", who had unrestrained creative and financial freedom to develop films. The phenomenal success in the 1970s of Steven Spielberg's Jaws originated the concept of the modern \"blockbuster\". The enormous success of George Lucas' 1977 film Star Wars led to the increased popularization of",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.45905202627182007,
+      "rank": 6
+    },
+    {
+      "id": "5df9cb61ab12db83ee73cdb0e3c7c8fc6ebfc4fdf08fc39d2fbce661dbfabc59",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 75789,
+      "end": 76635,
+      "text": "blockbuster filmmaking, and the film's revolutionary use of special effects, sound editing and music has led it to become widely regarded as one of the most influential films in the medium's history. Hollywood studios increasingly focused on producing a smaller number of very large budget films with massive marketing and promotional campaigns. This trend had already been foreshadowed by the commercial success of disaster films such as The Poseidon Adventure and The Towering Inferno.\nDuring the mid-1970s, more pornographic theatres, euphemistically called \"adult cinemas\", were established, and the legal production of hardcore pornographic films began. Porn films such as Deep Throat and its star Linda Lovelace became something of a popular culture phenomenon and resulted in a spate of similar sex films. The porn cinemas finally died out",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.45699650049209595,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b61ab12bef187feb3f027708a1b72a3469fd0d5ebca3570a648a227ea06b2057",
+  "seconds": 0.11161160003393888
+}

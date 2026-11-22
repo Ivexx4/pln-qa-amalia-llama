@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Em que época foi introduzida a linha de 3 pontos na NBA?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0f8a7df2daf20fe0cd859aa8572717958a459ea2d16394bb6f3b28258e20e1de",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 0,
+      "end": 1459,
+      "text": "Basketball\n| Basketball |  |\n|---|---|\n| Highest governing body | FIBA |\n|---|---|\n| First played | December 21, 1891, Springfield, Massachusetts, U.S. |\n| Characteristics |  |\n| Contact | Limited |\n| Team members | 5 per side: point guard shooting guard small forward power forward center |\n| Mixed-sex | Yes, separate competitions |\n| Type | Indoor/Outdoor |\n| Equipment | Basketball |\n| Venue | Indoor court (mainly) or outdoor court (streetball) |\n| Glossary | Glossary of basketball |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Yes, demonstrated in the 1904 and 1924 Summer Olympics Part of the Summer Olympic program since 1936 and 3x3 basketball since 2020 |\n| Paralympic | Yes (also Wheelchair basketball) |\nBasketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.[1] Players compete with the primary objective of shooting a basketball through a hoop (a basket mounted to a backboard) at each end of the court.[2] Teams alternate between offense (when they attempt to score), and defense (when they try to prevent the opposing side from scoring). A field goal is worth two points, unless made from behind the three-point line, when it is worth three.[3] After a foul, timed play stops and the fouled team either takes one to three free throws worth one point each, or restarts play with an inbound pass, depending on the type of foul.[4] The team with the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.6096339821815491,
+      "rank": 1
+    },
+    {
+      "id": "35475adff8d2baa2f3ba53d407635adbaabad2a52ee74415b7f606464a43d968",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 2577,
+      "end": 4366,
+      "text": "These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the most significant professional basketball league in the world in terms of popularity, salaries, talent, and level of competition[13][14] (drawing most of its talent from American college basketball). Outside North America, the top clubs from national leagues qualify to continental championships such as the EuroLeague and the Basketball Champions League Americas. The FIBA Basketball World Cup and Men's Olympic Basketball Tournament are the major international events of the sport and attract top national teams from around the world. Each continent hosts regional competitions for national teams, like EuroBasket and FIBA AmeriCup.\nThe FIBA Women's Basketball World Cup and women's Olympic basketball tournament feature top national teams from continental championships. The main North American league is the WNBA (NCAA Women's Division I Basketball Championship is also popular), whereas the strongest European clubs participate in the EuroLeague Women.\nHistory\nEarly history\nA game similar to basketball is mentioned in a 1591 book published in Frankfurt am Main that reports on the lifestyles and customs of coastal North American residents, Wahrhafftige Abconterfaytung der Wilden (German; translates as Truthful Depictions of the Savages):[15] \"Among other things, a game of skill is described in which balls must be",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5747928023338318,
+      "rank": 2
+    },
+    {
+      "id": "9a08cef4d3f3497c19a78fd161832306530876a649cab09468ec17ff47a9846d",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 8335,
+      "end": 9797,
+      "text": "the players from the original first game, approached Naismith after the Christmas break, in early 1892, asking him what he intended to call his new game. Naismith replied that he had not thought of it because he had been focused on just getting the game started. Mahan suggested that it be called \"Naismith ball\", at which he laughed, saying that a name like that would kill any game. Mahan then said, \"Why not call it basketball?\" Naismith replied, \"We have a basket and a ball, and it seems to me that would be a good name for it.\"[31][32] The first official game was played in the YMCA gymnasium in Albany, New York, on January 20, 1892, with nine players. The game ended at 1–0; the shot was made from 25 feet (7.6 m), on a court just half the size of a present-day Streetball or National Basketball Association (NBA) court.\nAt the time, soccer was being played with 10 to a team (which was increased to 11). When winter weather got too icy to play soccer, teams were taken indoors, and it was convenient to have them split in half and play basketball with five on each side. By 1897–98, teams of five became standard.\nCollege basketball\nBasketball's early adherents were dispatched to YMCAs throughout the United States, and it quickly spread through the United States and Canada. By 1895, it was well established at several women's high schools. While YMCA was responsible for initially developing and spreading the game, within a decade it discouraged the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.558462381362915,
+      "rank": 3
+    },
+    {
+      "id": "16e4fec7c3960e59ccc11467619b1213b9ec9e417010b83c5bd07d631dc607e2",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 17044,
+      "end": 18759,
+      "text": "was founded in Springfield, Massachusetts, site of the first game. Its rosters include the names of great players, coaches, referees and people who have contributed significantly to the development of the game. The hall of fame has people who have accomplished many goals in their career in basketball. An upstart organization, the American Basketball Association, emerged in 1967 and briefly threatened the NBA's dominance until the ABA-NBA merger in 1976. Today the NBA is the top professional basketball league in the world in terms of popularity, salaries, talent, and level of competition.\nThe NBA has featured many famous players, including George Mikan, Bob Cousy, Bill Russell, Wilt Chamberlain, Oscar Robertson, Jerry West, Kareem Abdul-Jabbar, Shaquille O'Neal, Hakeem Olajuwon, Karl Malone, John Stockton, Isiah Thomas, Steve Nash, Julius Erving, Charles Barkley, Dirk Nowitzki, Pau Gasol, Nikola Jokić, Tony Parker, Manu Ginobili, Allen Iverson, Kobe Bryant, Tim Duncan, LeBron James, Stephen Curry, and Giannis Antetokounmpo. The three players who many credit with ushering the professional game to its highest level of popularity during the 1980s and 1990s are Larry Bird, Earvin \"Magic\" Johnson, and Michael Jordan.\nIn 2001, the NBA formed a developmental league, the National Basketball Development League (later known as the NBA D-League and then the NBA G League after a branding deal with Gatorade). As of the 2023–24 season, the G League has 31 teams.\nInternational basketball\nFIBA (International Basketball Federation) was formed in 1932 by eight founding nations: Argentina, Czechoslovakia, Greece, Italy, Latvia, Portugal, Romania, and Switzerland. At this time, the organization only oversaw",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5570738315582275,
+      "rank": 4
+    },
+    {
+      "id": "cde89ec3ab81f6207fc91dab2d0e715c840aac7de229ff91455c7ee38bc57ea7",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 27149,
+      "end": 28671,
+      "text": "throwing the ball through the opponents' basket from above while preventing the opponents from doing so on their own. An attempt to score in this way is called a shot. A successful shot is worth two points, or three points if it is taken from beyond the three-point arc 6.75 meters (22 ft 2 in) from the basket in international games[51] and 23 feet 9 inches (7.24 m) in NBA games.[52] A one-point shot can be earned when shooting from the foul line after a foul is made. After a team has scored from a field goal or free throw, play is resumed with a throw-in awarded to the non-scoring team taken from a point beyond the endline of the court where the points were scored.[53]\nPlaying regulations\nGames are played in four quarters of 10 (FIBA)[54] or 12 minutes (NBA).[55] College men's games use two 20-minute halves,[56] college women's games use 10-minute quarters,[57] and most United States high school varsity games use 8-minute quarters; however, this varies from state to state.[58][59] 15 minutes are allowed for a half-time break under FIBA, NBA, and NCAA rules[56][60][61] and 10 minutes in United States high schools.[58] Overtime periods are five minutes in length[56][62][63] except for high school, which is four minutes in length.[58] Teams exchange baskets for the second half. The time allowed is actual playing time; the clock is stopped while the play is not active. Therefore, games generally take much longer to complete than the allotted game time, typically about two hours.\nFive players from each",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5568563938140869,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "0c50011d423a7801cab0edea9adfad14ed34ec7ec1d578ace396ea64c7c9d42b",
+  "seconds": 0.024190500029362738
+}

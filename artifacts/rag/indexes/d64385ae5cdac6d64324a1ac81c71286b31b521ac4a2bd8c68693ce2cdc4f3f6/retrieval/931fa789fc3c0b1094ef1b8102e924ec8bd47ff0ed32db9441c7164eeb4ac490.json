@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "O que significa a sigla LFP, nas baterias dos carros elétricos?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e314b01690dae10dde003ddab1a00ab69d62ea2eedda71c513daf8fb4be0f6d4",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 27468,
+      "end": 28248,
+      "text": "2009–2010\n[edit]\nThe Hyundai Elantra LPI Hybrid was unveiled at the 2009 Seoul Motor Show, and sales began in the South Korean domestic market in July 2009. The Elantra LPI (Liquefied Petroleum Injected) is the world's first hybrid vehicle to be powered by an internal combustion engine built to run on liquefied petroleum gas (LPG) as a fuel. It is a mild hybrid, and the first hybrid to adopt advanced lithium polymer (Li–Poly) batteries.[75][76]\nThe Mercedes-Benz S400 BlueHybrid was unveiled in the 2009 Chicago Auto Show,[77] and sales began in the U.S. in October 2009.[78][79] The S400 BlueHybrid is a mild hybrid and the first hybrid car to adopt a lithium-ion battery.[77][80] The hybrid technology in the S400 was co-developed by Daimler AG and BMW.[22][77]\nSales of the",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.528507649898529,
+      "rank": 1
+    },
+    {
+      "id": "95eaa358f1971110e92c1236d94cb35b87f7a3c4348a8e1a316e13a0711e1129",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 61242,
+      "end": 62135,
+      "text": "the WLTP cycle, and emphasises PHEVs as a core component of its \"technology-open\" strategy alongside battery electric vehicles.[226] BMW Group PHEV deliveries grew 27.6% year on year in the first nine months of 2025 to 146,850 units, representing 8.2% of total Group sales; combined with battery electric vehicles, electrified vehicles accounted for 26.2% of Group volume in that period.[227][228]\nVolvo Cars applies 48-volt mild hybrid (MHEV) technology across its range of petrol-engined models, badged as \"B\" variants, alongside plug-in hybrids badged as \"Recharge\".[229]\nMercedes-Benz Group applies mild hybrid technology via an integrated starter-generator across its petrol and diesel engines from the C-Class upward, and offers PHEVs across the C-Class, E-Class, S-Class, GLC, and GLE model lines.[221]\nTechnology\n[edit]\nThe varieties of hybrid electric designs can be differentiated by",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5071499347686768,
+      "rank": 2
+    },
+    {
+      "id": "058191976682a8465ce5f5ea09d652c896706a1a459edee7f6ad3a46bcb25ae7",
+      "document": "da7d15b16298fbcf711e89e59a54e2e630b9ba5ca0d82480451f59d833ebbc2d",
+      "section": 0,
+      "start": 0,
+      "end": 925,
+      "text": "Electric Vehicles\nAll-electric vehicles—also referred to as battery electric vehicles (BEVs)—plug-in hybrid electric vehicles (PHEVs), and hybrid electric vehicles (HEVs) all use electricity, which improves vehicle efficiency. In colloquial references, these three vehicle types are sometimes called electric cars, electric-drive vehicles, electric vehicles, or simply EVs even though some of these vehicles still use liquid fuels in conjunction with electricity. BEVs and PHEVs are also referred to more specifically as plug-in electric vehicles (PEVs). View a short introductory video for more information on electric vehicle technology.\nAll-Electric Vehicles\nAll-electric vehicles, also called battery electric vehicles, have a battery that is charged by plugging the vehicle in to charging equipment. These vehicles always operate in all-electric mode and have typical driving ranges from 150 to 400 miles.\nPlug-In Hybrid",
+      "title": "Electric Vehicles",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-doe",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://afdc.energy.gov/vehicles/electric",
+          "title": "Electric Vehicles",
+          "language": "en",
+          "author": "U.S. Department of Energy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://afdc.energy.gov/vehicles/electric",
+          "retrieved_at": "2026-11-21T11:50:36.523274+00:00",
+          "raw_sha256": "6b89bffa83293d154d1dbcebd593ceff4c6cedd20910eeb9a070c0de1588022c"
+        }
+      ],
+      "score": 0.5068414807319641,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "31cf5753d036398214b2c192c888ae06aa985a53aea0297e2ab103fdb9b8dccd",
+  "seconds": 0.13373599993065
+}

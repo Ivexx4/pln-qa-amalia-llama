@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que obra Platão descreve a alegoria do sol como modelo de conhecimento verdadeiro?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "261b35dbf01e1c326842e61a2f77d40901da7eee55a7c758dab0f5deaf1d7a0d",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1451,
+      "end": 3074,
+      "text": "law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n| Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5102499723434448,
+      "rank": 1
+    },
+    {
+      "id": "34cd562e8c1233f3aa4be34ef9fdc17fba2562d99a7fee79c0917d57e5f2a173",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 88508,
+      "end": 90197,
+      "text": "theology, and indeed in every subject. And such is the common view and opinion, so that nowadays in the University of Paris they call him the Doctor Communis because of the outstanding clarity of his teaching.\" Historia Eccles. xxiii, c. 9.\n- ↑ Thomas does not ascribe actual qualities to God Himself.\n- ↑ Even when we guide objects, in Thomas's view the source of all our knowledge comes from God as well.\nReferences\n[edit]\nCitations\n[edit]\n- ↑ \"Holy Men and Holy Women\" (PDF). Churchofengland.org.\n- ↑ \"Notable Lutheran Saints\". Resurrection Lutheran Church. Archived from the original on 16 May 2019. Retrieved 16 July 2019.\n- ↑ \"Saint Thomas Aquinas\". CatholicSaints.Info. 12 December 2008. Retrieved 20 January 2020.\n- ↑ Maritain, Jacques (2005). An Introduction to Philosophy. Translated by Watkin, E. I. Lanham, Maryland: Rowman & Littlefield Publishers, Inc. p. 112. ISBN 9781461667377.\n- ↑ David, Marian (Summer 2022). \"The Correspondence Theory of Truth\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Retrieved 24 February 2023.\n- ↑ \"Thomas Aquinas\". Encyclopedia Britannica. Retrieved 9 October 2024. Thomas Aquinas... was an Italian Dominican theologian, the foremost medieval Scholastic.\n- ↑ \"Thomas Aquinas (1224/6–1274)\". Internet Encyclopedia of Philosophy. Retrieved 10 October 2024. ...globally, Thomas is one of the 10 most influential philosophers in the Western philosophical tradition.\n- ↑ \"Thomas Aquinas, Commentary on the De Trinitate of Boethius, quest. 2, art. 3\". Archived from the original on 18 September 2021. Retrieved 22 February 2021.\n- ↑ McInerny, Ralph; O'Callaghan, John (5 February 2018). \"Saint Thomas Aquinas\".",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.48832762241363525,
+      "rank": 2
+    },
+    {
+      "id": "c7b32d1a8d74dac7820b7ae8d9582ce8da76f1b2bfeb44e847b9e6a2bdb4b1ed",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 32753,
+      "end": 34299,
+      "text": "light [...] is not the only attribute: often a dove appears as a symbol of the Holy Spirit, sometimes a lily to emphasise his chastity or a chalice; and finally a model of a church as in the panel of the Dominican saints in the sacristy of Santa Maria Novella in Florence.\nAquinas is often depicted in a Dominican habit with a cincture that refers to his prayers to God for being kept in perpetual virginity.[119] The chalice refers to his doctrine of Eucharistic transubstantiation.\nTheology\n[edit]\n| Part of a series on |\n| Catholic philosophy |\n|---|\nThomas Aquinas viewed theology, \"the sacred doctrine\", as a science,[75] by which he meant a field of study in which humanity could learn more by its own efforts (as opposed to being totally dependent on having divine revelation planted into our minds). For Thomas, the raw material data of this field consists of written scripture and the tradition of the Catholic Church. These sources of data were produced by the self-revelation of God to individuals and groups of people throughout history. Faith and reason, being distinct but related, are the two primary tools for processing the data of theology. Thomas believed both were necessary—or, rather, that the confluence of both was necessary—for one to obtain true knowledge of God.[75]\nThomas blended Greek philosophy and Christian doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4705231785774231,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "8fa7e36fde147ca124b1e9aac5bff883eb5719148b3c7371ba24476c7bf272cf",
+  "seconds": 0.06365460006054491
+}

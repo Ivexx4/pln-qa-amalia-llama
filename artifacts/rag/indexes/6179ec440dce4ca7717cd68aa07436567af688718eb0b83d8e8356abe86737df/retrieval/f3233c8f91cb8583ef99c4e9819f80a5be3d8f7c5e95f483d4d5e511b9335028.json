@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Quem foi o primeiro jogador a atingir os 100 pontos num único jogo da NBA?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "eb0903cb2a472b139c66941df97d1bf47f025c013770c3c3ff63095721c57d01",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 0,
+      "end": 3042,
+      "text": "Basketball\n| Basketball |  |\n|---|---|\n| Highest governing body | FIBA |\n|---|---|\n| First played | December 21, 1891, Springfield, Massachusetts, U.S. |\n| Characteristics |  |\n| Contact | Limited |\n| Team members | 5 per side: point guard shooting guard small forward power forward center |\n| Mixed-sex | Yes, separate competitions |\n| Type | Indoor/Outdoor |\n| Equipment | Basketball |\n| Venue | Indoor court (mainly) or outdoor court (streetball) |\n| Glossary | Glossary of basketball |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Yes, demonstrated in the 1904 and 1924 Summer Olympics Part of the Summer Olympic program since 1936 and 3x3 basketball since 2020 |\n| Paralympic | Yes (also Wheelchair basketball) |\nBasketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.[1] Players compete with the primary objective of shooting a basketball through a hoop (a basket mounted to a backboard) at each end of the court.[2] Teams alternate between offense (when they attempt to score), and defense (when they try to prevent the opposing side from scoring). A field goal is worth two points, unless made from behind the three-point line, when it is worth three.[3] After a foul, timed play stops and the fouled team either takes one to three free throws worth one point each, or restarts play with an inbound pass, depending on the type of foul.[4] The team with the most points at the end of the game wins. If regulation play expires with the score tied, most basketball leagues mandate additional periods of play (overtime) until the score is no longer tied.[5]\nPlayers advance the ball by bouncing it while walking or running (dribbling)[6] or by passing it to a teammate, both of which require considerable skill.[7] On offense, players may use a variety of shots – the layup, the jump shot, or a dunk.[8] On defense, they may steal the ball from a dribbler, intercept passes, or block shots.[9] Either offense, or defense may collect a rebound, which is a missed shot that bounces from rim or backboard. It is a violation to lift or drag one's pivot foot without dribbling the ball,[10] to carry it, or to hold the ball with both hands then resume dribbling.[6]\nThe five players on each side fall into five playing positions. The tallest player is typically the center, the second-tallest and strongest is the power forward. The small forward is a shorter, but very agile player. Lastly, the shortest players or the best ball handlers are the shooting guard and the point guard. These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5284425616264343,
+      "rank": 1
+    },
+    {
+      "id": "2a87014866c3f9434f6d6ac8d7ba56c744b1469d137a87579612ff560a9cb2c2",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 2819,
+      "end": 6129,
+      "text": "teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the most significant professional basketball league in the world in terms of popularity, salaries, talent, and level of competition[13][14] (drawing most of its talent from American college basketball). Outside North America, the top clubs from national leagues qualify to continental championships such as the EuroLeague and the Basketball Champions League Americas. The FIBA Basketball World Cup and Men's Olympic Basketball Tournament are the major international events of the sport and attract top national teams from around the world. Each continent hosts regional competitions for national teams, like EuroBasket and FIBA AmeriCup.\nThe FIBA Women's Basketball World Cup and women's Olympic basketball tournament feature top national teams from continental championships. The main North American league is the WNBA (NCAA Women's Division I Basketball Championship is also popular), whereas the strongest European clubs participate in the EuroLeague Women.\nHistory\nEarly history\nA game similar to basketball is mentioned in a 1591 book published in Frankfurt am Main that reports on the lifestyles and customs of coastal North American residents, Wahrhafftige Abconterfaytung der Wilden (German; translates as Truthful Depictions of the Savages):[15] \"Among other things, a game of skill is described in which balls must be thrown against a target woven from twigs, mounted high on a pole. There's a small reward for the player if the target is being hit.\"[16]\nCreation\nIn December 1891, James Naismith, a Canadian-American professor of physical education and instructor at the International Young Men's Christian Association Training School (now Springfield College) in Springfield, Massachusetts,[17] was trying to keep his gym class active on a rainy day.[18] He sought a vigorous indoor game to keep his students occupied and at proper levels of fitness during the long New England winters. After rejecting other ideas as either too rough or poorly suited to walled-in gymnasiums, he invented a new game in which players would pass a ball to teammates and try to score points by tossing the ball into a basket mounted on a wall.\nNaismith wrote the basic rules and nailed a peach basket onto an elevated track. Naismith initially set up the peach basket with its bottom intact, which meant that the ball had to be retrieved manually after each \"basket\" or point scored. This quickly proved tedious, so Naismith removed the bottom of the basket to allow the balls to be poked out with a long dowel after each scored basket.[19]\nShortly after, Senda Berenson, instructor of physical culture at the nearby Smith College, went to Naismith to learn more about the game.[20] Fascinated by the new sport and the values it could teach, she started to organize games with her pupils, following adjusted rules.[21] The first official women's interinstitutional game was played barely 11 months later, between the University of California and Miss Head's School.[22] In 1899, a committee was established at the Conference of Physical Training in Springfield to draw up general rules for women's",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.48639976978302,
+      "rank": 2
+    },
+    {
+      "id": "efa1f5a1b8b5ad24cb0ae48ad87166d7ef641a6e17f9526bf37b4507a645e3ee",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 59815,
+      "end": 63023,
+      "text": "the Olympics which is known as the Career Super Slam; an accomplishment only achieved by one other player, Novak Djokovic. Both Sampras and Agassi are regarded to be among the greatest players of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his career.[139]\nGreatest female players\nAs with the men there are frequent discussions about who is the greatest female singles player of all time with Steffi Graf, Martina Navratilova and Serena Williams being the three players most often nominated.\nIn March 2012 the Tennis Channel published a combined list of the 100 greatest men and women tennis players of all time.[140] It ranked Steffi Graf as the greatest female player (in 3rd place overall), followed by Martina Navratilova (4th place) and Margaret Court (8th place). The rankings were determined by an international panel.\nSportswriter John Wertheim of Sports Illustrated stated in an article in July 2010 that Serena Williams is the greatest female tennis player ever with the argument that \"Head-to-head, on a neutral surface (i.e. hard courts), everyone at their best, I can't help feeling that she crushes the other legends.\".[141] In a reaction to this article Yahoo sports blog Busted Racket published a list of the top-10 women's tennis players of all time placing Martina Navratilova in first spot.[142] This top-10 list was similar to the one published in June 2008 by the Bleacher Report who also ranked Martina Navratilova as the top female player of all time.[143]\nSteffi Graf is considered by some to be the greatest female player. Billie Jean King said in 1999, \"Steffi is definitely the greatest women's tennis player of all time.\"[144] Martina Navratilova has included Graf on her list of great players.[144] In December 1999, Graf was named the greatest female tennis player of the 20th century by a panel of experts assembled by the Associated Press.[145] Tennis writer Steve Flink, in his book The Greatest Tennis Matches of the Twentieth Century, named her as the best female player of the 20th century, directly followed by Martina Navratilova.[146]\nTennis magazine selected Martina Navratilova as the greatest female tennis player for the years 1965 through 2005.[147][148] Tennis historian and journalist Bud Collins has called Navratilova \"arguably, the greatest player of all time.\"[149] Billie Jean King said about Navratilova in 2006, \"She's the greatest singles, doubles and mixed doubles player who's ever lived.\"[150]\nIn 2018, a Tennis.com",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4748201370239258,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "8e95a8d703ae84c331d46bf3dc2763d7450fb28ee7de3eea51c6bcdf0c399369",
+  "seconds": 0.06764010002370924
+}

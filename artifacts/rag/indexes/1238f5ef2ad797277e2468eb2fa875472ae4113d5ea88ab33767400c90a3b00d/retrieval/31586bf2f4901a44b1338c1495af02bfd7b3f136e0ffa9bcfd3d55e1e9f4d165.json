@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual é o trajeto tradicional do Cortejo da Queima das Fitas?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c6367bead5ae3c9864b6a0ea233d0e1ba3d672745273bb9d5a01a7f21c050d58",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 4909,
+      "end": 5704,
+      "text": "manifestations of the burning of the ribbons including an open-air Catholic mass for the students,[5] a nighttime student serenade,[6] a student parade through the streets of Lisbon[7] and a music festival which have been always scheduled every year.[8]\nPorto\n[edit]\nPorto's Queima das Fitas traces its origins to the beginning of the 1940s, and is a major event in the first week of May, before the beginning of the study period preceding the school year's last exams. The week comprehends 12 events, starting with the Monumental Serenata on Sunday, reaching its peak with the Cortejo Académico on Tuesday, when students from the universities and other higher education institutions of the city march through the downtown streets till they reach the city hall, where they are greeted (and greet",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5371823310852051,
+      "rank": 1
+    },
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5313745141029358,
+      "rank": 2
+    },
+    {
+      "id": "80311d15f20db121648fbffa0c88c360cf03ce382cd240d4b40c5becb564a415",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 1633,
+      "end": 2408,
+      "text": "stairs of the Old Cathedral of Coimbra for a crowd of thousands of students, tourists and other spectators.\nThe Ribbon Burning festivities are the big yearly celebration for the students and townspeople as well. The festivities run for a full week in May, beginning with the traditional nighttime fado serenade in the square of the Old Cathedral of Coimbra. The square is packed with students in their black capes and according to the ritual, studies are forgotten for a week of joy and all-night revelry. The high point of the festivities is the Cortejo, a parade beginning in Alta (upper Coimbra, the university historic centre and home to the Rector's Office and the famous University tower) with the graduating students burning their grelo. The parade progresses down the",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.4991779327392578,
+      "rank": 3
+    },
+    {
+      "id": "7df959825cf503bb6761b54d2b8861833463a13790b5ad9e7ae8c9e9a3125b7f",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 0,
+      "end": 801,
+      "text": "With a diverse programme of activities, stunning landscapes and the iconic University of Coimbra as a backdrop, this vibrant city is a welcoming destination for all ages and interests, whatever the season.\nIn March and April, Coimbra blooms with the arrival of spring. The historic gardens, such as the Jardim Botânico, or Jardins da Quinta das Lágrimas, become perfect settings for peaceful walks, while the Mondego River invites you to enjoy outdoor activities. It is also during this season that the city experiences one of its most emblematic moments: the Queima das Fitas, in May. This student event, full of tradition and energy, celebrates Coimbra's connection to its University, filling the streets with joy, concerts and parades that reflect the city's young and dynamic soul.\nThe long summer",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.47114789485931396,
+      "rank": 4
+    },
+    {
+      "id": "10ac48b1234d44f879b68502e28ffaf8dd3edbfdd987c22baa4d04a24acbd937",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 3348,
+      "end": 4159,
+      "text": "\"a farewell to the flesh\", a phrase embraced by certain Carnival celebrants to embolden the festival's carefree spirit.[16]\nOther scholars argue that the origin of the word is a common meat-based country feast (in Latin carnualia)[17] or the festival of the Navigium Isidis (\"ship of Isis\"), where the image of Isis was carried to the seashore to bless the start of sailing season.[18] The festival consisted of a parade of masks following an adorned wooden boat, called in Latin carrus navalis,[17] possibly the source of both the name and the parade floats.\nHistory\n[edit]\nOrigins\n[edit]\nThe characteristics of the celebration of Carnival take their origins from ancient European festivals, such as the Greek Dionysian (the Anthesteria) or the Roman Saturnalia. During these festivities, there was a temporary",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46271538734436035,
+      "rank": 5
+    },
+    {
+      "id": "eb5da5e6c0c23a8075705de4f44269eea6d5033cb52c6ca646470500757a8f4f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 45994,
+      "end": 46747,
+      "text": "previous year, and are replaced every year. The queens are introduced on the first carnival day, and are always accompanied by a music band, who are present whenever the queens are present. Fireworks are launched on the last carnival night, to signal the end of the carnival.[117]\nPeru\n[edit]\nCajamarca\n[edit]\nThe town of Cajamarca is considered the capital of Carnival in Peru. Local residents of all ages dance around the unsha, or yunsa, a tree adorned with ribbons, balloons, toys, fruits, bottles of liquor, and other prizes.[118]\nAt a certain point, the Mayordomo (governor of the feast) walks into the circle. The governor chooses a partner to go to the unsha, which they attempt to cut down by striking it three times with a machete. The machete",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.45210397243499756,
+      "rank": 6
+    },
+    {
+      "id": "b7eb23e142f866d4a3574f09234d1e253d6c8c378f5bbebc46382917c75c69c1",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 97558,
+      "end": 98448,
+      "text": "festivities.[249]\nNorth of Lisbon is the famous Torres Vedras Carnival, described as the \"most Portuguese in Portugal\". The celebration highlight is a parade of creatively decorated streetcars that satirize society and politics.[250]\nOther Central Portugal towns, such as Fátima and Leiria, offer colorful, family-friendly celebrations. In these towns, everyone dresses up as if it were Halloween. Children and adults wear masks.[citation needed]\nIn the Algarve region, several resort towns offer Carnival parades. Besides the themed floats and cars, the festivities include \"samba\" groups, bands, dances, and music.[251]\nIn Lazarim, a civil parish in the municipality of Lamego, celebrations follow the pagan tradition of Roman Saturnalias. It celebrates by burning colorful effigies and dressing in home-made costumes. Locally-made wooden masks are worn. The masks are effigies of men and",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.44989174604415894,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "793fe8f32d4039a3d2bf8c97c551c29659b156fc08eae0e26e1341116a7806c2",
+  "seconds": 0.12278540001716465
+}

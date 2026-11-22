@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Que pintor norueguês pintou \"O Grito\"?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "026cbdea9da45ad390166a7bc274af1d6d8dbb5a3d29689f327e070d8b227d83",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 72333,
+      "end": 74079,
+      "text": "Macdonald-Wright and Morgan Russell who, in 1912, founded Synchromism, an art movement that closely resembles Orphism.[73]\nExpressionism and Symbolism are broad rubrics that involve several important and related movements in 20th-century painting that dominated much of the avant-garde art being made in Western, Eastern and Northern Europe. Expressionist works were painted largely between World War I and World War II, mostly in France, Germany, Norway, Russia, Belgium, and Austria. Expressionist artists are related to both Surrealism and Symbolism and are each uniquely and somewhat eccentrically personal. Fauvism, Die Brücke, and Der Blaue Reiter are three of the best known groups of Expressionist and Symbolist painters.[74]\nArtists as interesting and diverse as Marc Chagall, whose painting I and the Village, (above) tells an autobiographical story that examines the relationship between the artist and his origins, with a lexicon of artistic Symbolism. Gustav Klimt, Egon Schiele, Edvard Munch, Emil Nolde, Chaïm Soutine, James Ensor, Oskar Kokoschka, Ernst Ludwig Kirchner, Max Beckmann, Franz Marc, Käthe Schmidt Kollwitz, Georges Rouault, Amedeo Modigliani and some of the Americans abroad like Marsden Hartley, and Stuart Davis, were considered influential expressionist painters.[75][76]\n- André Derain, 1905, Le séchage des voiles (The Drying Sails), Fauvism\n- Henri Matisse, 1905, Woman with a Hat, Fauvism\n- Edvard Munch, Death of Marat I (1907), an example of Expressionism\n- Gustav Klimt, expressionism, 1907–1908\n- Pablo Picasso, 1908, Dryad, Proto-Cubism\n- Franz Marc 1912, Der Blaue Reiter\n- Robert Delaunay, 1911, Orphism\n- Wassily Kandinsky 1913, birth of abstract art\nPioneers of abstraction\n[edit]\nPiet Mondrian's art",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.43862926959991455,
+      "rank": 1
+    },
+    {
+      "id": "caf91bf4d760dbfc6a507cdba3c1705ad37d048eb93a06601384f37bae2372b5",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 54719,
+      "end": 56362,
+      "text": "the superficiality and degeneracy of the art. Blondel decried the \"ridiculous jumble of shells, dragons, reeds, palm-trees and plants\" in contemporary interiors.[56]\n- Caravaggio, 1595–1597\n- Artemisia Gentileschi, 1614–1620\n- Peter Paul Rubens, 1632–1635\n- Frans Hals, 1624\n- Judith Leyster, 1630\n- Rembrandt van Rijn, 1642\n- Pieter de Hooch, 1658\n- Johannes Vermeer, c. 1660\n- Jan Steen, c. 1665\n- Jacob van Ruisdael, 1670\n- Willem Claesz. Heda, 1631\n- Diego Velázquez, 1656–1657\n- Jusepe de Ribera, 1620–1624\n- Nicolas Poussin, c. 1637–1638\n- Georges de La Tour, 1640s\n- Guido Reni, 1625\n- Salvator Rosa, c. 1645\n- Bartolomé Esteban Murillo, c. 1650–1655\n- Claude Lorrain, 1648\n- Anthony van Dyck, 1635–1636\n- Canaletto, 1723\n- Giovanni Battista Tiepolo, c. 1752–1753\n- Antoine Watteau, c. 1720\n- Jean-Honoré Fragonard, c. 1767–1768\n- François Boucher, 1751\n- Élisabeth Louise Vigée-Le Brun, after 1782\n- Maurice Quentin de La Tour, c. 1761\n- Thomas Gainsborough, c. 1770\n- Joshua Reynolds, 1769\n- Jean-Baptiste-Siméon Chardin, c. 1728\n- William Hogarth, c. 1757\n- Angelica Kauffman, c. 1780\n19th century: Neo-classicism, History painting, Romanticism, Impressionism, Post-Impressionism, Symbolism\n[edit]\nAfter Rococo there arose in the late 18th century, in architecture, and then in painting severe neo-classicism, best represented by such artists as David and his heir Ingres.[57] Ingres' work already contains much of the sensuality, but none of the spontaneity, that was to characterize Romanticism.[58]\nThis movement turned its attention toward landscape and nature as well as the human figure and the supremacy of natural order above",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4336283206939697,
+      "rank": 2
+    },
+    {
+      "id": "f129d88c57424714dc50dd5e9028f092da97090ecd06dbfe7a85004efd6b17e2",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 71599,
+      "end": 73341,
+      "text": "and gathering treats for the Fastelavn feast. One popular custom is the fastelavnsris, a switch that children use to flog their parents to wake them up on Fastelavns Sunday.[188]\nNorway\n[edit]\nIn Norway, students having seen celebrations in Paris introduced Carnival processions, masked balls, and Carnival balls to Christiana in the 1840s and 1850s. From 1863, the artist federation Kunstnerforeningen held annual Carnival balls in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4319969415664673,
+      "rank": 3
+    },
+    {
+      "id": "476baeef2c134325e1aa48a9b42eb877f79b993a113233f48787bca2eef6dea3",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 82426,
+      "end": 84018,
+      "text": "fundamental to Expressionism, along with Die Brücke which was founded the previous decade in 1905 and was a group of German expressionist artists formed in Dresden in 1905. Founding members of Die Brücke were Fritz Bleyl, Erich Heckel, Ernst Ludwig Kirchner and Karl Schmidt-Rottluff. Later members included Max Pechstein, Otto Mueller and others. The group was one of the seminal ones, which in due course had a major impact on the evolution of modern art in the 20th century and created the style of Expressionism.[92]\nWassily Kandinsky, Franz Marc, August Macke, Alexej von Jawlensky, Marianne von Werefkin, Lyonel Feininger and others founded the Der Blaue Reiter group in response to the rejection of Kandinsky's painting Last Judgement from an exhibition. Der Blaue Reiter lacked a central artistic manifesto, but was centered around Kandinsky and Marc. Artists Gabriele Münter and Paul Klee were also involved.\nThe name of the movement comes from a painting by Kandinsky created in 1903. It is also claimed that the name could have derived from Marc's enthusiasm for horses and Kandinsky's love of the colour blue. For Kandinsky, blue is the colour of spirituality: the darker the blue, the more it awakens human desire for the eternal.[93]\nIn the USA during the period between World War I and World War II painters tended to go to Europe for recognition. Artists like Marsden Hartley, Patrick Henry Bruce, Gerald Murphy and Stuart Davis, created reputations abroad. In New York City, Albert Pinkham Ryder and Ralph Blakelock were influential and important figures in advanced American",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4228767156600952,
+      "rank": 4
+    },
+    {
+      "id": "59887fe3ceed00c05dcb8f5bf2c2a4f540f39fcedd05d12424ac9f93b1c69da0",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 62143,
+      "end": 63784,
+      "text": "de Chavannes, Henri Fantin-Latour, Arnold Böcklin, Edvard Munch, Félicien Rops, and Jan Toorop, and Gustav Klimt amongst others including the Russian Symbolists like Mikhail Vrubel.[citation needed]\nSymbolist painters mined mythology and dream imagery for a visual language of the soul, seeking evocative paintings that brought to mind a static world of silence. The symbols used in Symbolism are not the familiar emblems of mainstream iconography but intensely personal, private, obscure and ambiguous references. More a philosophy than an actual style of art, the Symbolist painters influenced the contemporary Art Nouveau movement and Les Nabis. In their exploration of dreamlike subjects, symbolist painters are found across centuries and cultures, as they are still today; Bernard Delvaille has described René Magritte's surrealism as \"Symbolism plus Freud\".[62]\n- Jacques-Louis David 1787\n- Dedham Vale, John Constable 1802\n- Antoine-Jean Gros, 1804\n- Francisco de Goya 1814\n- Théodore Géricault 1819\n- Caspar David Friedrich c.1822\n- Eugène Delacroix 1830\n- J. M. W. Turner 1838\n- Gustave Courbet 1849–1850\n- Ivan Aivazovsky 1850\n- Albert Bierstadt 1866\n- Camille Corot c.1867\n- Ilya Repin 1870–1873\n- Camille Pissarro 1872\n- Claude Monet 1872\n- Edgar Degas 1876\n- Édouard Manet 1882\n- Thomas Eakins 1884–1885\n- Georges Seurat 1884–1886\n- Valentin Serov 1887\n- Vincent van Gogh 1889\n- Albert Pinkham Ryder 1890\n- Paul Gauguin 1897–1898\n- Winslow Homer 1899\n- Paul Cézanne 1906\n20th-century modern and contemporary\n[edit]\nPioneers of the 20th century\n[edit]\nPainters such as Van Gogh, Cézanne, Gauguin, and Seurat was essential for the",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.41441023349761963,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "6f817d0bb630629689359d7b3af7c34acdebe8ce8ae73a07404d2535a6c3cee5",
+  "seconds": 0.018586200079880655
+}

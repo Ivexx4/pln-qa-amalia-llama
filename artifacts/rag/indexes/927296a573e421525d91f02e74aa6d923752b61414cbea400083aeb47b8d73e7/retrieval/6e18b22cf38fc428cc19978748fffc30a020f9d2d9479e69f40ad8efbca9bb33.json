@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "A que tipo de motor pertence o motor Wankel?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "959f80ce77a85d5798974dbe551a37246059d98af4b136a73b5ad56274e17131",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13232,
+      "end": 16539,
+      "text": "ignition spark and powered the electric lamps. The Phaeton also had the first semi-automatic transmission (no manual clutch). The exhaust system was an integrated structural component of the vehicle. The Armstrong Phaeton's motor was too powerful; the torque damaged the carriage wheels repeatedly.[35]\nIn 1900, while employed at Lohner Coach Factory, Ferdinand Porsche developed the Mixte,[3][36] a 4WD series-hybrid version of \"System Lohner–Porsche\" electric carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of Germany/Belgium introduced a hybrid vehicle with an electric motor/generator, batteries, and a small petrol engine. It used the electric motor to charge its batteries at cruise speed and used both motors to accelerate or climb a hill. The Pieper factory was taken over by Impéria, after Pieper died.[39] The 1915 Dual Power, made by the Woods Motor Vehicle electric car maker, had a four-cylinder ICE and an electric motor. Below 15 mph (24 km/h) the electric motor alone drove the vehicle, drawing power from a battery pack, and above this speed the \"main\" engine cut in to take the car up to its 35 mph (56 km/h) top speed. About 600 were made up to 1918.[40] The Woods hybrid was a commercial failure, proving to be too slow for its price, and too difficult to service. In England, the prototype Lanchester petrol-electric car was made in 1927. It was not a success, but the vehicle is on display in Thinktank, Birmingham Science Museum.[41][42] The United States Army's 1928 Experimental Motorized Force tested a petrol-electric bus in a truck convoy.[citation needed]\nIn 1931, Erich Gaichen invented and drove from Altenburg to Berlin a 1/2 horsepower electric car containing features later incorporated into hybrid cars. Its maximum speed was 25 miles per hour (40 km/h), but it was licensed by the Motor Transport Office, taxed by the German Revenue Department and patented by the German Reichs-Patent Amt. The car battery was re-charged by the motor when the car went downhill. Additional power to charge the battery was provided by a cylinder of compressed air which was re-charged by small air pumps activated by vibrations of the chassis and the brakes and by igniting oxyhydrogen gas. No production beyond the prototype was reported.[citation needed]\nDuring the Second World War, Ferdinand Porsche sought to use his firm's experience in hybrid drivetrain design for powering armoured fighting vehicles for Nazi Germany. A series of designs, starting with the VK 3001 (P), the unsuccessful VK 4501 (P) heavy tank prototype (which became the Elefant tank destroyer) and concluding with the heaviest armoured fighting vehicle ever prototyped, the Panzerkampfwagen Maus of nearly 190 tonnes in weight, were just two examples of a number of planned Wehrmacht \"weapons systems\" (including the highly-\"electrified\" subsystems on the Fw 191 bomber project), crippled in their development by the then-substandard supplies of electrical-grade copper, required for the electric final drives on Porsche's armoured fighting vehicle powertrain designs.[citation needed]\nPredecessors of present technology\n[edit]\nThe regenerative braking system, a",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5243293642997742,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "8a23adf366790d48f3c076c75de07d526adcc1a1971a0691c719c3322bb1fec3",
+  "seconds": 0.06706959998700768
+}

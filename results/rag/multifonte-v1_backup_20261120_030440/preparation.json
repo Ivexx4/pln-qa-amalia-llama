@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "suite": {
+      "version": 1,
+      "suite": "multifonte-v1",
+      "sources": "rag_sources.json",
+      "models": [
+        "teex/amalia:q4_K_M",
+        "llama3.1:8b"
+      ],
+      "judge_model": "qwen2.5:7b",
+      "bert_model": "PORTULAN/albertina-100m-portuguese-ptpt-encoder",
+      "embedding_model": "bge-m3:latest",
+      "seed": 42,
+      "temperature": 0,
+      "max_output_tokens": 120,
+      "num_ctx": 8192,
+      "defaults": {
+        "method": "dense",
+        "top_k": 3,
+        "chunk_words": 256,
+        "overlap_words": 32,
+        "context_chars": 8000,
+        "sources": "all"
+      },
+      "experiments": [
+        {
+          "method": "none",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "B0",
+          "description": "Baseline sem contexto externo"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R0",
+          "description": "RAG denso de referência"
+        },
+        {
+          "method": "dense",
+          "top_k": 1,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R1",
+          "description": "Efeito de um único excerto"
+        },
+        {
+          "method": "dense",
+          "top_k": 5,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R2",
+          "description": "Efeito de cinco excertos"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 128,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R3",
+          "description": "Excertos pequenos"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 512,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R4",
+          "description": "Excertos grandes"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 0,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R5",
+          "description": "Sem sobreposição"
+        },
+        {
+          "method": "tfidf",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R6",
+          "description": "Recuperação lexical TF-IDF"
+        },
+        {
+          "method": "hybrid",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "all",
+          "id": "R7",
+          "description": "Fusão densa e lexical RRF"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 4000,
+          "sources": "all",
+          "id": "E1",
+          "extended": true,
+          "description": "Orçamento menor de contexto"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 12000,
+          "sources": "all",
+          "id": "E2",
+          "extended": true,
+          "description": "Orçamento maior de contexto"
+        },
+        {
+          "method": "dense",
+          "top_k": 3,
+          "chunk_words": 256,
+          "overlap_words": 32,
+          "context_chars": 8000,
+          "sources": "wikipedia",
+          "id": "E3",
+          "extended": true,
+          "description": "Ablação: apenas Wikipédia"
+        }
+      ]
+    },
+    "sources_sha256": "f5e1fb4a21d2aba503987258d2ae5894ebf85c26d0425c1f7d1b45e3abbb2b76",
+    "train_sha256": "f23fc48b54a89428841fa094fd7d8a38466006bb7fb2b7a1acc14d25830e904b",
+    "test_sha256": "6c7d7eef314b6910adf820884158ba353a249b291d6d6e0d898415bd7863f1e4",
+    "code": {
+      "experiments.py": "5f2e29f389f6a5abd5e6a6e78315c720dd1395795d1087f37dee2fc202d959e7",
+      "rag_reporting.py": "13689e4fd7961cc6f08f228aa376e9fe9bb04dfeb81063c0afa4f9aeaf40a2fc",
+      "corpus.py": "3ddb45dd0ae8f9b0df689ff74c765e9afdfb4e2690045d44a6cdf5716832ba95",
+      "rag_index.py": "cc87fb07064174dd40f223373fe9c21d562820b27f7da8be05e37918c7da9791",
+      "retrieval.py": "3c5970d667920922d85d5b37851d53bd3a7def31466d3f8b9b2b47420ce500fc",
+      "generation.py": "5580cdd1b2f978ef0f940fdcb4578f3d028b2c94a5adbffc4915c5cb93a736cd",
+      "cli.py": "a4d9b2baafb02386cd06408186383db7fa40b341202a200dc47571e3dda969b2",
+      "cache.py": "d0ae40f5ac6a72fbdd5d092b0c241c486ab74853b450a19af042aa6c84bed122",
+      "llm.py": "3dda12e83ef56207fe5dfd4ebda3ed3302b4dcd038c2f0f570abf562051b4d8f",
+      "prompts.py": "0af274e1b8dbb0c163816e97939f6a0a9874608f80959ac59df6daddb1233442",
+      "scoring.py": "437f0a96d875c888f37afb56893ede0aa70f5a2f394e5e32f86403f7a107efe0",
+      "metrics.py": "9ca59e2d6cfa2008a06da635d26ac928bbf44145a36a9833f594795d99f0f864",
+      "judge.py": "3d993c5815c6c63c658e60d843cf711f3311ebfd9966b445085c93f24acf6f3d",
+      "data.py": "822d0ec7ffbf7c0c100c32037899069f792380827e9ae47e35e2e9bdd58f7c9c",
+      "config.py": "23d4248ac1ac232a96584e6af9e6884ea9e0f4a51925979e5bb9eb55868ffe9d",
+      "analysis.py": "7de757a7c78a9a13f1b51d0e36db0f039e1082f745c5e893d5d3980e13bcb4da",
+      "stats.py": "64c4124fc6b76ff8183c5fcb5547f2b7b552b38caed319b03e71f85ea8a8a91d"
+    },
+    "versions": {
+      "python": "3.14.0",
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "requests": "2.34.2",
+      "tqdm": "4.70.1",
+      "matplotlib": "3.11.2",
+      "torch": "2.15.0",
+      "bert-score": "0.3.13",
+      "transformers": "5.22.1",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "chromadb": "1.5.9",
+      "pypdf": null,
+      "trafilatura": null
+    }
+  },
+  "corpus_path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\corpora\\e7489fc1e5fd8bdd6604dc38758ddcaf7ed1aa0c0720cfedd04922a5cef39dd0\\corpus.json",
+  "corpus_sha256": "852b1f94d0707249a2dd2378b95d7bc7001f9318c99842dff324b1c91455c9ce",
+  "indexes": {
+    "256-32-all": {
+      "path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\indexes\\21ddd8b169277297ffc0f259e019803dc68390d2825282cc7be7f7b8bba3c829",
+      "sha256": "7131802f01f9b6b4f6960c0d755c5b20d1caea8289d6d50ffde7849cd9cf55d9"
+    },
+    "128-32-all": {
+      "path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\indexes\\933d0feebf380e92987acfe32667c316f4c25ea4a4b9041b416febba21a9a9d2",
+      "sha256": "f4edb0c494d5394bccc9512dd53ec7fbdc6dd371f4ef6c01fd097cc54740ca11"
+    },
+    "512-32-all": {
+      "path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\indexes\\b7e3f26323bcb33f781153621ba2889b0a0bb0d9c2a14000728a02a1d33b004f",
+      "sha256": "f2be785cf64ffc115c2881734d0de57785b4d961632005cebd8b1223d66c1b34"
+    },
+    "256-0-all": {
+      "path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\indexes\\74b207055289014bfb2d5a1aa8f055ad3f5beff73beb2bb95a2a2112ddabe35b",
+      "sha256": "9fa9306c923fa8ccbac50aeed61bd6ba3ab3fc1d26bf01cba73503e25662ad9e"
+    },
+    "256-32-wikipedia": {
+      "path": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\rag\\indexes\\6abb85bbb44c8fd7912fdc5bece57fa62d25a9921ca69492913e96f393832667",
+      "sha256": "40d75df5c9609a43abe7e00043a1c168fefb12777c4fbbcdc86b15120b92d552"
+    }
+  },
+  "model_digests": {
+    "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "llama3.1:8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "teex/amalia:q4_K_M": "91184f16bd802eb5d14a0dd11ccc9e3a17ce1c64d29f0f2af5cfec1227afdb04"
+  }
+}

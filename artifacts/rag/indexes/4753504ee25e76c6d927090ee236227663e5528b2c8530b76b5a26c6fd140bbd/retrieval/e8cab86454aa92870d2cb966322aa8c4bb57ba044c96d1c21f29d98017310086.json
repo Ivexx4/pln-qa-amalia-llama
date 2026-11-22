@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Com que país faz Portugal a sua única fronteira terrestre?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "773ae9be0b7bef315fd5be382b75d3fcf825e6d433e050c04df46c0bb7776bbd",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 1263,
+      "end": 2860,
+      "text": "sq mi) of which 91,470 square kilometres (35,320 sq mi) is land and 620 square kilometres (240 sq mi) water.[2]\nDespite these definitions, the Portugal-Spain border remains an unresolved territorial dispute between the two countries. Portugal does not recognise the border between Caia and Ribeira de Cuncos River deltas, since the beginning of the 1801 occupation of Olivenza by Spain. This territory, though under de facto Spanish occupation, remains a de jure part of Portugal, consequently no border is henceforth recognised in this area.[3]\nPhysical\n[edit]\nPortugal is located on the western coast of the Iberian Peninsula and plateau, that divides the inland Mediterranean Sea from the Atlantic Ocean. It is located on the Atlantic coast of this plateau and crossed by several rivers which have their origin in Spain. Most of these rivers flow from east to west disgorging in the Atlantic; from north to south, the primary rivers are the Minho, Douro, Mondego, Tagus and the Guadiana.[4]\nCoastline\n[edit]\nThe Portuguese continental shelf has an area of 28,000 square kilometres (11,000 sq mi), although its width is variable from 150 kilometres (93 mi) in the north to 25 kilometres (16 mi) in the south.[4] Its strong relief is marked by deep submarine canyons and the continuation of the main rivers. The Estremadura Spur separates the Iberian Abyssal and Tagus Abyssal Plains, while the continental slope is flanked by sea-mounts and abuts against the prominent Gorringe Bank in the south.[4] Currently, the Portuguese government claims jurisdiction to a sea depth of 200 metres (660 ft),",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.616317093372345,
+      "rank": 1
+    },
+    {
+      "id": "6df76a0fa875c07f605f887bd6f8f5a7fadd0d520e2a224dd1607ce75cc76b9a",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 0,
+      "end": 1477,
+      "text": "Geography of Portugal\n| Geography of Portugal |  |\n|---|---|\n| Continent | Europe |\n|---|---|\n| Region | Southern Europe North Africa Iberian Peninsula Macaronesia |\n| Coordinates | 39°22′13.65″N 8°8′25.13″W / 39.3704583°N 8.1403139°W |\n| Area | Ranked 109th |\n| • Total | 92,391 km2 (35,672 sq mi) |\n| • Land | 9% |\n| • Water | .45% |\n| Coastline | 1,794 km (1,115 mi) |\n| Borders | Total land borders: Portugal-Spain border (1214 km) |\n| Highest point | Mount Pico (Azores) 2,351 m (7,713 ft) Torre (Iberian Peninsula) 1,993 m (6,539 ft) |\n| Lowest point | Sea level (Atlantic Ocean) |\n| Longest river | Tagus (275 km within Portugal) |\n| Largest lake | Lake Alqueva |\n| Exclusive economic zone | 1,727,408 km2 (666,956 mi2) |\nPortugal is a coastal nation in western Europe, located at the western end of the Iberian Peninsula, bordering Spain (on its northern and eastern frontiers: a total of 1,215 kilometres (755 mi)). The Portuguese territory also includes a series of archipelagos in the Atlantic Ocean (the Azores and Madeira), which are strategic islands along the North Atlantic. The extreme south is not too far from the Strait of Gibraltar, leading to the Mediterranean Sea. In total, the country occupies an area of 92,090 square kilometres (35,560 sq mi) of which 91,470 square kilometres (35,320 sq mi) is land and 620 square kilometres (240 sq mi) water.[2]\nDespite these definitions, the Portugal-Spain border remains an unresolved territorial dispute between",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.6118764281272888,
+      "rank": 2
+    },
+    {
+      "id": "38c40e2134032d849746d9ca474750fd521a3546c388656a6d8cf7e1f97d7d90",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 4021,
+      "end": 5687,
+      "text": "lagoon, which allowed the formation and production of salt. It was also recognized by the Romans, whose forces exported its salt—then a precious resource—to Rome.\nThe Azores are sprinkled with both black-sand and boulder-lined beaches; only as a rare exception are there white-sand beaches (such as on the island of Santa Maria in Almagreira). The island of Porto Santo has one of the few extensive dune beaches in Portugal, located in the archipelago of Madeira.\nTidal gauges along the Portuguese coast have identified a 1–1.5 millimetres (0.039–0.059 in) rise in sea levels, causing large estuaries and inland deltas in some major rivers to overflow.[4]\nAs a result of its maritime possessions and long coastline, Portugal has an Exclusive Economic Zone of 1,727,408 km2 (666,956 mi2). This is the third largest EEZ of all countries in the European Union and the 20th in the world. This sea-zone, over which Portugal exercises special territorial rights over the economic exploration and use of marine resources, encircles an area of 1,727,408 square kilometres (666,956 sq mi) (divided as: Continental Portugal 327,667 km2, Azores Islands 953,633 km2, Madeira Islands 446,108 km2).\nContinent\n[edit]\nThe Portuguese territory came into existence during the history of Gondwana and became aligned with European landforms after the super-continent Pangea began its slow separation into several smaller plates. The Iberian plate was formed during the Cadomian Orogeny of the late Neoproterozoic (about 650-550 Ma), from the margins of the Gondwana continent. Through collisions and accretion a group of island arcs (that included the Central Iberian Plate, Ossa-Morena",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5623362064361572,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "5ccf029a0f582c644561b4615aa6e5b389f9fc4808c803d35b1790bad8bbb411",
+  "seconds": 0.08670250000432134
+}

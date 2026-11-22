@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "question": "Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "tfidf",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c6ea9515eb5eed4203554b1072d9bb1e39bb895d8c2d832d14d682f8349f3660",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 2132,
+      "end": 2953,
+      "text": "tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se acentuam. As categorias existentes são: “Tawny”, “Tawny Reserva”, “Tawny com Indicação de Idade” (10 anos, 20 anos, 30 anos, 40 anos, 50 anos), “Very Very Old” e “Data de Colheita”. São vinhos de lotes de vários anos, exceto os Data de Colheita (vinho de um só ano), que normalmente se assemelham a um Tawny com Indicação de Idade com o mesmo tempo de envelhecimento.",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.10561049492546853,
+      "rank": 1
+    },
+    {
+      "id": "3e09e131d98c023502cba585dbfa85ad5199cb22d6dab5a470818d3cf031f048",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 1705,
+      "end": 2585,
+      "text": "a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.09655891537033001,
+      "rank": 2
+    },
+    {
+      "id": "e85359f79dd44d66dc9c065b8ca63f11a953c13ca71a308017f8e05f0dfaf28e",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12063,
+      "end": 12897,
+      "text": "país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP)",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.09149493059367989,
+      "rank": 3
+    },
+    {
+      "id": "6a7d09a92bc261ef936f96ce23d2d4d1edd954a91b367b43f33f518e52d747f6",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 868,
+      "end": 1679,
+      "text": "formação das Cortes Constituintes, denominadas Cortes Gerais e Extraordinárias da Nação Portuguesa, realizaram-se em dezembro de 1820 e os trabalhos do primeiro Parlamento português decorreram entre 24 de janeiro de 1821 e 4 de novembro de 1822.\nA Livraria do Convento das Necessidades foi o local escolhido para acolher as Cortes Constituintes.\nEsta assembleia constituinte, embora com a incumbência primeira de elaborar uma Constituição, designou desde logo um novo governo, a Regência, substituindo a Junta Provisional do Governo Supremo do Reino, que tinha dirigido o país desde o triunfo da Revolução. Legislou igualmente de forma soberana sobre os mais variados assuntos de natureza política, económica e social e impôs ao Rei D. João VI o seu regresso do Brasil – onde se havia refugiado com a corte após",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.08231317012998512,
+      "rank": 4
+    },
+    {
+      "id": "dbb0abcf905d987652a876e8903f1f3ba5e072f2ae0d338f6f6b96b5f899e0dd",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 3360,
+      "end": 4134,
+      "text": "a elaboração.\nNos Vinhos do Porto brancos, além da doçura, existem igualmente variações na forma de vinificação, que se repercutem no perfil final do vinho. Existem vinhos com aromas florais e frutados mais frescos e outros com um perfil mais tradicional, com aromas de fruta madura e de frutos secos.\nO Vinho do Porto “Branco Leve Seco” corresponde a um Vinho do Porto branco seco ou extra -seco que apresenta um título alcoométrico volúmico adquirido mínimo de 16,5 % vol.\nRosé\nVinho de cor rosada obtido por maceração pouco intensa de uvas tintas e em que se limitam os fenómenos de oxidação durante a elaboração e estágio antes do engarrafamento. São vinhos para serem consumidos jovens e que apresentam normalmente exuberância aromática com notas de cereja, framboesa e",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.08127835295145339,
+      "rank": 5
+    },
+    {
+      "id": "a4b506a10b3d6ffd3c3ecc38a1f7b92ffca41acf2b0738faaa65819b749f70f7",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 3737,
+      "end": 4552,
+      "text": "seco ou extra -seco que apresenta um título alcoométrico volúmico adquirido mínimo de 16,5 % vol.\nRosé\nVinho de cor rosada obtido por maceração pouco intensa de uvas tintas e em que se limitam os fenómenos de oxidação durante a elaboração e estágio antes do engarrafamento. São vinhos para serem consumidos jovens e que apresentam normalmente exuberância aromática com notas de cereja, framboesa e morango. Na boca são suaves e agradáveis. Devem ser apreciados frescos ou com gelo, podendo ainda ser servidos em diversos cocktails.\nO Portal iFAMA - Plataforma única de reclamações e denúncias do Mar, Agricultura e Ambiente é um ponto único de entrada, gestão e centralização de reclamações e denúncias, de forma desmaterializada, por um conjunto de entidades administrativas parceiras com competências nas áreas da",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.07844926151111623,
+      "rank": 6
+    },
+    {
+      "id": "712f48d884e618b0f32eeeaeb43c63e96550dd6d62b628c870165fc0005f7694",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 2954,
+      "end": 3736,
+      "text": "Os Vinhos do Porto enquadrados no \"estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.\nBranco\nO Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida a elaboração.\nNos Vinhos do Porto brancos, além da doçura, existem igualmente variações na forma de vinificação, que se repercutem no perfil final do vinho. Existem vinhos com aromas florais e frutados mais frescos e outros com um perfil mais tradicional, com aromas de fruta madura e de frutos secos.\nO Vinho do Porto “Branco Leve Seco” corresponde a um Vinho do Porto branco",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.07728379924419748,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "d8123b3e4a90a797e45af44ef73463fb63fdc1d3a3b5d7dba465daa48f153586",
+  "seconds": 0.010871400008909404
+}

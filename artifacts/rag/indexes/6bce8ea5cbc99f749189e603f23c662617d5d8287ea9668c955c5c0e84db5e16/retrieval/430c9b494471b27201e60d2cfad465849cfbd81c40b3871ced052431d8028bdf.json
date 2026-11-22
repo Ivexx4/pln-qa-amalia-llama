@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Que doutrina filosófica sustenta que a verdade é percebida através de intuições racionais?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5a535546753acf8c9d11ccc9c0cb87ca335b93b6207a8d45499fa97d15c54de0",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34479,
+      "end": 35315,
+      "text": "central thought is \"gratia non tollit naturam, sed perficit\" ('grace does not destroy nature, but perfects it').[75]\nRevelation\n[edit]\nThomas believed that truth is known through reason, rationality (natural revelation) and faith (supernatural revelation). Supernatural revelation has its origin in the inspiration of the Holy Spirit and is made available through the teaching of the prophets, summed up in Holy Scripture, and transmitted by the Magisterium, the sum of which is called \"Tradition\". Natural revelation is the truth available to all people through their human nature and powers of reason. For example, he felt this applied to rational ways to know the existence of God.\nThough one may deduce the existence of God and his Attributes (Unity, Truth, Goodness, Power, Knowledge) through reason, certain specifics may be known",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.6138085126876831,
+      "rank": 1
+    },
+    {
+      "id": "01a3678f845c132ab1a401679ee93999c31adde61f8000c552ef0740788eb992",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34093,
+      "end": 34920,
+      "text": "doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to study nature is to study God. The ultimate goals of theology, in Thomas's mind, are to use reason to grasp the truth about God and to experience salvation through that truth. The central thought is \"gratia non tollit naturam, sed perficit\" ('grace does not destroy nature, but perfects it').[75]\nRevelation\n[edit]\nThomas believed that truth is known through reason, rationality (natural revelation) and faith (supernatural revelation). Supernatural revelation has its origin in the inspiration of the Holy Spirit and is made available through the teaching of the prophets, summed up in Holy Scripture, and transmitted by",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5938537120819092,
+      "rank": 2
+    },
+    {
+      "id": "9d96a64b3011a2d137202fa009bffd9bebbb40ef8343af3fc94ec5553d2e024f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3639,
+      "end": 4493,
+      "text": "This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5740017890930176,
+      "rank": 3
+    },
+    {
+      "id": "5c352c1d5aad58aa4fb2413037d75da150e776b19d6c3b93db2184416f32a457",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34921,
+      "end": 35750,
+      "text": "the Magisterium, the sum of which is called \"Tradition\". Natural revelation is the truth available to all people through their human nature and powers of reason. For example, he felt this applied to rational ways to know the existence of God.\nThough one may deduce the existence of God and his Attributes (Unity, Truth, Goodness, Power, Knowledge) through reason, certain specifics may be known only through the special revelation of God through Jesus Christ. The major theological components of Christianity, such as the Trinity, the Incarnation, and charity are revealed in the teachings of the church and the scriptures and may not otherwise be deduced.[120] However, Thomas also makes a distinction between \"demonstrations\" of sacred doctrines and the \"persuasiveness\" of those doctrines.[121] The former is akin to something",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5705437064170837,
+      "rank": 4
+    },
+    {
+      "id": "03afa46de54698b6921f31aeeaecf8c7d7e22210cc6372e1fa7c49cedc649169",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 13759,
+      "end": 14596,
+      "text": "gives us access to the sensible world, while understanding enables us to grasp a distinct intelligible world. These two worlds are related in that what the understanding grasps in the intelligible world is the “paradigm” of “NOUMENAL PERFECTION,” which is “a common measure for all other things in so far as they are realities.” Considered theoretically, this intelligible paradigm of perfection is God; considered practically, it is “MORAL PERFECTION” (2:396). The Inaugural Dissertation thus develops a form of Platonism; and it rejects the view of British sentimentalists that moral judgments are based on feelings of pleasure or pain, since Kant now holds that moral judgments are based on pure understanding alone.\nAfter 1770 Kant never surrendered the views that sensibility and understanding are distinct powers of cognition, that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5594777464866638,
+      "rank": 5
+    },
+    {
+      "id": "9939a6805cbd38b70bde9ab54921f149497aaa138b0d3fa8998c06a6d0392fc2",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 2770,
+      "end": 3638,
+      "text": "pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5542935132980347,
+      "rank": 6
+    },
+    {
+      "id": "a71129029b39593e809c0dd0e54da4416316de16af058208cb8e42a110fe8df8",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 4494,
+      "end": 5374,
+      "text": "several general features: it is a form of rational inquiry, it aims to be systematic, and it tends to critically reflect on its own methods and presuppositions.[11] It requires thinking attentively, long and carefully, about the provocative, vexing, and enduring problems central to the human condition.[12]\nThe philosophical pursuit of wisdom involves asking general and fundamental questions. It often does not result in straightforward answers but may help a person to better understand the topic, examine their life, dispel confusion, and overcome prejudices and self-deceptive ideas associated with common sense.[13] For example, Socrates stated that \"the unexamined life is not worth living\" to highlight the role of philosophical inquiry in understanding one's own existence.[14][15] According to Bertrand Russell,[16]\nthe man who has no tincture of philosophy goes through",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5535838603973389,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b128a6bfebeb2efb59d2c5183637e85475fd9b4904a893659253b79fa3ff1c1e",
+  "seconds": 0.07331110001541674
+}

@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "documents": [],
+  "coverage": [
+    {
+      "Tema": "Animais",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Basquetebol",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Cibersegurança",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Cinema",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Corpo Humano e Anatomia",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "F1",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Filosofia",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Futebol",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Gastronomia",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Geografia de Portugal",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Geografia do Brasil",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 8,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "História de Portugal",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Jogos Olímpicos",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Mitologia Grega",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 6,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Motorizações e Energia Automóvel",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Países",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Pintura",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Teologia e Filosofia",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Tradições Académicas de Coimbra",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 5,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Tradições e festas",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Ténis",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 3,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Videojogos",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    },
+    {
+      "Tema": "Vinhos",
+      "documentos": 0,
+      "dominios": 0,
+      "caracteres": 0,
+      "falhas": 2,
+      "cobertura_minima": false
+    }
+  ],
+  "failures": [
+    {
+      "id": "animais-wiki",
+      "themes": [
+        "Animais"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "animais-nhm",
+      "themes": [
+        "Animais"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "basket-wiki",
+      "themes": [
+        "Basquetebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "basket-fiba",
+      "themes": [
+        "Basquetebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "cyber-wiki",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "cyber-cisa",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "cinema-wiki",
+      "themes": [
+        "Cinema"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "cinema-academy",
+      "themes": [
+        "Cinema"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "anatomia-wiki",
+      "themes": [
+        "Corpo Humano e Anatomia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "anatomia-openstax",
+      "themes": [
+        "Corpo Humano e Anatomia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "f1-wiki",
+      "themes": [
+        "F1"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "f1-official",
+      "themes": [
+        "F1"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "filosofia-wiki",
+      "themes": [
+        "Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "filosofia-stanford",
+      "themes": [
+        "Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "futebol-wiki",
+      "themes": [
+        "Futebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "futebol-ifab",
+      "themes": [
+        "Futebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "gastronomia-wiki",
+      "themes": [
+        "Gastronomia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "gastronomia-turismo",
+      "themes": [
+        "Gastronomia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "brasil-wiki",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "brasil-ibge",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/20591-introducao.html"
+    },
+    {
+      "id": "portugal-wiki",
+      "themes": [
+        "Geografia de Portugal"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "portugal-turismo",
+      "themes": [
+        "Geografia de Portugal"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "historia-wiki",
+      "themes": [
+        "História de Portugal"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "historia-parlamento",
+      "themes": [
+        "História de Portugal"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "olimpicos-wiki",
+      "themes": [
+        "Jogos Olímpicos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "olimpicos-ioc",
+      "themes": [
+        "Jogos Olímpicos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-wiki",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-met",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "motores-wiki",
+      "themes": [
+        "Motorizações e Energia Automóvel"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "motores-doe",
+      "themes": [
+        "Motorizações e Energia Automóvel"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "paises-wiki",
+      "themes": [
+        "Países"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "paises-onu",
+      "themes": [
+        "Países"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "pintura-wiki",
+      "themes": [
+        "Pintura"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "pintura-tate",
+      "themes": [
+        "Pintura"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "teologia-wiki",
+      "themes": [
+        "Teologia e Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "teologia-vaticano",
+      "themes": [
+        "Teologia e Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "coimbra-wiki",
+      "themes": [
+        "Tradições Académicas de Coimbra"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "coimbra-uc",
+      "themes": [
+        "Tradições Académicas de Coimbra"
+      ],
+      "error": "HTTP 403: https://www.uc.pt/ffuc/destaques/queima-das-fitas-2024-coimbra-de-saudade-125-anos-para-a-eternidade/"
+    },
+    {
+      "id": "festas-wiki",
+      "themes": [
+        "Tradições e festas"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "festas-unesco",
+      "themes": [
+        "Tradições e festas"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "tenis-wiki",
+      "themes": [
+        "Ténis"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "tenis-itf",
+      "themes": [
+        "Ténis"
+      ],
+      "error": "No module named 'pypdf'"
+    },
+    {
+      "id": "jogos-wiki",
+      "themes": [
+        "Videojogos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "jogos-nintendo",
+      "themes": [
+        "Videojogos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "vinhos-wiki",
+      "themes": [
+        "Vinhos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "vinhos-ivdp",
+      "themes": [
+        "Vinhos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "animais-adw-educacao",
+      "themes": [
+        "Animais"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "cyber-owasp-top10",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "brasil-ibge-biomas",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas-brasileiros.html"
+    },
+    {
+      "id": "brasil-ibge-fauna",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18309-a-fauna-brasileira.html"
+    },
+    {
+      "id": "brasil-ibge-flora",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18311-flora-brasileira.html"
+    },
+    {
+      "id": "brasil-ibge-brasil-mundo",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19638-o-brasil-no-mundo.html"
+    },
+    {
+      "id": "brasil-ulisboa-geografia",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-bc-classics",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-michigan-classics",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-penn-classical",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "mitologia-ufc-classica",
+      "themes": [
+        "Mitologia Grega"
+      ],
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1077)"
+    },
+    {
+      "id": "filosofia-yale-antiga",
+      "themes": [
+        "Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "teologia-bc-openaccess",
+      "themes": [
+        "Teologia e Filosofia"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "olimpicos-ioc-history",
+      "themes": [
+        "Jogos Olímpicos"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "coimbra-visitportugal-traditions",
+      "themes": [
+        "Tradições Académicas de Coimbra"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "coimbra-visitcoimbra-seasons",
+      "themes": [
+        "Tradições Académicas de Coimbra"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "coimbra-latas-history",
+      "themes": [
+        "Tradições Académicas de Coimbra"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "basket-fiba-downloads",
+      "themes": [
+        "Basquetebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "tenis-itf-rules",
+      "themes": [
+        "Ténis"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "futebol-ifab-laws",
+      "themes": [
+        "Futebol"
+      ],
+      "error": "No module named 'trafilatura'"
+    },
+    {
+      "id": "brasil-ibge-relevo-clima",
+      "themes": [
+        "Geografia do Brasil"
+      ],
+      "error": "HTTP 403: https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/19634-relevo-e-clima.html"
+    },
+    {
+      "id": "f1-fia-regulations",
+      "themes": [
+        "F1"
+      ],
+      "error": "No module named 'trafilatura'"
+    }
+  ],
+  "complete": false,
+  "sha256": "e88b7b925860b020cf43577f4534c46e0bb3fdb10ac9eeb5d70187b18cbc9274"
+}

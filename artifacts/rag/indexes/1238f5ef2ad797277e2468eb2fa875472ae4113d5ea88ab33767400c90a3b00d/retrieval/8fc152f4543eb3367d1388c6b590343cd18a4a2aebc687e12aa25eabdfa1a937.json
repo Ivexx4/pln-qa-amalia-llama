@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual o campeão do Open de França de 2023?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d6cfd053a6d74af9036eea6c6d3f4ac61de0bba5cb59d4e6e68ecc6d135c42ae",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 47375,
+      "end": 48059,
+      "text": "111 times | Melbourne | Hard | January–February | A$76,500,000 (2023) |\n| French Open | 1891* | 93 times | Paris | Clay | May–June | €49,600,000 (2023) |\n| Wimbledon | 1877 | 136 times | London | Grass | June–July | £44,700,000 (2023) |\n| US Open | 1881 | 143 times | New York City | Hard | August–September | US$65,000,000 (2023) |\n- The French Open became an international tournament in 1925.\nMen's tournament structure\nATP 1000\nThe ATP Masters 1000 is a group of nine tournaments that form the second-highest echelon in men's tennis. Each event is held annually, and a win at one of these events is worth 1000 ranking points. When the ATP, led by Hamilton Jordan, began running the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5096107721328735,
+      "rank": 1
+    },
+    {
+      "id": "09f037ea9f7bc006a399c3d0fa5357654c68bf3c05ac3b9aa56f4c7d7aa8bf7a",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 60008,
+      "end": 60794,
+      "text": "of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5003002285957336,
+      "rank": 2
+    },
+    {
+      "id": "88bcdff50df96063a04d54580fa682c1ad4d4c95c40d63cbaeb8924dc7c1a707",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 59284,
+      "end": 60007,
+      "text": "also held the record for most weeks at No. 1 with 286 until it was broken a decade later by Federer and Djokovic after that. Andre Agassi was the first player to complete the Career Grand Slam on all modern three surfaces (hard, grass, and clay courts) as previous winners of Grand Slam tournaments played in an era of grass and clay only (Rod Laver and Ken Rosewall also won major Pro tournaments on the three surfaces). Agassi was also the first player to win all four Grand Slam titles along with the year-end championships and the Olympics which is known as the Career Super Slam; an accomplishment only achieved by one other player, Novak Djokovic. Both Sampras and Agassi are regarded to be among the greatest players",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.48444879055023193,
+      "rank": 3
+    },
+    {
+      "id": "a9b064cee54e5f00009f4c362a91aea99aaf4e4e20e63d9d7e08fb58a664444f",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 44858,
+      "end": 45698,
+      "text": "and 7.0 in 1/2 point increments. Average club players under this system would rate 3.0–4.5 while world class players would be 7.0 on this scale.\nGrand Slam tournaments\nThe four Grand Slam tournaments are considered to be the most prestigious tennis events in the world. They are held annually and comprise, in chronological order, the Australian Open, the French Open, Wimbledon, and the US Open. Apart from the Olympic Games, Davis Cup, Fed Cup, and Hopman Cup, they are the only tournaments regulated by the International Tennis Federation (ITF).[96] The ITF's national associations, Tennis Australia (Australian Open), the Fédération Française de Tennis (French Open), the Lawn Tennis Association (Wimbledon) and the United States Tennis Association (US Open) are delegated the responsibility to organize these events.[96]\nAside from the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.46721458435058594,
+      "rank": 4
+    },
+    {
+      "id": "b4d57a6fceab1a87022e18f019341610a5870f9e6125286d8c472658b5faf61d",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40463,
+      "end": 41258,
+      "text": "World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4655330181121826,
+      "rank": 5
+    },
+    {
+      "id": "54e0999a42fc31984e696258f7e1071c88a040183de79b548f583c759f03ca8b",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 20075,
+      "end": 20923,
+      "text": "be modified.[88] The start of the 2020 season was delayed by several months,[89] and both it and the 2021 seasons were subject to several postponements, cancellations, and rescheduling of races due to shifting restrictions on international travel. Many races took place behind closed doors and with only essential personnel present in order to adhere to rules regarding social distancing.[90]\nIn 2022, the F1 governing body announced a major rule and car design change intended to promote closer racing through the use of ground effects, new aerodynamics, larger wheels with low-profile tyres, and redesigned nose and wing regulations.[91][92] Red Bull emerged as the dominant force after the rule shakeup. The 2022 and 2023 Constructors' and Drivers' championships were won by Red Bull and Verstappen, with multiple races to spare.[93][94][95][96]",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4616296887397766,
+      "rank": 6
+    },
+    {
+      "id": "a55b0c3c65d2a2a7e7aa132c6bd090ec7e330c4d8e4beaee460e207e5f007c23",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 81243,
+      "end": 81993,
+      "text": "Sundaram (21 November 2022). \"The F1 records Verstappen and Red Bull broke in 2022\". motorsport.com. Archived from the original on 9 January 2023. Retrieved 9 January 2023.\n- ↑ Parkes, Ian (13 December 2023). \"For Red Bull and Max Verstappen, 2023 Was a Dominant Year\". The New York Times. ISSN 0362-4331. Archived from the original on 14 January 2024. Retrieved 15 January 2024.\n- ↑ Joseph, Samuel (9 October 2023). \"Why Red Bull's RB19 is one of the most dominant F1 cars ever\". CNN. Archived from the original on 15 January 2024. Retrieved 15 January 2024.\n- ↑ \"Drake launches Sauber's new era as they unveil rebrand\". formula1.com. Archived from the original on 22 February 2024. Retrieved 14 February 2024.\n- ↑ Smith, Luke. \"New name, new goals:",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.45815837383270264,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "a1181c517fc5adc522544e073853820edb55da94cdb11bc781568625f0f13e73",
+  "seconds": 0.1100942000048235
+}

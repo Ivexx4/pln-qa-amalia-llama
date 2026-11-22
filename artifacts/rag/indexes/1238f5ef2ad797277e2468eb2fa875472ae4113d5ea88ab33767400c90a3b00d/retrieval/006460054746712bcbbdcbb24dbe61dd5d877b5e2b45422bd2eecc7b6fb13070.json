@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que cidade alemã teve origem e ainda se realiza anualmente a Oktoberfest?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e4c18d699049a321db75932b8f084d664e66f7df9de4cccb17876712cfd6572d",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 75505,
+      "end": 76340,
+      "text": "Dortmund, Essen, Mannheim, Münster, Krefeld, Ludwigshafen, Mönchengladbach, Stuttgart, Augsburg, Munich, and Nuremberg. The biggest German carnival club is located in the relatively small town of Dieburg in South Hesse. Festivities start as early as 11 November at 11:11am for some carnival organizations, but the main events usually take place after the Christmas season.[195] On Carnival Thursday (called \"Old Women Day\" or \"The Women's Day\" in commemoration of an 1824 revolt by washer-women), women storm city halls, cut men's ties, and are allowed to kiss any passing man. Special acrobatic show dances in mock uniforms are a traditional contribution to most festive balls. They may or may not have been a source of inspiration to American cheerleading. The Fasching parades and floats make fun of individual politicians and other",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5633832216262817,
+      "rank": 1
+    },
+    {
+      "id": "84300aac2a6f6a96d158157ad73dee083a98cef7233f9d46b452e66197e2b195",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 74598,
+      "end": 75504,
+      "text": "baked or fried.[citation needed]\nIn Germany, Rheinischer Karnival and Schwäbische Fastnacht are distinct; first is less formal and more political, second is much more traditional.[194]\n\"Rhenish Carnival\" (Rheinischer Karneval, Fasnacht, Fasnet, Fastabend, Fastelovend, Fasteleer, Fasching)\n[edit]\nThe \"Rheinische\" Carnival is held in the west of Germany, mainly in the states of North Rhine-Westphalia and Rhineland-Palatinate, but also in Hesse (including Upper Hesse). Similar forms of the festival occur in Bavaria, and other states. Some cities are more famous for celebrations such as parades and costume balls. The Cologne Carnival, as well as those in Mainz, Eschweiler and Düsseldorf, are the largest and most famous. Other cities have their own, often less well-known celebrations, parades, and parties, such as Aachen, Bonn, Worms am Rhein, Speyer, Kaiserslautern, Frankfurt, Darmstadt, Duisburg,",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5433034300804138,
+      "rank": 2
+    },
+    {
+      "id": "3cbe6b3f273197af5a1a3b7915b529bd3d33aa1d6a24978d5df5c8c137cd4522",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 72945,
+      "end": 73743,
+      "text": "Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen went from one café to another accompanied by their relatives and friends just before departing to Icelandic fishing grounds.[190]\nIn the French West Indies, it occurs between the Sunday of Epiphany and Ash Wednesday;[191] this dates back to the arrival of French colonists in the islands.[192]\nGermany and Austria\n[edit]\nGermany\n[edit]\nThe earliest written record of Carnival in Germany was in 1296 in",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5116275548934937,
+      "rank": 3
+    },
+    {
+      "id": "772fd4a5a5198855597a74c85363140f945cb3ae3235ec49e407843ca5f3f5de",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 73744,
+      "end": 74597,
+      "text": "Speyer.[193] The first worldwide Carnival parade took place in Cologne in 1823.[48] The most active Carnival week begins on the Thursday before Ash Wednesday, with parades during the weekend, and finishes the night before Ash Wednesday, with the main festivities occurring around Rosenmontag (Rose Monday). This time is also called the \"Fifth Season\". Shrove Tuesday, called Fastnacht or Veilchendienstag, is celebrated in some cities.\nParties feature self-made and more fanciful costumes and occasional masks. The parties become more exuberant as the weeks progress and peak after New Year, in January and February. The final Tuesday features all-night parties, dancing, hugging, and smooching. Some parties are for all, some for women only and some for children. Fasnachtsküchle (similar to Kreppel or donuts) are the traditional Fasching food and are",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4925854206085205,
+      "rank": 4
+    },
+    {
+      "id": "e4f2f48954e8c15c4906919ad630a7b3fb5ec817728b97d225d7633062fce2c8",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 14686,
+      "end": 15457,
+      "text": "with colonization to the Caribbean and Latin America. In the early 19th century in the German Rhineland and Southern Netherlands, the weakened medieval tradition also revived. Continuously in the 18th and 19th centuries CE, as part of the annual abuse of the Carnival in Rome, rabbis of the ghetto were forced to march through the city streets wearing foolish guise, jeered upon and pelted by a variety of missiles from the crowd. A petition of the Jewish community of Rome sent in 1836 to Pope Gregory XVI to stop the annual abuse was denied: \"It is not opportune to make any innovation.\"[47]\nIn the Rhineland in 1823, the first modern Carnival parade took place in Cologne.[48] Carnaval (Karneval, Fasching or Fastnacht in Germany) mixed pagan traditions with Christian",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4832767844200134,
+      "rank": 5
+    },
+    {
+      "id": "56222153fc50a7d77fadecc8e47e74e26624758de19a1355db51e708be595683",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 87432,
+      "end": 88303,
+      "text": "of the Grand-Duchy's largest pre-Lenten Karneval celebration. Annually hosting a cavalcade with roughly 1,200 participants and thousand of celebrants, the official name is Karneval Gemeng Péiteng or \"Kagepe\" (the initials in Luxembourgish are pronounced \"Ka\", \"Ge\" and \"Pe\").[citation needed]\nThe town of Remich holds a three-day-long celebration, notable for two special events in addition to its parades. The first is the Stréimännchen, which is the burning of a male effigy from the Remich Bridge that crosses the Moselle River separating the Grand Duchy from Germany. The Stréimännchen symbolizes the burning away of winter. The other special event at the Remich Fuesend celebrations is the Buergbrennen or bonfire that closes the celebration.[229]\nLike Remich, the town of Esch-sur-Alzette holds a three-day celebration. Other major Fuesend parades in Luxembourg are",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4767041802406311,
+      "rank": 6
+    },
+    {
+      "id": "6798da8a377de5181927839d61fbc97e351bb738fc3132a1521dfdc484f3af88",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 843,
+      "end": 1670,
+      "text": "scientific knowledge, morality, and religious belief are mutually consistent and secure because they all rest on the same foundation of human autonomy, which is also the final end of nature according to the teleological worldview of reflecting judgment that Kant introduces to unify the theoretical and practical parts of his philosophical system.\n1. Life and works\nImmanuel Kant was born April 22, 1724 in Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4749610424041748,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "af367c3d50e0a85ec8e8b17ef60331ae369db749a031e6d7919c28479e1a2ace",
+  "seconds": 0.11531419993843883
+}

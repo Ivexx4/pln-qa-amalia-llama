@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual combustível renovável é derivado da biomassa e utilizado em alguns automóveis?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "783cf158e7e973f39735055cb88dab4d638557416f97698aa908bb1a37d421b4",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 69261,
+      "end": 71018,
+      "text": "Energy (DOE), a Ford Escape Plug-in Hybrid, capable of running on petrol or E85.[238]\nThe Chevrolet Volt plug-in hybrid electric vehicle would be the first commercially available flex-fuel plug-in hybrid capable of adapting the propulsion to the biofuels used in several world markets such as the ethanol blend E85 in the U.S., or E100 in Brazil, or biodiesel in Sweden.[239][240] The Volt will be E85 flex-fuel capable about a year after its introduction.[241][242]\nDesign considerations\n[edit]\nIn some cases, manufacturers are producing HEVs that use the added energy provided by the hybrid systems to give vehicles a power boost, rather than significantly improved fuel efficiency compared to their traditional counterparts.[243] The trade-off between added performance and improved fuel efficiency is partly controlled by the software within the hybrid system and partly the result of the engine, battery and motor size. In the future, manufacturers may provide HEV owners with the ability to partially control this balance (fuel efficiency vs. added performance) as they wish, through a user-controlled setting.[244] Toyota announced in January, 2006 that it was considering a \"high-efficiency\" button.[citation needed]\nConversion kits\n[edit]\nOne can buy a stock hybrid or convert a stock petroleum car to a hybrid electric vehicle using an aftermarket hybrid kit.[245]\nEnvironmental impact\n[edit]\nFuel consumption\n[edit]\nElectric hybrids reduce petroleum consumption under certain circumstances, compared to otherwise similar conventional vehicles, primarily by using three mechanisms:[246]\n- Reducing wasted energy during idle/low output, generally by turning the ICE off\n- Recapturing waste energy (i.e. regenerative braking)\n- Reducing the size and",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.546459436416626,
+      "rank": 1
+    },
+    {
+      "id": "4fbfd7dab6e8e9f3b40b406372fd9588d1b3b6ae4f836f923042d14b8c7ece0d",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 62136,
+      "end": 63785,
+      "text": "the structure of the hybrid vehicle drivetrain, the fuel type, and the mode of operation.\nIn 2007, several automobile manufacturers announced that future vehicles will use aspects of hybrid electric technology to reduce fuel consumption without the use of the hybrid drivetrain. Regenerative braking can be used to recapture energy and stored to power electrical accessories, such as air conditioning. Shutting down the engine at idle can also be used to reduce fuel consumption and reduce emissions without the addition of a hybrid drivetrain. In both cases, some of the advantages of hybrid electric technology are gained while additional cost and weight may be limited to the addition of larger batteries and starter motors. There is no standard terminology for such vehicles, although they may be termed mild hybrids.\nEngines and fuel sources\n[edit]\nPetrol\n[edit]\nPetrol engines are used in most hybrid electric designs and will likely remain dominant for the foreseeable future.[citation needed] While petroleum-derived petrol is the primary fuel, it is possible to mix in varying levels of ethanol created from renewable energy sources. Like most modern ICE powered vehicles, HEVs can typically use up to about 15% bioethanol. Manufacturers may move to flexible fuel engines, which would increase allowable ratios, but no plans are in place at present.\nDiesel\n[edit]\nThe most prominent example of a full hybrid diesel system is the HYbrid4 by PSA Peugeot-Citroën. It was discontinued in 2016, following the decline in diesel popularity following the VW Dieselgate scandal. Diesel-electric HEVs use a diesel engine for power generation. Diesels",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.546442449092865,
+      "rank": 2
+    },
+    {
+      "id": "4bcad68a38a37b3810a6277a5b0a735175fd57e96aa17245df684e256876a609",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66549,
+      "end": 68078,
+      "text": "LPI Hybrid, which is the first mass production hybrid electric vehicle to run on liquefied petroleum gas (LPG).[75]\nHydrogen\n[edit]\nHydrogen can be used in cars in two ways: a source of combustible heat, or a source of electrons for an electric motor. The burning of hydrogen is not being developed in practical terms; it is the hydrogen fuel-cell electric vehicle (HFEV) which is garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction to the ionized water molecule.\nAn HFEV is an all-electric car featuring an open-source battery in the form of a hydrogen tank and the atmosphere. HFEVs may also comprise closed-cell batteries for the purpose of power storage from regenerative braking, but this does not change the source of the motivation. It implies the HFEV is an electric car with two types of batteries. Since",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.542448878288269,
+      "rank": 3
+    },
+    {
+      "id": "b7f487efa9e28257a1017b1a1bb94e3dfff0f7b5fdfe54dc443706cb05ef2365",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 21418,
+      "end": 23059,
+      "text": "used a gas turbine engine to drive the generator for recharging.\nThe Clinton administration initiated the Partnership for a New Generation of Vehicles (PNGV) program on 29 September 1993, that involved Chrysler, Ford, General Motors, USCAR, the DoE, and other various governmental agencies to engineer the next efficient and clean vehicle.[55] The United States National Research Council (USNRC) cited automakers' moves to produce HEVs as evidence that technologies developed under PNGV were being rapidly adopted on production lines, as called for under Goal 2. Based on information received from automakers, NRC reviewers questioned whether the \"Big Three\" would be able to move from the concept phase to cost effective, pre-production prototype vehicles by 2004, as set out in Goal 3.[56] The program was replaced by the hydrogen-focused FreedomCAR initiative by the George W. Bush administration in 2001,[57] an initiative to fund research too risky for the private sector to engage in, with the long-term goal of developing effectively carbon emission- and petroleum-free vehicles.\n1998 saw the Esparante GTR-Q9 became the first Petrol-Electric Hybrid to race at Le Mans, although the car failed to qualify for the main event. The car managed to finished second in class at Petit Le Mans the same year.\nModern hybrids\n[edit]\nAutomotive hybrid technology became widespread beginning in the late 1990s. The first mass-produced hybrid vehicle was the Toyota Prius, launched in Japan in 1997, and followed by the Honda Insight, launched in 1999 in the United States and Japan.[5] The Prius was launched in Europe, North America and the rest",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5363572239875793,
+      "rank": 4
+    },
+    {
+      "id": "6d08db80633fa486c4dbf272eeadb805d180c0faa1435e305d39107ab488e349",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 56889,
+      "end": 58549,
+      "text": "0.7% were from emissions from the cars themselves.[312][313]\nIn January 2020, the FIA and Formula One signed the United Nations Sports for Climate Action framework.[314] From the 2021 season onwards, all cars increased the bio-component of their fuel, using E10 fuel, rather than the 5.75% of ethanol previously used. This percentage is expected to grow again in the future.[91] In December 2020, the FIA claimed that it had developed a fuel with 100% sustainability to be used in Formula One from either 2025 or 2026, when new engine regulations come into force.[315]\nSocial inequities\nBefore the beginning of the 2020 Formula One World Championship, F1 announced and launched the #WeRaceAsOne initiative.[316] The initiative primarily focuses on visible displays of solidarity in the fight against racism on Grand Prix weekends, as well as the creation of a Formula 1 Task Force that will \"listen to people from across the paddock [...] and make conclusions on the actions required to improve the diversity and opportunity in Formula 1 at all levels\".[316] The move stems from the growing questions about racism and global inequalities perpetuated by the sport.[317][318]\nIn addition to organization-wide measures, individual teams have also acknowledged deficiencies in the sport's cultural and political activism. During the 2020 season, the Mercedes-AMG Petronas F1 Team conducted a study of its racial composition and found that approximately 95% of its workforce was white.[319] In an effort to change this, they ran a black livery to promote anti-racism messages and also launched the Accelerate 25 programme.[320] The programme vows that approximately",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5328038930892944,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "122d70aeb59d723e6eb0eac2d107ed4a5c5c3d1b223c3f286883550cfba98484",
+  "seconds": 0.019418500014580786
+}

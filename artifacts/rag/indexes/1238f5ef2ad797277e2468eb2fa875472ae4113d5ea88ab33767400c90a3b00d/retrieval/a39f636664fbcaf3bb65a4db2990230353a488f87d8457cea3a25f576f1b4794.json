@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o país de língua nativa não inglesa com maior proficiência em inglês?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "36bbe7e8a146682680c9b9dc97352545e8a02d194a03ec19e58e4fc271e3ccaf",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2322,
+      "end": 3161,
+      "text": "the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4209641218185425,
+      "rank": 1
+    },
+    {
+      "id": "934763c74fa80cb703b9440bc3448adad0404b55fffdbbdb2c598fbab447e2d9",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27919,
+      "end": 28704,
+      "text": "The only countries in the world that are larger are Russia, Canada, China, and the United States.[1] The national territory extends 4,395 kilometers (2,731 mi) from north to south (5°16'20\" N to 33°44'32\" S latitude), and 4,319 kilometers (2,684 mi) from east to west (34°47'30\" W to 73°59'32\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4192897081375122,
+      "rank": 2
+    },
+    {
+      "id": "69b1fba4f7ece30e497f621684a0e9a800429119dd836fd0ca5a98645ff9ca04",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 30612,
+      "end": 31462,
+      "text": "the now traditional Japanese konpeitō (candy), kasutera (sponge cake), and keiran somen (the Japanese version of Portuguese fios de ovos, also popular in Thai cuisine as kanom foy tong),[78] creating the Nanban-gashi, or \"New-Style Wagashi\". During this Nanban trade period, tempura (resembling Portuguese peixinhos da horta) was introduced to Japan by early Portuguese missionaries.\nTea (Camellia sinensis) was made fashionable in England after 1661 by the Portuguese Infanta Catarina De Bragança, who brought her liking for tea, already popular among the aristocracy of Portugal due to the country's established direct trade line to China. Infanta Catarina married King Charles II of England after the restoration of the monarchy in England, Scotland, and Ireland and her very large dowry included not only vast sums of money, treasures and spices,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.41755199432373047,
+      "rank": 3
+    },
+    {
+      "id": "b9f71070ec619dee2cd458858dc6c2c735f280cecb003abd2af9936b0bfbb875",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 29218,
+      "end": 29973,
+      "text": "language used at each Olympic Games is the language of the host country (or languages, if a country has more than one official language apart from French or English). Every proclamation (such as the announcement of each country during the parade of nations in the opening ceremony) is spoken in these three (or more) languages, or the main two depending on whether the host country is an English or French speaking country. These languages were spoken in the traditional order: French is always spoken first, followed by English, and then the dominant language of the host nation (when this is not English or French).[101]\nIn March 2025, Kirsty Coventry made history by becoming the first woman and the first African to be elected as President of the IOC.",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4158148765563965,
+      "rank": 4
+    },
+    {
+      "id": "1ccce2186ebba182d7dcc0780764e30d38ceb56280815a939d3ed38fa77e6c85",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 89472,
+      "end": 90220,
+      "text": "the most awarded country at the Academy Award for Best Foreign Language Film, with 14 awards won, 3 Special Awards and 31 nominations.\nIn 2003, there was a revival in 3D film popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest HD video cameras, not film, and was built for Cameron by Emmy nominated Director of Photography Vince Pace, to his specifications. The same camera system was used to film Spy Kids 3D: Game Over (2003), Aliens of the Deep IMAX (2005), and The Adventures of Sharkboy and Lavagirl in 3-D (2005).\nAfter James Cameron's 3D film Avatar became the highest-grossing film of all time,",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4143381714820862,
+      "rank": 5
+    },
+    {
+      "id": "f0bfe30249ea1b4dc726c79d986181caaa4086153fd5424e89a9d8ee51e88be3",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 87791,
+      "end": 88557,
+      "text": "French are the official languages of the Olympic Movement.\n- ↑ However, Theodosius' decree contains no specific reference to Olympia.[28]\n- ↑ The 1988 Winter Olympics were in Calgary, Canada, and the 1988 Winter Paralympics were in Innsbruck, Austria.[52]\n- ↑ The IOC lists a French immigrant to the United States Albert Corey as a United States competitor for his marathon silver medal, but he is listed (together with four undisputed Americans) as part of a mixed team for the team race silver medal.[297][298]\n- ↑ All three of Great Britain's athletes in 1904 were from Ireland, which at the time was part of the United Kingdom of Great Britain and Ireland. Despite the team being called \"Great Britain\" or \"Team GB\", inhabitants of Northern Ireland (and formerly",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.41431862115859985,
+      "rank": 6
+    },
+    {
+      "id": "fd04477d34886131621f7528c8dce224582cb6c4fe6e22b4aa76a4d5c292e342",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 97014,
+      "end": 97845,
+      "text": "| 2025 | 11,424,031 | +2.52% |\n| Source: INE[198][199][200] |  |  |\nSee also\n[edit]\nNotes\n[edit]\n- ↑ Thomas Dawson's The Good Hus-wifes Handmaid for the Kitchen from 1594 includes a meatball receipt for \"farts of Portingale\".[19]\nReferences\n[edit]\n- ↑ \"Portugal Seeks Balance of Emigration, Immigration\". Migrationinformation.org. 2002-08-09. Retrieved 2024-12-19.\n- ↑ \"Portugal – Origin and meaning of the name Portugal by Online Etymology Dictionary\". Etymonline.com.\n- ↑ \"Origem e significado das palavras Portugal e Galiza\" (PDF). agal-gz.org.\n- ↑ Winicius, Marcos. \"Documentos danca portuguesa\" – via www.academia.edu.\n- 1 2 Magarinhos, Luís (January 2011). \"Origem e significado dos nomes de Portugal e da Galiza\". Actas do III Congreso Internacional Sobre a Cultura Celta: Os Celtas da Europa Atlántica. 15, 16 e 17 de Abril",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.41279739141464233,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "5fb4bbe60cc7e43f53e6a5edaff11f3080ff76466e427e7468e3a22531bae979",
+  "seconds": 0.0784356000367552
+}

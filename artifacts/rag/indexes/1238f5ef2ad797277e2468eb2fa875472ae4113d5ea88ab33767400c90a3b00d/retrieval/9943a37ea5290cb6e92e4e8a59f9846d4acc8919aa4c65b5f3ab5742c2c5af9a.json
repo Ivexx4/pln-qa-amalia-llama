@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que museu se encontra a \"Mona Lisa\" de Leonardo da Vinci?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "aa4f2ed86f7fdbd441ee912b5a6c680650eb03594313e8770589782bee331923",
+      "document": "c5dc311111bbfe03e53e339359366c87751af6a8232eca1216e248298593739a",
+      "section": 0,
+      "start": 2367,
+      "end": 2381,
+      "text": "in modern art.",
+      "title": "Cubism",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-tate",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://www.tate.org.uk/art/art-terms/c/cubism",
+          "title": "Cubism",
+          "language": "en",
+          "author": "Tate",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.tate.org.uk/art/art-terms/c/cubism",
+          "retrieved_at": "2026-11-21T11:51:06.931460+00:00",
+          "raw_sha256": "ee34ac5dd33a94c65335dffc823c61c9a7dc915355252e6c770e61d48724286f"
+        }
+      ],
+      "score": 0.44331634044647217,
+      "rank": 1
+    },
+    {
+      "id": "90dab6fd317c7c6d40b32b3ce6753279ce0f551c3c233bbf82d45132bf7d45e6",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89227,
+      "end": 89990,
+      "text": "and 7.8 metres (26 feet) wide mural painted in oil. The mural presents a scene of death, violence, brutality, suffering, and helplessness without portraying their immediate causes. The choice to paint in black and white contrasts with the intensity of the scene depicted and invokes the immediacy of a newspaper photograph.[96] Picasso painted the mural sized painting called Guernica in protest of the bombing. The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4378702640533447,
+      "rank": 2
+    },
+    {
+      "id": "3049f135fe303a3bb4b3105fa0b53294cf5239cc23b10c69b5204e5a501f41a3",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 158108,
+      "end": 158896,
+      "text": "Most Famous Farm Couple in the World: Why American Gothic still fascinates., Slate, 8 June 2005\n- ↑ Lewis, Helena. Dada Turns Red. 1990. University of Edinburgh Press. A history of the uneasy relations between Surrealists and Communists from the 1920s through the 1950s.\n- ↑ \"Pablo Picasso – Biography, Quotes & Paintings\". arthistoryarchive.com. Retrieved 14 June 2007.\n- ↑ \"Willem De Kooning: Woman V 1952–53\". National Gallery of Australia. Retrieved 30 November 2010.\n- ↑ \"Painting at the Speed of Sight: Franz Kline's Rapid Transit\". Hyperallergic. 16 March 2013.\n- ↑ \"Art History Definition: Action Painting\". ThoughtCo. Retrieved 4 May 2018.\n- ↑ \"Franz Kline. Painting Number 2. 1954 | MoMA\". www.moma.org.\n- ↑ Rudolf Arnheim, The Power of the Center: A Study of Composition in the",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.43427419662475586,
+      "rank": 3
+    },
+    {
+      "id": "c4fedddacd146f7c7e1e778c13cdf996c611188d43c9a2d67ef144aba45e123a",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 7290,
+      "end": 8048,
+      "text": "to the ancient monastery of Vercelli in Piedmont, and is now at Chieri, near Turin.[33][34]\nBy 1244, seeing that all her attempts to dissuade Thomas had failed, Theodora sought to save the family's dignity, arranging for Thomas to escape at night through a window. In her mind, a secret escape from detention was less damaging than an open surrender to the Dominicans. Thomas was sent first to Naples and then to Rome to meet Johannes von Wildeshausen, the Master General of the Dominican Order.[35]\nParis, Cologne, Albert Magnus, and first Paris regency (1245–1259)\n[edit]\nIn 1245, Thomas was sent to study at the Faculty of the Arts at the University of Paris, where he most likely met Dominican scholar Albertus Magnus,[36] then the holder of the Chair of",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4237774610519409,
+      "rank": 4
+    },
+    {
+      "id": "eeb8fbc2cf36fcd061e7851c84837b56a3a1f83402ebdb6f8c26692e2a4c453f",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 27607,
+      "end": 28416,
+      "text": "sometimes known as India's Frida Kahlo,[36] and today considered an important woman painter of 20th-century India, whose legacy stands at par with that of the Masters of Bengal Renaissance;[37][38] she is also the 'most expensive' woman painter of India.[39]\nToday, she is amongst Nine Masters, whose work was declared as art treasures by The Archaeological Survey of India, in 1976 and 1979,[40] and over 100 of her paintings are now displayed at National Gallery of Modern Art, New Delhi.[41]\nDuring the colonial era, Western influences started to make an impact on Indian art. Some artists developed a style that used Western ideas of composition, perspective and realism to illustrate Indian themes. Others, like Jamini Roy, consciously drew inspiration from folk art.\nBy the time of Independence in 1947,",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4179813861846924,
+      "rank": 5
+    },
+    {
+      "id": "78400d6e6de1b796a075f74155307516b69d0ee02c4e1bce9416496b9c104724",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 49256,
+      "end": 50011,
+      "text": "van Eyck, 1434\n- Rogier van der Weyden, c. 1435\n- Hugo van der Goes, c. 1470\n- Dieric Bouts, 1464–1467\n- Hans Memling, c. 1466–1473\n- Petrus Christus, c. 1470\n- Hieronymus Bosch, c. 1480–1505\n- Fra Angelico, 1425–1428\n- Paolo Uccello, c. 1470\n- Masaccio, 1426–1427\n- Jean Fouquet, 1450\n- Andrea Mantegna, c. 1458–1460\n- Piero della Francesca, 1463–1465\n- Sandro Botticelli, 1483–1485\n- Leonardo da Vinci, 1503–1506\n- Raphael, 1505–1506\n- Michelangelo, c. 1511\n- Lucas Cranach the Elder, c. 1530\n- Albrecht Dürer, 1500\n- Matthias Grünewald, 1512–1516\n- Giovanni Bellini, c. 1480\n- Giorgione, c. 1505\n- Titian, 1520–1523\n- École de Fontainebleau, 1530\n- Bronzino, 1540–1545\n- Pieter Bruegel, 1565\n- Hans Holbein the Younger, 1527\n- Jacopo Tintoretto, 1582\n-",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.40901267528533936,
+      "rank": 6
+    },
+    {
+      "id": "bda8b2dcd71872ec905f74a329d6b167cd5c19ad26cecbf014a0b245bcca0bef",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 782,
+      "end": 1619,
+      "text": "learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4056483507156372,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "78daea2a708869f3989c4e8589fe519e24e12a373f00b92370b67e3208b81057",
+  "seconds": 0.12706940004136413
+}

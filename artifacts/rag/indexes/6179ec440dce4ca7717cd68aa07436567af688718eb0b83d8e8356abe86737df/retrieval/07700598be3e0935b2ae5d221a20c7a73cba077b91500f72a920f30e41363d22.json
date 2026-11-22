@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b46272acac9bacac6f6410c0e0d9ac4a371feb6d04dea4f0ae4f82884ab6df69",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 35318,
+      "end": 38505,
+      "text": "Practice sessions,[104] which are often used to test potential new drivers for a career as a Formula One driver or allow experienced drivers to evaluate the car.[156] Most drivers are typically contracted for at least the duration of a season,[157] with driver changes taking place in-between seasons.[158] Recent years, however, have seen a move away from this trend, with teams replacing drivers such as Daniel Ricciardo,[159] Logan Sargeant,[160] and Jack Doohan mid-season.[161]\nEach competitor must be in the possession of an FIA Super Licence to compete in a Grand Prix,[162] a licence that is issued to drivers who have met the criteria of success in junior motorsport categories and have achieved 300 kilometres (190 mi) of running in a Formula One car in 2 days.[163][162] Teams can also contract reserve drivers to stand in for regular drivers when necessary and develop the team's car.[164] With the reduction in testing, however, the reserve drivers' role mainly takes place on a simulator,[165] such as rFpro,[166] which is used by most of the F1 teams.[167]\nEach driver chooses an unassigned number from 2 to 99 (excluding 17, which was permanently retired following the death of Jules Bianchi)[168] upon entering Formula One and keeps that number during their time in the series. The number one is reserved for the reigning Drivers' Champion, who retains their previous number and may choose to use it instead of the number one.[169] At the onset of the championship, numbers were allocated by race organisers on an ad hoc basis from race to race.[170]\nPermanent numbers were introduced for the 1974 season. Teams were allocated numbers in ascending order based on the Constructors' Championship standings at the end of the 1973 season. The teams would hold those numbers from season to season except for the team with the World Drivers' Champion, which would swap its numbers with the one and two of the previous champion's team.[171] New entrants were allocated spare numbers, except for the number 13, which has only ever been used by Divina Galica and Pastor Maldonado.[172]\nAs teams kept their numbers for long periods of time, car numbers became associated with a team, such as Ferrari's 27 and 28.[170] A different system was used from 1996 to 2013. During that time, at the start of each season the current Drivers' Champion was designated number one, their teammate number two, and the rest of the teams assigned ascending numbers according to the previous season's Constructors' Championship order.[171]\nAs of 2025[update], a total of 35 separate drivers have won the World Drivers' Championship, with Michael Schumacher and Lewis Hamilton holding the record for most championships, each with seven.[173] Jochen Rindt is the only posthumous World Champion, after his points total was not surpassed despite his fatal accident at the 1970 Italian Grand Prix, with 4 races remaining in the season.[174] Drivers from the United Kingdom have been the most successful in the sport, with 21 championships among 11 drivers and 332 wins as of 2026[update].[175]\nPhysical demands\nDriving in Formula One is highly demanding physically, with drivers typically burning around",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5508266091346741,
+      "rank": 1
+    },
+    {
+      "id": "45670a0a401f537ff6abfc9307170bac83b40d3eae0db148421edc3f784cb978",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 0,
+      "end": 3092,
+      "text": "Formula One\n| Formula One |  |\n|---|---|\n| Category | Open-wheel single-seater Formula auto racing |\n|---|---|\n| Country | International |\n| Inaugural season | 1950 |\n| Drivers | 22 |\n| Constructors | 11 |\n| Engine manufacturers |  |\n| Tyre suppliers | Pirelli |\n| Drivers' champion | Kimi Antonelli (2026) (Mercedes) |\n| Constructors' champion | Mercedes (2026) |\n| Most titles |  |\n| Official website | formula1.com |\n| Current season |  |\n| This article is part of a series on |\n| Formula One |\n|---|\nFormula One (F1) is the highest class of worldwide racing for open-wheel, single-seater formula racing cars run by the Formula One Group and sanctioned by the Fédération Internationale de l'Automobile (FIA). The FIA Formula One World Championship has been one of the world's premier forms of motorsport since its inaugural running in 1950 and is often considered to be the pinnacle of motorsport. The word formula in the name refers to the set of rules all participant cars must follow. A Formula One season consists of a series of races, known as Grands Prix. Grands Prix take place in multiple countries and continents on either purpose-built circuits or closed roads, as street circuits.\nA points scoring system is used at Grands Prix to determine two annual World Championships: one for the drivers, and one for the constructors—now synonymous with teams. Each driver must hold a valid Super Licence, the highest class of racing licence the FIA issues, and the races must be held on Grade One tracks, the highest grade rating the FIA issues for circuits.\nThe commercial rights to F1, previously owned by British business magnate Bernie Ecclestone, were acquired by Liberty Media Corporation in 2017 for an estimated $8 billion. The new ownership added six Grands Prix to the calendar: Miami, Las Vegas, Saudi Arabia, Qatar, Dutch and Barcelona-Catalunya.\nFormula One cars are the world's fastest regulated road-course racing cars, owing to high cornering speeds achieved by generating large amounts of aerodynamic downforce, most of which is generated by front and rear wings, as well as underbody tunnels. The cars depend on electronics, aerodynamics, suspension, and tyres. Traction control, launch control, automatic shifting, and other electronic driving aids were first banned in 1994. They were briefly reintroduced in 2001 but were banned once more in 2004 and later 2008.\nThe cost cap as of the 2026 season stands at US$215 million, but the actual total cost of running an F1 team often exceeds that due to exclusions outside the cost cap. It is because of this that Formula One's financial and political battles are widely reported. The United Kingdom is the hub of Formula One racing, with six out of the eleven teams based there.\nHistory\nFormula One originated from the World Manufacturers' Championship (1925–1927) and European Drivers' Championship (1931–1939). The formula is a set of rules that all participants' cars must follow. Before World War II, several Grand Prix racing organisations made suggestions for a new championship to replace the European Championship,",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.549725353717804,
+      "rank": 2
+    },
+    {
+      "id": "b3a6cfe77231d99acd8e05066881f63f7beec668821f01615d1c0b9529da9739",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 32336,
+      "end": 35522,
+      "text": "be classified to receive points. They must complete at least 90% of the race distance to receive points. Therefore, it is possible for a driver to receive points even if they retired before the end of the race.[139]\nFrom some time between the 1977 and 1980 seasons to the end of the 2021 season, if less than 75% of the race laps were completed by the winner, then only half of the points listed in the table were awarded to drivers and constructors. The half-points rule was replaced by a distance-dependent, gradual-scale system for 2022.[140]\nConstructors\nA Formula One constructor is the entity credited with designing the chassis and the engine.[141] If both are designed by the same company, that company receives sole credit as the constructor (e.g., Ferrari). If they are designed by different companies, both are credited, with the name of the chassis designer being placed before that of the engine designer (e.g., McLaren-Mercedes). All constructors are scored individually, even if they share a chassis or engine with another constructor.[142] Entering a new team in the Formula One World Championship requires a $450 million up-front payment to the FIA, which is then shared equally among the existing teams.[143]\nSince 1981, Formula One teams have been required to build the chassis in which they compete.[144] This requirement distinguishes Formula One from series such as the IndyCar Series, that allow teams to purchase chassis, and \"spec series\", such as Formula 2, that require all cars be built to identical specifications.[145][146] Despite this rule, however, two teams used chassis built by other teams in 2007. Super Aguri started the season using a modified Honda Racing RA106 chassis, while Scuderia Toro Rosso used the same chassis used as its parent Red Bull Racing team, which was formally designed by a separate subsidiary. The exploitation of these loopholes was ended for 2010 with the publication of new technical regulations, which require each constructor to own the intellectual property rights to their chassis,[147]\nTen out of the eleven teams competing in Formula One have some form of base in England, in an area centred around Oxfordshire called \"Motorsport Valley\".[148][149][150] Ferrari is the only team to not have an English presence and have both their chassis and engine assembly in Maranello, Italy.[151] Racing Bulls is based close to Ferrari in Faenza but also has a base in Milton Keynes,[152] whilst Audi is based in Hinwil, Switzerland, with a \"technology centre\" in Bicester.[153] Haas is U.S.-based and has its primary base in Kannapolis, North Carolina, with another facility in Banbury and a design office in Maranello.[150][154][155] Cadillac has bases in Fishers, Indiana, Warren, Michigan, and Silverstone.[102]\nDrivers\nEvery team in Formula One must run two cars in every session in a Grand Prix weekend, and every team may use up to four drivers in a season.[104] A team may also run two additional drivers during Free Practice sessions,[104] which are often used to test potential new drivers for a career as a Formula One driver or allow experienced drivers to evaluate the car.[156] Most drivers are typically contracted",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5436477065086365,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "ff9ef65d0dd40400837bd6e6709b8b02ed30fab5701205f7f19a8b1e742e6718",
+  "seconds": 0.07625600008759648
+}

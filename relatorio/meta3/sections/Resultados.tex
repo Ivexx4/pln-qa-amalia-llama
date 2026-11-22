@@ -1,19 +1,47 @@
-\section{Resultados}
+% ===============================================================================
+% meta3/sections/Resultados.tex — Experiências e Resultados (Metas 2 e 3)
+% ===============================================================================
 
-Na nova execução, AMALIA obteve médias superiores às de Llama nas cinco métricas (Tabela~\ref{tab:resultados-globais}). O juiz classificou como corretas 67,3\% das respostas de AMALIA e 60,0\% das de Llama; EM foi 13,0\% e 6,2\%. A diferença entre EM e as métricas semânticas pode refletir, em parte, respostas válidas com formulações diferentes. O BERTScore usa Albertina; estes resultados não devem ser confundidos com os ficheiros históricos diretamente em \path{results/}.
+\section{Experiências e Resultados}\label{sec:experiencias-resultados}
+
+Todas as experiências decorreram localmente via Ollama (\texttt{temperature = 0}, semente \texttt{42}, \texttt{num\_ctx = 8192}, limite de \texttt{120} tokens na geração e \texttt{32} no julgamento), partilhando o mesmo protocolo de avaliação e a mesma divisão treino/teste entre a linha de base \texttt{B0} e o RAG.
+
+\subsection{Meta 2: Avaliação sem Recuperação (\texttt{B0})}
+No conjunto completo ($n=453$; 362 de treino e 91 de teste), o \textbf{AMALIA} superou o \textbf{Llama~3.1~8B} em todas as métricas avaliadas (Tabela~\ref{tab:resultados-globais}), alcançando no juiz automático 67,3\% vs. 60,3\% no conjunto global e 70,3\% vs. 63,7\% no conjunto de teste, bem como 0,130 vs. 0,062 em \textit{EM} normalizado no global. A diferença entre \textit{EM} normalizado (0,130 no AMALIA) e \textit{Contains} (0,411), \textit{BERTScore F1} (0,695) e juiz automático (0,673) reflete a natureza descritiva de várias respostas de referência face a respostas curtas válidas.
 
 \begin{table}[ht]
-\centering\small
-\begin{tabular}{lrrrrr}
-\toprule
-Modelo & EM & Contains & ROUGE-L & BERTScore & Juiz \\
-\midrule
-AMALIA & 0,130 & 0,411 & 0,334 & 0,696 & 0,673 \\
-Llama 3.1 8B & 0,062 & 0,360 & 0,270 & 0,665 & 0,600 \\
-\bottomrule
-\end{tabular}
-\caption{Médias globais da execução \texttt{principal-ptpt}, com 453 entradas por modelo e BERTScore calculado com Albertina.}
-\label{tab:resultados-globais}
+    \centering\scriptsize
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{llrrrrr}
+        \toprule
+        Modelo & Partição & EM & Contains & ROUGE-L & BERTScore & Juiz \\
+        \midrule
+        AMALIA & Global ($n=453$) & 0,130 & 0,411 & 0,334 & 0,695 & 0,673 \\
+        Llama 3.1 8B & Global ($n=453$) & 0,062 & 0,360 & 0,270 & 0,665 & 0,603 \\
+        \midrule
+        AMALIA & Teste ($n=91$) & 0,165 & 0,418 & 0,374 & 0,717 & 0,703 \\
+        Llama 3.1 8B & Teste ($n=91$) & 0,066 & 0,341 & 0,300 & 0,673 & 0,637 \\
+        \bottomrule
+    \end{tabular}
+    \caption{Médias da linha de base sem recuperação (\texttt{B0}) no conjunto global ($n=453$) e na partição de teste ($n=91$), com \textit{BERTScore} (\textit{Albertina~100M~PTPT}).}
+    \label{tab:resultados-globais}
 \end{table}
 
-Por origem, o juiz deu a AMALIA 64,3\% em HUM e 70,4\% em LLM; a Llama, 58,7\% e 61,4\%. São diferenças observadas, não evidência de causalidade. Por tema, AMALIA atingiu 100\% em Motorizações e Energia Automóvel (20 perguntas), mas 25\% em Tradições Académicas de Coimbra (20). Os mínimos de Llama foram 30\% em Basquetebol e Tradições Académicas de Coimbra (20 cada). Com apenas 18–20 perguntas por tema, estas médias são indicativas.
+Por método de criação da pergunta no conjunto global ($n=453$), o juiz classificou como corretas 64,3\% das respostas \texttt{HUM} e 70,4\% das \texttt{LLM} no AMALIA, face a 58,7\% e 61,9\% no Llama~3.1~8B (com tendência semelhante no teste: 67,4\% vs. 73,3\% e 58,7\% vs. 68,9%). Por tema ($n=453$), o AMALIA atingiu 100\% em \emph{Motorizações e Energia Automóvel} (95\% em \emph{Cibersegurança} e \emph{Mitologia Grega}), mas ficou nos 25\% em \emph{Tradições Académicas de Coimbra}, onde o Llama~3.1~8B registou o seu mínimo (30\%, a par de \emph{Basquetebol}). Como cada tema contém apenas 18--20 itens (3--4 no teste), estas variações por tema têm caráter indicativo.
+
+\subsection{Meta 3: Otimização no Treino e Avaliação Final em Teste}
+Na otimização sobre o treino ($n=362$), a seleção congelada em \texttt{selection.json} elegeu para ambos os modelos configurações com \texttt{method = dense}, \texttt{top\_k = 7} e \texttt{context\_chars = 12000}: o candidato \texttt{C-3525eb4db1ebf4853890} para o AMALIA (\texttt{chunk\_words = 512}, \texttt{overlap\_words = 64}; \textit{Judge} $= 0,365$ e \textit{BERTScore F1} $= 0,588$ no treino, face a $0,666$ e $0,690$ do \texttt{B0}) e o candidato \texttt{C-cdf88667ac110bf7817f} para o Llama~3.1~8B (\texttt{chunk\_words = 128}, \texttt{overlap\_words = 0}; \textit{Judge} $= 0,370$ e \textit{BERTScore F1} $= 0,593$ no treino, face a $0,594$ e $0,663$ do \texttt{B0}).
+
+Na avaliação final emparelhada no conjunto de teste ($n=91$, \textit{bootstrap} de 10\,000 amostras com semente 42), a configuração RAG vencedora apresentou desempenho inferior ao \texttt{B0} em todas as métricas e em ambos os modelos (Tabela~\ref{tab:comparacao-teste}): no AMALIA, o \textit{Judge} desceu de 0,703 para 0,396 ($\Delta = -0,308$, IC95\% $[-0,451; -0,165]$) e o \textit{BERTScore F1} de 0,717 para 0,596 ($\Delta = -0,121$, IC95\% $[-0,151; -0,093]$); no Llama~3.1~8B, o \textit{Judge} desceu de 0,637 para 0,286 ($\Delta = -0,352$, IC95\% $[-0,462; -0,242]$) e o \textit{BERTScore F1} de 0,673 para 0,586 ($\Delta = -0,087$, IC95\% $[-0,110; -0,066]$).
+
+\begin{table}[ht]
+    \centering\scriptsize
+    \setlength{\tabcolsep}{4pt}
+    \resizebox{\textwidth}{!}{%
+        \input{meta3/tables/test/tabela_comparacao}
+    }
+    \caption{Comparação emparelhada no conjunto de teste ($n=91$) entre \texttt{B0} e a configuração RAG vencedora de cada modelo (IC95\% por \textit{bootstrap} emparelhado).}
+    \label{tab:comparacao-teste}
+\end{table}
+
+Em termos de eficiência computacional no teste, o RAG elevou o tempo médio por resposta de 1,26\,s para 4,16\,s no AMALIA e de 0,74\,s para 1,62\,s no Llama~3.1~8B, aumentando igualmente o número médio de tokens de \textit{prompt} (3307,3 e 1618,7 vs. 65,0 e 76,1 no \texttt{B0}) devido à inclusão dos excertos recuperados.

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual a importância da Associação Académica de Coimbra para a vida estudantil?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ab3da0a14db7d6c807095ac375c793792c05aebb680701c7eb4a82541e1e84f0",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 409,
+      "end": 1203,
+      "text": "the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy,",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.032266458495966696,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d39870c7511f0710a1bd3d134e824667718a087e1d7a90087a1a5f51bd249615",
+  "seconds": 0.059905200032517314
+}

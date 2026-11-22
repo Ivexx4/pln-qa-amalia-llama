@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual foi o movimento associado a Gustav Klimt?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "026cbdea9da45ad390166a7bc274af1d6d8dbb5a3d29689f327e070d8b227d83",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 72333,
+      "end": 74079,
+      "text": "Macdonald-Wright and Morgan Russell who, in 1912, founded Synchromism, an art movement that closely resembles Orphism.[73]\nExpressionism and Symbolism are broad rubrics that involve several important and related movements in 20th-century painting that dominated much of the avant-garde art being made in Western, Eastern and Northern Europe. Expressionist works were painted largely between World War I and World War II, mostly in France, Germany, Norway, Russia, Belgium, and Austria. Expressionist artists are related to both Surrealism and Symbolism and are each uniquely and somewhat eccentrically personal. Fauvism, Die Brücke, and Der Blaue Reiter are three of the best known groups of Expressionist and Symbolist painters.[74]\nArtists as interesting and diverse as Marc Chagall, whose painting I and the Village, (above) tells an autobiographical story that examines the relationship between the artist and his origins, with a lexicon of artistic Symbolism. Gustav Klimt, Egon Schiele, Edvard Munch, Emil Nolde, Chaïm Soutine, James Ensor, Oskar Kokoschka, Ernst Ludwig Kirchner, Max Beckmann, Franz Marc, Käthe Schmidt Kollwitz, Georges Rouault, Amedeo Modigliani and some of the Americans abroad like Marsden Hartley, and Stuart Davis, were considered influential expressionist painters.[75][76]\n- André Derain, 1905, Le séchage des voiles (The Drying Sails), Fauvism\n- Henri Matisse, 1905, Woman with a Hat, Fauvism\n- Edvard Munch, Death of Marat I (1907), an example of Expressionism\n- Gustav Klimt, expressionism, 1907–1908\n- Pablo Picasso, 1908, Dryad, Proto-Cubism\n- Franz Marc 1912, Der Blaue Reiter\n- Robert Delaunay, 1911, Orphism\n- Wassily Kandinsky 1913, birth of abstract art\nPioneers of abstraction\n[edit]\nPiet Mondrian's art",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5655831694602966,
+      "rank": 1
+    },
+    {
+      "id": "8c9e6662139edebb12671e509e70839819132426f6806f7586fe342c828c64eb",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 69339,
+      "end": 71133,
+      "text": "continued painting.[69]\n- Henri Matisse 1905, Fauvism\n- Pablo Picasso 1907, Proto-Cubism\nPioneers of Modern art\n[edit]\nIn the first two decades of the 20th century and after Cubism, several other important movements emerged; futurism (Balla), abstract art (Kandinsky), Der Blaue Reiter), Bauhaus, (Kandinsky) and (Klee), Orphism, (Robert Delaunay and František Kupka), Synchromism (Morgan Russell), De Stijl (Mondrian), Suprematism (Malevich), Constructivism (Tatlin), Dadaism (Duchamp, Picabia, Arp) and Surrealism (De Chirico, André Breton, Miró, Magritte, Dalí, Ernst). Modern painting influenced all the visual arts, from Modernist architecture and design, to avant-garde film, theatre and modern dance and became an experimental laboratory for the expression of visual experience, from photography and concrete poetry to advertising art and fashion. Van Gogh's painting exerted great influence upon 20th-century Expressionism, as can be seen in the work of the Fauves, Die Brücke (a group led by German painter Ernst Kirchner),[70] and the Expressionism of Edvard Munch, Egon Schiele, Marc Chagall, Amedeo Modigliani, Chaïm Soutine and others.\nWassily Kandinsky a Russian painter, printmaker and art theorist, one of the most famous 20th-century artists is generally considered the first important painter of modern abstract art. As an early Modernist, in search of new modes of visual expression, and spiritual expression, he theorized as did contemporary occultists and theosophists, that pure visual abstraction had corollary vibrations with sound and music. They posited that pure abstraction could express pure spirituality. His earliest abstractions were generally titled as the example in the (above gallery) Composition VII, making connection to the work of the composers of music.",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5256876349449158,
+      "rank": 2
+    },
+    {
+      "id": "ca5adff4108e27bccceddd599a3f07a8dc64079efb81cd1cbc51d79345e5aede",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 70919,
+      "end": 72579,
+      "text": "that pure abstraction could express pure spirituality. His earliest abstractions were generally titled as the example in the (above gallery) Composition VII, making connection to the work of the composers of music. Kandinsky included many of his theories about abstract art in his book Concerning the Spiritual in Art. Robert Delaunay was a French artist who is associated with Orphism, (reminiscent of a link between pure abstraction and cubism). His later works were more abstract, reminiscent of Paul Klee. His key contributions to abstract painting refer to his bold use of color, and a clear love of experimentation of both depth and tone. At the invitation of Wassily Kandinsky, Delaunay and his wife the artist Sonia Delaunay, joined The Blue Rider (Der Blaue Reiter), a Munich-based group of abstract artists, in 1911, and his art took a turn to the abstract.[71]\nOther major pioneers of early abstraction include Russian painter Kasimir Malevich, who after the Russian Revolution in 1917, and after pressure from the Stalinist regime in 1924 returned to painting imagery [72] and Peasants and Workers in the field, and Swiss painter Paul Klee whose masterful color experiments made him an important pioneer of abstract painting at the Bauhaus. Still other important pioneers of abstract painting include the Swedish artist Hilma af Klint, Czech painter František Kupka as well as American artists Stanton Macdonald-Wright and Morgan Russell who, in 1912, founded Synchromism, an art movement that closely resembles Orphism.[73]\nExpressionism and Symbolism are broad rubrics that involve several important and related movements in 20th-century painting",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.516871988773346,
+      "rank": 3
+    },
+    {
+      "id": "d7e0bac107713f2823e669dc4768ffe4681bad9d42bb831132c3ca25f36ccbe9",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 73871,
+      "end": 75417,
+      "text": "Pablo Picasso, 1908, Dryad, Proto-Cubism\n- Franz Marc 1912, Der Blaue Reiter\n- Robert Delaunay, 1911, Orphism\n- Wassily Kandinsky 1913, birth of abstract art\nPioneers of abstraction\n[edit]\nPiet Mondrian's art was also related to his spiritual and philosophical studies. In 1908 he became interested in the theosophical movement launched by Helena Petrovna Blavatsky in the late 19th century. Blavatsky believed that it was possible to attain a knowledge of nature more profound than that provided by empirical means, and much of Mondrian's work for the rest of his life was inspired by his search for that spiritual knowledge.[77]\nDe Stijl also known as neoplasticism, was a Dutch artistic movement founded in 1917. The term De Stijl is used to refer to a body of work from 1917 to 1931 founded in the Netherlands.[78][79]\nDe Stijl is also the name of a journal that was published by the Dutch painter, designer, writer, and critic Theo van Doesburg propagating the group's theories. Next to van Doesburg, the group's principal members were the painters Piet Mondrian, Vilmos Huszár, and Bart van der Leck, and the architects Gerrit Rietveld, Robert van 't Hoff, and J. J. P. Oud. The artistic philosophy that formed a basis for the group's work is known as neoplasticism – the new plastic art (or Nieuwe Beelding in Dutch).[80]\nProponents of De Stijl sought to express a new utopian ideal of spiritual harmony and order. They advocated pure abstraction and universality by a reduction to the essentials of form and colour; they simplified visual",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5123635530471802,
+      "rank": 4
+    },
+    {
+      "id": "476baeef2c134325e1aa48a9b42eb877f79b993a113233f48787bca2eef6dea3",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 82426,
+      "end": 84018,
+      "text": "fundamental to Expressionism, along with Die Brücke which was founded the previous decade in 1905 and was a group of German expressionist artists formed in Dresden in 1905. Founding members of Die Brücke were Fritz Bleyl, Erich Heckel, Ernst Ludwig Kirchner and Karl Schmidt-Rottluff. Later members included Max Pechstein, Otto Mueller and others. The group was one of the seminal ones, which in due course had a major impact on the evolution of modern art in the 20th century and created the style of Expressionism.[92]\nWassily Kandinsky, Franz Marc, August Macke, Alexej von Jawlensky, Marianne von Werefkin, Lyonel Feininger and others founded the Der Blaue Reiter group in response to the rejection of Kandinsky's painting Last Judgement from an exhibition. Der Blaue Reiter lacked a central artistic manifesto, but was centered around Kandinsky and Marc. Artists Gabriele Münter and Paul Klee were also involved.\nThe name of the movement comes from a painting by Kandinsky created in 1903. It is also claimed that the name could have derived from Marc's enthusiasm for horses and Kandinsky's love of the colour blue. For Kandinsky, blue is the colour of spirituality: the darker the blue, the more it awakens human desire for the eternal.[93]\nIn the USA during the period between World War I and World War II painters tended to go to Europe for recognition. Artists like Marsden Hartley, Patrick Henry Bruce, Gerald Murphy and Stuart Davis, created reputations abroad. In New York City, Albert Pinkham Ryder and Ralph Blakelock were influential and important figures in advanced American",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5064689517021179,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "a73a029954289412e8b1a767ef0bd4bb2eff817155bd75e1aa587a0208e2cca5",
+  "seconds": 0.02015760005451739
+}

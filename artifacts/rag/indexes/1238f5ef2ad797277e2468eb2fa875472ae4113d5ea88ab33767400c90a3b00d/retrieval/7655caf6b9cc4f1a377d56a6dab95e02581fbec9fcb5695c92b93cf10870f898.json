@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é a pista mais extensa do calendário da Fórmula 1?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ab6c518e38013dcc7950966d4e9c3556507500ddc521a3f76ad5237f4c9a0a3d",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 21711,
+      "end": 22470,
+      "text": "in 2025.[101] In early 2025, Cadillac received final approval to join the Formula One grid as an 11th team for the 2026 season onward.[102]\nRacing\nA Formula One Grand Prix event spans a weekend. It typically begins with two free practice sessions on Friday and a third on Saturday. Additional drivers (commonly known as third drivers) are allowed to run on Fridays, but only two cars may be used per team, requiring a race driver to give up their seat. A qualifying session is held after the last free practice session. This session determines the starting order for the race on Sunday.[103][104]\nTyre rules\nEach driver is allotted thirteen sets of dry-weather tyres, three sets of wet-weather tyres, and four sets of intermediate tyres for each race weekend.",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5714550614356995,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d8aed2d4abbf9afc671e8661349ed83ebdbb310a6bfb64b1a628c9f8afd20427",
+  "seconds": 0.021450400003232062
+}

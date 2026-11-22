@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "O que significa a sigla LFP, nas baterias dos carros elétricos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "627b7259c75aa5ec799308493404b2c54c52e48173ce0db4a51793b50da933e1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 860,
+      "end": 1684,
+      "text": "to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "c41f5c5cc20a55a34e8f5ef0513cda84dc369728d29548332e5356f90dff3172",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 13743,
+      "end": 14536,
+      "text": "viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "058191976682a8465ce5f5ea09d652c896706a1a459edee7f6ad3a46bcb25ae7",
+      "document": "da7d15b16298fbcf711e89e59a54e2e630b9ba5ca0d82480451f59d833ebbc2d",
+      "section": 0,
+      "start": 0,
+      "end": 925,
+      "text": "Electric Vehicles\nAll-electric vehicles—also referred to as battery electric vehicles (BEVs)—plug-in hybrid electric vehicles (PHEVs), and hybrid electric vehicles (HEVs) all use electricity, which improves vehicle efficiency. In colloquial references, these three vehicle types are sometimes called electric cars, electric-drive vehicles, electric vehicles, or simply EVs even though some of these vehicles still use liquid fuels in conjunction with electricity. BEVs and PHEVs are also referred to more specifically as plug-in electric vehicles (PEVs). View a short introductory video for more information on electric vehicle technology.\nAll-Electric Vehicles\nAll-electric vehicles, also called battery electric vehicles, have a battery that is charged by plugging the vehicle in to charging equipment. These vehicles always operate in all-electric mode and have typical driving ranges from 150 to 400 miles.\nPlug-In Hybrid",
+      "title": "Electric Vehicles",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-doe",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://afdc.energy.gov/vehicles/electric",
+          "title": "Electric Vehicles",
+          "language": "en",
+          "author": "U.S. Department of Energy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://afdc.energy.gov/vehicles/electric",
+          "retrieved_at": "2026-11-21T11:50:36.523274+00:00",
+          "raw_sha256": "6b89bffa83293d154d1dbcebd593ceff4c6cedd20910eeb9a070c0de1588022c"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "fbb8e5117fe1cfda2db1cbff290a00f3f7327c21904b208e08a0bed28cb5a0b7",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 4083,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo,",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "30d12ba3896e27eddd29c7a26cf2625fb2c114920a1056e2b6944dd9426ca6a3",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 10543,
+      "end": 11297,
+      "text": "tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "76759305ede8f1dab41b980ea75b1a643acae053784073d8d1739007dba7a838",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 5802,
+      "end": 6644,
+      "text": "than a pure parallel.[19] Examples of power-split (referred to by some as \"series-parallel\") hybrid powertrains include 2007 models of Ford, General Motors, Lexus, Nissan, and Toyota.[19][20]\nIn each of the hybrids above it is common to use regenerative braking to recharge the batteries.\nType of hybridization\n[edit]\n- Full hybrid, sometimes also called a strong hybrid, is a vehicle that can run entirely on its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508 RXH HYbrid4, Ford Escape Hybrid, and Ford Fusion Hybrid are examples of full hybrids, as these cars can be moved forward on battery power alone. A large, high-capacity battery pack is needed",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "3e09e131d98c023502cba585dbfa85ad5199cb22d6dab5a470818d3cf031f048",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 1705,
+      "end": 2585,
+      "text": "a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "617639026bbbb3a8570e396d331205917e880deb7ca094d2257b127b18892c13",
+  "seconds": 0.12881159991957247
+}

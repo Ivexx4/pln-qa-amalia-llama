@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quais são os principais componentes do GPL?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "af4ad8f9953ef15bbaffb84cda550f60ed39025536f5a88d9e36183a1a5e19d9",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 88575,
+      "end": 91849,
+      "text": "(malware).\n- Applications are executable code, so general corporate practice is to restrict or block users the power to install them; to install them only when there is a demonstrated need (e.g. software needed to perform assignments); to install only those which are known to be reputable (preferably with access to the computer code used to create the application), and to reduce the attack surface by installing as few as possible. They are typically run with least privilege, with a robust process in place to identify, test and install any released security patches or updates for them.\n- For example, programs can be installed into an individual user's account, which limits the program's potential access, as well as being a means control which users have specific exceptions to policy. In Linux, FreeBSD, OpenBSD, and other Unix-like operating systems there is an option to further restrict an application using chroot or other means of restricting the application to its own 'sandbox'. For example. Linux provides namespaces, and Cgroups to further restrict the access of an application to system resources.\n- Generalized security frameworks such as SELinux or AppArmor help administrators control access.\n- Java and other languages which compile to Java byte code and run in the Java virtual machine can have their access to other applications controlled at the virtual machine level.\n- Some software can be run in software containers which can even provide their own set of system libraries, limiting the software's, or anyone controlling it, access to the server's versions of the libraries.\n- Authentication techniques can be used to ensure that communication end-points are who they say they are.\n- Automated theorem proving and other verification tools can be used to enable critical algorithms and code used in secure systems to be mathematically proven to meet their specifications.\n- Backups are one or more copies kept of important computer files. Typically, multiple copies will be kept at different locations so that if a copy is stolen or damaged, other copies will still exist.\n- Capability and access control list techniques can be used to ensure privilege separation and mandatory access control. Capabilities vs. ACLs discusses their use.\n- Chain of trust techniques can be used to attempt to ensure that all software loaded has been certified as authentic by the system's designers.\n- Confidentiality is the nondisclosure of information except to another authorized person.[306]\n- Cryptographic techniques can be used to defend data in transit between systems, reducing the probability that the data exchange between systems can be intercepted or modified.\n- Cyber attribution, is an attribution of cybercrime, i.e., finding who perpetrated a cyberattack.\n- Cyberwarfare is an Internet-based conflict that involves politically motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n- Data integrity is the accuracy and consistency of stored data, indicated by an absence of any alteration in data between two updates of a data record.[307]\n- Encryption is used to protect",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4591732621192932,
+      "rank": 1
+    },
+    {
+      "id": "21b1a9661c1200f75c7a388400336fd0ee4c32dd3249b924e51a1d16653699c9",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 35939,
+      "end": 39348,
+      "text": "as well as QR code reader software designed for mobile devices, offer new, secure ways for mobile phones to connect to access control systems. These control systems provide computer security and can also be used for controlling access to secure buildings.[86]\n- IOMMUs allow for hardware-based sandboxing of components in mobile and desktop computers by utilizing direct memory access protections.[87][88]\n- Physical Unclonable Functions (PUFs) can be used as a digital fingerprint or a unique identifier to integrated circuits and hardware, providing users the ability to secure the hardware supply chains going into their systems.[89][90]\nSecure operating systems\n[edit]\nOne use of the term computer security refers to technology that is used to implement secure operating systems. Using secure operating systems is a good way of ensuring computer security. These are systems that have achieved certification from an external security-auditing organization, the most popular evaluations are Common Criteria (CC).[91]\nSecure coding\n[edit]\nIn software engineering, secure coding aims to guard against the accidental introduction of security vulnerabilities. It is also possible to create software designed from the ground up to be secure. Such systems are secure by design. Beyond this, formal verification aims to prove the correctness of the algorithms underlying a system;[92] important for cryptographic protocols for example.\nCapabilities and access control lists\n[edit]\nWithin computer systems, two of the main security models capable of enforcing privilege separation are access control lists (ACLs) and role-based access control (RBAC).\nAn access-control list (ACL), with respect to a computer file system, is a list of permissions associated with an object. An ACL specifies which users or system processes are granted access to objects, as well as what operations are allowed on given objects.\nRole-based access control is an approach to restricting system access to authorized users,[93][94][95] used by the majority of enterprises with more than 500 employees,[96] and can implement mandatory access control (MAC) or discretionary access control (DAC).\nA further approach, capability-based security has been mostly restricted to research operating systems. Capabilities can, however, also be implemented at the language level, leading to a style of programming that is essentially a refinement of standard object-oriented design. An open-source project in the area is the E language.\nUser security training\n[edit]\nThe end-user is widely recognized as the weakest link in the security chain[97] and it is estimated that more than 90% of security incidents and breaches involve some kind of human error.[98][99] Among the most commonly recorded forms of errors and misjudgment are poor password management, sending emails containing sensitive data and attachments to the wrong recipient, the inability to recognize misleading URLs and to identify fake websites and dangerous email attachments. A common mistake that users make is saving their user id/password in their browsers to make it easier to log in to banking sites. This is a gift to attackers who have obtained access to a machine by some means. The risk may be mitigated by the use of two-factor authentication.[100]\nAs the human component of cyber risk is particularly relevant in determining the global cyber risk[101] an organization is",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.4382401704788208,
+      "rank": 2
+    },
+    {
+      "id": "622f8134099350d3b1e35f7044ae81a882ca5514d934c28ae18052bc6974e953",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 60542,
+      "end": 64086,
+      "text": "Typical incident response plans contain a set of written instructions that outline the organization's response to a cyberattack. Without a documented plan in place, an organization may not successfully detect an intrusion or compromise and stakeholders may not understand their roles, processes and procedures during an escalation, slowing the organization's response and resolution.\nThere are four key components of a computer security incident response plan:\n- Preparation: Preparing stakeholders on the procedures for handling computer security incidents or compromises\n- Detection and analysis: Identifying and investigating suspicious activity to confirm a security incident, prioritizing the response based on impact and coordinating notification of the incident\n- Containment, eradication and recovery: Isolating affected systems to prevent escalation and limit impact, pinpointing the genesis of the incident, removing malware, affected systems and bad actors from the environment and restoring systems and data when a threat no longer remains\n- Post incident activity: Post mortem analysis of the incident, its root cause and the organization's response with the intent of improving the incident response plan and future response efforts.[197]\nNotable attacks and breaches\n[edit]\nSome illustrative examples of different types of computer security breaches are given below.\nRobert Morris and the first computer worm\n[edit]\nIn 1988, 60,000 computers were connected to the Internet, and most were mainframes, minicomputers and professional workstations. On 2 November 1988, many started to slow down, because they were running a malicious code that demanded processor time and that spread itself to other computers – the first internet computer worm.[198] The software was traced back to 23-year-old Cornell University graduate student Robert Tappan Morris who said \"he wanted to count how many machines were connected to the Internet\".[198]\nRome Laboratory\n[edit]\nIn 1994, over a hundred intrusions were made by unidentified crackers into the Rome Laboratory, the US Air Force's main command and research facility. Using trojan horses, hackers were able to obtain unrestricted access to Rome's networking systems and remove traces of their activities. The intruders were able to obtain classified files, such as air tasking order systems data and furthermore able to penetrate connected networks of National Aeronautics and Space Administration's Goddard Space Flight Center, Wright-Patterson Air Force Base, some Defense contractors, and other private sector organizations, by posing as a trusted Rome center user.[199]\nTJX customer credit card details\n[edit]\nIn early 2007, American apparel and home goods company TJX announced that it was the victim of an unauthorized computer systems intrusion[200] and that the hackers had accessed a system that stored data on credit card, debit card, check, and merchandise return transactions.[201]\nStuxnet attack\n[edit]\nIn 2010, the computer worm known as Stuxnet reportedly ruined almost one-fifth of Iran's nuclear centrifuges.[202] It did so by disrupting industrial programmable logic controllers (PLCs) in a targeted attack. This is generally believed to have been launched by Israel and the United States to disrupt Iran's nuclear program[203][204][205][206] – although neither has publicly admitted this.\nGlobal surveillance disclosures\n[edit]\nIn early 2013, documents provided by Edward Snowden were published by The Washington Post and The Guardian[207][208] exposing the massive scale",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.43451082706451416,
+      "rank": 3
+    },
+    {
+      "id": "15fe760fba2ba4af9d84d9f66c2217431a7bbbcdd72cf50eeab62075c5df7fbd",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 37389,
+      "end": 40630,
+      "text": "home computer systems flourished in the early 1980s, they remained as closed hardware systems from each other; while programs written in BASIC or other simple languages could be easily copied over, more advanced programs would require porting to meet the hardware requirements of the target system. Separately, IBM released the first of its IBM Personal Computers (IBM PC) in 1981, shipping with the MS-DOS operating system. The IBM PC was designed with an open architecture to allow new components to be added to it, but IBM intended to maintain control on manufacturing with the proprietary BIOS developed for the system.[84] As IBM struggled to meet demand for its PC, other computer manufacturers such as Compaq worked to reverse engineer the BIOS and created IBM PC compatible computers by 1983.[85][86][87][88][89][90] By 1987, IBM PC compatible computers dominated the home and business computer market.[91]\nFrom a video games standpoint, the IBM PC compatible invigorated further game development. A software developer could write to meet IBM PC compatible specifications and not worry about which make or model was being used. While the initial IBM PC supported only monochromatic text games, game developers nevertheless ported mainframe and other simple text games to the PC, such as Infocom with Zork. IBM introduced video display controllers such as the Color Graphics Adapter (CGA) (1981), the Enhanced Graphics Adapter (EGA) (1984) and the Video Graphics Array (VGA) (1987) that expanded the computer's ability to display color graphics, though even with the VGA, these still lagged behind those of the Amiga. The first dedicated sound cards for IBM PC compatibles were released starting in 1987, which provided digital sound conversion input and output far exceeding the computer's internal speakers, and with Creative Labs' Sound Blaster in 1989, the ability to plug in a game controller or similar device.\nIn 2008, Sid Meier listed the IBM PC as one of the three most important innovations in the history of video games.[92] The advancement in graphic and sound capabilities of the IBM PC compatible led to several influential games from this period. Numerous games that were already made for the earlier home computers were later ported to IBM PC compatible system to take advantage of the larger consumer base, including the Wizardry and Ultima series, with future installments released for the IBM PC. Sierra On-Line's first graphical adventure games launched with the King's Quest series. The first SimCity game by Maxis was released in 1989.[93]\nThe Apple Macintosh also arrived at this time. In contrast to the IBM PC, Apple maintained a more closed system on the Macintosh, creating a system based around a graphical user interface (GUI)-driven operating system. As a result, it did not have the same market share as the IBM PC compatible, but still had a respectable software library including video games, typically ports from other systems.[84]\nThe first major video game publishers arose during the 1980s, primarily supporting personal computer games on both IBM PC compatible games and the popular earlier systems along with some console games. Among the major publishers formed at this time included Electronic",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4292564392089844,
+      "rank": 4
+    },
+    {
+      "id": "d57875f98b69b3303ed5a27350bc4b552e1512e69c5d90602c3ee03deffd60af",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 91429,
+      "end": 94646,
+      "text": "motivated attacks on information and information systems. Such attacks can, for example, disable official websites and networks, disrupt or disable essential services, steal or alter classified data, and cripple financial systems.\n- Data integrity is the accuracy and consistency of stored data, indicated by an absence of any alteration in data between two updates of a data record.[307]\n- Encryption is used to protect the confidentiality of a message. Cryptographically secure ciphers are designed to make any practical attempt of breaking them infeasible. Symmetric-key ciphers are suitable for bulk encryption using shared keys, and public-key encryption using digital certificates can provide a practical solution for the problem of securely communicating when no key is shared in advance.\n- Endpoint security software aids networks in preventing malware infection and data theft at network entry points made vulnerable by the prevalence of potentially infected devices such as laptops, mobile devices, and USB drives.[308]\n- Firewalls serve as a gatekeeper system between networks, allowing only traffic that matches defined rules. They often include detailed logging, and may include intrusion detection and intrusion prevention features. They are near-universal between company local area networks and the Internet, but can also be used internally to impose traffic rules between networks if network segmentation is configured.\n- A hacker is someone who seeks to breach defenses and exploit weaknesses in a computer system or network.\n- Honey pots are computers that are intentionally left vulnerable to attack by crackers. They can be used to catch crackers and to identify their techniques.\n- Intrusion-detection systems are devices or software applications that monitor networks or systems for malicious activity or policy violations.\n- A microkernel is an approach to operating system design which has only the near-minimum amount of code running at the most privileged level – and runs other elements of the operating system such as device drivers, protocol stacks and file systems, in the safer, less privileged user space.\n- Pinging. The standard ping application can be used to test if an IP address is in use. If it is, attackers may then try a port scan to detect which services are exposed.\n- A port scan is used to probe an IP address for open ports to identify accessible network services and applications.\n- A key logger is spyware that silently captures and stores each keystroke that a user types on the computer's keyboard.\n- Social engineering is the use of deception to manipulate individuals to breach security.\n- Logic bombs is a type of malware added to a legitimate program that lies dormant until it is triggered by a specific event.\n- A unikernel is a computer program that runs on a minimalistic operating system where a single application is allowed to run (as opposed to a general purpose operating system where many applications can run at the same time). This approach to minimizing the attack surface is adopted mostly in cloud environments where software is deployed in virtual machines.\n- Zero trust security means that no one is trusted by default from inside or outside the",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.42331987619400024,
+      "rank": 5
+    },
+    {
+      "id": "d07f7ff9371d25035179dbe5789e0f4c0b888dcb6dff87e6b2968766c6f3223f",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 10689,
+      "end": 14079,
+      "text": "as signals from one body system to another regarding an enormous array of conditions, resulting in variety of changes of function.[30]\nImmune system\n[edit]\nThe immune system consists of the white blood cells, the thymus, lymph nodes and lymph channels, which are also part of the lymphatic system. The immune system provides a mechanism for the body to distinguish its own cells and tissues from outside cells and substances and to neutralize or destroy the latter by using specialized proteins such as antibodies, cytokines, and toll-like receptors, among many others.[31]\nIntegumentary system\n[edit]\nThe integumentary system consists of the covering of the body (the skin), including hair and nails as well as other functionally important structures such as the sweat glands and sebaceous glands. The skin provides containment, structure, and protection for other organs, and serves as a major sensory interface with the outside world.[32][33]\nLymphatic system\n[edit]\nThe lymphatic system extracts, transports and metabolizes lymph, the fluid found in between cells. The lymphatic system is similar to the circulatory system in terms of both its structure and its most basic function, to carry a body fluid.[34]\nMusculoskeletal system\n[edit]\nThe musculoskeletal system consists of the human skeleton (which includes bones, ligaments, tendons, joints and cartilage) and attached muscles. It gives the body basic structure and the ability for movement. In addition to their structural role, the larger bones in the body contain bone marrow, the site of production of blood cells. Also, all bones are major storage sites for calcium and phosphate. This system can be split up into the muscular system and the skeletal system.[35]\nNervous system\n[edit]\nThe nervous system consists of the body's neurons and glial cells, which together form the nerves, ganglia and gray matter, which in turn form the brain and related structures. The brain is the organ of thought, emotion, memory, and sensory processing; it serves many aspects of communication and controls various systems and functions. The special senses consist of vision, hearing, taste, and smell. The eyes, ears, tongue, and nose gather information about the body's environment.[36]\nFrom a structural perspective, the nervous system is typically subdivided into two component parts: the central nervous system (CNS), composed of the brain and the spinal cord; and the peripheral nervous system (PNS), composed of the nerves and ganglia outside the brain and spinal cord. The CNS is mostly responsible for organizing motion, processing sensory information, thought, memory, cognition and other such functions.[37] It remains a matter of some debate whether the CNS directly gives rise to consciousness.[citation needed] The peripheral nervous system (PNS) is mostly responsible for gathering information with sensory neurons and directing body movements with motor neurons.[37]\nFrom a functional perspective, the nervous system is again typically divided into two component parts: the somatic nervous system (SNS) and the autonomic nervous system (ANS). The SNS is involved in voluntary functions like speaking and sensory processes. The ANS is involved in involuntary processes, such as digestion and regulating blood pressure.[38]\nThe nervous system is subject to many different diseases. In epilepsy, abnormal electrical activity in",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.42281800508499146,
+      "rank": 6
+    },
+    {
+      "id": "8e2544cde7145cbd50f0d1826b9330c13cd90834308ba9af10160786808d0616",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 32918,
+      "end": 36376,
+      "text": "to foresee and prevent.\nInoculation, derived from inoculation theory, seeks to prevent social engineering and other fraudulent tricks and traps by instilling a resistance to persuasion attempts through exposure to similar or related attempts.[77]\nHardware protection mechanisms\n[edit]\nHardware-based or assisted computer security also offers an alternative to software-only computer security. Using devices and methods such as dongles, trusted platform modules, intrusion-aware cases, drive locks, disabling USB ports, and mobile-enabled access may be considered more secure due to the physical access (or sophisticated backdoor access) required in order to be compromised. Each of these is covered in more detail below.\n- USB dongles are typically used in software licensing schemes to unlock software capabilities,[78] but they can also be seen as a way to prevent unauthorized access to a computer or other device's software. The dongle, or key, essentially creates a secure encrypted tunnel between the software application and the key. The principle is that an encryption scheme on the dongle, such as Advanced Encryption Standard (AES) provides a stronger measure of security since it is harder to hack and replicate the dongle than to simply copy the native software to another machine and use it. Another security application for dongles is to use them for accessing web-based content such as cloud software or Virtual Private Networks (VPNs).[79] In addition, a USB dongle can be configured to lock or unlock a computer.[80]\n- Trusted platform modules (TPMs) secure devices by integrating cryptographic capabilities onto access devices, through the use of microprocessors, or so-called computers-on-a-chip. TPMs used in conjunction with server-side software offer a way to detect and authenticate hardware devices, preventing unauthorized network and data access.[81]\n- Computer case intrusion detection refers to a device, typically a push-button switch, which detects when a computer case is opened. The firmware or BIOS is programmed to show an alert to the operator when the computer is booted up the next time.\n- Drive locks are essentially software tools to encrypt hard drives, making them inaccessible to thieves.[82] Tools exist specifically for encrypting external drives as well.[83]\n- Disabling USB ports is a security option for preventing unauthorized and malicious access to an otherwise secure computer. Infected USB dongles connected to a network from a computer inside the firewall are considered by the magazine Network World as the most common hardware threat facing computer networks.\n- Disconnecting or disabling peripheral devices (like camera, GPS, removable storage, etc.), that are not in use.[84]\n- Mobile-enabled access devices are growing in popularity due to the ubiquitous nature of cell phones.[85] Built-in capabilities such as Bluetooth, the newer Bluetooth low-energy (LE), near-field communication (NFC) on non-iOS devices and biometric validation such as thumbprint readers, as well as QR code reader software designed for mobile devices, offer new, secure ways for mobile phones to connect to access control systems. These control systems provide computer security and can also be used for controlling access to secure buildings.[86]\n- IOMMUs allow for hardware-based sandboxing of components in mobile and desktop computers by utilizing direct memory access protections.[87][88]\n- Physical Unclonable Functions",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.41685497760772705,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6951600f92c33b15b71751ec75ab2e989c6920f3af7396838d314e0e41816db3",
+  "seconds": 0.03934370004571974
+}

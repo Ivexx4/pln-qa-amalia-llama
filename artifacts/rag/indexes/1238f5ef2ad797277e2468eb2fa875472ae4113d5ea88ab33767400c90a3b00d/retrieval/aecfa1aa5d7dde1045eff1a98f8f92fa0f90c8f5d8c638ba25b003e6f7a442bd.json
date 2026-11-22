@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quantos pontos contam por jogo no ténis?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "34c5bd2d658651ce4a13bfb31509cd75baffc5e7f88fa0edcd096ad24bf73f4b",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 22047,
+      "end": 22735,
+      "text": "by the first player to have won at least four points in total and at least two points more than the opponent. The running score of each game is described in a manner peculiar to tennis: scores from zero to three points are described as \"love\", \"15\", \"30\", and \"40\", respectively. If at least three points have been scored by each player, making the player's scores equal at 40 apiece, the score is not called out as \"40–40\", but rather as \"deuce\". If at least three points have been scored by each side and a player has one more point than their opponent, the score of the game is \"advantage\" for the player in the lead. During informal games, advantage can also be called \"ad in\" or \"van",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6538511514663696,
+      "rank": 1
+    },
+    {
+      "id": "6f634f341dd808e60bcb0f5b08f81fa79cbf0cb21e6a0040b9420ab27e9c8a85",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 24861,
+      "end": 25611,
+      "text": "a best-of-three, or three sets in a best-of-five, wins the match.[74] Only in the final sets of matches at the Fed Cup are tiebreaks not played. In these cases, sets are played indefinitely until one player has a two-game lead, occasionally leading to some remarkably long matches.\nIn tournament play, the chair umpire announces the end of the match with the well-known phrase \"Game, set, match\" followed by the winning person's or team's name.\nSpecial point terms\nGame point\nA game point occurs in tennis whenever the player who is in the lead in the game needs only one more point to win the game. The terminology is extended to sets (set point), matches (match point), and even championships (championship point). For example, if the player who is",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6525389552116394,
+      "rank": 2
+    },
+    {
+      "id": "999bd87c761c2185743f80fdf23a64a08e311a0604e385792c18dee651928b73",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 22736,
+      "end": 23444,
+      "text": "in\" when the serving player is ahead, and \"ad out\" or \"van out\" when the receiving player is ahead; alternatively, either player may simply call out \"my ad\" or \"your ad\".\nThe score of a tennis game during play is always read with the serving player's score first. In tournament play, the chair umpire calls the point count (e.g., \"15–love\") after each point. At the end of a game, the chair umpire also announces the winner of the game and the overall score.[71]\nSet\nA set consists of a sequence of games played with service alternating between games, ending when the count of games won meets certain criteria. Typically, a player wins a set by winning at least six games and at least two games more than the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.635999858379364,
+      "rank": 3
+    },
+    {
+      "id": "c8e208e3513470cdf839d44f70d297f0d80ead8498e788780fb7a73f39a39bcc",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 44059,
+      "end": 44857,
+      "text": "side of the net. Tournaments may be organized for specific age groups, with upper age limits for youth and lower age limits for senior players. Example of this include the Orange Bowl and Les Petits As junior tournaments. There are also tournaments for players with disabilities, such as wheelchair tennis and deaf tennis.[95] In the four Grand Slam tournaments, the singles draws are limited to 128 players for each gender.\nMost large tournaments seed players, but players may also be matched by their skill level. According to how well a person does in sanctioned play, a player is given a rating that is adjusted periodically to maintain competitive matches. For example, the United States Tennis Association administers the National Tennis Rating Program (NTRP), which rates players between 1.0",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6324765682220459,
+      "rank": 4
+    },
+    {
+      "id": "e7e7e5298636ab02bbfc89021ed007551aad5e3be793efb8388513ca0a711e81",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 45699,
+      "end": 46503,
+      "text": "historical significance of these events, they also carry larger prize funds than any other tour event and are worth double the number of ranking points to the champion than in the next echelon of tournaments, the ATP Masters 1000 (men) and Premier events (women).[97][98] Another distinguishing feature is the number of players in the singles draw. There are 128, more than any other professional tennis tournament. This draw is composed of 32 seeded players, other players ranked in the world's top 100, qualifiers, and players who receive invitations through wild cards. Grand Slam men's tournaments have best-of-five set matches while the women play best-of-three. Grand Slam tournaments are among the small number of events that last two weeks, the others being the Indian Wells Masters and the Miami",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6279712319374084,
+      "rank": 5
+    },
+    {
+      "id": "e3169c405a2ee071916145c90648f7e4ba64e4e60b1fb441ec777e4b865f3e44",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 27053,
+      "end": 27771,
+      "text": "'No advantage'. Scoring method created by Jimmy Van Alen. The first player or doubles team to win four points wins the game, regardless of whether the player or team is ahead by two points. When the game score reaches three points each, the receiver chooses which side of the court (advantage court or deuce court) the service is to be delivered on the seventh and game-deciding point. Utilized by World Team Tennis professional competition, ATP tours, WTA tours, ITF Pro Doubles and ITF Junior Doubles.[75][76]\n- Pro set\n- Instead of playing multiple sets, players may play one pro set. A pro set is first to 8 (or 10) games by a margin of two games, instead of first to 6 games. A 12-point tiebreak is usually played",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6243331432342529,
+      "rank": 6
+    },
+    {
+      "id": "22778f0f4c19ef30576ac3249e57a2027dc9223ad4da5a6a5e94990afa05e87c",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 669,
+      "end": 1368,
+      "text": "programme since 1992 |\nTennis is a racket sport that is played either individually against a single opponent (singles) or between two teams of two players each (doubles). Each player uses a tennis racket strung with a cord to strike a hollow rubber ball covered with felt over or around a net and into the opponent's court. The objective is to manoeuvre the ball in such a way that the opponent is not able to play a valid return. If a player is unable to return the ball successfully, the opponent scores a point.[1][2]\nTennis can be played by anyone who can hold a racket, including wheelchair users and those who are blind or with low vision, and is played by people at every level of society and",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6183613538742065,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b9d961c8e3e11ae556a2614be8ab1cf84511df527ddf089eab060b164d6be044",
+  "seconds": 0.10348839999642223
+}

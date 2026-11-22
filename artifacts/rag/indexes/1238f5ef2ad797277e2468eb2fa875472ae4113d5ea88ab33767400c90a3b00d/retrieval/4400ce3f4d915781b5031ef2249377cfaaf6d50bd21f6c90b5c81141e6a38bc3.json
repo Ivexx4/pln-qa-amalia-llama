@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Que doutrina filosófica sustenta que a verdade é percebida através de intuições racionais?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "01a3678f845c132ab1a401679ee93999c31adde61f8000c552ef0740788eb992",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34093,
+      "end": 34920,
+      "text": "doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to study nature is to study God. The ultimate goals of theology, in Thomas's mind, are to use reason to grasp the truth about God and to experience salvation through that truth. The central thought is \"gratia non tollit naturam, sed perficit\" ('grace does not destroy nature, but perfects it').[75]\nRevelation\n[edit]\nThomas believed that truth is known through reason, rationality (natural revelation) and faith (supernatural revelation). Supernatural revelation has its origin in the inspiration of the Holy Spirit and is made available through the teaching of the prophets, summed up in Holy Scripture, and transmitted by",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "94ff51c58db98d563c521e63a2a99ad460f32dfeb76deaa04f13aee9181a7771",
+  "seconds": 0.04327649995684624
+}

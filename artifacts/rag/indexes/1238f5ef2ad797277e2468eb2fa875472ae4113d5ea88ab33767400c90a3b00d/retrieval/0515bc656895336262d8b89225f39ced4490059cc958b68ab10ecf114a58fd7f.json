@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o ramo tradicional da filosofia, mais abrangente que a ontologia, que estuda o ser, a existência e a realidade?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9d96a64b3011a2d137202fa009bffd9bebbb40ef8343af3fc94ec5553d2e024f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3639,
+      "end": 4493,
+      "text": "This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.6214449405670166,
+      "rank": 1
+    },
+    {
+      "id": "6754b2f937b956885889093d1aba99c4b6ede2fa76156531d176e9df57808989",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 27117,
+      "end": 28022,
+      "text": "definition of the term, and its meaning has changed throughout the ages.[121] Metaphysicians attempt to answer basic questions including \"Why is there something rather than nothing?\", \"Of what does reality ultimately consist?\", and \"Are humans free?\"[122]\nMetaphysics is sometimes divided into general metaphysics and specific or special metaphysics. General metaphysics investigates being as such. It examines the features that all entities have in common. Specific metaphysics is interested in different kinds of being, the features they have, and how they differ from one another.[123]\nAn important area in metaphysics is ontology. Some theorists identify it with general metaphysics. Ontology investigates concepts like being, becoming, and reality. It studies the categories of being and asks what exists on the most fundamental level.[124] Another subfield of metaphysics is philosophical cosmology.",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.6061630249023438,
+      "rank": 2
+    },
+    {
+      "id": "9939a6805cbd38b70bde9ab54921f149497aaa138b0d3fa8998c06a6d0392fc2",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 2770,
+      "end": 3638,
+      "text": "pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5987243056297302,
+      "rank": 3
+    },
+    {
+      "id": "ba7140aba97da8b59360505742601b57956316bd6408d5e5db1283d950793ca6",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 0,
+      "end": 882,
+      "text": "Philosophy\n| Part of a series on |\n| Philosophy |\n|---|\nPhilosophy (from Ancient Greek philosophía, lit. 'love of wisdom') is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, reason, language, and value. It is a rational and critical inquiry that reflects on its methods and assumptions.\nHistorically, many of the individual sciences, such as physics and psychology, formed part of philosophy. However, they are considered separate academic disciplines in the modern sense of the term. Influential traditions in the history of philosophy include Western, Arabic–Persian, Indian, and Chinese philosophy. Western philosophy originated in Ancient Greece and covers a wide area of philosophical subfields. A central topic in Arabic–Persian philosophy is the relation between reason and revelation. Indian philosophy combines the",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5913915634155273,
+      "rank": 4
+    },
+    {
+      "id": "c451beebb4ec1940af7e77f7bab127e7359bef9c66ec52265e888fbbb8f8f211",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 883,
+      "end": 1803,
+      "text": "spiritual problem of how to reach enlightenment with the exploration of the nature of reality and the ways of arriving at knowledge. Chinese philosophy focuses principally on practical issues about right social conduct, government, and self-cultivation.\nMajor branches of philosophy are epistemology, ethics, logic, and metaphysics. Epistemology studies what knowledge is and how to acquire it. Ethics investigates moral principles and what constitutes right conduct. Logic is the study of correct reasoning and explores how good arguments can be distinguished from bad ones. Metaphysics examines the most general features of reality, existence, objects, and properties. Other subfields are aesthetics, philosophy of language, philosophy of mind, philosophy of mathematics, philosophy of science, philosophy of religion, philosophy of history, and political philosophy. Within each branch, there are competing schools of",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5892710089683533,
+      "rank": 5
+    },
+    {
+      "id": "d09d91a6f20d3eb7f2004fb7aa3695fbd1d3fa0a46e1c1395e4831d8572216ee",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 19407,
+      "end": 20342,
+      "text": "identity, relativism, African epistemology, and the critique of Eurocentrism.[91]\nCore branches\nPhilosophical questions can be grouped into several branches. These groupings allow philosophers to focus on a set of similar topics and interact with other thinkers who are interested in the same questions. Epistemology, ethics, logic, and metaphysics are sometimes listed as the main branches.[92] There are many other subfields besides them, and the different divisions are neither exhaustive nor mutually exclusive. For example, political philosophy, ethics, and aesthetics are sometimes linked under the general heading of value theory as they investigate normative or evaluative aspects.[93] Furthermore, philosophical inquiry sometimes overlaps with other disciplines in the natural and social sciences, religion, and mathematics.[94]\nEpistemology\nEpistemology is the branch of philosophy that studies knowledge. It is also known as",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5889712572097778,
+      "rank": 6
+    },
+    {
+      "id": "88a8d0db9018138fdb358314049d2e42e2f8e2519038b8cbc826821277be0e10",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 28818,
+      "end": 29699,
+      "text": "feature.[127] A central distinction in metaphysics is between particulars and universals. Universals, like the color red, can exist at different locations at the same time. This is not the case for particulars, including individual persons or specific objects.[128] Other metaphysical questions are whether the past fully determines the present and what implications this would have for the existence of free will.[129]\nOther major branches\nThere are many other subfields of philosophy besides its core branches. Some of the most prominent are aesthetics, philosophy of language, philosophy of mind, philosophy of religion, philosophy of science, and political philosophy.[130]\nAesthetics in the philosophical sense is the field that studies the nature and appreciation of beauty and other aesthetic properties, like the sublime.[131] Although it is often treated together with the",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.561272144317627,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2ab1c0ee1b28304a2181dbf3300bbdb59003c470e76a59e9807af52f3af88df3",
+  "seconds": 0.10733629995957017
+}

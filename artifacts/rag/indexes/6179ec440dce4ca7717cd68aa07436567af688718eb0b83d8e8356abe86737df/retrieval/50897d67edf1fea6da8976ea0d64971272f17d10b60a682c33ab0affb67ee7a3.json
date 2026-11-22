@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o tamanho padrão de uma bola de basquetebol utilizada em competições profissionais masculinas da NBA?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0d00c71764b7b2faf7d7d9dbbe6a51c156437a181fc15fd47a461a9ee095ed61",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 27499,
+      "end": 30604,
+      "text": "9 inches (7.24 m) in NBA games.[52] A one-point shot can be earned when shooting from the foul line after a foul is made. After a team has scored from a field goal or free throw, play is resumed with a throw-in awarded to the non-scoring team taken from a point beyond the endline of the court where the points were scored.[53]\nPlaying regulations\nGames are played in four quarters of 10 (FIBA)[54] or 12 minutes (NBA).[55] College men's games use two 20-minute halves,[56] college women's games use 10-minute quarters,[57] and most United States high school varsity games use 8-minute quarters; however, this varies from state to state.[58][59] 15 minutes are allowed for a half-time break under FIBA, NBA, and NCAA rules[56][60][61] and 10 minutes in United States high schools.[58] Overtime periods are five minutes in length[56][62][63] except for high school, which is four minutes in length.[58] Teams exchange baskets for the second half. The time allowed is actual playing time; the clock is stopped while the play is not active. Therefore, games generally take much longer to complete than the allotted game time, typically about two hours.\nFive players from each team may be on the court at one time.[64][65][66][67] Substitutions are unlimited but can only be done when play is stopped. Teams also have a coach, who oversees the development and strategies of the team, and other team personnel such as assistant coaches, managers, statisticians, doctors and trainers.\nFor both men's and women's teams, a standard uniform consists of a pair of shorts and a jersey with a clearly visible number, unique within the team, printed on both the front and back.\nA limited number of time-outs, clock stoppages requested by a coach (or sometimes mandated in the NBA) for a short meeting with the players, are allowed. They generally last no longer than one minute (100 seconds in the NBA) unless, for televised games, a commercial break is needed.\nThe game is controlled by the officials consisting of the referee (referred to as crew chief in the NBA), one or two umpires (referred to as referees in the NBA) and the table officials. For college, the NBA, and many high schools, there are a total of three referees on the court. The table officials are responsible for keeping track of each team's scoring, timekeeping, individual and team fouls, player substitutions, team possession arrow, and the shot clock.\nEquipment\nThe only essential equipment in a basketball game is the ball and the court: a flat, rectangular surface with baskets at opposite ends. Competitive levels require the use of more equipment such as clocks, score sheets, scoreboards, alternating possession arrows, and whistle-operated stop-clock systems.\nA regulation basketball court in international games is 28 meters (92 feet) long and 15 meters (49 feet) wide. In the NBA and NCAA, the court is 94 by 50 feet (29 by 15 meters).[52] Most courts have wood flooring, usually constructed from maple planks running in the same direction as the longer court dimension.[68][69] The name and logo of the home team is usually painted on",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.6713286638259888,
+      "rank": 1
+    },
+    {
+      "id": "eb0903cb2a472b139c66941df97d1bf47f025c013770c3c3ff63095721c57d01",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 0,
+      "end": 3042,
+      "text": "Basketball\n| Basketball |  |\n|---|---|\n| Highest governing body | FIBA |\n|---|---|\n| First played | December 21, 1891, Springfield, Massachusetts, U.S. |\n| Characteristics |  |\n| Contact | Limited |\n| Team members | 5 per side: point guard shooting guard small forward power forward center |\n| Mixed-sex | Yes, separate competitions |\n| Type | Indoor/Outdoor |\n| Equipment | Basketball |\n| Venue | Indoor court (mainly) or outdoor court (streetball) |\n| Glossary | Glossary of basketball |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Yes, demonstrated in the 1904 and 1924 Summer Olympics Part of the Summer Olympic program since 1936 and 3x3 basketball since 2020 |\n| Paralympic | Yes (also Wheelchair basketball) |\nBasketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.[1] Players compete with the primary objective of shooting a basketball through a hoop (a basket mounted to a backboard) at each end of the court.[2] Teams alternate between offense (when they attempt to score), and defense (when they try to prevent the opposing side from scoring). A field goal is worth two points, unless made from behind the three-point line, when it is worth three.[3] After a foul, timed play stops and the fouled team either takes one to three free throws worth one point each, or restarts play with an inbound pass, depending on the type of foul.[4] The team with the most points at the end of the game wins. If regulation play expires with the score tied, most basketball leagues mandate additional periods of play (overtime) until the score is no longer tied.[5]\nPlayers advance the ball by bouncing it while walking or running (dribbling)[6] or by passing it to a teammate, both of which require considerable skill.[7] On offense, players may use a variety of shots – the layup, the jump shot, or a dunk.[8] On defense, they may steal the ball from a dribbler, intercept passes, or block shots.[9] Either offense, or defense may collect a rebound, which is a missed shot that bounces from rim or backboard. It is a violation to lift or drag one's pivot foot without dribbling the ball,[10] to carry it, or to hold the ball with both hands then resume dribbling.[6]\nThe five players on each side fall into five playing positions. The tallest player is typically the center, the second-tallest and strongest is the power forward. The small forward is a shorter, but very agile player. Lastly, the shortest players or the best ball handlers are the shooting guard and the point guard. These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.6509605050086975,
+      "rank": 2
+    },
+    {
+      "id": "8c1d121dc0f131dac11bc37af7780f1a38865123dc61d3ac7186aeca1862cee9",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 30409,
+      "end": 33195,
+      "text": "Most courts have wood flooring, usually constructed from maple planks running in the same direction as the longer court dimension.[68][69] The name and logo of the home team is usually painted on or around the center circle.\nThe basket is a steel rim 18 inches (46 cm) diameter with an attached net affixed to a backboard that measures 6 by 3.5 feet (1.8 by 1.1 meters) and one basket is at each end of the court. The white outlined box on the backboard is 18 inches (46 cm) high and 2 feet (61 cm) wide. At almost all levels of competition, the top of the rim is exactly 10 feet (3.05 meters) above the court and 4 feet (1.22 meters) inside the baseline. While variation is possible in the dimensions of the court and backboard, it is considered important for the basket to be of the correct height – a rim that is off by just a few inches can have an adverse effect on shooting. The net must \"check the ball momentarily as it passes through the basket\" to aid the visual confirmation that the ball went through.[70] The act of checking the ball has the further advantage of slowing down the ball so the rebound does not go as far.[71]\nThe size of the basketball is also regulated. For men, the official ball is 29.5 inches (75 cm) in circumference (size 7, or a \"295 ball\") and weighs 22 oz (620 g). If women are playing, the official basketball size is 28.5 inches (72 cm) in circumference (size 6, or a \"285 ball\") with a weight of 20 oz (570 g). In 3x3, a formalized version of the halfcourt 3-on-3 game, a dedicated ball with the circumference of a size 6 ball but the weight of a size 7 ball is used in all competitions (men's, women's, and mixed teams).[72]\nViolations\nThe ball may be advanced toward the basket by being shot, passed between players, thrown, tapped, rolled or dribbled (bouncing the ball while running).\nThe ball must stay within the court; the last team to touch the ball before it travels out of bounds forfeits possession. The ball is out of bounds if it touches a boundary line, or touches any player or object that is out of bounds.\nThere are limits placed on the steps a player may take without dribbling, which commonly results in an infraction known as traveling. Nor may a player stop their dribble and then resume dribbling. A dribble that touches both hands is considered stopping the dribble, giving this infraction the name double dribble. Within a dribble, the player cannot carry the ball by placing their hand on the bottom of the ball; doing so is known as carrying the ball. A team, once having established ball control in the front half of their court, may not return the ball to the backcourt and be the first to touch it. A violation of these rules results in loss of possession.\nThe ball may not be kicked, nor be struck with the fist. For",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.6482416987419128,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "de6d3f96e5f754add2b9e105a16b13a1256fb325afe805be42b35122cf63ae98",
+  "seconds": 0.06486799998674542
+}

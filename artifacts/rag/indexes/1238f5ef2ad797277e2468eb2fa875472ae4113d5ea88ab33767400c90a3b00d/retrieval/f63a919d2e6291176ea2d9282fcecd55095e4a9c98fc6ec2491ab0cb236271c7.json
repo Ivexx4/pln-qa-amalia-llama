@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é a capital do Brasil?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ec9ce52a0c4eee72cfe07545ea9b3e3925dd7efd03249c9f257b6dec12ff1c55",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 2201,
+      "end": 2995,
+      "text": "part of the South American continent and its geographic heartland and various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China and the United States.[1] The national territory extends 4,397.53 kilometers (2,732 mi) from north to south (5°16'10\" N to 33°45'03\" S latitude), and 4,320.53 kilometers (2,685 mi) from east to west (34°47'35\" W to 73°58'59\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6318172216415405,
+      "rank": 1
+    },
+    {
+      "id": "934763c74fa80cb703b9440bc3448adad0404b55fffdbbdb2c598fbab447e2d9",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27919,
+      "end": 28704,
+      "text": "The only countries in the world that are larger are Russia, Canada, China, and the United States.[1] The national territory extends 4,395 kilometers (2,731 mi) from north to south (5°16'20\" N to 33°44'32\" S latitude), and 4,319 kilometers (2,684 mi) from east to west (34°47'30\" W to 73°59'32\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6180534362792969,
+      "rank": 2
+    },
+    {
+      "id": "eb49081ad52dd064ea5d4a518bec1db193e9cdd9428e8988b8569ef831156f7b",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 20529,
+      "end": 21402,
+      "text": "boundaries do not necessarily coincide with ecological boundaries, however.[1] In addition to differences in physical environment, patterns of economic activity and population settlement vary widely among the regions.[1] The principal ecological characteristics of each of the five major regions, as well as their principal socioeconomic and demographic features, are summarized below.[1]\nCenter-West\n[edit]\nThe Center-West consists of the states of Goiás, Mato Grosso, Mato Grosso do Sul (separated from Mato Grosso in 1979) and the Federal District, where Brasília is located, the national capital.[1] Until 1988 Goiás State included the area that then became the state of Tocantins in the North.[1]\nThe Center-West has 1,612,077 square kilometers (622,426 sq mi) and covers 18.9% of the national territory.[1] Its main biome is the cerrado, the tropical savanna in which",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6021323204040527,
+      "rank": 3
+    },
+    {
+      "id": "18e676da3890d865a55ef6a0c61eff847c7652f5ebd84b3eb8f2574224754b84",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 26260,
+      "end": 27089,
+      "text": "most of Brazil's industrial production.[1] The state of São Paulo alone accounts for half of the country's industries.[1] Agriculture, also very strong, has diversified and now uses modern technology.[1]\nSouth\n[edit]\nThe three states in the temperate South: Paraná, Rio Grande do Sul, and Santa Catarina—cover 577,214 square kilometers (222,864 sq mi), or 6.8% of the national territory.[1] The population of the South in 1991 was 23.1 million, or 14% of the country's total.[1] The region is almost as densely settled as the Southeast, but the population is more concentrated along the coast.[1] The major cities are Curitiba and Porto Alegre.[1] The inhabitants of the South enjoy relatively high living standards.[1] Because of its industry and agriculture, Paraná had the highest average income in 1994, US$3,674, while Santa",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5834529995918274,
+      "rank": 4
+    },
+    {
+      "id": "b4c5707d1b6a50fed02b8a982ef328c3767a031ebc4ae6368fd656e8643853bf",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 24657,
+      "end": 25453,
+      "text": "a result of interregional migration, as well as high rates of natural increase.[1] The largest population concentrations are in eastern Pará State and in Rondônia.[1] The major cities are Belém and Santarém in Pará, and Manaus in Amazonas.[1] Living standards are below the national average.[1] The highest per capita income, US$2,888, in the region in 1994, was in Amazonas, while the lowest, US$901, was in Tocantins.[1]\nSoutheast\n[edit]\nThe Southeast consists of the four states of Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo.[1] Its total area of 927,286 square kilometers (358,027 sq mi) corresponds to 10.9% of the national territory.[1] The region has the largest share of the country's population, 63 million in 1991, or 39% of the national total, primarily as a result of",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5578402280807495,
+      "rank": 5
+    },
+    {
+      "id": "7c455d011cb1444f75bf8cb78a038c502a51add602f7efc69ffe73674578098a",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 16416,
+      "end": 17222,
+      "text": "international agreements about them.[1]\nClimate\n[edit]\nAlthough 74% of the country is within the tropical zone, the climate of Brazil varies considerably from the mostly tropical North (the equator traverses the mouth of the Amazon) to temperate zones below the Tropic of Capricorn (23°27' S latitude), which crosses the country at the latitude of the city of São Paulo.[1] Brazil has five climatic regions: equatorial, tropical, semiarid, highland tropical, subtropical and oceanic.[1]\nTemperatures along the equator are high, averaging above 25 °C (77 °F), but not reaching the summer extremes of up to 40 °C (104 °F) in the temperate zones.[1] There is little seasonal variation near the equator, although at times it can get cool enough for wearing a jacket, especially in the rain.[1] At the country's",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5575385093688965,
+      "rank": 6
+    },
+    {
+      "id": "38167a4cb27a3e49859345b33b9c4a424a63cde28eab433018c40000a501c0e6",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 17223,
+      "end": 17992,
+      "text": "other extreme, there are frosts south of the Tropic of Capricorn during the winter (June–August), and there is snow in the mountainous areas, such as Paraná, Rio Grande do Sul and Santa Catarina.[1] Temperatures in the cities of Belo Horizonte and Brasília are moderate (usually between 15 and 30 °C or 59 and 86 °F), despite their relatively low latitude, because of their elevation of approximately 1,000 meters (3,281 ft).[1] Rio de Janeiro, Recife, and Salvador on the coast have warm climates, with average temperatures ranging from 23 to 27 °C (73.4 to 80.6 °F), but enjoy constant trade winds.[1] The southern cities of Porto Alegre and Curitiba have a subtropical climate similar to that in parts of the United States and Europe, and temperatures can fall below",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5569638013839722,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "695190fcb266c50f1fb335adfb71716c1a417fe85731cb9c22b3a6937ea5e977",
+  "seconds": 0.11262520006857812
+}

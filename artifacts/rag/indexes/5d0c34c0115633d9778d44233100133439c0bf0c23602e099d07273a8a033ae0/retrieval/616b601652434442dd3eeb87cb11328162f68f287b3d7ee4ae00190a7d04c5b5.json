@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem é considerado o primeiro chefe de cozinha modernista do movimento cozinheiro francês?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e6286fa1fcb4e61fcaaed0477730c30c74e91533e68ca8cb4c0ca2e357a01588",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 3356,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg, used in meat, fish or multiple savoury dishes from continental Portugal, the Azores and Madeira islands. Cinnamon, vanilla, lemon zest, orange zest, aniseed, clove and allspice are used in many traditional desserts and some savoury dishes.\nGarlic and onions are widely used, as are herbs; bay leaf, parsley, oregano, thyme, mint, marjoram, rosemary and coriander are the most prevalent.\nOlive oil is one of the bases of Portuguese cuisine, which is used both for cooking and flavouring meals. This has led to a unique classification of olive oils in Portugal, depending on their acidity: 1.5 degrees is only for cooking with (virgin olive oil); anything lower than 1 degree is good for dousing over fish, potatoes and vegetables (extra virgin). 0.7, 0.5 or even 0.3 degrees are for those who do not enjoy the taste of olive oil, or who wish to use it in, for example, mayonnaise or a sauce where the taste is meant to be disguised.\nPortuguese dishes are based on the Atlantic diet and include meats (pork, beef, poultry mainly; also game and others), seafood (fish, crustaceans such as lobster, crab, shrimps, prawns, octopus, and molluscs such as scallops, clams and barnacles), numerous vegetable varieties (brassica family), legumes and desserts (cakes being the most numerous). Portuguese often consume rice, potatoes, rapini (known as grelos), and bread with their meals, and there are numerous varieties of traditional fresh breads like broa,[6][7][8] which may also have regional and national variations within the countries under Lusophone or Galician influence.[2][9] In a wider sense, Portuguese and Galician cuisine share many traditions and features.[10]\nMiddle Ages\n[edit]\nDuring the Middle Ages, the Portuguese lived mostly from husbandry. They grew cereals, vegetables, root vegetables, legumes and chestnuts, poultry, cattle, pigs, that they used as sustenance. Fishing and hunting were also common in most regions. During this period, novel methods to conserve fish were introduced, along with plants like vines and olive trees.[11] Bread (rye, wheat, barley, oats) was widely consumed and a staple food for most of the populations.[11] Sweet oranges were introduced in Portugal by Portuguese traders in the 15th century. [citation needed] Many of today's foods such as potatoes, tomatoes, chilli, bell peppers, maize, cocoa, vanilla or turkey were unknown in Europe until the post-Columbus arrival in the Americas in 1492.\nMeals\n[edit]\nA",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.028790389395194696,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "9347ecd311c24bcf1cc844374331cb00554ffa4a8ea41b5b9c381cf80553fdff",
+  "seconds": 0.011729400022886693
+}

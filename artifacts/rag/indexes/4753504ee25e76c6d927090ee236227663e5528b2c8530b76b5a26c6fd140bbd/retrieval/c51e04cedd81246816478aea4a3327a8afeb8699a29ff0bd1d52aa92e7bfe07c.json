@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que significado tem o termo \"dogma\" no contexto teológico?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1ff942d882864bf7a80a8d9ed028abfa782673278b88a9316daaa2a1c327ffc3",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34093,
+      "end": 35750,
+      "text": "doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to study nature is to study God. The ultimate goals of theology, in Thomas's mind, are to use reason to grasp the truth about God and to experience salvation through that truth. The central thought is \"gratia non tollit naturam, sed perficit\" ('grace does not destroy nature, but perfects it').[75]\nRevelation\n[edit]\nThomas believed that truth is known through reason, rationality (natural revelation) and faith (supernatural revelation). Supernatural revelation has its origin in the inspiration of the Holy Spirit and is made available through the teaching of the prophets, summed up in Holy Scripture, and transmitted by the Magisterium, the sum of which is called \"Tradition\". Natural revelation is the truth available to all people through their human nature and powers of reason. For example, he felt this applied to rational ways to know the existence of God.\nThough one may deduce the existence of God and his Attributes (Unity, Truth, Goodness, Power, Knowledge) through reason, certain specifics may be known only through the special revelation of God through Jesus Christ. The major theological components of Christianity, such as the Trinity, the Incarnation, and charity are revealed in the teachings of the church and the scriptures and may not otherwise be deduced.[120] However, Thomas also makes a distinction between \"demonstrations\" of sacred doctrines and the \"persuasiveness\" of those doctrines.[121] The former is akin to something",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5649043917655945,
+      "rank": 1
+    },
+    {
+      "id": "c7b32d1a8d74dac7820b7ae8d9582ce8da76f1b2bfeb44e847b9e6a2bdb4b1ed",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 32753,
+      "end": 34299,
+      "text": "light [...] is not the only attribute: often a dove appears as a symbol of the Holy Spirit, sometimes a lily to emphasise his chastity or a chalice; and finally a model of a church as in the panel of the Dominican saints in the sacristy of Santa Maria Novella in Florence.\nAquinas is often depicted in a Dominican habit with a cincture that refers to his prayers to God for being kept in perpetual virginity.[119] The chalice refers to his doctrine of Eucharistic transubstantiation.\nTheology\n[edit]\n| Part of a series on |\n| Catholic philosophy |\n|---|\nThomas Aquinas viewed theology, \"the sacred doctrine\", as a science,[75] by which he meant a field of study in which humanity could learn more by its own efforts (as opposed to being totally dependent on having divine revelation planted into our minds). For Thomas, the raw material data of this field consists of written scripture and the tradition of the Catholic Church. These sources of data were produced by the self-revelation of God to individuals and groups of people throughout history. Faith and reason, being distinct but related, are the two primary tools for processing the data of theology. Thomas believed both were necessary—or, rather, that the confluence of both was necessary—for one to obtain true knowledge of God.[75]\nThomas blended Greek philosophy and Christian doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5537243485450745,
+      "rank": 2
+    },
+    {
+      "id": "b7632195870d05be16be8e203e360be9ea0c72f63a9cad6afb3ef8d1229e7b2b",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 35525,
+      "end": 37240,
+      "text": "and the scriptures and may not otherwise be deduced.[120] However, Thomas also makes a distinction between \"demonstrations\" of sacred doctrines and the \"persuasiveness\" of those doctrines.[121] The former is akin to something like \"certainty\", whereas the latter is more probabilistic in nature.[121]\nIn other words, Thomas thought Christian doctrines were \"fitting\" to reason (i.e. reasonable), even though they cannot be demonstrated beyond a reasonable doubt.[121] In fact, the Summa Theologica is filled with examples of Thomas arguing that we would expect certain Christian doctrines to be true, even though these expectations are not demonstrative (i.e. 'fitting' or reasonable).[122] For example, Thomas argues that we would expect God to become incarnate, and we would expect a resurrected Christ to not stay on Earth.[122][123]\nReconciling faith and reason\n[edit]\nAccording to Thomas, faith and reason complement rather than contradict each other, each giving different views of the same truth. A discrepancy between faith and reason arises from a shortcoming of either natural science or scriptural interpretation. Faith can reveal a divine mystery that eludes scientific observation. On the other hand, science can suggest where fallible humans misinterpret a scriptural metaphor as a literal statement of fact.[124]\nGod\n[edit]\nAugustine of Hippo's reflection on divine essentiality, or essentialist theology, would influence Richard of Saint Victor, Alexander of Hales and Bonaventure. By this method, the essence of God is defined by what God is, and also by describing what God is not (negative theology). Thomas took the text of Exodus beyond the explanation of essential theology. He bridged the gap",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5472272634506226,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "6aa22cb4dcdd4b4b17930d402804d47dcf9468f6e801333028901677f56c125d",
+  "seconds": 0.05082299991045147
+}

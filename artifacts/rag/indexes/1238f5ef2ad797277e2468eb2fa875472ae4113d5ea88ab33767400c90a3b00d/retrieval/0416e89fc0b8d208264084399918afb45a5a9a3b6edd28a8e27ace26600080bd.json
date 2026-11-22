@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Em que obra Platão descreve a alegoria do sol como modelo de conhecimento verdadeiro?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c59803c18499d448125abb2ff5e90fbd22d4af33dbdddaffd303825fcfb7665e",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 89291,
+      "end": 90197,
+      "text": "Translated by Watkin, E. I. Lanham, Maryland: Rowman & Littlefield Publishers, Inc. p. 112. ISBN 9781461667377.\n- ↑ David, Marian (Summer 2022). \"The Correspondence Theory of Truth\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Retrieved 24 February 2023.\n- ↑ \"Thomas Aquinas\". Encyclopedia Britannica. Retrieved 9 October 2024. Thomas Aquinas... was an Italian Dominican theologian, the foremost medieval Scholastic.\n- ↑ \"Thomas Aquinas (1224/6–1274)\". Internet Encyclopedia of Philosophy. Retrieved 10 October 2024. ...globally, Thomas is one of the 10 most influential philosophers in the Western philosophical tradition.\n- ↑ \"Thomas Aquinas, Commentary on the De Trinitate of Boethius, quest. 2, art. 3\". Archived from the original on 18 September 2021. Retrieved 22 February 2021.\n- ↑ McInerny, Ralph; O'Callaghan, John (5 February 2018). \"Saint Thomas Aquinas\".",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.494631290435791,
+      "rank": 1
+    },
+    {
+      "id": "ca2aa8478b70d8c9c93b0a8278f08492b5bcc97188f36b4297270b6e8c79ea99",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1620,
+      "end": 2431,
+      "text": "Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4787893295288086,
+      "rank": 2
+    },
+    {
+      "id": "26d30a1ed2302f0c2b69855d6874e56575ac9c56b899e576f815052b1fe9382d",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 100681,
+      "end": 101601,
+      "text": "978-0-19-539036-0. Retrieved 9 July 2023.\n- Phillips, D. C. (2010). \"What Is Philosophy of Education?\". In Bailey, Richard; Barrow, Robin; Carr, David; McCarthy, Christine (eds.). The SAGE Handbook of Philosophy of Education. SAGE. ISBN 978-1-4462-0697-3. Retrieved 21 August 2023.\n- Phillips, Stephen H. (1998). Classical Indian Metaphysics: Refutations of Realism and the Emergence of New Logic. Motilal Banarsidass. ISBN 978-81-208-1488-2. Retrieved 29 March 2024.\n- Pipes, Richard (2020). \"Reflections on the Russian Revolution\". In Stockdale, Melissa K. (ed.). Readings on the Russian Revolution. Bloomsbury Publishing. ISBN 978-1-350-03743-4. Retrieved 10 November 2023.\n- Plato (2023) [1871]. \"Apology\". Dialogues. Translated by Jowett, Benjamin. Standard Ebooks. Archived from the original on 14 November 2023. Retrieved 14 November 2023.\n- Pojman, Louis P. (2009). \"I. What Is Philosophy?\". In Pojman, Louis P.;",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.46912074089050293,
+      "rank": 3
+    },
+    {
+      "id": "9939a6805cbd38b70bde9ab54921f149497aaa138b0d3fa8998c06a6d0392fc2",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 2770,
+      "end": 3638,
+      "text": "pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.46459484100341797,
+      "rank": 4
+    },
+    {
+      "id": "31486e4d674ab0ca0b3d470a501a24fa7a7f0d53676cfe092346d85c958160ba",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 117247,
+      "end": 118195,
+      "text": "Prudlo, Donald S. (2020). Thomas Aquinas: A Historical, Theological, and Environmental Portrait. Paulist Press. ISBN 0-8091-5386-6.\n- Renz, Christopher J. (2009). In This Light Which Gives Light: A History of the College of St. Albert the Great (1930–1980). Dominican School. ISBN 978-1-883734-18-3.\n- Russell, Bertrand (1967). A History of Western Philosophy. Simon & Schuster. ISBN 0-671-20158-1.\n- Smith, George H. (2008). Ronald Hamowy (ed.). The Encyclopedia of Libertarianism. Sage. doi:10.4135/9781412965811.n11. ISBN 978-1-4129-6580-4. LCCN 2008009151. OCLC 750831024. Individuals, therefore, have a private 'sphere of action which is distinct from the whole.'\n- Stump, Eleonore (2003). Aquinas. Routledge. ISBN 0-415-02960-0.\n- Torrell, Jean-Pierre (2005). Saint Thomas Aquinas (Rev. ed.). Washington, D.C.: Catholic University of America Press. ISBN 978-0-8132-1423-8. OCLC 456104266.\n- Vaughan, Roger Bede (1871). The Life and Labours of",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4618212580680847,
+      "rank": 5
+    },
+    {
+      "id": "8f1994afe1fd897fe819f15fc60a1af22f90494a3a3fd9888593f1cc9018fe1f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 83549,
+      "end": 84506,
+      "text": "22 February 2022.\n- Ichikawa, Jonathan Jenkins; Steup, Matthias (2018). \"The Analysis of Knowledge\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Archived from the original on 2 May 2022. Retrieved 15 November 2023.\n- Ifantidou, Elly (2014). Pragmatic Competence and Relevance. John Benjamins Publishing Company. ISBN 978-90-272-7037-5. Retrieved 21 August 2023.\n- Ingarden, Roman (1975). \"The Concept of Philosophy as Rigorous Science\". On the Motives which led Husserl to Transcendental Idealism. Phaenomenologica. Vol. 64. Springer Netherlands. pp. 8–11. doi:10.1007/978-94-010-1689-6_3. ISBN 978-94-010-1689-6. Archived from the original on 13 February 2022. Retrieved 27 February 2022.\n- Jacobs, James M. (2022). Seat of Wisdom: An Introduction to Philosophy in the Catholic Tradition. Catholic University of America Press. ISBN 978-0-8132-3465-6. Retrieved 7 July 2023.\n- Janaway, C. (2005). \"Aesthetics, History",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.45823436975479126,
+      "rank": 6
+    },
+    {
+      "id": "3b6ec4b25dbb6e9004f2e3e3a4fe67bd2a89d9ba97e103977dd550dcc991ef33",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 24153,
+      "end": 24978,
+      "text": "perhaps a chieftain-vassal of the kingdom of Argos. Some scholars suggest the story of Heracles is an allegory for the sun's yearly passage through the twelve constellations of the zodiac.[41] Others point to earlier myths from other cultures, showing the story of Heracles as a local adaptation of hero myths already well established. Traditionally, Heracles was the son of Zeus and Alcmene, granddaughter of Perseus.[42] His fantastic solitary exploits, with their many folk-tale themes, provided much material for popular legend. According to Burkert (2002), \"He is portrayed as a sacrificer, mentioned as a founder of altars, and imagined as a voracious eater himself; it is in this role that he appears in comedy.[19]\nWhile his tragic end provided much material for tragedy—Heracles is regarded by Thalia Papadopoulou as",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4513741135597229,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "23854306fff9c56db6790684df2a61fefe16d8157a6153b22ff09b8785b80110",
+  "seconds": 0.11295060010161251
+}

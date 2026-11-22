@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Qual é a graduação alcoólica típica de um vinho do Porto?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2093545d3657786f7f789e4a764dbd7d489f79b6d58dd10765527525390e8956",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 0,
+      "end": 816,
+      "text": "O Vinho do Porto é um vinho licoroso, produzido na Região Demarcada do Douro, sob condições peculiares derivadas de fatores naturais e humanos. O seu processo de elaboração, baseado na tradição, inclui a interrupção de fermentação do mosto pela adição de aguardente de origem vitícola, a lotação de vinhos e o envelhecimento.\nO Vinho do Porto distingue-se pelas suas características particulares: um teor alcoólico geralmente compreendido entre 18 %vol. e 22 %vol., uma enorme versatilidade em que se destaca a grande diversidade de cores e de enquadramento ao nível da doçura, assim com uma longa persistência aromática e gustativa na maioria dos vinhos. Existe um conjunto de designações que possibilitam a identificação dos diferentes tipos de Vinho do Porto.\nAs tonalidades dos diferentes tipos de Vinho do Porto",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.7368981242179871,
+      "rank": 1
+    },
+    {
+      "id": "f4ad33c15057d2559d575d3edc28b7ca187a190f70418aa2c3b1f1f6ee16ca49",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 9438,
+      "end": 10207,
+      "text": "became so small, that the demands has always been higher than the production, making it one of the most expensive Portuguese wines.[citation needed]\nPort\n[edit]\nPort wine vines need to grow in schist rich soil and require a specific micro-climate. It is produced through a unique vinification method. The red varietals are the most common. The wine is produced in the beautiful landscape of the Douro Valley in Alto Douro region, a region that is classified as World Heritage by UNESCO.[4] The wine is exported from the city of Porto, thus acquiring the name Porto (or \"Port\" in English-speaking countries). There are several varieties of Port wine: some of the most popular are the Tawny, White, Ruby, and Late Bottled Vintage (L.B.V.). Wine cellars where port wine is",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.6462396383285522,
+      "rank": 2
+    },
+    {
+      "id": "3b6e80fe235b282815d85e256c68254866456f53e2ae351bd8c989a799d59063",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 611,
+      "end": 1504,
+      "text": "aromática e gustativa na maioria dos vinhos. Existe um conjunto de designações que possibilitam a identificação dos diferentes tipos de Vinho do Porto.\nAs tonalidades dos diferentes tipos de Vinho do Porto tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito velhos.\nEm termos de doçura, o Vinho do Porto pode ser: muito doce, doce, meio-seco, seco ou extra seco. A doçura do vinho constitui uma opção de elaboração, condicionada pelo momento de",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.6425135731697083,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "7000358fdf8695ab42078e944386fee31a76c0fbbe197fcfe29e8cc0b9c77dde",
+  "seconds": 0.12386789999436587
+}

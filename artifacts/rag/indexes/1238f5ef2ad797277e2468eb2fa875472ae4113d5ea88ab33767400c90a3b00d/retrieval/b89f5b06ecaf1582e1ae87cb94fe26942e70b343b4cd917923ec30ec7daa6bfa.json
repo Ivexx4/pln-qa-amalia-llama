@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantas equipas estão na Fórmula 1 em 2026?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "53b01df691cd163270f2a8ac4d3b2fd4c954977fd251e39eb0c157807db0d8b5",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 153818,
+      "end": 154586,
+      "text": "really needs improving in 2026\". PC Gamer. Retrieved June 21, 2026.\n- ↑ Welsh, Oli (March 13, 2026). \"Sony's best option might be not even making the PS6\". Polygon. Retrieved June 21, 2026.\n- ↑ Blake, Vikki (April 27, 2026). \"Xbox boss warns \"memory costs will impact pricing, will impact availability\" when it comes to Project Helix\". GamesIndustry.biz. Retrieved June 21, 2026.\n- ↑ Colantolio, Giovanni (March 14, 2026). \"The RAM crisis could completely change the way your games are made\". Polygon. Retrieved June 21, 2026.\n- ↑ Yin-Poole, Wesley (March 4, 2026). \"Sony Has Reportedly Returned to Console Exclusivity in Part Because Some Within PlayStation Are Worried That Releasing Games on PC May Hurt Sales of PS5 and Even PS6\". IGN. Retrieved June 21, 2026.\n- ↑",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.1168639760477226,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "bd19514330c74a555c002662ade32136ae60c79f8ef378232030bfb6855174aa",
+  "seconds": 0.010528800077736378
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6af65a6d8997f701e158813dee0ca96c50c31ae175ea6f67679aeb340dc951cc",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 9914,
+      "end": 10747,
+      "text": "until there was little difference between the games.[42]\nThe world's oldest football competition is the FA Cup, which was founded by the footballer and cricketer Charles W. Alcock, and has been contested by English teams since 1872. The first official international football match also took place in 1872, between Scotland and England in Glasgow, again at the instigation of Alcock. England is also home to the world's first football league, which was founded in Birmingham in 1888 by Aston Villa director William McGregor.[43] The original format contained 12 clubs from the Midlands and Northern England.[44]\nThe Laws of the Game are determined by the International Football Association Board (IFAB).[45] The board was formed in 1886[46] after a meeting in Manchester of the Football Association, the Scottish Football Association,",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5317836403846741,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "c99bda9921bc6576705909f8c31dc530fe443e5f7851355a24f9c883c3eaaf30",
+  "seconds": 0.043882900034077466
+}

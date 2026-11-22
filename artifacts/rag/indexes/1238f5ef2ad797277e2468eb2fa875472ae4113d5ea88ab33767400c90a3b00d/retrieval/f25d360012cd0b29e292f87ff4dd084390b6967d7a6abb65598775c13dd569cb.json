@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "O que entendemos por \"ontologia\" na filosofia moderna?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9d96a64b3011a2d137202fa009bffd9bebbb40ef8343af3fc94ec5553d2e024f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3639,
+      "end": 4493,
+      "text": "This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5432098507881165,
+      "rank": 1
+    },
+    {
+      "id": "1c3f00a7de267091230f9d11cbf6a6814555de4a965448b98bf24184c139d828",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 88248,
+      "end": 89222,
+      "text": "978-1-108-57739-7. Retrieved 14 June 2023.\n- Kitcher, Philip S. (2023). \"Philosophy of Science\". Encyclopædia Britannica. Archived from the original on 29 June 2023. Retrieved 21 July 2023.\n- Koslowski, Barbara (2017). \"Abductive Reasoning and Explanation\". International Handbook of Thinking and Reasoning. Routledge. doi:10.4324/9781315725697. ISBN 978-1-315-72569-7. Archived from the original on 8 January 2022. Retrieved 17 July 2023.\n- Kuhlmann, Meinard (2010). \"Ontologie: 4.2.1 Einzeldinge und Universalien\". In Sandkühler, Hans Jörg (ed.). Enzyklopädie Philosophie (in German). Meiner. ISBN 978-3-7873-3545-9.\n- Kulke, Hermann; Rothermund, Dietmar (1998). A History of India. Psychology Press. ISBN 978-0-415-15482-6. Retrieved 10 November 2023.\n- Laerke, Mogens; Smith, Justin E. H.; Schliesser, Eric (2013). Philosophy and Its History: Aims and Methods in the Study of Early Modern Philosophy. Oxford University Press. ISBN 978-0-19-985716-6.\n- Lagerlund, Henrik,",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5422385334968567,
+      "rank": 2
+    },
+    {
+      "id": "6754b2f937b956885889093d1aba99c4b6ede2fa76156531d176e9df57808989",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 27117,
+      "end": 28022,
+      "text": "definition of the term, and its meaning has changed throughout the ages.[121] Metaphysicians attempt to answer basic questions including \"Why is there something rather than nothing?\", \"Of what does reality ultimately consist?\", and \"Are humans free?\"[122]\nMetaphysics is sometimes divided into general metaphysics and specific or special metaphysics. General metaphysics investigates being as such. It examines the features that all entities have in common. Specific metaphysics is interested in different kinds of being, the features they have, and how they differ from one another.[123]\nAn important area in metaphysics is ontology. Some theorists identify it with general metaphysics. Ontology investigates concepts like being, becoming, and reality. It studies the categories of being and asks what exists on the most fundamental level.[124] Another subfield of metaphysics is philosophical cosmology.",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5287960171699524,
+      "rank": 3
+    },
+    {
+      "id": "3d9ec7e2549cf9bda392879f35e586c924d917aceb8bce98d6d7ec992fb01973",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 7877,
+      "end": 8855,
+      "text": "view, philosophy is conceptual analysis, which involves finding the necessary and sufficient conditions for the application of concepts.[30] Another definition characterizes philosophy as thinking about thinking to emphasize its self-critical, reflective nature.[31] A further approach presents philosophy as a linguistic therapy. According to Ludwig Wittgenstein, for instance, philosophy aims at dispelling misunderstandings to which humans are susceptible due to the confusing structure of ordinary language.[32]\nPhenomenologists, such as Edmund Husserl, characterize philosophy as a \"rigorous science\" investigating essences.[33] They practice a radical suspension of theoretical assumptions about reality to get back to the \"things themselves\"; that is, as originally given in experience. They contend that this base-level of experience provides the foundation for higher-order theoretical knowledge and that one needs to understand the former to understand the latter.[34]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5267090201377869,
+      "rank": 4
+    },
+    {
+      "id": "b6c9e45a084b6278b2a8ebd6a5c20501516e654f547ba0a8ab0e85a122e59ed9",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 0,
+      "end": 842,
+      "text": "Immanuel Kant\nImmanuel Kant (1724–1804) is the central figure in modern philosophy. He synthesized early modern rationalism and empiricism, set the terms for much of nineteenth and twentieth century philosophy, and continues to exercise a significant influence today in metaphysics, epistemology, ethics, political philosophy, aesthetics, and other fields. The fundamental idea of Kant’s “critical philosophy” – especially in his three Critiques: the Critique of Pure Reason (1781, 1787), the Critique of Practical Reason (1788), and the Critique of the Power of Judgment (1790) – is human autonomy. He argues that the human understanding is the source of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5234068632125854,
+      "rank": 5
+    },
+    {
+      "id": "9939a6805cbd38b70bde9ab54921f149497aaa138b0d3fa8998c06a6d0392fc2",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 2770,
+      "end": 3638,
+      "text": "pre-Socratic philosopher Pythagoras, but this is not certain.[4]\nThe word entered the English language primarily from Old French and Anglo-Norman starting around 1175 CE. The French philosophie is itself a borrowing from the Latin philosophia. The term philosophy acquired the meanings of \"advanced study of the speculative subjects (logic, ethics, physics, and metaphysics)\", \"deep wisdom consisting of love of truth and virtuous living\", \"profound learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5213960409164429,
+      "rank": 6
+    },
+    {
+      "id": "afde4bcb92fbeba958d8c76882f6cc37abe1a976631841a2bb6fb442fbab69a7",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 1804,
+      "end": 2769,
+      "text": "philosophy that promote different principles, theories, or methods.\nPhilosophers use a great variety of methods to arrive at philosophical knowledge. They include conceptual analysis, reliance on common sense and intuitions, use of thought experiments, analysis of ordinary language, description of experience, and critical questioning. Many scientific academic disciplines have associated philosophical subfields, like philosophy of physics and philosophy of biology, examining their fundamental concepts, methods, assumptions, and implications. Philosophy is related to and informs many other fields, such as law, business, and journalism, providing an interdisciplinary perspective and addressing their ethical questions.\nEtymology\nThe word philosophy comes from the Ancient Greek term φιλοσοφία (philosophía), meaning 'love of wisdom', from φίλος (phílos, 'loving, friend of') and σοφία (sophía, 'wisdom').[2][a] Some sources say that the term was coined by the",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5191496014595032,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "917d0c98376a81715648a50abdd6b0ba8b20bbe33415df6b7be3d817ab4fc255",
+  "seconds": 0.1014307999284938
+}

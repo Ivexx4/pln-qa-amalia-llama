@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual foi o filme que mais caro já produzido?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cbb9e082ab278070b326e112005790c195008c70b261de905bc537db2223ca22",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 88224,
+      "end": 89844,
+      "text": "for home cinema audiences.\nIn 2001, the Harry Potter film series began, and by its end in 2011, it had become the highest-grossing film franchise of all time until the Marvel Cinematic Universe passed it in 2015.\nDue to advances in film projection technology, feature films were now able to be released simultaneously to IMAX cinema, the first was in 2002's Disney animation Treasure Planet; and the first live action was in 2003's The Matrix Revolutions and a re-release of The Matrix Reloaded. Later in the decade, The Dark Knight was the first major feature film to have been at least partially shot in IMAX technology. The same director of that film, Christopher Nolan, also directed The Odyssey almost two decades later which was the first feature-length film shot entirely on 15-perf 70mm IMAX cameras.\nThere has been an increasing globalization of cinema during this decade, with foreign-language films gaining popularity in English-speaking markets. Examples of such films include Crouching Tiger, Hidden Dragon (Mandarin), Amélie (French), Lagaan (Hindi), Spirited Away (Japanese), City of God (Brazilian Portuguese), The Passion of the Christ (Aramaic), Apocalypto (Mayan) and Inglourious Basterds (multiple European languages). Italy is the most awarded country at the Academy Award for Best Foreign Language Film, with 14 awards won, 3 Special Awards and 31 nominations.\nIn 2003, there was a revival in 3D film popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5116307139396667,
+      "rank": 1
+    },
+    {
+      "id": "76b4939036a273348e3417d1f4fd91870f398cd71c87fc46677d6d0c64fc43f7",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 89647,
+      "end": 91260,
+      "text": "popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest HD video cameras, not film, and was built for Cameron by Emmy nominated Director of Photography Vince Pace, to his specifications. The same camera system was used to film Spy Kids 3D: Game Over (2003), Aliens of the Deep IMAX (2005), and The Adventures of Sharkboy and Lavagirl in 3-D (2005).\nAfter James Cameron's 3D film Avatar became the highest-grossing film of all time, 3D films experienced a resurgence in popularity, with many subsequent films receiving 3D releases. Some of the most commercially successful and critically well-received examples were animated films such as Universal Pictures/Illumination Entertainment's Despicable Me and DreamWorks Animation's How to Train Your Dragon, Shrek Forever After, and Megamind. Avatar has also been noted for its use of motion capture technology and its influence on later films such as Rise of the Planet of the Apes.[138]\n2010s\n[edit]\nIn 2011, the largest film industries by number of feature films produced were those of India, the United States, China, Nigeria, and Japan.[139] In Hollywood, superhero films greatly increased in popularity and financial success, with films based on Marvel and DC Comics released every year.[140] The superhero genre was the most dominant in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5113803744316101,
+      "rank": 2
+    },
+    {
+      "id": "fa0b6a3c71da57c778b6edd3b80b4330b449ef58f30d8c85ce0683fbf1bd4205",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91075,
+      "end": 92677,
+      "text": "in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually in the latter half of the decade, with titles like Toy Story 3, The Avengers, and Frozen. Disney's success culminated in the acquisition of 21st Century Fox by Disney.\nMajor film studios tried to emulate Disney's Marvel Cinematic Universe's success with their own franchises. Warner Bros. created franchises like DC Extended Universe. Disney produced live-action or photorealistic remakes of its classic animated films, such as Aladdin, and The Lion King. Film series based on young adult novels became popular, shifting from fantasy to dystopian sci-fi. Notable series included The Hunger Games.\nThe Tale of Princess Kaguya, Summer 1993, Leave No Trace and Minding the Gap achieved 100% ratings on Rotten Tomatoes. Other acclaimed films included Mad Max: Fury Road, The Social Network, and Get Out. Films like Portrait of a Lady on Fire, The Tree of Life, Moonlight, and Parasite were frequently listed in critics' polls for the best films of the 2010s. In 2010, the first woman to win the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4933956265449524,
+      "rank": 3
+    },
+    {
+      "id": "bf774061838a40b4eb40640fc4a9ba0acd064929e6c17bd49c45f88a9264351a",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 72659,
+      "end": 74295,
+      "text": "the so-called New Hollywood.\nIn Japanese cinema, Academy Award-winning director Akira Kurosawa produced Yojimbo (1961), which like his previous films also had a profound influence around the world. The influence of this film is most apparent in Sergio Leone's A Fistful of Dollars (1964) and Walter Hill's Last Man Standing (1996). Yojimbo was also the origin of the \"Man with No Name\" trend.\n1970s\n[edit]\nThe New Hollywood was the period following the decline of the studio system during the 1950s and 1960s and the end of the production code, (which was replaced in 1968 by the MPAA film rating system). During the 1970s, filmmakers increasingly depicted explicit sexual content and showed gunfight and battle scenes that included graphic images of bloody deaths – a notable example of this is Wes Craven's The Last House on the Left (1972).\nPost-classical cinema is the changing methods of storytelling of the New Hollywood producers. The new methods of drama and characterization played upon audience expectations acquired during the classical/Golden Age period: story chronology may be scrambled, storylines may feature unsettling \"twist endings\", main characters may behave in a morally ambiguous fashion, and the lines between the antagonist and protagonist may be blurred. The beginnings of post-classical storytelling may be seen in 1940s and 1950s film noir films, in films such as Rebel Without a Cause (1955), and in Hitchcock's Psycho. 1971 marked the release of controversial films like Straw Dogs, A Clockwork Orange, The French Connection and Dirty Harry. This sparked heated controversy over the perceived escalation of",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4716271162033081,
+      "rank": 4
+    },
+    {
+      "id": "d4162ddc15f871b662f195ef8a2d111172d3bccfac518ae01be873d17573056d",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 58255,
+      "end": 59828,
+      "text": "a script by Thornton Wilder; the George M. Cohan biographical film, Yankee Doodle Dandy (1942), starring James Cagney, and the immensely popular Casablanca, with Humphrey Bogart. Bogart would star in 36 films between 1934 and 1942 including John Huston's The Maltese Falcon (1941), one of the first films now considered a classic film noir. In 1941, RKO Pictures released Citizen Kane made by Orson Welles. It is often considered the greatest film of all time. It would set the stage for the modern motion picture, as it revolutionized film story telling.\nThe strictures of wartime also brought an interest in more fantastical subjects. These included Britain's Gainsborough melodramas (including The Man in Grey and The Wicked Lady), and films like Here Comes Mr. Jordan, Heaven Can Wait, I Married a Witch and Blithe Spirit. Val Lewton also produced a series of atmospheric and influential small-budget horror films, some of the more famous examples being Cat People, Isle of the Dead and The Body Snatcher. The decade probably also saw the so-called \"women's pictures\", such as Now, Voyager, Random Harvest and Mildred Pierce at the peak of their popularity.\n1946 saw RKO Radio releasing It's a Wonderful Life directed by Italian-born filmmaker Frank Capra. Soldiers returning from the war would provide the inspiration for films like The Best Years of Our Lives, and many of those in the film industry had served in some capacity during the war. Samuel Fuller's experiences in World War II would influence his largely autobiographical films of later decades such as The",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.46926814317703247,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "80ad447f011132c2868458631652b60ca3ab07833f1481970b7a2eca4f17ba71",
+  "seconds": 0.021039200015366077
+}

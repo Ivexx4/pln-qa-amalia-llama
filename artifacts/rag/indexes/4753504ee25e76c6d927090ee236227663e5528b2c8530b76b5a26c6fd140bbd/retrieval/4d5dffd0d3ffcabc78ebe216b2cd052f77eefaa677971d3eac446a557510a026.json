@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b786f675959203fcdd6c10e13790926f4f2a78b69f99e66f25553db9c4f4b583",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 1442,
+      "end": 3098,
+      "text": "knowledge, wine-making started with Roman rule. Strabo notices that the indigenous peoples in Northern Portugal mostly consumed zhytos (a form of beer) and wine was rarely produced or consumed; the wine, of low production, was immediately consumed in family banquets, all orderly sited and consuming by age and status, proving that wine was a fascination to them.[1] Wines were then produced across the territory for both local consumption as well as export to Rome.[2][3]\nDuring the Reconquista in the 12th and 13th centuries, with the populating (povoamento) of the conquered territories, areas due to religion the Arabs reduced wine production. During this period, some new varieties were added to the ancient ones, from Burgundy came the French varieties. And during the period of discoveries, Henry the Navigator brought to the newly discovered island of Madeira the Moscatel and Malvasia from the Greek Island of Crete. In the Reign of King Carlos, the Região Demarcada do Vinho Verde and the Região Demarcada do Dão among Colares, Carcavelos, Setúbal, and Madeira were created. In 1979, Bairrada was added and in 1980 the Algarve region (Lagoa, Lagos, Portimão, and Tavira) was finally demarcated. In 1998, the Alentejo region was demarked by the gathering several smaller demarked regions created in 1995.[citation needed]\nGrapes\n[edit]\nPortugal has a large array of native varietals, producing an abundant variety of different wines. The wide array of Portuguese grape varietals contributes as significantly as the soil and climate to wine differentiation, producing distinctive wines from the Northern regions to Madeira Islands, and from Algarve",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5870922803878784,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "6156896a2515bc5d59ad720889103249b2df6c3568fc34c858e6c43869ef731b",
+  "seconds": 0.021673600072972476
+}

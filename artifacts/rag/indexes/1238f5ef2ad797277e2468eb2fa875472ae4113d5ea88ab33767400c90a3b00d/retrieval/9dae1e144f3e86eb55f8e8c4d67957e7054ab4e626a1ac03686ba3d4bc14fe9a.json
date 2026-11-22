@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que ano foi estabelecida a regra dos 24 segundos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0de7dedfe35a3b43eb53dd333b7eb833ca2583f8bb1e54e972defae98c2880ee",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 1369,
+      "end": 2161,
+      "text": "across all ages. The original forms of tennis developed in France during the late Middle Ages.[3] The modern form of tennis originated in Birmingham, England, in the late 19th century as lawn tennis.[4] It had close connections to various field (lawn) games such as croquet and bowls as well as to the older racket sport today called real tennis.[5]\nThe rules of modern tennis have changed little since the 1890s. The two exceptions are the server needing to have one foot on the ground at all times prior to 1961,[6][7] and the adoption of the tiebreak in the 1970s.[8] In 2006, professional tennis adopted electronic review technology coupled with a point-challenge system known as Hawk-Eye[9][10], which has increasingly been succeeded by fully automated Electronic Line Calling (ELC Live)",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.45487016439437866,
+      "rank": 1
+    },
+    {
+      "id": "9d841531f8ccff58319917555547f7f2e8c0fb0f36e0db45c674040ed7c7fa61",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 15,
+      "start": 2791,
+      "end": 3100,
+      "text": "As a principle, play should be continuous, from the time the match starts (when the\nfirst service of the match is put in play) until the match finishes.\na. Between points, a maximum of twenty-five (25) seconds is allowed. When the\nplayers change ends at the end of a game, a maximum of ninety (90) seconds are",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 16,
+      "label": "Página 16",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.4547152519226074,
+      "rank": 2
+    },
+    {
+      "id": "296bb32b23b81d36ec4bfce681b284017390dcce56b74357235ed39d95d0909c",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 66782,
+      "end": 67491,
+      "text": "1954–1994 or 2010–2011 iterations.\n- ↑ A mandatory two-pit stop rule was enforced for the 2025 Monaco Grand Prix.[122]\n- ↑ This number varies around each track. It is defined as the minimum amount of laps required for the total race distance to exceed 305 km, with the exception of the Monaco Grand Prix, for which it is set at 260km.[123]\n- ↑ From 2019 to 2024, an additional point was awarded to the car which set the fastest lap, if that car finished inside the top 10.\n- ↑ De facto status of the territories is shown.\n- ↑ The Bahrain Grand Prix was originally scheduled for 12 April at the Bahrain International Circuit but was postponed and moved to the Sepang International Circuit in Malaysia following",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4454547166824341,
+      "rank": 3
+    },
+    {
+      "id": "b6720dad6e4608796ed3a4dd0ff5961f3fdc8aa47eea587a3842137dd64b055a",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 30138,
+      "end": 30883,
+      "text": "end of the match. In matches where a fourth official is appointed, towards the end of the half, the referee signals how many minutes of stoppage time they intend to add. The fourth official then informs the players and spectators by holding up a board showing this number. The signalled stoppage time may be further extended by the referee.[137] Added time was introduced because of an incident in 1891 during a match between Stoke and Aston Villa. Trailing 1–0 with two minutes remaining, Stoke were awarded a penalty kick. Villa's goalkeeper deliberately kicked the ball far out of play; by the time it was recovered, the clock had run out and the game was over, leaving Stoke unable to attempt the penalty.[142] The same rule also states that",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.44172441959381104,
+      "rank": 4
+    },
+    {
+      "id": "520d12570c9d854523ff59f52892791fb0fecb9d57a2e7bda178ba0c0bc97b10",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 10426,
+      "end": 11235,
+      "text": "expertise from William Kennedy Dickson and crafted a mechanism that came to be known as the Latham loop, which allowed for longer continuous runtimes and was less abrasive on the celluloid film.[27]\nThe first public screening by Auguste and Louis Lumière, on December 28, 1895, consisted of ten films and lasted roughly 20 minutes. It mainly presented actualities, such as Workers Leaving the Lumière Factory, but the show also included the staged comedy L'Arroseur Arrosé.[28] The Cinématographe was an instant success, bringing in an average of 2,500 to 3,000 francs daily by the end of January 1896.[12] Following the first screening, the order and selection of films were changed often.[16] Following the success of their 1895 screening, The Lumière brothers sent cameramen across the world to capture new",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4388185739517212,
+      "rank": 5
+    },
+    {
+      "id": "f59b450bd1a2e97352d8c90f5a7b52e0710b4b3b62532e08f3ecbec80d75e59d",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 9266,
+      "end": 10075,
+      "text": "events in Great Britain, France, the US and Australia[39] – today's Grand Slam events.[38][40] The impact on the four recipient nations to replace the \"world championships\" with \"official championships\" was simple in a general sense: each became a major nation of the federation with enhanced voting power, and each now operated a major event.[38]\nThe comprehensive rules promulgated in 1924 by the ILTF have remained largely stable in the ensuing 80 years, the one major change being the addition of the tiebreak system designed by Jimmy Van Alen.[41] That same year, tennis withdrew from the Olympics after the 1924 Games, but returned 60 years later as a 21-and-under demonstration event in 1984. This reinstatement was credited by the efforts of then ITF president Philippe Chatrier, ITF general secretary",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.43851739168167114,
+      "rank": 6
+    },
+    {
+      "id": "17bf7f3437d37a2912d9f073a2f43b37c5da394cdabac2c9aebf507de95f49e6",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 1454,
+      "end": 2152,
+      "text": "that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.43805980682373047,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "1f05a8b6254aa26c25f5f50d0dc4714e853e82b4a823cbe35a36439aedaf2b49",
+  "seconds": 0.09832889994140714
+}

@@ -1,0 +1,225 @@
+{
+  "identity": {
+    "question": "Qual obra de Kant introduz a distinção entre fenómenos e noumenos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "640042661e44f189c5b6027c4b0438a69998f253fd629177297e2d2bbb0aa25c",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 12388,
+      "end": 13333,
+      "text": "became very popular), rational theology, pedagogy, natural right, and even mineralogy and military fortifications. In order to inaugurate his new position, Kant also wrote one more Latin dissertation: Concerning the Form and Principles of the Sensible and Intelligible World (1770), which is known as the Inaugural Dissertation.\nThe Inaugural Dissertation departs more radically from both Wolffian rationalism and British sentimentalism than Kant’s earlier work. Inspired by Crusius and the Swiss natural philosopher Johann Heinrich Lambert (1728–1777), Kant distinguishes between two fundamental powers of cognition, sensibility and understanding (intelligence), where the Leibniz-Wolffians regarded understanding (intellect) as the only fundamental power. Kant therefore rejects the rationalist view that sensibility is only a confused species of intellectual cognition, and he replaces this with his own view that sensibility is distinct from",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5198451280593872,
+      "rank": 1
+    },
+    {
+      "id": "0910365500001aac505ea7dcdef5649ebbd873912a5beec63e1ea9115f3f76eb",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 42793,
+      "end": 43652,
+      "text": "of the Critique – the so-called Göttingen review by Christian Garve (1742–1798) and J. G. Feder (1740–1821)[9] – and it was the dominant way of interpreting Kant’s transcendental idealism during his own lifetime. It has been a live interpretive option since then and remains so today, although it no longer enjoys the dominance that it once did.[10]\nAccording to the two-objects interpretation, transcendental idealism is essentially a metaphysical thesis that distinguishes between two classes of objects: appearances and things in themselves. Another name for this view is the two-worlds interpretation, since it can also be expressed by saying that transcendental idealism essentially distinguishes between a world of appearances and another world of things in themselves.\nThings in themselves, on this interpretation, are absolutely real in the sense that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5159684419631958,
+      "rank": 2
+    },
+    {
+      "id": "04de5b93c46457f5ad10672db3a47c62f1c32a9f462a1f80b148f26f80b0e7dc",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 88129,
+      "end": 88924,
+      "text": "problems of its own, since it involves making a distinction between noumenal and phenomenal selves that does not arise on the two-aspects view. If only my noumenal self is free, and freedom is required for moral responsibility, then my phenomenal self is not morally responsible. But how are my noumenal and phenomenal selves related, and why is punishment inflicted on phenomenal selves? It is unclear whether and to what extent appealing to Kant’s theory of freedom can help to settle disputes about the proper interpretation of transcendental idealism, since there are serious questions about the coherence of Kant’s theory on either interpretation.\n5.3 The fact of reason\nCan we know that we are free in this transcendental sense? Kant’s response is tricky. On the one hand, he distinguishes",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5124407410621643,
+      "rank": 3
+    },
+    {
+      "id": "b572adda53d0ed712e957461f4a521c7dcd4fe5d79cfa913593ba1501367fc28",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 41099,
+      "end": 41934,
+      "text": "be very different.\n(A42/B59–60)[8]\nKant introduces transcendental idealism in the part of the Critique called the Transcendental Aesthetic, and scholars generally agree that for Kant transcendental idealism encompasses at least the following claims:\n- In some sense, human beings experience only appearances, not things in themselves.\n- Space and time are not things in themselves, or determinations of things in themselves that would remain if one abstracted from all subjective conditions of human intuition. [Kant labels this conclusion a) at A26/B42 and again at A32–33/B49. It is at least a crucial part of what he means by calling space and time transcendentally ideal (A28/B44, A35–36/B52)].\n- Space and time are nothing other than the subjective forms of human sensible intuition. [Kant labels this conclusion b) at A26/B42 and",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5080797672271729,
+      "rank": 4
+    },
+    {
+      "id": "214303cd09528cb88b7d795081983cc5077eeb10ce7bcd3b1a6b1ef1a6674ee1",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 15003,
+      "end": 15811,
+      "text": "the understanding (like sensibility) supplies forms that structure our experience of the sensible world, to which human knowledge is limited, while the intelligible (or noumenal) world is strictly unknowable to us. Kant spent a decade working on the Critique of Pure Reason and published nothing else of significance between 1770 and 1781. But its publication marked the beginning of another burst of activity that produced Kant’s most important and enduring works. Because early reviews of the Critique of Pure Reason were few and (in Kant’s judgment) uncomprehending, he tried to clarify its main points in the much shorter Prolegomena to Any Future Metaphysics That Will Be Able to Come Forward as Science (1783). Among the major books that rapidly followed are the Groundwork of the Metaphysics of Morals",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5042781829833984,
+      "rank": 5
+    },
+    {
+      "id": "dcfa2a76e40b52dafbe889584d61907c449fb8c456c3c0482b3e1844ecffdae1",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 51613,
+      "end": 52406,
+      "text": "that we are limited to the human standpoint, and the concept of a thing in itself plays the role of enabling us to chart the boundaries of the human standpoint by stepping beyond them in abstract (but empty) thought.\nOne criticism of this epistemological version of the two-aspects theory is that it avoids the objections to other interpretations by attributing to Kant a more limited project than the text of the Critique warrants. There are passages that support this reading.[12] But there are also many passages in both editions of the Critique in which Kant describes appearances as representations in the mind and in which his distinction between appearances and things in themselves is given not only epistemological but metaphysical significance.[13] It is unclear whether all of these",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.49918419122695923,
+      "rank": 6
+    },
+    {
+      "id": "248cd7714553ee8e4ca478335def36b26267ddb705ccf947aa66c9562c77862c",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 71865,
+      "end": 72698,
+      "text": "[…] is an action of the understanding” (B130). So Kant distinguishes between space and time as pure forms of intuition, which belong solely to sensibility; and the formal intuitions of space and time (or space-time), which are unified by the understanding (B160–161). These formal intuitions are the spatio-temporal whole within which our understanding constructs experience in accordance with the categories.[18]\nThe most important implication of Kant’s claim that the understanding constructs a single whole of experience to which all of our representations can be related is that, since he defines nature “regarded materially” as “the sum total of all appearances” and he has argued that the categories are objectively valid of all possible appearances, on his view it follows that our categories are the source of the fundamental",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4963839054107666,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "65b0552389f91677f94d519d975c765a033dcfad40e364a0b47fcf70fffb5385",
+  "seconds": 0.10633199999574572
+}

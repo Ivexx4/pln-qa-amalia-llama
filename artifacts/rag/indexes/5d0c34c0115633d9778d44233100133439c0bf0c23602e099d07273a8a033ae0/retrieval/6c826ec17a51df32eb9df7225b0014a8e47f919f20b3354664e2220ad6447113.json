@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o festival de dança mais famoso de Bali?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c35c2d3ba6cf4864e05857f2a1b5957b1457ba167c4501880524ad69fefe4ffa",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 104114,
+      "end": 107396,
+      "text": "voice.[262]\nCanary Islands\n[edit]\nThe Santa Cruz Carnival is the most important festival for Spanish tourism and Spain's largest Carnival.[263][264][265][266] In 1980, it was declared a Festival Tourist International Interest.[267] Every February, Santa Cruz de Tenerife, the capital of the largest of the Canary Islands, hosts the event, attracting around a million people.[267]\nIn 1987, Cuban singer Celia Cruz with orchestra Billo's Caracas Boys performed at the \"Carnival Chicharrero\", attended by 250,000 people. This was registered in the Guinness Book of World Records as the largest gathering of people in an outdoor plaza to attend a concert, a record she holds today.[268]\nThe Carnival of Las Palmas (Gran Canaria) has a drag queen's gala where a jury chooses a winner.[269]\nCatalonia\n[edit]\nIn Catalonia, people dress in masks and costume (often in themed groups) and organize a week-long series of parties, pranks, outlandish activities such as bed races, street dramas satirizing public figures, and raucous processions to welcome the arrival of Sa Majestat el Rei Carnestoltes (\"His Majesty King Carnival\"), known by various titles, including el Rei dels poca-soltes (\"King of the crackpots\"), Princep etern de Cornudella (\"eternal Prince of Cuckoldry\"), Duc de ximples i corrumputs (\"Duke of the fool and corrupt\"), Marquès de la bona mamella (\"Marquis of the lovely breast\"), Comte de tots els barruts (\"Count of the insolent\"), Baró de les Calaverades (\"Baron of mocturnal debaucheries\"), and Senyor de l'alt Plàtan florit, dels barraquers i gamberrades i artista d'honor dalt del llit (\"Lord of the tall blooming Banana, of the voyeurs and punks and the artist of honor upon the bed\").[270]\nThe King presides over a period of misrule in which conventional social rules may be broken and reckless behavior is encouraged. Festivities are held in the open air, beginning with a cercavila, a ritual procession throughout the town to call everyone to attend. Rues of masked revelers dance alongside. On Thursday, Dijous Gras (Fat Thursday) is celebrated, also called 'omelette day' (el dia de la truita), on which coques (de llardons, butifarra d'ou, butifarra), and omelettes are eaten. The festivities end on Ash Wednesday with elaborate funeral rituals marking the death of King Carnival, who is typically burned on a pyre in what is called the \"burial of the sardine\" (enterrament de la sardina), or, in Vilanova, as l'enterro.[271]\nThe Carnival of Vilanova i la Geltrú has a documented history from 1790[272] and is one of the richest in the variety of its acts and rituals. It adopts an ancient style in which satire, the grotesque body[4] (particularly cross-dressing and displays of exaggerated bellies, noses, and phalli), and, above all, active participation are valued over glamorous, media-friendly spectacles that Vilanovins mock as \"thighs and feathers\".[273] It is best known for Les Comparses, a tumultuous dance held on Sunday in which thousands of dancers in traditional dresses and Mantons de Manila (Manila Shawls), organized into groups of couples march in the street forming lines while throwing tons of hard candies at one another. Vilanovinians organize several rituals during the week. On Dijous Gras, Vilanovin children are excused from school",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.530471682548523,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "7e24b66411d120ded494461d9d87c46ff4724a5958c3e734e44d24205aec51c8",
+  "seconds": 0.010893800063058734
+}

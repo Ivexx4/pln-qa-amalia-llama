@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual país da América do Sul tem a maior população de imigrantes portugueses?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "abcf964fb44531e047c2aa8d08cd254f58f85e9428b4f0972d5fca7096b07776",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 97014,
+      "end": 100317,
+      "text": "| 2025 | 11,424,031 | +2.52% |\n| Source: INE[198][199][200] |  |  |\nSee also\n[edit]\nNotes\n[edit]\n- ↑ Thomas Dawson's The Good Hus-wifes Handmaid for the Kitchen from 1594 includes a meatball receipt for \"farts of Portingale\".[19]\nReferences\n[edit]\n- ↑ \"Portugal Seeks Balance of Emigration, Immigration\". Migrationinformation.org. 2002-08-09. Retrieved 2024-12-19.\n- ↑ \"Portugal – Origin and meaning of the name Portugal by Online Etymology Dictionary\". Etymonline.com.\n- ↑ \"Origem e significado das palavras Portugal e Galiza\" (PDF). agal-gz.org.\n- ↑ Winicius, Marcos. \"Documentos danca portuguesa\" – via www.academia.edu.\n- 1 2 Magarinhos, Luís (January 2011). \"Origem e significado dos nomes de Portugal e da Galiza\". Actas do III Congreso Internacional Sobre a Cultura Celta: Os Celtas da Europa Atlántica. 15, 16 e 17 de Abril de 2011. Narón. Pp. 537–546 – via www.academia.edu.\n- ↑ Emerick, Carolyn; Authors, Various. \"Europa Sun Issue 4: April 2018\". Carolyn Emerick – via Google Books.\n- ↑ Pezron, Paul (1706). Celtic Linguistics. Taylor & Francis. ISBN 978-0-415-20479-8. Retrieved 2010-08-22. {{cite book}}: ISBN / Date incompatibility (help)\n- ↑ Dwelly, William Robertson, Michael Bauer, Edward. \"Am Faclair Beag – Scottish Gaelic Dictionary\". www.faclair.com. Retrieved 14 April 2018.{{cite web}}:  CS1 maint: multiple names: authors list (link)\n- ↑ English: /ˈɡæliə/\n- ↑ De Alarcão, Jorge (1998). \"Ainda sobre a localização dos populi do conventus Bracaraugustanus\" (PDF). Anales de Arquelogía Cordobesa: 51–58.\n- ↑ Petitot, Émile (11 July 1894). \"Origines et migrations des peuples de la Gaule jusqu'à l'avènement des Francs\". Paris : J. Maisonneuve – via Internet Archive.\n- ↑ Alexander Macbain, An etymological dictionary of the Gaelic language, Gairm Publications; 1982 (new edition), p. 66.\n- 1 2 \"CALE : Etymologie de CALE\". www.cnrtl.fr.\n- ↑ Smith, Sir William (1856). Dictionary of Greek and Roman Geography. Walton and Maberly. p. 477. Retrieved 2010-08-22. Cale, name Porto greek.\n- ↑ Jacques Lacroix (preface Venceslas Kruta), Les Noms d'origine gauloise (NE): La Gaule des combats, Editions Errance, 2012, p. 134\n- ↑ Academy, Royal Irish (1864). \"Proceedings of the Royal Irish Academy, Volume 1; Volume 8\".\n- ↑ \"Manuel géographique et statistique de l'Espagne et du Portugal ...\" Buisson. 11 April 2018 – via Google Books.\n- 1 2 3 \"Portugal, n. and adj.\" OED Online, Oxford University Press, June 2020, www.oed.com/view/Entry/148257. Accessed 30 July 2020.\n- ↑ The Good Huswives Handmaide for the Kitchin, 1594} at the Foods of England project. Accessed 30 July 2020.\n- ↑ Hans Kurath. \"Portingāl(e\" Middle English Dictionary. University of Michigan Press, 1954. p. 1131.\n- ↑ Emerick, Carolyn; Authors, Various (December 28, 2017). \"Europa Sun Issue 2: December 2017\". Carolyn Emerick – via Google Books.\n- ↑ Mountain, Harry (1998). The Celtic Encyclopedia. Universal-Publishers. ISBN 978-1-58112-890-1 – via Google Books.\n- ↑ \"400,000-year-old fossil human cranium is oldest ever found in Portugal\". phys.org. Retrieved 14 April 2018.\n- 1 2 3 David Birmingham (2003), p. 11\n- ↑ Disney (2009), p. 5\n- ↑ Heale, Jay; Koh, Angeline; Schmermund, Elizabeth (2016). Portugal (3rd ed.). Cavendish Square Publishing, LLC. ISBN 978-1-5026-1694-4 – via Google Books.\n- ↑ Garstk, Kevin (28",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5100216269493103,
+      "rank": 1
+    },
+    {
+      "id": "68d4ea9b91b4f3d5a614464f2df3678e6d4e70fa77d051b8eff0effd114456ee",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 0,
+      "end": 3161,
+      "text": "History of Portugal\n| History of Portugal |\n| Timeline |\n| Portugal portal |\nThe history of Portugal can be traced from circa 400,000 years ago, when the region of present-day Portugal was inhabited by Homo heidelbergensis.\nThe Roman conquest of the Iberian Peninsula, which lasted almost two centuries, led to the establishment of the provinces of Lusitania in the south and Gallaecia in the north of what is now Portugal. Following the fall of Rome, Germanic tribes controlled the territory between the 5th and 8th centuries, including the Kingdom of the Suebi centred on Braga and the Visigothic Kingdom in the south.\nThe 711–716 invasion by the Islamic Umayyad Caliphate conquered the Visigoth Kingdom and founded the Islamic State of Al-Andalus, gradually advancing through Iberia. In 1095, Portugal broke away from the Kingdom of Galicia. Afonso Henriques, son of the count Henry of Burgundy, proclaimed himself king of Portugal in 1139. The Algarve (the southernmost province of Portugal) was conquered from the Moors in 1249, and in 1255 Lisbon became the capital. Portugal's land boundaries have remained almost unchanged since then. During the reign of King John I, the Portuguese defeated the Castilians in a war over the throne (1385) and established a political alliance with England (by the Treaty of Windsor in 1386), the longest-lasting diplomatic treaty in recorded history.\nFrom the late Middle Ages, in the 15th and 16th centuries, Portugal ascended to the status of a world power during Europe's \"Age of Discovery\" as it built up a vast empire. Signs of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5012126564979553,
+      "rank": 2
+    },
+    {
+      "id": "75f8ee2df0b1a617417d6dc1d2885012859f22a210e70ce000a6cfc0e1c969b3",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 24657,
+      "end": 27918,
+      "text": "a result of interregional migration, as well as high rates of natural increase.[1] The largest population concentrations are in eastern Pará State and in Rondônia.[1] The major cities are Belém and Santarém in Pará, and Manaus in Amazonas.[1] Living standards are below the national average.[1] The highest per capita income, US$2,888, in the region in 1994, was in Amazonas, while the lowest, US$901, was in Tocantins.[1]\nSoutheast\n[edit]\nThe Southeast consists of the four states of Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo.[1] Its total area of 927,286 square kilometers (358,027 sq mi) corresponds to 10.9% of the national territory.[1] The region has the largest share of the country's population, 63 million in 1991, or 39% of the national total, primarily as a result of internal migration since the mid-19th century until the 1980s.[1] In addition to a dense urban network, it contains the megacities of São Paulo and Rio de Janeiro, which in 1991 had 18.7 million and 11.7 million inhabitants in their metropolitan areas, respectively.[1] The region combines the highest living standards in Brazil with pockets of urban poverty.[1] In 1994 São Paulo boasted an average income of US$4,666, while Minas Gerais reported only US$2,833.[1]\nOriginally, the principal biome in the Southeast was the Atlantic Forest, but by 1990 less than 10% of the original forest cover remained as a result of clearing for farming, ranching, and charcoal making.[1] Anthropic activity had altered 79.7% of the region, ranging from 75% in Minas Gerais to 91.1% in Espírito Santo.[1] The region has most of Brazil's industrial production.[1] The state of São Paulo alone accounts for half of the country's industries.[1] Agriculture, also very strong, has diversified and now uses modern technology.[1]\nSouth\n[edit]\nThe three states in the temperate South: Paraná, Rio Grande do Sul, and Santa Catarina—cover 577,214 square kilometers (222,864 sq mi), or 6.8% of the national territory.[1] The population of the South in 1991 was 23.1 million, or 14% of the country's total.[1] The region is almost as densely settled as the Southeast, but the population is more concentrated along the coast.[1] The major cities are Curitiba and Porto Alegre.[1] The inhabitants of the South enjoy relatively high living standards.[1] Because of its industry and agriculture, Paraná had the highest average income in 1994, US$3,674, while Santa Catarina, a land of small farmers and small industries, had slightly less, US$3,405.[1]\nIn addition to the Atlantic Forest and Araucaria moist forests, much of which were cleared in the post-World War II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest level (89.7%) in Rio Grande do Sul, and the lowest (66.7%) in Santa Catarina.[1] Agriculture—much of which, such as rice production, is carried out by small farmers—has high levels of productivity.[1] There are also some important industries.[1]\nLocations\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland, as well as various islands in the Atlantic Ocean.[1]",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5002608895301819,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "5524c15352e893fc9ad27cbb3dc37c700a20d0e551f57296429fda2e0502fc60",
+  "seconds": 0.09939440002199262
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que obra Platão descreve a alegoria do sol como modelo de conhecimento verdadeiro?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1a188f248bd9577ce61842c3fb2823ff4d06581303c3d8788ad3285de812d471",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 3257,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n| Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death, Thomas was canonized as a saint by Pope John XXII.\nThomas has been described as \"the most influential thinker of the medieval period\"[12] and is generally considered to be one of the",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.49282509088516235,
+      "rank": 1
+    },
+    {
+      "id": "ab08e10af024f1cd479b91e08f9348de70ac8a87f7f48b9b0cc917f51c52e86c",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 88870,
+      "end": 92224,
+      "text": "of all our knowledge comes from God as well.\nReferences\n[edit]\nCitations\n[edit]\n- ↑ \"Holy Men and Holy Women\" (PDF). Churchofengland.org.\n- ↑ \"Notable Lutheran Saints\". Resurrection Lutheran Church. Archived from the original on 16 May 2019. Retrieved 16 July 2019.\n- ↑ \"Saint Thomas Aquinas\". CatholicSaints.Info. 12 December 2008. Retrieved 20 January 2020.\n- ↑ Maritain, Jacques (2005). An Introduction to Philosophy. Translated by Watkin, E. I. Lanham, Maryland: Rowman & Littlefield Publishers, Inc. p. 112. ISBN 9781461667377.\n- ↑ David, Marian (Summer 2022). \"The Correspondence Theory of Truth\". Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University. Retrieved 24 February 2023.\n- ↑ \"Thomas Aquinas\". Encyclopedia Britannica. Retrieved 9 October 2024. Thomas Aquinas... was an Italian Dominican theologian, the foremost medieval Scholastic.\n- ↑ \"Thomas Aquinas (1224/6–1274)\". Internet Encyclopedia of Philosophy. Retrieved 10 October 2024. ...globally, Thomas is one of the 10 most influential philosophers in the Western philosophical tradition.\n- ↑ \"Thomas Aquinas, Commentary on the De Trinitate of Boethius, quest. 2, art. 3\". Archived from the original on 18 September 2021. Retrieved 22 February 2021.\n- ↑ McInerny, Ralph; O'Callaghan, John (5 February 2018). \"Saint Thomas Aquinas\". In Zalta, Edward N. (ed.). The Stanford Encyclopedia of Philosophy. Metaphysics Research Lab, Stanford University – via Stanford Encyclopedia of Philosophy.\n- ↑ Blair, Peter. \"Reason and Faith: The Thought of Thomas Aquinas\". The Dartmouth Apologia. Archived from the original on 13 September 2013. Retrieved 18 December 2013.\n- ↑ \"St. Thomas Aquinas | Biography, Philosophy, & Facts\". Encyclopædia Britannica. Retrieved 20 January 2020.\n- ↑ Wippel, John F. (1995) 2nd ed., \"Aquinas, Saint Thomas\", The Cambridge Dictionary of Philosophy, Cambridge University Press. p. 36.\n- ↑ Aquinas, Thomas (1993). Selected Philosophical Writings. Oxford University Press. pp. Xi. ISBN 0-19-283585-8.\n- ↑ Walz, Angelus (1951). Saint Thomas Aquinas: A Biographical Study. Newman Press. p. 5.\n- ↑ \"Internet Encyclopedia of Philosophy August 17, 2019\". Archived from the original on 27 July 2019. Retrieved 17 August 2019.\n- ↑ Norman Geisler, Thomas Aquinas: An Evangelical Appraisal, Wipf and Stock Publishers, 2003, p. 26.\n- ↑ Torrell 2005, p. 3.\n- 1 2 3 The Lombard origin of Landulf explains Aquinas' devotion to Saint Michel Archangel. Cf. Father Battista Mondin, O.P., Il sistema filosofico di Tommaso d'Aquino. Per una lettura attuale della filosofia tomista, Editrice Massimo, Milan February 1985, 1st edition, ISBN 88-7030-462-0, p. 16 (in Italian)\n- ↑ \"Saint Thomas Aquinas - Life, Philosophy & Theology\". 9 August 2023.\n- ↑ Hampden 1848, p. 14.\n- 1 2 3 4 Stump 2003, p. 3.\n- 1 2 Schaff, Philip (1953). \"Thomas Aquinas\". The New Schaff-Herzog Encyclopedia of Religious Knowledge. Vol. 126. Grand Rapids, Michigan: Baker Book House. pp. 422–423. Bibcode:1930Natur.126..951G. doi:10.1038/126951c0. ISSN 0028-0836. S2CID 4140923.\n- ↑ Davies 2004, pp. 1–2.\n- ↑ Grabmann 1963, p. 2.\n- ↑ St. Thomas Aquinas and Thomism (PDF). Brill.\n- ↑ Tocco's biography mention Master Peter of Ireland and Master Martin, who has been subsequently identified with Martin of Dacia. Cf. JSTOR 30098834\n- 1 2 George Thomas Kurian; James D. Smith III (2010).",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.49177008867263794,
+      "rank": 2
+    },
+    {
+      "id": "6cb156301e622b4a1c05d3d0f7f053ddb6f3f0587bcd89ebc05227ee3693df33",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 100608,
+      "end": 103871,
+      "text": "as completely as possible, the students should learn to penetrate them more deeply with the help of speculation, under the guidance of St. Thomas, and to perceive their interconnections.\n- ↑ \"Lulem eccleasiae\" (in Italian and Latin).\n- ↑ Fuente, Antolín González (1997). \"La teologia nella liturgia e la liturgia nella teologia in san Tommaso d'Aquino\". Angelicum. 74 (3): 359–417. JSTOR 44617298.\n- ↑ Benedict XV, Encyclical Fausto appetente die, Archived 21 February 2014 at the Wayback Machine. 29 June 1921, AAS 13 (1921), p. 332; Pius XI, Encyclical Studiorum Ducem, §11, 29 June 1923, AAS 15 (1923), cf. AAS 17 (1925), p. 574; Paul VI, 7 March 1964, AAS 56 (1964), p. 302 (Bouscaren, vol. VI, pp. 786–788)\n- ↑ \"Fides et ratio (14 September 1998)\". (at No. 43).\n- ↑ Pope John Paul II also recalled Aquinas during his speech at the Pontifical Athenaeum 'Angelicum' (1979), his address at the International Congress of the Thomas Aquinas Society (1986), as well as in a letter to the General of the Dominicans (2001).\n- ↑ Snow, Nancy E., ed. (2018). The Oxford Handbook of Virtue. Oxford University Press. p. 322. ISBN 978-0199385195.\n- ↑ Freeman, Walter (1 January 2008). \"Nonlinear Brain Dynamics and Intention According to Aquinas\". Mind and Matter. 6 (2): 207–234.\n- ↑ Panofsky, Erwin (1957) [1951]. Gothic Architecture and Scholasticism. New York: Meridian Books. ISBN 978-0-529-02092-5. {{cite book}}: ISBN / Date incompatibility (help)\n- 1 2 (Russell 1967, p. 462).\n- ↑ Anon. 1899, p. 570.\n- ↑ Joyce, James (1992). A Portrait of the Artist as a Young Man. Wordsworth Editions. p. 221. ISBN 978-1853260063 – via Internet Archive.\n- ↑ Umberto, Eco (1988). The Aesthetics of Thomas Aquinas. Translated by Bredin, Hugh. Harvard University Press. ISBN 978-0674006768.\n- ↑ Alfredo Cattabiani, Santi d'Italia. Vite, leggende, iconografia, feste, patronati, culto, Biblioteca Universale Rizzoli, Milano 1993, p. 895. (ISBN 978-8817068345, OCLC 493456561, related to 2004 edition). As quoted in Mantovani, Mauro (Pontifical Salesian University and Prefect of the Vatican Library) (1 September 2022). \"Tommaso d'Aquino: sapienza e carità nella ricerca di Dio\" [Thomas Aquinas: wisdom and charity in the search for God] (PDF). Salesianum (in Italian). 64 (3). Salesian Pontifical University: 431–444. doi:10.63343/nf2321qw. ISSN 3035-4293. Archived from the original on 27 March 2025. Retrieved 27 March 2025. (OCLC 10704458408, also freely available on Academia.edu) (ivi: pp. 1-2 of the PDF file)\n- ↑ In the Gemäldegalerie in Berlin, for example, there is a panel depicting Saint Thomas: the artist, from the school of Bernardo Daddi, imagines and depicts angels girding the hips of the saint, absorbed in prayer, while they communicate to him that his prayer to the Lord for the perpetuae virginitatis cingulum had been accepted. Cfr. C.M.J.Vanstenkiste - M.C. Celletti, Tommaso d'Aquino, in Bibliotheca Sanctorum XII, Roma 1969, coll. 544-566, specialmente 563-566; P. Amargier, Tommaso d'Aquino, in A. Vauchez (ed.), Storia dei santi e della santità cristiana Ch. VI. L'epoca del rinnovamento evangelico 1054-1274, Milano 1991, pp. 245-260.\n- ↑ Hankey, Wayne (2013). The Routledge Companion to Philosophy of Religion (Second ed.). CSU East Bay: Routledge. pp.",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.47632312774658203,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "8bfd4b2419ac4de86be87fb00e6919de398476b16e96dba6e301aa4bcec5e0b8",
+  "seconds": 0.052083900081925094
+}

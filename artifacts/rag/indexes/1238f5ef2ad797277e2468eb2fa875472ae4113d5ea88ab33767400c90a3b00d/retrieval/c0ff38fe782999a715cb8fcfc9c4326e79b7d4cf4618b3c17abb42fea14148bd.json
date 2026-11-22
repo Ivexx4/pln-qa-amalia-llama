@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Qual é o festival de dança mais famoso de Bali?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "3a8f535dd05c09a49b7ea82ef4649ea4972aef7f0281bc23b3841e898c57fb73",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 4084,
+      "end": 4843,
+      "text": "de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte |",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.19527223627491286,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "de7c273a58b4a84fc1779ef69eb1bdf7f048233899821db76a2eda8db71210d2",
+  "seconds": 0.008979400037787855
+}

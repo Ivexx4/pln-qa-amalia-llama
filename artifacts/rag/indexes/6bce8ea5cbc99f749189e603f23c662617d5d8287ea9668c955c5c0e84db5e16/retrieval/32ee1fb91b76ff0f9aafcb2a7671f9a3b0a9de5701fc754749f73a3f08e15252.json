@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual o prémio mais valorizado no mundo da cinema?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1ccce2186ebba182d7dcc0780764e30d38ceb56280815a939d3ed38fa77e6c85",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 89472,
+      "end": 90220,
+      "text": "the most awarded country at the Academy Award for Best Foreign Language Film, with 14 awards won, 3 Special Awards and 31 nominations.\nIn 2003, there was a revival in 3D film popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest HD video cameras, not film, and was built for Cameron by Emmy nominated Director of Photography Vince Pace, to his specifications. The same camera system was used to film Spy Kids 3D: Game Over (2003), Aliens of the Deep IMAX (2005), and The Adventures of Sharkboy and Lavagirl in 3-D (2005).\nAfter James Cameron's 3D film Avatar became the highest-grossing film of all time,",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5342903137207031,
+      "rank": 1
+    },
+    {
+      "id": "ce72771d7c2309f83d63f824350f09252e4d30a3fae498df33821589a2fc867a",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 88989,
+      "end": 89844,
+      "text": "shot entirely on 15-perf 70mm IMAX cameras.\nThere has been an increasing globalization of cinema during this decade, with foreign-language films gaining popularity in English-speaking markets. Examples of such films include Crouching Tiger, Hidden Dragon (Mandarin), Amélie (French), Lagaan (Hindi), Spirited Away (Japanese), City of God (Brazilian Portuguese), The Passion of the Christ (Aramaic), Apocalypto (Mayan) and Inglourious Basterds (multiple European languages). Italy is the most awarded country at the Academy Award for Best Foreign Language Film, with 14 awards won, 3 Special Awards and 31 nominations.\nIn 2003, there was a revival in 3D film popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.51558518409729,
+      "rank": 2
+    },
+    {
+      "id": "d8e430e7adb3e5a7a4f9cabc08b51233dfa8b07ec86da84e17fbc03879fab1e6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 90672,
+      "end": 91478,
+      "text": "films such as Rise of the Planet of the Apes.[138]\n2010s\n[edit]\nIn 2011, the largest film industries by number of feature films produced were those of India, the United States, China, Nigeria, and Japan.[139] In Hollywood, superhero films greatly increased in popularity and financial success, with films based on Marvel and DC Comics released every year.[140] The superhero genre was the most dominant in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.5085585117340088,
+      "rank": 3
+    },
+    {
+      "id": "21db5810f689c2d78068c0cab49f9a75d3eb761b27ea3d4ad4f47704a6047a02",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 55349,
+      "end": 56249,
+      "text": "player in the world at the time, and Raymond unsuccessfully challenged the selection.[118]\nPrize money\nIn professional tennis tournaments such as Wimbledon, the singles competition receives the most prize money and coverage, followed by doubles, and then mixed doubles usually receive the lowest monetary awards.[119] For instance in the US Open as of 2018, the men's and women's singles prize money (US$40,912,000) accounts for 80.9 percent of total player base compensation, while men's and women's doubles (US$6,140,840), men's and women's singles qualifying (US$3,008,000), and mixed doubles (US$505,000) account for 12.1 percent, 5.9 percent, and 1.0 percent, respectively. The singles winner receives US$3,800,000, while the doubles winning pair receives $700,000 and the mixed doubles winning pair receives US$155,000.[120]\nGrand Slam tournament winners\nThe following players have won at least",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4799197316169739,
+      "rank": 4
+    },
+    {
+      "id": "6bec4ec304ce0c764a303005e1cb64408c4976d4d34fc294ea1e0e8776227534",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 87845,
+      "end": 88607,
+      "text": "The success of Gladiator led to a revival of interest in epic cinema, and Moulin Rouge! renewed interest in musical cinema. Home theatre systems became increasingly sophisticated, as did some of the special edition DVDs designed to be shown on them. The Lord of the Rings trilogy was released on DVD in both the theatrical version and in a special extended version intended only for home cinema audiences.\nIn 2001, the Harry Potter film series began, and by its end in 2011, it had become the highest-grossing film franchise of all time until the Marvel Cinematic Universe passed it in 2015.\nDue to advances in film projection technology, feature films were now able to be released simultaneously to IMAX cinema, the first was in 2002's Disney animation Treasure",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.475927472114563,
+      "rank": 5
+    },
+    {
+      "id": "31c4a35079c2a4e46c3f8cd1edc39d40b37db71d086c8429ee99e704d5de29ec",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2589,
+      "end": 3478,
+      "text": "the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the world.[6][7]\nInjuries sustained while playing association football are common, with an estimated more than 2 million football-related injuries requiring emergency department visits in the United States between 2005 and 2014,[8] and an average of 6.9 injuries per 1,000 player-participations in games.[9] However, regular neuromuscular training programs, such as FIFA 11+ and NWP,[10] have been found to reduce injury rates, particularly severe injuries, by several",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4740281105041504,
+      "rank": 6
+    },
+    {
+      "id": "1c5309fc3825c00769aa79efe8802f017f40827aacaa53d0035a9f071f5dcfb6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91075,
+      "end": 91903,
+      "text": "in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually in the latter half of the decade, with titles like Toy Story 3, The Avengers, and Frozen. Disney's success culminated in the acquisition of 21st Century Fox by Disney.\nMajor film studios tried to emulate Disney's Marvel Cinematic Universe's success with their own franchises. Warner Bros. created franchises like DC Extended Universe. Disney produced live-action or photorealistic remakes of its classic animated films, such",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4732300043106079,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f0f6040a41791042924b9d81150ce932843103e6e3fc3723b13bafb91000ea39",
+  "seconds": 0.08874630008358508
+}

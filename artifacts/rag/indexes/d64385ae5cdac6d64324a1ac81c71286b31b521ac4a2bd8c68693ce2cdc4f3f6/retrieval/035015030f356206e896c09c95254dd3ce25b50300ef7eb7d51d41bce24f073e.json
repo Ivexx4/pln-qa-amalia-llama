@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7e4ed09759ad186eaa9b9b4693e909b2f172743c24346e5e06c12265d8f4ccb6",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 900,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4643639326095581,
+      "rank": 1
+    },
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.4390292763710022,
+      "rank": 2
+    },
+    {
+      "id": "3969b5d83eb65082a10e1b4ddd61fc2955541ac819413bf1f8eb6568a9b74644",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 34800,
+      "end": 35620,
+      "text": "and culture, creating and sponsoring works of literature, like the Crónicas d'el Rei D. João I by Fernão Lopes, the first riding and hunting manual Livro da ensinança de bem cavalgar toda sela and O Leal Conselheiro both by King Edward of Portugal[77][78][79] and the Portuguese translations of Cicero's De Oficiis and Seneca's De Beneficiis by the well traveled Prince Peter of Coimbra, as well as his magnum opus Tratado da Vertuosa Benfeytoria.[80] In an effort of solidification and centralization of royal power the monarchs of this dynasty also ordered the compilation, organization and publication of the first three compilations of laws in Portugal: the Ordenações d'el Rei D. Duarte,[81] which was never enforced; the Ordenações Afonsinas, whose application and enforcement was not uniform across the realm; and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.42800772190093994,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "7a823a8455bc1bb35a5e1e32e2f8342501a0e2aa140031c15a6b60cae239efd1",
+  "seconds": 0.12590729992371053
+}

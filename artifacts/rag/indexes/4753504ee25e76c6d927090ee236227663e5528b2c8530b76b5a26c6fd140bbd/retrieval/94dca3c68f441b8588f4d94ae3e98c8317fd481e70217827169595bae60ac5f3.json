@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual é o objetivo da autenticação multifator (MFA)?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "hybrid",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2d91dc45b9aee3915f047e7cf676672dd8db3874ff9b6b45a0a73a6f3471b879",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 11929,
+      "end": 13704,
+      "text": "a Wi-Fi base station SSID to capture and modify internet traffic and transactions. The attacker can also use local network addressing and reduced network defenses to penetrate the target's firewall by breaching known vulnerabilities. Sometimes known as a Pineapple attack thanks to a popular device. See also Malicious association.\n- DNS spoofing is where attackers hijack domain name assignments to redirect traffic to systems under the attackers' control, in order to surveil traffic or launch other attacks.\n- SSL hijacking, typically coupled with another media-level MITM attack, is where the attacker spoofs the SSL authentication and encryption protocol by way of Certificate Authority injection in order to decrypt, surveil and modify traffic. See also TLS interception[25]\nMulti-vector, polymorphic attacks\n[edit]\nSurfacing in 2017, a new class of multi-vector,[26] polymorphic[27] cyber threats combine several types of attacks and change form to avoid cybersecurity controls as they spread.\nMulti-vector polymorphic attacks, as the name describes, are both multi-vectored and polymorphic.[28] Firstly, they are a singular attack that involves multiple methods of attack. In this sense, they are \"multi-vectored\" (i.e. the attack can use multiple means of propagation such as via the Web, email and applications). However, they are also multi-staged, meaning that \"they can infiltrate networks and move laterally inside the network.\"[28] The attacks can be polymorphic, meaning that the cyberattacks used such as viruses, worms or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "8e6245b821f63e62ab97777cbe38e8096937d864f90546bb4eee01daf52024bd",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 11298,
+      "end": 12897,
+      "text": "Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP)",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "1a09a3422ee3cd18f32d49a9863fd187e040b396273539130de305a0c7e77942",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 31366,
+      "end": 33142,
+      "text": "security patches and updates and by hiring people with expertise in security. Large companies with significant threats can hire Security Operations Centre (SOC) Analysts. These are specialists in cyber defences, with their role ranging from \"conducting threat analysis to investigating reports of any new issues and preparing and testing disaster recovery plans.\"[73]\nWhilst no measures can completely guarantee the prevention of an attack, these measures can help mitigate the damage of possible attacks. The effects of data loss/damage can be also reduced by careful backing up and insurance.\nOutside of formal assessments, there are various methods of reducing vulnerabilities, including hardening systems.[74] Two factor authentication is a method for mitigating unauthorized access to a system or sensitive information.[75] It requires something you know: a password or PIN, and something you have: a card, dongle, cellphone, or another piece of hardware. This increases security as an unauthorized person needs both of these to gain access.\nProtecting against social engineering and direct computer access (physical) attacks can only happen by non-computer means, which can be difficult to enforce, relative to the sensitivity of the information. Training is often involved to help mitigate this risk by improving people's knowledge of how to protect themselves and by increasing people's awareness of threats.[76] However, even in highly disciplined environments (e.g., military organizations), social engineering attacks can still be difficult to foresee and prevent.\nInoculation, derived from inoculation theory, seeks to prevent social engineering and other fraudulent tricks and traps by instilling a resistance to persuasion attempts through exposure to similar or",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4a1b3b0cae7ffd290d44a58c3a03310eb7fd80a2c8e0f808e1a06f907654e782",
+  "seconds": 0.02812720008660108
+}

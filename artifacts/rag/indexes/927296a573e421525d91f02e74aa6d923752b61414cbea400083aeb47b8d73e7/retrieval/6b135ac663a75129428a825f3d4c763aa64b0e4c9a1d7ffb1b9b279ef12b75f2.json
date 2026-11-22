@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a039f02387b354b5e66d3b552eb637ec912d71898f61acb9e93fa3f7297cdf6e",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 94523,
+      "end": 97612,
+      "text": "change\". formula1.com. Retrieved 23 August 2025.\n- ↑ Holding, Joe (22 March 2021). \"F1 Driver Training, What's their workout regime, diet, cardio, & more\". motorsport.com. Archived from the original on 28 December 2024. Retrieved 8 December 2024.\n- ↑ Nickless, Steve (7 January 2019). \"Don't call it a comeback: Formula Ford at 50 is showing fresh legs\". racer.com. Retrieved 15 March 2025.\n- ↑ Wood, Ida (20 November 2020). \"Where Formula Renault is headed next, and how it got there\". FormulaScout.com. Retrieved 15 March 2025.\n- ↑ Messham, Paul. \"The Path to F1\". autosport.com. Retrieved 15 March 2025.\n- ↑ \"Championnat F3\". ART Grand Prix. Retrieved 19 August 2025.\n- ↑ Newbold, James. \"Formula 3000: In defence of F1's unloved feeder series\". motorsport.com. Retrieved 19 August 2025.\n- ↑ Edmondson, Laurence (9 March 2017). \"GP2 renamed Formula Two\". ESPN India. Retrieved 19 August 2025.\n- ↑ \"Nigel Mansell\". Formula 1®. Retrieved 19 August 2025.\n- ↑ \"Ayrton Senna\". Britannica. 9 August 2025. Retrieved 19 August 2025.\n- ↑ \"Skipping Class in School\". autosport.com. Retrieved 19 August 2025.\n- ↑ Benson, Andrew (9 December 2021). \"Max Verstappen: Formula 1's 'bull fighter' & the family that shaped him\". BBC Sport. Retrieved 19 August 2025.\n- ↑ \"10 reasons why Top Gear loves Kimi Raikkonen\". Top Gear. 10 December 2021. Retrieved 19 August 2025.\n- ↑ \"Drivers active in both IndyCar and F1\". Honda Racing Corporation. 27 May 2022. Retrieved 15 March 2025.\n- 1 2 \"1950 RACE RESULTS\". formula1.com. Retrieved 23 August 2025.\n- ↑ \"Non World Championship Grand Prix - 1950\". statsf1.com. Retrieved 23 August 2025.\n- ↑ \"F1 2024 calendar revealed: Saturday night Grands Prix in Bahrain and Saudi Arabia to kick off record 24-race season\". Sky Sports. Archived from the original on 8 July 2023. Retrieved 5 July 2023.\n- ↑ Coleman, Madeline (13 May 2025). \"F1 at 75: The historic tracks that held the sport's first world championship season\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"French Grand Prix: Adding to the history of F1's oldest race\". pirelli.com (in Italian). Retrieved 23 August 2025.\n- ↑ \"Since 2004: How Bahrain's International Circuit put Middle East on global F1 map with its first race\". The Times of India. 26 July 2025. Retrieved 23 August 2025.\n- ↑ \"Which country has hosted the most F1 races?\". motorsport.com. Retrieved 23 August 2025.\n- ↑ \"Monaco announce cancellation of 2020 F1 race due to coronavirus\". Formula 1®. Retrieved 23 August 2025.\n- ↑ \"His Serene Highness Prince Rainier of Monte Carlo awarded the first FIA Gold Medal for Motor Sport\". Fédération Internationale de l'Automobile. 14 October 2004. Archived from the original on 15 November 2007. Retrieved 23 April 2014.\n- ↑ \"Singapore confirms 2008 night race\". formula1.com. 11 May 2007. Archived from the original on 17 May 2010. Retrieved 30 August 2009.\n- ↑ \"Abu Dhabi confirms 5 pm race start\". autosport.com. 29 October 2009. Archived from the original on 26 June 2019. Retrieved 30 October 2009.\n- ↑ \"Bahrain switches to night race for 2014\". formula1.com. Retrieved 23 August 2025.",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.029418126757516764,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "be47b0b47fed4715ee8e5a27e84a907305c56a0fd34941370176b26e29a4c7d0",
+  "seconds": 0.013078600051812828
+}

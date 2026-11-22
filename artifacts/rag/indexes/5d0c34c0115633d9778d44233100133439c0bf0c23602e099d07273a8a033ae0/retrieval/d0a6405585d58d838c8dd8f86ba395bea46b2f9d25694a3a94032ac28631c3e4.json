@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual é o sistema responsável pelo controlo dos movimentos voluntários?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "90dc04a86dd3517a8ce2a5035d9e7e8d11f60eec3833b2cff49112c5cc3e1d44",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 28330,
+      "end": 31691,
+      "text": "International Federation of Association Football (FIFA) is the international governing body for association football, and the Fédération Internationale de Volleyball is the international governing body for volleyball. There are currently 35 IFs in the Olympic Movement, representing each of the Olympic sports.[97]\n- National Olympic Committees (NOCs) represent and regulate the Olympic Movement within each country. For example, the Hellenic Olympic Committee (HOC) is the NOC of Greece, officially the Hellenic Republic. There are currently 206 NOCs recognised by the IOC.[98][99]\n- Organising Committees for the Olympic Games (OCOGs) are temporary committees responsible for the organisation of each Olympic Games. OCOGs are dissolved after each Games once the final report is delivered to the IOC.[100]\nFrench and English are the official languages of the Olympic Movement. The other language used at each Olympic Games is the language of the host country (or languages, if a country has more than one official language apart from French or English). Every proclamation (such as the announcement of each country during the parade of nations in the opening ceremony) is spoken in these three (or more) languages, or the main two depending on whether the host country is an English or French speaking country. These languages were spoken in the traditional order: French is always spoken first, followed by English, and then the dominant language of the host nation (when this is not English or French).[101]\nIn March 2025, Kirsty Coventry made history by becoming the first woman and the first African to be elected as President of the IOC. Coventry embodies high aspirations, envisioning a future where the Olympics serve as a symbol of global unity, weaving together diverse cultures and nations through athletic excellence. Coventry's leadership is set to ensure that every nation has an equal chance to shine on the Olympic stage, separating sports from politics. Coventry's plans align with the IOC's broader efforts to strengthen global partnerships, particularly with BRICS nations, while reinforcing its role as a global unifier, promoting peace and development through sports.[102][103]\nAllegations of bribery and corruption\nThe IOC has often been accused of being an intractable organisation, with several life members on the committee. The presidential terms of Avery Brundage and Juan Antonio Samaranch were especially controversial. Brundage fought strongly for amateurism and against the commercialisation of the Olympic Games, even as these attitudes came to be seen as incongruous with the realities of modern sports. The advent of state-sponsored athletes from the Eastern Bloc countries further eroded the ideology of the pure amateur, as it placed self-financed amateurs of Western countries at a disadvantage.[104]: 52–60 Brundage was accused of antisemitism and of racism in resisting the exclusion of South Africa.[104]: 60–69 Under the Samaranch presidency, the office was accused of both nepotism and corruption.[105] Samaranch's ties with the Franco regime in Spain were also a source of criticism.[106]\nIn 1998, it was reported that several IOC members had taken gifts from members of the Salt Lake City bid committee for the hosting of the 2002 Winter Olympics. There were soon four independent investigations underway: by the IOC,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.47673213481903076,
+      "rank": 1
+    },
+    {
+      "id": "4adde460877d33bf4cced4d0897e68bdfd501cef3c49f0d1fe67f554c2780ac5",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 66615,
+      "end": 69973,
+      "text": "and the second 20GB. After the second data dump, Avid Life Media CEO Noel Biderman resigned; but the website remained to function.\nColonial Pipeline ransomware attack\n[edit]\nIn June 2021, the cyberattack took down the largest fuel pipeline in the U.S. and led to shortages across the East Coast.[220]\nLegal issues and global regulation\n[edit]\nInternational legal issues of cyberattacks are complicated in nature. There is no global base of common rules to judge, and eventually punish, cybercrimes and cybercriminals - and where security firms or agencies do locate the cybercriminal behind the creation of a particular piece of malware or form of cyberattack, often the local authorities cannot take action due to lack of laws under which to prosecute.[221][222] Proving attribution for cybercrimes and cyberattacks is also a major problem for all law enforcement agencies. \"Computer viruses switch from one country to another, from one jurisdiction to another – moving around the world, using the fact that we don't have the capability to globally police operations like this. So the Internet is as if someone [had] given free plane tickets to all the online criminals of the world.\"[221] The use of techniques such as dynamic DNS, fast flux and bullet proof servers add to the difficulty of investigation and enforcement.\nRole of government\n[edit]\nThe role of the government is to make regulations to force companies and organizations to protect their systems, infrastructure and information from any cyberattacks, but also to protect its own national infrastructure such as the national power-grid.[223]\nThe government's regulatory role in cyberspace is complicated. For some, cyberspace was seen as a virtual space that was to remain free of government intervention, as can be seen in many of today's libertarian blockchain and bitcoin discussions.[224]\nMany government officials and experts think that the government should do more and that there is a crucial need for improved regulation, mainly due to the failure of the private sector to solve efficiently the cybersecurity problem. R. Clarke said during a panel discussion at the RSA Security Conference in San Francisco, he believes that the \"industry only responds when you threaten regulation. If the industry doesn't respond (to the threat), you have to follow through.\"[225] On the other hand, executives from the private sector agree that improvements are necessary, but think that government intervention would affect their ability to innovate efficiently. Daniel R. McCarthy analyzed this public-private partnership in cybersecurity and reflected on the role of cybersecurity in the broader constitution of political order.[226]\nOn 22 May 2020, the UN Security Council held its second ever informal meeting on cybersecurity to focus on cyber challenges to international peace. According to UN Secretary-General António Guterres, new technologies are too often used to violate rights.[227]\nInternational actions\n[edit]\nMany different teams and organizations exist, including:\n- The Forum of Incident Response and Security Teams (FIRST) is the global association of CSIRTs.[228] The US-CERT, AT&T, Apple, Cisco, McAfee, Microsoft are all members of this international team.[229]\n- The Council of Europe helps protect societies worldwide from the threat of cybercrime through the Convention on",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.46378475427627563,
+      "rank": 2
+    },
+    {
+      "id": "d07f7ff9371d25035179dbe5789e0f4c0b888dcb6dff87e6b2968766c6f3223f",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 10689,
+      "end": 14079,
+      "text": "as signals from one body system to another regarding an enormous array of conditions, resulting in variety of changes of function.[30]\nImmune system\n[edit]\nThe immune system consists of the white blood cells, the thymus, lymph nodes and lymph channels, which are also part of the lymphatic system. The immune system provides a mechanism for the body to distinguish its own cells and tissues from outside cells and substances and to neutralize or destroy the latter by using specialized proteins such as antibodies, cytokines, and toll-like receptors, among many others.[31]\nIntegumentary system\n[edit]\nThe integumentary system consists of the covering of the body (the skin), including hair and nails as well as other functionally important structures such as the sweat glands and sebaceous glands. The skin provides containment, structure, and protection for other organs, and serves as a major sensory interface with the outside world.[32][33]\nLymphatic system\n[edit]\nThe lymphatic system extracts, transports and metabolizes lymph, the fluid found in between cells. The lymphatic system is similar to the circulatory system in terms of both its structure and its most basic function, to carry a body fluid.[34]\nMusculoskeletal system\n[edit]\nThe musculoskeletal system consists of the human skeleton (which includes bones, ligaments, tendons, joints and cartilage) and attached muscles. It gives the body basic structure and the ability for movement. In addition to their structural role, the larger bones in the body contain bone marrow, the site of production of blood cells. Also, all bones are major storage sites for calcium and phosphate. This system can be split up into the muscular system and the skeletal system.[35]\nNervous system\n[edit]\nThe nervous system consists of the body's neurons and glial cells, which together form the nerves, ganglia and gray matter, which in turn form the brain and related structures. The brain is the organ of thought, emotion, memory, and sensory processing; it serves many aspects of communication and controls various systems and functions. The special senses consist of vision, hearing, taste, and smell. The eyes, ears, tongue, and nose gather information about the body's environment.[36]\nFrom a structural perspective, the nervous system is typically subdivided into two component parts: the central nervous system (CNS), composed of the brain and the spinal cord; and the peripheral nervous system (PNS), composed of the nerves and ganglia outside the brain and spinal cord. The CNS is mostly responsible for organizing motion, processing sensory information, thought, memory, cognition and other such functions.[37] It remains a matter of some debate whether the CNS directly gives rise to consciousness.[citation needed] The peripheral nervous system (PNS) is mostly responsible for gathering information with sensory neurons and directing body movements with motor neurons.[37]\nFrom a functional perspective, the nervous system is again typically divided into two component parts: the somatic nervous system (SNS) and the autonomic nervous system (ANS). The SNS is involved in voluntary functions like speaking and sensory processes. The ANS is involved in involuntary processes, such as digestion and regulating blood pressure.[38]\nThe nervous system is subject to many different diseases. In epilepsy, abnormal electrical activity in",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.4578709602355957,
+      "rank": 3
+    },
+    {
+      "id": "9ecbf472fb355aa4203a7e90cb7e8dd6c79caebd999689655162e1372888c376",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 25415,
+      "end": 28799,
+      "text": "appears to increase the host country's exports, as the host or candidate country sends a signal about trade openness when bidding to host the Games.[88] Research suggests that hosting the Summer Olympics has a positive effect on the philanthropic contributions of corporations headquartered in the host city, which seems to benefit the local nonprofit sector. This effect begins in the years leading up to the Games and might persist for several years afterwards, though it is not permanent.[89]\nThe Games have had significant negative effects on host communities; for example, the Centre on Housing Rights and Evictions reports that the Olympics displaced more than two million people over two decades,[when?] often disproportionately affecting disadvantaged groups.[90] The 2014 Winter Olympics in Sochi were the most expensive Olympic Games in history, costing in excess of US$50 billion. According to a report by the European Bank for Reconstruction and Development released at the time of the Games, the cost would not boost Russia's national economy but could attract business to Sochi and the southern Krasnodar region of Russia as a result of improved services. By December 2014, eight months after the Games, The Guardian stated that Sochi \"now feels like a ghost town\", citing the spread-out nature of the stadiums and arenas and the still-unfinished infrastructure.[91] At least four cities withdrew their bids for the 2022 Winter Olympics, citing the high costs or lack of local support,[92] resulting in only a two-city race between Almaty, Kazakhstan, and Beijing, China (which hosted the 2008 Summer Olympics). The Guardian stated that the biggest threat to the future of the Olympics is that few cities or countries want to host them.[93] Bidding for the 2024 Summer Olympics became a two-city race between Paris and Los Angeles, so the IOC took the unusual step of simultaneously awarding both the 2024 Games to Paris and the 2028 Games to Los Angeles. Both of the bids were praised for their high-tech plans and innovative ways of using a record-breaking number of existing and temporary facilities.[94]\nInternational Olympic Committee\nThe Olympic Movement encompasses a large number of national and international sporting organisations and federations, recognised media partners, as well as athletes, officials, judges, and every other person and institution that agrees to abide by the rules of the Olympic Charter.[95] As the umbrella organisation of the Olympic Movement, the International Olympic Committee (IOC) is responsible for selecting the host city, overseeing the planning of the Olympic Games, updating and approving the Olympic sports programme, and negotiating sponsorship and broadcasting rights.[96]\nThe Olympic Movement is made of three main elements:\n- International Federations (IFs) are the governing bodies that supervise a sport at an international level. For example, the International Federation of Association Football (FIFA) is the international governing body for association football, and the Fédération Internationale de Volleyball is the international governing body for volleyball. There are currently 35 IFs in the Olympic Movement, representing each of the Olympic sports.[97]\n- National Olympic Committees (NOCs) represent and regulate the Olympic Movement within each country. For example, the Hellenic Olympic Committee (HOC) is",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.455669641494751,
+      "rank": 4
+    },
+    {
+      "id": "303d7162873d98aeca275af249821d518fb346e5315c864f0cd08f447aa94ad5",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 3196,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.45408785343170166,
+      "rank": 5
+    },
+    {
+      "id": "9844caea67ae7d90124bea30858cf33cf60343db1b77ed39bd9fec0054bc0584",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 81791,
+      "end": 84618,
+      "text": "a little quibbling about words” (ibid.). This view, he says, assimilates human freedom to “the freedom of a turnspit,” or a projectile in flight, or the motion of a clock’s hands (5:96–97). The proximate causes of these movements are internal to the turnspit, the projectile, and the clock at the time of the movement. This cannot be sufficient for moral responsibility.\nWhy not? The reason, Kant says, is ultimately that the causes of these movements occur in time. Return to the theft example. A compatibilist would say that the thief’s action is free because its proximate cause is inside him, and because the theft was not an involuntary convulsion but a voluntary action. The thief decided to commit the theft, and his action flowed from this decision. According to Kant, however, if the thief’s decision is a natural phenomenon that occurs in time, then it must be the effect of some cause that occurred in a previous time. This is an essential part of Kant’s Newtonian worldview and is grounded in the a priori laws (specifically, the category of cause and effect) in accordance with which our understanding constructs experience: every event has a cause that begins in an earlier time. If that cause too was an event occurring in time, then it must also have a cause beginning in a still earlier time, etc. All natural events occur in time and are thoroughly determined by causal chains that stretch backwards into the distant past. So there is no room for freedom in nature, which is deterministic in a strong sense.\nThe root of the problem, for Kant, is time. Again, if the thief’s choice to commit the theft is a natural event in time, then it is the effect of a causal chain extending into the distant past. But the past is out of his control now, in the present. Once the past is past, he can’t change it. On Kant’s view, that is why his actions would not be in his control in the present if they are determined by events in the past. Even if he could control those past events in the past, he cannot control them now. But in fact past events were not in his control in the past either if they too were determined by events in the more distant past, because eventually the causal antecedents of his action stretch back before his birth, and obviously events that occurred before his birth were never in his control. So if the thief’s choice to commit the theft is a natural event in time, then it is not now and never was in his control, and he could not have done otherwise than to commit the theft. In that case, it would be a mistake to hold him morally responsible for it.\nCompatibilism, as Kant understands it, therefore locates the issue in the wrong place. Even if the cause of my action is internal to me, if it is in the past – for example, if my action today is determined by a decision I made yesterday,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.45064735412597656,
+      "rank": 6
+    },
+    {
+      "id": "9f40e9fa7fec3d78fbf304327f8b5e7ad2cd6d5e4f930e38afeca9853e3cef28",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 0,
+      "end": 3013,
+      "text": "Association football\n| Association football |  |\n|---|---|\n| Highest governing body | FIFA |\n|---|---|\n| Nicknames |  |\n| First played | December 1863, England[3] |\n| Characteristics |  |\n| Contact | Yes |\n| Team members | 11 per side: Goalkeeper Defenders Midfielders Forwards |\n| Mixed-sex | No, separate competitions |\n| Type |  |\n| Equipment | Football (or soccer ball) Football boots Shin guards Kits Gloves (for goalkeepers) |\n| Venue | Football pitch (also known as football field, football ground, soccer field, or soccer pitch) |\n| Glossary | Glossary of association football |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Men's since the 1900 Olympics and women's since the 1996 Olympics |\n| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4464470148086548,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2dac32f0802a0f07832a5b354653210995675c2b75878b526d8cfa94edc8f937",
+  "seconds": 0.0919666999252513
+}

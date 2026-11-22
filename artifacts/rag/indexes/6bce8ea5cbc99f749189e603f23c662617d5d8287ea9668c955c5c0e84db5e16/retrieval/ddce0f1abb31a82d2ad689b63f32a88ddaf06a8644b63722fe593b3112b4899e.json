@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o mamífero que dorme menos horas por dia?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "def705ac6fc8dc99defd330d6a23739fd102f3137a5b08ac0127d6ad421ba539",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10037,
+      "end": 10910,
+      "text": "occupy virtually all of earth's habitats and microhabitats, with faunas adapted to salt water, hydrothermal vents, fresh water, hot springs, swamps, forests, pastures, deserts, air, and the interiors of other organisms.[54] Animals are however not particularly heat tolerant; very few of them can survive at constant temperatures above 50 °C (122 °F)[55] or in the most extreme cold deserts of continental Antarctica.[56]\nThe collective global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4519791007041931,
+      "rank": 1
+    },
+    {
+      "id": "edde8604c971ef5b68a9c8cf645d9e7b5bd3cd61cc9cdcebd956f0b06eaf508a",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 49579,
+      "end": 50500,
+      "text": "Jochen J. (20 September 2018). \"Ancient steroids establish the Ediacaran fossil Dickinsonia as one of the earliest animals\". Science. 361 (6408): 1246–1249. Bibcode:2018Sci...361.1246B. doi:10.1126/science.aat7228. PMID 30237355.\n- ↑ Zimorski, Verena; Mentel, Marek; Tielens, Aloysius G. M.; Martin, William F. (2019). \"Energy metabolism in anaerobic eukaryotes and Earth's late oxygenation\". Free Radical Biology and Medicine. 140: 279–294. doi:10.1016/j.freeradbiomed.2019.03.030. PMC 6856725. PMID 30935869.\n- ↑ \"Stratigraphic Chart 2022\" (PDF). International Stratigraphic Commission. February 2022. Archived (PDF) from the original on 2 April 2022. Retrieved 25 April 2022.\n- ↑ Maloof, A. C.; Porter, S. M.; Moore, J. L.; Dudas, F. O.; Bowring, S. A.; Higgins, J. A.; Fike, D. A.; Eddy, M. P. (2010). \"The earliest Cambrian record of animals and ocean geochemical change\". Geological Society of America Bulletin. 122",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.44911837577819824,
+      "rank": 2
+    },
+    {
+      "id": "7186720e2783b28feeebb7197dab1237c0230ac51185f3c3afae40d13bfbdb64",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 6783,
+      "end": 7796,
+      "text": "close relative during sexual reproduction generally leads to inbreeding depression within a population due to the increased prevalence of harmful recessive traits.[33][34] Animals have evolved numerous mechanisms for avoiding close inbreeding.[35]\nSome animals are capable of asexual reproduction, which often results in a genetic clone of the parent. This may take place through fragmentation; budding, such as in Hydra and other cnidarians; or parthenogenesis, where fertile eggs are produced without mating, such as in aphids.[36][37]\nEcology\nAnimals are categorised into ecological groups depending on their trophic levels and how they consume organic material. Such groupings include carnivores (further divided into subcategories such as piscivores, insectivores, ovivores, etc.), herbivores (subcategorised into folivores, graminivores, frugivores, granivores, nectarivores, algivores, etc.), omnivores, fungivores, scavengers/detritivores,[38] and parasites.[39]\nInteractions between animals of each biome",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.44236230850219727,
+      "rank": 3
+    },
+    {
+      "id": "f8ae4e36a54b1220525bd274572ecb18d42a59735d59edad198c978b0af71cf7",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10474,
+      "end": 11349,
+      "text": "global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62]",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4417722225189209,
+      "rank": 4
+    },
+    {
+      "id": "d227be1314d6b830183489211565a963519dc80778419604b45ed4efb35eeaca",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 20505,
+      "end": 21332,
+      "text": "move using large arrays of cilia, called swimming plates.[126] Almost all comb jellies are predatory. They are unique in having colloblasts, structures on their tentacles that help them catch prey.[127] They have nerve cells, but lack a brain or central nervous system. Instead their nerves are arranged into a nerve net. Their nerves are very different from those of other animals, and evidence suggests that their nerves developed independently of the nerves of other animals.[128]\nCnidaria\nLike Ctenophora, Cnidaria are radially symmetric and have digestive chambers with a single opening, which serves as both mouth and anus.[124] They also have distinct tissues that are not organised into discrete organs.[125] Members of the group Anthozoa, such as sea anemones, coral, and sea pens only are sessile polyps. Most members",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.43913769721984863,
+      "rank": 5
+    },
+    {
+      "id": "9f8f1ab56c23a3651193499eb936d9037ad39dbe6ea9121082a19784c8537269",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 20910,
+      "end": 21778,
+      "text": "that their nerves developed independently of the nerves of other animals.[128]\nCnidaria\nLike Ctenophora, Cnidaria are radially symmetric and have digestive chambers with a single opening, which serves as both mouth and anus.[124] They also have distinct tissues that are not organised into discrete organs.[125] Members of the group Anthozoa, such as sea anemones, coral, and sea pens only are sessile polyps. Most members of Medusozoa, including jellyfish and most hydrozoans, have a polyp form as well, but also have a motile medusae stage.[129] The medusae stage are commonly known as jellyfish. Cnidaria are diploblastic, having only two main germ layers, ectoderm and endoderm.[130]\nPlacozoa\nThe tiny placozoans have no permanent digestive chamber and no symmetry; they superficially resemble amoebae.[131][132] Their phylogeny is poorly defined, and under active",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4364391565322876,
+      "rank": 6
+    },
+    {
+      "id": "cff6870042fcb8c3ad478f8e2fe840228d7694083b39ad0bed07a896ae738bb2",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 14077,
+      "end": 15004,
+      "text": "were capable of living entirely by anaerobic respiration, but as they became specialised for aerobic metabolism they became fully dependent on oxygen in their environments.[90]\nMany animal phyla first appear in the fossil record during the Cambrian explosion, starting about 539 million years ago, in beds such as the Burgess Shale.[91] Extant phyla in these rocks include molluscs, brachiopods, onychophorans, tardigrades, arthropods, echinoderms and hemichordates, along with numerous now-extinct forms such as the predatory Anomalocaris. The apparent suddenness of the event may however be an artefact of the fossil record, rather than showing that all these animals appeared simultaneously.[92][93][94][95][96] That view is supported by the discovery of Auroralumina attenboroughii, the earliest known Ediacaran crown-group cnidarian (557–562 mya, some 20 million years before the Cambrian explosion) from Charnwood Forest,",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.43158966302871704,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "cf04732e38f78507c46e0a4a40e4ec7608b408d9185fd310950591ae6b31821c",
+  "seconds": 0.06730680004693568
+}

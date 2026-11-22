@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "A que tipo de motor pertence o motor Wankel?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2357ce82a520b7d1dee589f862766685087b3ee63b013e550696beaba462baf9",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13694,
+      "end": 14466,
+      "text": "carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of Germany/Belgium introduced a hybrid vehicle with an electric motor/generator, batteries, and a small petrol engine. It used the electric motor to charge its batteries at cruise speed and used both motors to accelerate or climb a hill. The Pieper factory was taken over by Impéria, after Pieper died.[39] The 1915 Dual Power, made by the Woods Motor Vehicle electric car maker, had a four-cylinder ICE and an electric motor. Below 15 mph (24 km/h) the electric motor alone drove the vehicle, drawing power from a battery pack, and above this speed the \"main\" engine cut in",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.031754032258064516,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "2b271d57deed6b4509d2e695347dfbc27ce05fcd02095f7fe2fe80a7c86b1617",
+  "seconds": 0.062207500101067126
+}

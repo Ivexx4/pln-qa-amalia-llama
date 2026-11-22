@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "O que os Titãs têm a ver com os deuses gregos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "28dd0b6e1c010c68811454ad7966d39e2ddb1c00d10a7032435c495b6880bf8d",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 0,
+      "end": 804,
+      "text": "Greek mythology\n| Mythology |\n|---|\nGreek mythology is the body of myths originally told by the ancient Greeks, and a genre of ancient Greek folklore, today absorbed alongside Roman mythology into the broader designation of classical mythology. These stories concern the origin and nature of the world, the lives of deities, and heroes and the significance of the ancient Greeks' cult and ritual practices. Modern scholars study the myths to shed light on the religious and political institutions of ancient Greece, and to better understand the nature of mythmaking itself.[1]\nThe Greek myths were initially propagated in an oral-poetic tradition most likely by Minoan and Mycenaean singers starting in the 18th century BC;[2] eventually the myths of the heroes of the Trojan War and its aftermath became",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5767908692359924,
+      "rank": 1
+    },
+    {
+      "id": "074aabf25ddb4b0ce29ef39054a363e8a81dc61b231a43a997720d5d6973b252",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 841,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.562685489654541,
+      "rank": 2
+    },
+    {
+      "id": "f0f4f4633cf557563c2311901e3e9eccd50d4e717923d3aa75d3a2d3f1546218",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 842,
+      "end": 1788,
+      "text": "pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides,",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5508337020874023,
+      "rank": 3
+    },
+    {
+      "id": "5890d83e5d4ce3723e6493db33a2d30dc13ed182929e117af0ec157daca1d0a0",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 41577,
+      "end": 42425,
+      "text": "of the people.[67] De Natura Deorum is the most comprehensive summary of Cicero's line of thought.[64]: xxvii\nSyncretizing trends\nAncient Greek myths took inspiration from folkloric portrayals of the Olympian gods, as well as Dorian and Ionian deities and their associated folk tales.[68]\nIn Ancient Roman times, a new Roman mythology was born through syncretization of numerous Greek and other foreign gods. This occurred because the Romans had little mythology of their own, and inheritance of the Greek mythological tradition caused the major Roman gods to adopt characteristics of their Greek equivalents.[61]: 88 The gods Zeus and Jupiter are an example of this mythological overlap. In addition to the combination of the two mythological traditions, the association of the Romans with eastern religions led to further syncretizations.[69] For",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5478057265281677,
+      "rank": 4
+    },
+    {
+      "id": "6bbe8bcdc13be6ff1841d3b0587e7377ae7eab81d4ae13d77b13a5ec15a9f2fc",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 48491,
+      "end": 49402,
+      "text": "Consequently, Greek mythology received minimal scholarly attention in the context of Indo-European comparative mythology until the mid-2000s.[89]\nArchaeology and mythography have revealed influence from Asia Minor and the Near East. Adonis seems to be the Greek counterpart—more clearly in cult than in myth—of a Near Eastern \"dying god\". Cybele is rooted in Anatolian culture while much of Aphrodite's iconography may spring from Semitic goddesses. There are also possible parallels between the earliest divine generations (Chaos and its children) and Tiamat in the Enuma Elish.[90][91] According to Meyer Reinhold, \"near Eastern theogonic concepts, involving divine succession through violence and generational conflicts for power, found their way…into Greek mythology.\"[92]\nIn addition to Indo-European and Near Eastern origins, some scholars have speculated on the debts of Greek mythology to the indigenous",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5419025421142578,
+      "rank": 5
+    },
+    {
+      "id": "c7e90f12a877f18e687bc1738b206354ac7ceee30458bd8a630357b49aacba11",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 13816,
+      "end": 14616,
+      "text": "from Tartarus), Zeus and his siblings were victorious, while Cronus and the Titans were hurled down to imprisonment in Tartarus.[23]\nZeus was plagued by the same concern, and after a prophecy that the offspring of his first wife, Metis, would give birth to a god \"greater than he\", Zeus swallowed her.[24]: 98 She was already pregnant with Athena, however, and she burst forth from his head—fully-grown and dressed for war.[24]: 108\nThe earliest Greek thought about poetry considered the theogonies to be the prototypical poetic genre—the prototypical mythos—and imputed almost magical powers to it. Orpheus, the archetypal poet, also was the archetypal singer of theogonies, which he uses to calm seas and storms in Apollonius' Argonautica, and to move the stony hearts of the underworld gods in his",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5290055274963379,
+      "rank": 6
+    },
+    {
+      "id": "a1dfc1370853b4116cdcb66f6aa63516445a5b3f89056e5748a09348ed06d165",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 47654,
+      "end": 48490,
+      "text": "much scholarship since Müller's time. For example, philologist Georges Dumézil draws a comparison between the Greek Uranus and the Sanskrit Varuna, although there is no hint that he believes them to be originally connected.[84] In other cases, close parallels in character and function suggest a common heritage, yet lack of linguistic evidence makes it difficult to prove, as in the case of the Greek Moirai and the Norns of Norse mythology.[85]\nIt appears that the Mycenaean religion was the mother of the Greek religion[86] and its pantheon already included many divinities that can be found in classical Greece.[87] However, Greek mythology is generally seen as having heavy influence of Pre-Greek and Near Eastern cultures, and as such contains few important elements for the reconstruction of the Proto-Indo-European religion.[88]",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5262092351913452,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6a2badd3d4550b96afc51658bad98f5f39fb9844f7da260f4bae29825b1d132f",
+  "seconds": 0.09292710002046078
+}

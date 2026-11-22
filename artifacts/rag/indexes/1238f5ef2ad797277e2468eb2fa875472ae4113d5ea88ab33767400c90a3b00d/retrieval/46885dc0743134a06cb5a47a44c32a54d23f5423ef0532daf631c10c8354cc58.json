@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quais são os nomes das três cidades principais no jogo GTA San Andreas?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "18e676da3890d865a55ef6a0c61eff847c7652f5ebd84b3eb8f2574224754b84",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 26260,
+      "end": 27089,
+      "text": "most of Brazil's industrial production.[1] The state of São Paulo alone accounts for half of the country's industries.[1] Agriculture, also very strong, has diversified and now uses modern technology.[1]\nSouth\n[edit]\nThe three states in the temperate South: Paraná, Rio Grande do Sul, and Santa Catarina—cover 577,214 square kilometers (222,864 sq mi), or 6.8% of the national territory.[1] The population of the South in 1991 was 23.1 million, or 14% of the country's total.[1] The region is almost as densely settled as the Southeast, but the population is more concentrated along the coast.[1] The major cities are Curitiba and Porto Alegre.[1] The inhabitants of the South enjoy relatively high living standards.[1] Because of its industry and agriculture, Paraná had the highest average income in 1994, US$3,674, while Santa",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4658694267272949,
+      "rank": 1
+    },
+    {
+      "id": "dc83c887befb294b8e5fd9ce3e30f17b6baf0f9c5874eb03a4164ef8ac39b8e5",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 63715,
+      "end": 64574,
+      "text": "become the province of dedicated hobbyists and as a tertiary attraction for some businesses, such as movie theaters, batting cages, miniature golf courses, and arcades attached to game stores such as F.Y.E. The gap left by the old corner arcades was partly filled by large amusement centers dedicated to providing clean, safe environments and costly game control systems unavailable to home users. These newer arcade games offer driving or other sports games with specialized cockpits integrated into the arcade machine, rhythm games requiring unique controllers like Guitar Freaks and Dance Dance Revolution, and path-based light gun shooting gallery games like Time Crisis.[31] Arcade establishments expanded out to include other entertainment options, such as food and drink, such as the adult-oriented Dave & Buster's and GameWorks franchises, while Chuck",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4438171982765198,
+      "rank": 2
+    },
+    {
+      "id": "468253242d3a01d1824a522eee737132e6a8cbb29d7ef7924b826d40fb0e061e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 35341,
+      "end": 36168,
+      "text": "were popular, and several development houses emerged developing arcade clones and new games for these platforms. These companies included HAL Laboratory, Square, and Enix, which all later became some of the first third-party developers for the Nintendo Famicom after its release in 1983.[28]\nGames from this period include the first Ultima by Richard Garriott and the first Wizardry from Sir-Tech, both fundamental role-playing games on the personal computer. The space trading and combat simulation game Elite by David Braben and Ian Bell introduced a number of new graphics and gameplay features, and is considered one of the first open world and sandbox games.[81] Early installments in a number of long-running franchises such as Castlevania, Metal Gear, Bubble Bobble, Gradius, as well as ports of console games and visual",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4347538948059082,
+      "rank": 3
+    },
+    {
+      "id": "eb49081ad52dd064ea5d4a518bec1db193e9cdd9428e8988b8569ef831156f7b",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 20529,
+      "end": 21402,
+      "text": "boundaries do not necessarily coincide with ecological boundaries, however.[1] In addition to differences in physical environment, patterns of economic activity and population settlement vary widely among the regions.[1] The principal ecological characteristics of each of the five major regions, as well as their principal socioeconomic and demographic features, are summarized below.[1]\nCenter-West\n[edit]\nThe Center-West consists of the states of Goiás, Mato Grosso, Mato Grosso do Sul (separated from Mato Grosso in 1979) and the Federal District, where Brasília is located, the national capital.[1] Until 1988 Goiás State included the area that then became the state of Tocantins in the North.[1]\nThe Center-West has 1,612,077 square kilometers (622,426 sq mi) and covers 18.9% of the national territory.[1] Its main biome is the cerrado, the tropical savanna in which",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4309868812561035,
+      "rank": 4
+    },
+    {
+      "id": "38167a4cb27a3e49859345b33b9c4a424a63cde28eab433018c40000a501c0e6",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 17223,
+      "end": 17992,
+      "text": "other extreme, there are frosts south of the Tropic of Capricorn during the winter (June–August), and there is snow in the mountainous areas, such as Paraná, Rio Grande do Sul and Santa Catarina.[1] Temperatures in the cities of Belo Horizonte and Brasília are moderate (usually between 15 and 30 °C or 59 and 86 °F), despite their relatively low latitude, because of their elevation of approximately 1,000 meters (3,281 ft).[1] Rio de Janeiro, Recife, and Salvador on the coast have warm climates, with average temperatures ranging from 23 to 27 °C (73.4 to 80.6 °F), but enjoy constant trade winds.[1] The southern cities of Porto Alegre and Curitiba have a subtropical climate similar to that in parts of the United States and Europe, and temperatures can fall below",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4263373017311096,
+      "rank": 5
+    },
+    {
+      "id": "c5d440da2d10790e816d14a24dd25706b1199b235e2cf9e62858e3c90d9113f2",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 25454,
+      "end": 26259,
+      "text": "internal migration since the mid-19th century until the 1980s.[1] In addition to a dense urban network, it contains the megacities of São Paulo and Rio de Janeiro, which in 1991 had 18.7 million and 11.7 million inhabitants in their metropolitan areas, respectively.[1] The region combines the highest living standards in Brazil with pockets of urban poverty.[1] In 1994 São Paulo boasted an average income of US$4,666, while Minas Gerais reported only US$2,833.[1]\nOriginally, the principal biome in the Southeast was the Atlantic Forest, but by 1990 less than 10% of the original forest cover remained as a result of clearing for farming, ranching, and charcoal making.[1] Anthropic activity had altered 79.7% of the region, ranging from 75% in Minas Gerais to 91.1% in Espírito Santo.[1] The region has",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4248530864715576,
+      "rank": 6
+    },
+    {
+      "id": "7a120af6a436b7d18fc36f2e06ee3ca7e63495a32886cbe2785ddb1b3e6af4dd",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 35455,
+      "end": 36294,
+      "text": "city.[93]\nThe most famed Carnival festivities are in Guaranda (Bolivar province) and Ambato (Tungurahua province). In Ambato, the festivities are called Fiesta de las Flores y las Frutas (Festival of the Flowers and Fruits). Other cities have revived Carnival traditions with colorful parades, such as in Azogues (Cañar Province). In Azogues and the Southern Andes in general, Taita Carnival is always an Indigenous Cañari. Recently, a celebration has gained prominence in the northern part of the Andes in the Chota Valley in Imbabura which is a zone of a strong Afro-Ecuadorian population and so the Carnival is celebrated with bomba del chota music.[94]\nLatacunga celebrates Carnival in three manners:[95] Carnival with water where people play with water, religious Carnival where people make religious festivity, and Carnival parade in",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4163845181465149,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "bde094b37079f854fb21937eb2dc48cffed3907abe42e01cf12f55b1df419cb9",
+  "seconds": 0.11840849998407066
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual foi o ano em que o FC Porto conquistou a sua primeira Supertaça da UEFA?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a1c177e4465452153148db922dad91ab94ec85d46c0f3b4abc27be0e2cd64fd0",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2711,
+      "end": 6030,
+      "text": "granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3] a settlement where present-day's conurbation of Porto and Vila Nova de Gaia (or simply, Gaia) stand, along the banks of river Douro in the north of what is now Portugal.\nPorto stems from the Latin word for port or harbour, portus, with the second element Cale's meaning and precise origin being less clear. The mainstream explanation points to an ethnonym derived from the Callaeci also known as the Gallaeci peoples, who occupied the north-west of the Iberian Peninsula.[4] The names Cale and Callaici are the origin of today's Gaia and Galicia.[5][6] Another theory proposes that Cale or Calle is a derivation of the Celtic word for 'port',[7] like the Irish caladh or Scottish Gaelic cala.[8] These explanations, would require the pre-Roman language of the area to have been a branch of Q-Celtic, which is not generally accepted because the region's pre-Roman language was Gallaecian. However, scholars like Jean Markale and Tranoy propose the Celtic branches all share the same origin, and placenames such as Cale, Gal, Gaia, Calais, Galatia, Galicia, Gaelic, Gael, Gaul (Latin: Gallia),[9] Wales, Cornwall, Wallonia and others all stem from one linguistic root.[5][10][11] Cala is sometimes considered not Celtic, but from Late Latin calatum > calad > cala,[12] compare Italian cala, French cale, itself from Occitan cala \"cove, small harbour\" from a Pre-Indo-European root *kal / *cala[13] (see calanque[13] and maybe Galici-a < Callaeci or Calaeci). Another theory claims it derives from the word Caladunum,[14] in fact an unattested compound *Caladunum, that may explain the toponym Calezun in Gascony.[15]\nA further explanation proposes Gatelo as having been the origin of present-day Braga, Santiago de Compostela, and consequently the wider regions of Northern Portugal and Galicia.[16] A different theory has it that Cala was the name of a Celtic goddess (drawing a comparison with the Gaelic Cailleach, a supernatural hag). Some French scholars believe the name may have come from Portus Gallus,[17] the port of the Gauls or Celts.\nAround 200 BC, the Romans took the Iberian Peninsula from the Carthaginians during the Second Punic War. In the process they conquered Cale, renaming it Portus Cale ('Port of Cale') and incorporating it in the province of Gaellicia with its capital in Bracara Augusta (modern day Braga, Portugal). During the Middle Ages, the region around Portus Cale became known by the Suebi and Visigoths as Portucale.[citation needed] The name Portucale changed into Portugale during the 7th and 8th centuries. By the 9th century, Portugale was used extensively to refer to the region between the rivers Douro and Minho, the Minho flowing along what would become the northern Portugal–Spain border. By the 11th and 12th centuries, Portugale, Portugallia, Portvgallo or Portvgalliae was already referred to as Portugal.[citation needed]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4946333169937134,
+      "rank": 1
+    },
+    {
+      "id": "68d4ea9b91b4f3d5a614464f2df3678e6d4e70fa77d051b8eff0effd114456ee",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 0,
+      "end": 3161,
+      "text": "History of Portugal\n| History of Portugal |\n| Timeline |\n| Portugal portal |\nThe history of Portugal can be traced from circa 400,000 years ago, when the region of present-day Portugal was inhabited by Homo heidelbergensis.\nThe Roman conquest of the Iberian Peninsula, which lasted almost two centuries, led to the establishment of the provinces of Lusitania in the south and Gallaecia in the north of what is now Portugal. Following the fall of Rome, Germanic tribes controlled the territory between the 5th and 8th centuries, including the Kingdom of the Suebi centred on Braga and the Visigothic Kingdom in the south.\nThe 711–716 invasion by the Islamic Umayyad Caliphate conquered the Visigoth Kingdom and founded the Islamic State of Al-Andalus, gradually advancing through Iberia. In 1095, Portugal broke away from the Kingdom of Galicia. Afonso Henriques, son of the count Henry of Burgundy, proclaimed himself king of Portugal in 1139. The Algarve (the southernmost province of Portugal) was conquered from the Moors in 1249, and in 1255 Lisbon became the capital. Portugal's land boundaries have remained almost unchanged since then. During the reign of King John I, the Portuguese defeated the Castilians in a war over the throne (1385) and established a political alliance with England (by the Treaty of Windsor in 1386), the longest-lasting diplomatic treaty in recorded history.\nFrom the late Middle Ages, in the 15th and 16th centuries, Portugal ascended to the status of a world power during Europe's \"Age of Discovery\" as it built up a vast empire. Signs of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.48639488220214844,
+      "rank": 2
+    },
+    {
+      "id": "9f40e9fa7fec3d78fbf304327f8b5e7ad2cd6d5e4f930e38afeca9853e3cef28",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 0,
+      "end": 3013,
+      "text": "Association football\n| Association football |  |\n|---|---|\n| Highest governing body | FIFA |\n|---|---|\n| Nicknames |  |\n| First played | December 1863, England[3] |\n| Characteristics |  |\n| Contact | Yes |\n| Team members | 11 per side: Goalkeeper Defenders Midfielders Forwards |\n| Mixed-sex | No, separate competitions |\n| Type |  |\n| Equipment | Football (or soccer ball) Football boots Shin guards Kits Gloves (for goalkeepers) |\n| Venue | Football pitch (also known as football field, football ground, soccer field, or soccer pitch) |\n| Glossary | Glossary of association football |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Men's since the 1900 Olympics and women's since the 1996 Olympics |\n| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4680887460708618,
+      "rank": 3
+    },
+    {
+      "id": "6c8b7f27338a13326a662451ed3a2788ea219c4402f764c1336a506e3732792c",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2589,
+      "end": 5974,
+      "text": "the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the world.[6][7]\nInjuries sustained while playing association football are common, with an estimated more than 2 million football-related injuries requiring emergency department visits in the United States between 2005 and 2014,[8] and an average of 6.9 injuries per 1,000 player-participations in games.[9] However, regular neuromuscular training programs, such as FIFA 11+ and NWP,[10] have been found to reduce injury rates, particularly severe injuries, by several tens of percent among both adult[11] and youth players.[12]\nName\nAssociation football is part of a family of football games that emerged from various ball games played worldwide since antiquity. The word \"association\" in this term refers to the Football Association (the FA), founded in London in 1863, which published the first set of rules for the sport that same year.[13] The term was coined to distinguish the type of football played in accordance with the FA rules from other types that were gaining popularity at the time, particularly rugby football.[14]\nThe term soccer comes from Oxford \"-er\" slang, which was prevalent at the University of Oxford in England from about 1875, and is thought to have been borrowed from the slang of Rugby School. Initially spelt assoccer (a shortening of \"association\"), it was later reduced to the modern spelling.[15][16] Early alternative spellings included socca and socker.[14] This form of slang also gave rise to rugger for rugby football, fiver and tenner for five pound and ten pound notes, and the now-archaic footer that was also a name for association football.[17]\nWithin the English-speaking world, association football is now usually called simply \"football\" in Great Britain[18] and most of Ulster in the north of Ireland,[citation needed] whereas people usually call it \"soccer\" in regions and countries where other versions of football are prevalent, such as Australia,[19] Canada, South Africa, most of Ireland (excluding Ulster),[20] and the United States. A notable exception is New Zealand, where in the first two decades of the 21st century, under the influence of international television, \"football\" has been gaining prevalence, despite the dominance of other types of football, namely rugby union and rugby league.[21]\nHistory\nFIFA has stated that soccer originated in Britain, starting around the eighth century, and that no historical connection exists with any game played in antiquity outside Europe.[22] The modern rules of association football are based on the mid-19th-century efforts to standardise the widely varying forms of football played in the public schools of England.[23]\nAncient precursors\nKicking ball games arose independently multiple times across multiple cultures.[b] The Chinese competitive game cuju (蹴鞠, literally \"kickball\"; also known as tsu chu) resembles modern association football as well as a mix of basketball and volleyball.[25][26] This is the earliest form of a kicking game for which there",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.46427881717681885,
+      "rank": 4
+    },
+    {
+      "id": "e08329ff8abb5643b6af84928c16c58533349a50d8d5eb4bff349b6b6eeb0a57",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 37032,
+      "end": 40193,
+      "text": "the Maghreb (North Africa) since 1411.[83] This civil war prevented a re-capture of Ceuta from the Portuguese, when the king of Granada Muhammed IX, the Left-Handed, laid siege to Ceuta and attempted to coordinate forces in Morocco and attract aid and assistance for the effort from Tunis.[84] The Muslim attempt to retake Ceuta was ultimately unsuccessful and Ceuta remained the first part of the new Portuguese Empire.[84] Further steps were taken that soon expanded the Portuguese Empire much further.\nIn 1418, two of Prince Henry the Navigator's captains, João Gonçalves Zarco and Tristão Vaz Teixeira, were driven by a storm to an island that they called Porto Santo (\"Holy Port\") in gratitude for their rescue from the shipwreck. In 1419, João Gonçalves Zarco disembarked on the Island of Madeira. Uninhabited Madeira was colonized by the Portuguese in 1420.[84]\nBetween 1427 and 1431, most of the Azores were discovered and these uninhabited islands were colonized by the Portuguese in 1445. Portuguese expeditions may have attempted to colonize the Canary Islands as early as 1336, but the Crown of Castile objected to any Portuguese claim to them. Castile began its own conquest of the Canaries in 1402. Castile expelled the last Portuguese from the Canary islands in 1459, and they eventually became part of the Spanish Empire.[85]\nIn 1434, Gil Eanes passed Cape Bojador, south of Morocco. The trip marked the beginning of the Portuguese exploration of Africa. Before this event, very little was known in Europe about what lay beyond the cape. At the end of the 13th century and the beginning of the 14th, those who tried to venture there became lost, which gave birth to legends of sea monsters. Some setbacks occurred: in 1436 the Canaries were officially recognized as Castilian by the pope – earlier they had been recognized as Portuguese; in 1438, the Portuguese were defeated in a military expedition to Tangier.\nThese setbacks did not deter the Portuguese from pursuing their exploratory efforts. In 1448, on the small island of Arguim off the coast of Mauritania, an important castle was built to function as a feitoria, or trading post, for commerce with inland Africa. Some years before, the first African gold was brought to Portugal that circumvented the Arab caravans that crossed the Sahara. Some time later, the caravels explored the Gulf of Guinea, which led to the discovery of several uninhabited islands: Cape Verde, São Tomé, Príncipe and Annobón.[86]\nOn 13 November 1460, Prince Henry the Navigator died.[87] He had been the leading patron of maritime exploration by Portugal and immediately following his death, exploration lapsed. Henry's patronage had shown that profits could be made from the trade that followed the discovery of new lands. Accordingly, when exploration commenced again, private merchants led the way in attempting to stretch trade routes further down the African coast.[87]\nIn the 1470s, Portuguese trading ships reached the Gold Coast.[87] In 1471, the Portuguese captured Tangier, after years of attempts. Eleven years later, the fortress of São Jorge da Mina in the town of Elmina on the Gold Coast in the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4492619037628174,
+      "rank": 5
+    },
+    {
+      "id": "fb1610252e4ea8ea5cc1ae5d40b381c2dd725bad73ced362f74d889837f317ed",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 28062,
+      "end": 31462,
+      "text": "incorporate figs, almonds and honey, namely the Algarve marzipan colourful sweets,[73] or the almond tuiles, known as telhas d’amêndoa.\nMost towns have a local specialty, usually egg or cream-based pastry. Some examples are leite-creme (a dessert consisting of an egg custard-base topped with a layer of hard caramel, a variant of creme brûlée) and pudim flã.\nOther very popular pastries found in most cafés, bakeries and pastry shops across the country are the Bola de Berlim, the Bolo de arroz, and the Tentúgal pastries.[74]\nDoce de gila (made from chilacayote squash), wafer paper, and candied egg threads called fios de ovos or angel hair.[75]\n- Pão-de-Ló\n- Rabanadas and filhós, typical Christmas dessert\n- Leite-creme (Portuguese Crème brûlée)\n- Arroz Doce (Rice pudding)\n- Bola de Berlim (a type of Berliner)\n- Salame de Chocolate (Chocolate salami)\nInfluences on world cuisine\n[edit]\nPortugal's maritime explorers and traders after the Age of Discovery influenced the cuisines in both directions. Portuguese influences reside in the Chinese territory of Macau (Macanese cuisine) and territories which were part of the Portuguese India, such as Goa or Kerala, where vindalho (a spicy curry), shows the pairing of vinegar, chilli pepper and garlic.\nThe Persian orange, grown widely in southern Europe since the 11th century, was bitter. Sweet oranges were brought from India to Europe in the 15th century by Portuguese traders.[citation needed] Some Southeast Indo-European languages name the orange after Portugal, which was formerly its main source of imports.\nExamples are Albanian portokall, Bulgarian portokal [портокал], Greek portokali [πορτοκάλι], Persian porteghal [پرتقال], and Romanian portocală. In South Italian dialects (Neapolitan), the orange is named portogallo or purtualle, literally \"the Portuguese ones\". Related names can also be found in other languages: Turkish Portakal, Arabic al-burtuqal [البرتقال], Amharic birtukan [ብርቱካን], and Georgian phortokhali [ფორთოხალი].\nThe Portuguese imported spices, such as cinnamon (Cinnamomum verum) now liberally used in its traditional desserts and savoury dishes, from Asia.[76]\nThe Portuguese canja, chicken soup made with pasta or rice, is a popular food therapy for the sick, which shares similarities with the Asian congee, used in the same way, indicating it may have come from the East.[77]\nIn 1543, Portuguese trade ships reached Japan and introduced refined sugar, valued there as a luxury good. Japanese lords enjoyed Portuguese confectionery so much it was remodelled in the now traditional Japanese konpeitō (candy), kasutera (sponge cake), and keiran somen (the Japanese version of Portuguese fios de ovos, also popular in Thai cuisine as kanom foy tong),[78] creating the Nanban-gashi, or \"New-Style Wagashi\". During this Nanban trade period, tempura (resembling Portuguese peixinhos da horta) was introduced to Japan by early Portuguese missionaries.\nTea (Camellia sinensis) was made fashionable in England after 1661 by the Portuguese Infanta Catarina De Bragança, who brought her liking for tea, already popular among the aristocracy of Portugal due to the country's established direct trade line to China. Infanta Catarina married King Charles II of England after the restoration of the monarchy in England, Scotland, and Ireland and her very large dowry included not only vast sums of money, treasures and spices,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.447654128074646,
+      "rank": 6
+    },
+    {
+      "id": "285638b16ff9e1d6f5fe634a1dcd12993af113819e20ba69f1017a322595d975",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 2655,
+      "end": 5921,
+      "text": "the continental slope is flanked by sea-mounts and abuts against the prominent Gorringe Bank in the south.[4] Currently, the Portuguese government claims jurisdiction to a sea depth of 200 metres (660 ft), or to the depth of exploitation.\nThe Portuguese coast is extensive; in addition to approximately 943 kilometres (586 mi) along the coast of continental Portugal, the archipelagos of the Azores (667 km) and Madeira (250 km) are primarily surrounded by rough cliff coastlines. Most of these landscapes alternate between rough cliffs and fine sand beaches; the region of the Algarve is recognized for its sandy beaches popular with tourists, while at the same time its coastline around Cape St. Vincent is well known for steep and forbidding cliffs. An interesting feature of the Portuguese coast is the Ria Formosa with some sandy islands and a mild and pleasant climate characterized by warm, but not very hot, summers and generally mild winters.\nIn contrast, the Ria de Aveiro coast (near Aveiro, referred to as \"The Portuguese Venice\") is formed by a delta approximately 45 kilometres (28 mi) long with a maximum width of 11 kilometres (6.8 mi), rich in fish and seabirds. Four main channels flow through several islands and islets at the mouth of the Vouga, Antuã, Boco, and Fontão Rivers. Since the 16th century, this formation of narrow headlands formed a lagoon, which allowed the formation and production of salt. It was also recognized by the Romans, whose forces exported its salt—then a precious resource—to Rome.\nThe Azores are sprinkled with both black-sand and boulder-lined beaches; only as a rare exception are there white-sand beaches (such as on the island of Santa Maria in Almagreira). The island of Porto Santo has one of the few extensive dune beaches in Portugal, located in the archipelago of Madeira.\nTidal gauges along the Portuguese coast have identified a 1–1.5 millimetres (0.039–0.059 in) rise in sea levels, causing large estuaries and inland deltas in some major rivers to overflow.[4]\nAs a result of its maritime possessions and long coastline, Portugal has an Exclusive Economic Zone of 1,727,408 km2 (666,956 mi2). This is the third largest EEZ of all countries in the European Union and the 20th in the world. This sea-zone, over which Portugal exercises special territorial rights over the economic exploration and use of marine resources, encircles an area of 1,727,408 square kilometres (666,956 sq mi) (divided as: Continental Portugal 327,667 km2, Azores Islands 953,633 km2, Madeira Islands 446,108 km2).\nContinent\n[edit]\nThe Portuguese territory came into existence during the history of Gondwana and became aligned with European landforms after the super-continent Pangea began its slow separation into several smaller plates. The Iberian plate was formed during the Cadomian Orogeny of the late Neoproterozoic (about 650-550 Ma), from the margins of the Gondwana continent. Through collisions and accretion a group of island arcs (that included the Central Iberian Plate, Ossa-Morena Plate, South Portuguese Plate) began to disintegrate from Gondwana (along with other European fragments). These plates never separated substantially from each other since this period.[5] By the Mesozoic, the three \"Portuguese plates\"",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.4436908960342407,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "51a8560c61223cf8881797fbc63da8be009b903212e2a8ede25a391bae025d1e",
+  "seconds": 0.08448259998112917
+}

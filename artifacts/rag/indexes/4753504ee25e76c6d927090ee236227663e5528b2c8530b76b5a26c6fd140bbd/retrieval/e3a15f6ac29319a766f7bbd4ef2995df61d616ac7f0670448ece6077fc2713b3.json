@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "question": "Com quantos jogadores inicia cada equipa no futebol Sénior?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8cd09c82e27447c45f5120e2e4cdac095f13f321a5b7b1ec78c7519791148483",
+      "document": "0f403dafd29f8fc99fcc07d5e4e7c2ce07fbae114c3b014d362c9f4b6bd90967",
+      "section": 0,
+      "start": 0,
+      "end": 1497,
+      "text": "A match is played by two teams, each with a maximum of eleven players; one must be the goalkeeper. A match may not start or continue if either team has fewer than seven players (not including temporary dismissals or one-minute periods off the field of play in connection with the ‘Time-limited substitution protocol’ or the ‘Off-field treatment and assessment protocol’).\nIn principle, where a team is responsible for a match not continuing and/or being abandoned because it has fewer than seven players, the match will be forfeited by that team, subject to the relevant competition regulations.\nIf a team has fewer than seven players because one or more players has deliberately left the field of play, the referee is not obliged to stop play and the advantage may be played, but the match must not resume after the ball has gone out of play if a team does not have the minimum number of seven players.\nIf the competition rules state that all players and substitutes must be named before kick-off and a team starts a match with fewer than eleven players, only the players and substitutes named on the team list may take part in the match upon their arrival.\n3.2 Number of substitutions\nOfficial competitions\nThe number of substitutes, up to a maximum of five, which may be used in any match played in an official competition will be determined by FIFA, the confederation or the national football association. For men’s and women’s competitions involving the 1st teams of clubs in the top division",
+      "title": "Law 3: The Players",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-ifab",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://www.theifab.com/laws/latest/the-players/",
+          "title": "Law 3: The Players",
+          "language": "en",
+          "author": "IFAB",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theifab.com/laws/latest/the-players/",
+          "retrieved_at": "2026-11-21T11:49:03.283921+00:00",
+          "raw_sha256": "e05607937f680cf958b863b58761fd241cf426253891e5b5f5bbef0f0bb557e9"
+        }
+      ],
+      "score": 0.6000658273696899,
+      "rank": 1
+    },
+    {
+      "id": "00e4420ad7b8728cb6d077cd0b46a464ed2434d63cfe9f8ccd5cfb4ca174d32a",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 0,
+      "end": 1453,
+      "text": "Association football\n| Association football |  |\n|---|---|\n| Highest governing body | FIFA |\n|---|---|\n| Nicknames |  |\n| First played | December 1863, England[3] |\n| Characteristics |  |\n| Contact | Yes |\n| Team members | 11 per side: Goalkeeper Defenders Midfielders Forwards |\n| Mixed-sex | No, separate competitions |\n| Type |  |\n| Equipment | Football (or soccer ball) Football boots Shin guards Kits Gloves (for goalkeepers) |\n| Venue | Football pitch (also known as football field, football ground, soccer field, or soccer pitch) |\n| Glossary | Glossary of association football |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Men's since the 1900 Olympics and women's since the 1996 Olympics |\n| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5737082958221436,
+      "rank": 2
+    },
+    {
+      "id": "6a2bec7be10cf5c5cdf70ac40084c538f24a2bf3acb1df1e473f2b7c84fc2e25",
+      "document": "0f403dafd29f8fc99fcc07d5e4e7c2ce07fbae114c3b014d362c9f4b6bd90967",
+      "section": 0,
+      "start": 1292,
+      "end": 2892,
+      "text": "played in an official competition will be determined by FIFA, the confederation or the national football association. For men’s and women’s competitions involving the 1st teams of clubs in the top division or senior ‘A’ international teams where competition rules permit a maximum of five substitutes to be used, each team:\nhas a maximum of three substitution opportunities*\nmay additionally make substitutions at half-time\n*Where both teams make a substitution at the same time, this will count as a used substitution opportunity for both teams. Multiple substitutions (and requests) by a team during the same stoppage in play count as one used substitution opportunity.\nExtra time\nIf a team has not used the maximum number of substitutes and/or substitution opportunities, any unused substitutes and substitution opportunities may be used in extra time\nWhere competition rules permit teams to use one additional substitute in extra time, each team will have one additional substitution opportunity\nSubstitutions may also be made in the period between full-time and the start of extra time, and at half-time in extra time – these do not count as used substitution opportunities.\nThe competition rules must state:\nhow many substitutes may be named, from three to a maximum of fifteen\nwhether one additional substitute may be used when a match goes into extra time (whether or not the team has already used the full number of permitted substitutes)\nOther matches\nIn senior ‘A’ international team matches, a maximum of fifteen substitutes may be named of which a maximum of sixeight may be used, unless",
+      "title": "Law 3: The Players",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-ifab",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://www.theifab.com/laws/latest/the-players/",
+          "title": "Law 3: The Players",
+          "language": "en",
+          "author": "IFAB",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theifab.com/laws/latest/the-players/",
+          "retrieved_at": "2026-11-21T11:49:03.283921+00:00",
+          "raw_sha256": "e05607937f680cf958b863b58761fd241cf426253891e5b5f5bbef0f0bb557e9"
+        }
+      ],
+      "score": 0.5501173734664917,
+      "rank": 3
+    },
+    {
+      "id": "bf0d4dc52c5a0d3934fdf3956705218e3c61928e71062d20e9522544fde0fd8a",
+      "document": "0f403dafd29f8fc99fcc07d5e4e7c2ce07fbae114c3b014d362c9f4b6bd90967",
+      "section": 0,
+      "start": 2698,
+      "end": 4327,
+      "text": "the full number of permitted substitutes)\nOther matches\nIn senior ‘A’ international team matches, a maximum of fifteen substitutes may be named of which a maximum of sixeight may be used, unless the two teams agree that more may be used, up to a maximum of eleven, in which case the referee must be informed before the match. The restrictions and procedures in place in relation to substitution opportunities in official competitions will apply.\nIn all other matches, a greater number of substitutes may be used provided that:\nthe teams reach agreement on a maximum number\nthe referee is informed before the match\nIf the referee is not informed, or if no agreement is reached before the match, each team is allowed a maximum of six substitutes.\nReturn substitutions\nThe use of return substitutions is only permitted in youth, veterans, disability and grassroots football, subject to the agreement of the national football association, confederation or FIFA.\nAdditional permanent concussion substitutions\nCompetitions may use additional permanent concussion substitutions in accordance with the protocol listed under ‘Notes and modifications’.\n3.3 Substitution procedure\nThe names of the substitutes must be given to the referee before the start of the match. Any substitute not named by this time may not take part in the match.\nTo replace a player with a substitute, the ‘Time-limited substitution protocol’ under ‘Notes and modifications’ and the following must be observed:\nthe referee must be informed before any substitution is made\nthe player being substituted:\nreceives the referee’s permission to leave the field of play,",
+      "title": "Law 3: The Players",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-ifab",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://www.theifab.com/laws/latest/the-players/",
+          "title": "Law 3: The Players",
+          "language": "en",
+          "author": "IFAB",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theifab.com/laws/latest/the-players/",
+          "retrieved_at": "2026-11-21T11:49:03.283921+00:00",
+          "raw_sha256": "e05607937f680cf958b863b58761fd241cf426253891e5b5f5bbef0f0bb557e9"
+        }
+      ],
+      "score": 0.5468223094940186,
+      "rank": 4
+    },
+    {
+      "id": "c866188eea95d20f36ce51655b93c9788998b2ef81ea2eff32c420408b431ec8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 1267,
+      "end": 2797,
+      "text": "million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.541172444820404,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "f27b79f8ad85e3d8817f21b611c981171b6bb045bb4ea8254d0db5fecf0f3730",
+  "seconds": 0.023988300003111362
+}

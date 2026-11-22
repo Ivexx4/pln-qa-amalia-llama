@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "question": "Qual é o objetivo da autenticação multifator (MFA)?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "26645de036a31ecd38207da895306d894eeb906906d2c967fad3f6fe794446fb",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 9752,
+      "end": 12897,
+      "text": "especial, secundário ou superior.\nOs eleitos, incluindo as três primeiras mulheres Deputadas em Portugal, foram propostos pela União Nacional, organização política que se subordinava à orientação ideológica do regime.\nA primeira reunião do Parlamento teve lugar no dia 10 de janeiro de 1935, tendo-se procedido à eleição da Comissão de Verificação de Poderes e à aprovação do seu parecer. De seguida, foi eleita a Mesa, com José Alberto dos Reis a assumir a Presidência da Assembleia Nacional.\nNo seu discurso, deixava o mote do que seria a subordinação do Parlamento ao Governo:\n“É dever nosso, minhas senhoras e meus senhores, dar satisfação ao País e ao Governo, corresponder ao que um e outro esperam de nós (…).\nVamos trabalhar, meus senhores, numa casa onde se desencadearam por vezes tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP)",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "967163e77753b4e240f1e9b23d7166f513c1d44fe15abc57feaf92a5460ab76d",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 10240,
+      "end": 13704,
+      "text": "the attacker. One of the most common forms of spyware is keyloggers, which record all of a user's keyboard inputs/keystrokes, to \"allow hackers to harvest usernames, passwords, bank account and credit card numbers.\"[22]\n- Scareware, as the name suggests, is a form of malware that uses social engineering (manipulation) to scare, shock, trigger anxiety, or suggest the perception of a threat in order to manipulate users into buying or installing unwanted software. These attacks often begin with a \"sudden pop-up with an urgent message, usually warning the user that they've broken the law or their device has a virus.\"[22]\n- Ransomware is when malware installs itself onto a victim's machine, encrypts their files, and then turns around and demands a ransom (usually in Bitcoin or other cryptocurrencies) to return that data to the user.\nMan-in-the-middle attacks\n[edit]\nMan-in-the-middle attacks (MITM) involve a malicious attacker trying to intercept, surveil or modify communications between two parties by spoofing one or both party's identities and injecting themselves in-between.[25] Types of MITM attacks include:\n- IP address spoofing is where the attacker hijacks routing protocols to reroute the targets traffic to a vulnerable network node for traffic interception or injection.\n- Message spoofing (via email, SMS or OTT messaging) is where the attacker spoofs the identity or carrier service while the target is using messaging protocols like email, SMS or OTT (IP-based) messaging apps. The attacker can then monitor conversations, launch social attacks or trigger zero-day-vulnerabilities to allow for further attacks.\n- WiFi SSID spoofing is where the attacker simulates a Wi-Fi base station SSID to capture and modify internet traffic and transactions. The attacker can also use local network addressing and reduced network defenses to penetrate the target's firewall by breaching known vulnerabilities. Sometimes known as a Pineapple attack thanks to a popular device. See also Malicious association.\n- DNS spoofing is where attackers hijack domain name assignments to redirect traffic to systems under the attackers' control, in order to surveil traffic or launch other attacks.\n- SSL hijacking, typically coupled with another media-level MITM attack, is where the attacker spoofs the SSL authentication and encryption protocol by way of Certificate Authority injection in order to decrypt, surveil and modify traffic. See also TLS interception[25]\nMulti-vector, polymorphic attacks\n[edit]\nSurfacing in 2017, a new class of multi-vector,[26] polymorphic[27] cyber threats combine several types of attacks and change form to avoid cybersecurity controls as they spread.\nMulti-vector polymorphic attacks, as the name describes, are both multi-vectored and polymorphic.[28] Firstly, they are a singular attack that involves multiple methods of attack. In this sense, they are \"multi-vectored\" (i.e. the attack can use multiple means of propagation such as via the Web, email and applications). However, they are also multi-staged, meaning that \"they can infiltrate networks and move laterally inside the network.\"[28] The attacks can be polymorphic, meaning that the cyberattacks used such as viruses, worms or trojans \"constantly change (\"morph\") making it nearly impossible to detect them using signature-based defences.\"[28]\nPhishing\n[edit]\nPhishing is the attempt to acquire sensitive information such as usernames, passwords, and credit card",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "38a083cab9f022415691084d7db87789285126024d7bba966af195c9ea1d9c77",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 87206,
+      "end": 90581,
+      "text": "Forum, were established supported by the Government's cyber security strategy[303] in order to encourage start-ups and innovation and to address the skills gap[304] identified by the U.K Government.\nIn Singapore, the Cyber Security Agency has issued a Singapore Operational Technology (OT) Cybersecurity Competency Framework (OTCCF). The framework defines emerging cybersecurity roles in Operational Technology. The OTCCF was endorsed by the Infocomm Media Development Authority (IMDA). It outlines the different OT cybersecurity job positions as well as the technical skills and core competencies necessary. It also depicts the many career paths available, including vertical and lateral advancement opportunities.[305]\nTerminology\n[edit]\nThe following terms used with regards to computer security are explained below:\n- Access authorization restricts access to a computer to a group of users through the use of authentication systems. These systems can protect either the whole computer, such as through an interactive login screen, or individual services, such as a FTP server. There are many methods for identifying and authenticating users, such as passwords, identification cards, smart cards, and biometric systems.\n- Anti-virus software consists of computer programs that attempt to identify, thwart, and eliminate computer viruses and other malicious software (malware).\n- Applications are executable code, so general corporate practice is to restrict or block users the power to install them; to install them only when there is a demonstrated need (e.g. software needed to perform assignments); to install only those which are known to be reputable (preferably with access to the computer code used to create the application), and to reduce the attack surface by installing as few as possible. They are typically run with least privilege, with a robust process in place to identify, test and install any released security patches or updates for them.\n- For example, programs can be installed into an individual user's account, which limits the program's potential access, as well as being a means control which users have specific exceptions to policy. In Linux, FreeBSD, OpenBSD, and other Unix-like operating systems there is an option to further restrict an application using chroot or other means of restricting the application to its own 'sandbox'. For example. Linux provides namespaces, and Cgroups to further restrict the access of an application to system resources.\n- Generalized security frameworks such as SELinux or AppArmor help administrators control access.\n- Java and other languages which compile to Java byte code and run in the Java virtual machine can have their access to other applications controlled at the virtual machine level.\n- Some software can be run in software containers which can even provide their own set of system libraries, limiting the software's, or anyone controlling it, access to the server's versions of the libraries.\n- Authentication techniques can be used to ensure that communication end-points are who they say they are.\n- Automated theorem proving and other verification tools can be used to enable critical algorithms and code used in secure systems to be mathematically proven to meet their specifications.\n- Backups are one or more copies kept of important computer files. Typically, multiple copies will be kept",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "85c9d0598ed47710495fc34701e727a1a57bd0d23d4a09434c116bc8b76c9d6f",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12898,
+      "end": 15419,
+      "text": "com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria objeto de sete revisões constitucionais em 1982, 1989, 1992, 1997, 2001, 2004 e 2005.",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "16b67c9c2097d68622d41a502cf6de826bc1fec4d1d5b20585d6ae6b25f67eca",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 55456,
+      "end": 58858,
+      "text": "digitally secure telecommunication device is the SIM (Subscriber Identity Module) card, a device that is embedded in most of the world's cellular devices before any service can be obtained. The SIM card is just the beginning of this digitally secure environment.\nThe Smart Card Web Servers draft standard (SCWS) defines the interfaces to an HTTP server in a smart card.[188] Tests are being conducted to secure OTA (\"over-the-air\") payment and credit card information from and to a mobile phone. Combination SIM/DVD devices are being developed through Smart Video Card technology which embeds a DVD-compliant optical disc into the card body of a regular SIM card.\nOther telecommunication developments involving digital security include mobile signatures, which use the embedded SIM card to generate a legally binding electronic signature.\nCost and impact of security breaches\n[edit]\nSerious financial damage has been caused by security breaches, but because there is no standard model for estimating the cost of an incident, the only data available is that which is made public by the organizations involved. \"Several computer security consulting firms produce estimates of total worldwide losses attributable to virus and worm attacks and to hostile digital acts in general. The 2003 loss estimates by these firms range from $13 billion (worms and viruses only) to $226 billion (for all forms of covert attacks). The reliability of these estimates is often challenged; the underlying methodology is basically anecdotal.\"[189]\nHowever, reasonable estimates of the financial cost of security breaches can actually help organizations make rational investment decisions. According to the classic Gordon-Loeb Model analyzing the optimal investment level in information security, one can conclude that the amount a firm spends to protect information should generally be only a small fraction of the expected loss (i.e., the expected value of the loss resulting from a cyber/information security breach).[190]\nAttacker motivation\n[edit]\nAs with physical security, the motivations for breaches of computer security vary between attackers. Some are thrill-seekers or vandals, some are activists, others are criminals looking for financial gain. State-sponsored attackers are now common and well resourced but started with amateurs such as Markus Hess who hacked for the KGB, as recounted by Clifford Stoll in The Cuckoo's Egg.\nAttackers motivations can vary for all types of attacks from pleasure to political goals.[16] For example, hacktivists may target a company or organization that carries out activities they do not agree with. This would be to create bad publicity for the company by having its website crash.\nHigh capability hackers, often with larger backing or state sponsorship, may attack based on the demands of their financial backers. These attacks are more likely to attempt more serious attack. An example of a more serious attack was the 2015 Ukraine power grid hack, which reportedly utilised the spear-phishing, destruction of files, and denial-of-service attacks to carry out the full attack.[191][192]\nAdditionally, recent attacker motivations can be traced back to extremist organizations seeking to gain political advantage or disrupt social agendas.[193] The growth of the internet, mobile technologies, and inexpensive computing devices have led to a rise in capabilities but also to",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "5b35e3267cd5445801ff7e86265a810de722c077abd22c28cf88166a106a08f8",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 6540,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte | 1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a primeira Constituição republicana.\nA lei eleitoral determinava que apenas os cidadãos alfabetizados e os chefes de família maiores de 21 anos poderiam votar.\nAproveitando o facto de a lei não especificar que apenas os cidadãos do sexo masculino tinham capacidade eleitoral, Carolina Beatriz Ângelo, médica, republicana, sufragista e chefe de família foi a primeira mulher a votar em Portugal.\nÀ exceção de um Deputado eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "9170819c1698c989958bfe772cdaf6ba8db1c9e46344d787d460f246bfd0bc74",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 38787,
+      "end": 42066,
+      "text": "- ↑ \"Farinheira de Estremoz e Borba\". European Commission Agriculture and Rural Development. Retrieved 11 July 2020.\n- ↑ \"Farinheira de Portalegre\". European Commission Agricultural and Rural Development. Retrieved 11 July 2020.\n- ↑ Presunto de Barrancos in the DOOR database of the European Union. Accessed 16 March 2014.\n- ↑ Presunto de Vinhais ou Presunto Bísaro de Vinhais in the DOOR database of the European Union. Accessed 16 March 2014.\n- ↑ \"Carne de Bísaro Transmontano; Carne de Porco Transmontano\". European Commission. Archived from the original on 13 December 2019.\n- ↑ \"Associação Nacional dos Criadores de Suínos de Raça Bísara\".\n- ↑ \"Carne de Bísaro Transmontano\".\n- ↑ \"Manual de Cozinha da Infanta Dona Maria\".\n- ↑ \"Arte Nova e Curiosa...se occupaõ em fazer doçes\". 1788.\n- ↑ \"Horticultura\" (PDF).\n- ↑ \"Curcubitáceas de Trás-os-Montes\" (PDF). www.drapn.min-agricultura.pt. 2007. Retrieved 5 April 2021.\n- ↑ \"Abóbora – Portal do Jardim.com\". Portal do Jardim.com – A Ferramenta Essencial do Verdadeiro Jardineiro (in Portuguese). 9 December 2009. Retrieved 5 April 2021.\n- ↑ \"Caurdo à Lavrador\".\n- ↑ Soares, Carmen (January 2018). \"\"Um doce e nutritivo fruto: a castanha na história da alimentação e da gastronomia portuguesas\"Mesas luso-brasileiras: alimentação, saúde & cultura\". In Carmen Soares, Cilene Gomes Ribeiro (Eds.), Mesas Luso-brasileiras: Alimentação, Saúde & Cultura. Vol. 2. Série DIAITA: Scripta & Realia, Imprensa da Universidade de Coimbra, Coimbra, 103-176. – via www.academia.edu.\n- ↑ \"Centro de Interpretação Vivo do Castanheiro e da Castanha de Aguiar da Beira (CIVCC AB)\". www.cm-aguiardabeira.pt.\n- ↑ Sousa, Rui M. Maia de. \"As variedades regionais de pereiras\" (PDF). Instituto Nacional de Investigação Agrária e Veterinária. Retrieved 11 July 2020.\n- ↑ Pereira, Sónia Santos (6 February 2018). \"Recuperar as variedades tradicionais de fruta portuguesa\". Vida Rural. Retrieved 11 July 2020.\n- ↑ \"Ginja de Óbidos e Alcobaça\". European Commission Agriculture and Rural Development. Retrieved 11 July 2020.\n- ↑ \"Figo Seco de Torres Novas\". Produtos Tradicionais Portugueses. Retrieved 11 July 2020.\n- ↑ \"Desde 2012 a produção de mirtilos cresceu 700% em Portugal\". Agronegocios. Retrieved 11 July 2020.\n- ↑ \"Portugal destaca-se pela qualidade do mirtilo\". Agrotec. Retrieved 11 July 2020.\n- ↑ Bijos, Pedro (8 July 2012). Portugal Com Gosto. Mauad Editora. ISBN 9788574784885. Retrieved 11 July 2020.\n- ↑ Isabel M. R. Mendes Drumond, Braga (September 2012). Bens de hereges: inquisição e cultura material. Coimbra University Press. ISBN 9789892603070. Retrieved 11 July 2020.\n- ↑ Registed cheeses from Portugal in the DOOR database of the European Union. Retrieved 26 March 2014\n- ↑ \"Coffee Countries: How a Cup of Joe is Enjoyed Around the World?\". huffingtonpost.ca. The Huffington Post. 24 October 2016.\n- ↑ \"EC wine evaluation Portugal\" (PDF).\n- ↑ \"Cervoise : définition de CERVOISE, subst. fém. | La langue française\". 6 February 2019.\n- ↑ GOUGENHEIM, Georges (14 January 2010). Les mots français dans l'histoire et dans la vie. Place des éditeurs. ISBN 9782258084179 – via Google Books.\n- ↑ Aquino, Bruno (25 March 2019). Uma Viagem pelo Mundo da Cerveja Artesanal portuguesa. Leya. ISBN 9789897801129.\n- ↑ \"Museu da Cerveja – Museu da",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "5f3baa14e9316a3cbca5e312e05e2b3a88f8bbbf188dbe5a45454a03e8ef8e28",
+  "seconds": 0.01709919993299991
+}

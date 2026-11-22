@@ -239,10 +239,20 @@ def ingest(catalog_path, root, themes, downloader=None, *, control=None):
     out = root / fingerprint(identity)
     downloader = downloader or Downloader()
     documents, failures = {}, []
-    for source in catalog["sources"]:
+    total_sources = len(catalog["sources"])
+    started = time.perf_counter()
+    successful = 0
+    print(f"\\n[CORPUS] A processar {total_sources} fontes...", flush=True)
+    for position, source in enumerate(catalog["sources"], start=1):
         if control:
             control()
+        source_started = time.perf_counter()
         snapshot = out / "snapshots" / (source["id"] + ".json")
+        print(
+            f"[CORPUS {position}/{total_sources}] {source['id']} "
+            f"— {'snapshot existente' if snapshot.exists() else 'a recolher fonte'}",
+            flush=True
+        )
         try:
             if source["id"] in local_failures:
                 raise ValueError(local_failures[source["id"]])
@@ -275,19 +285,46 @@ def ingest(catalog_path, root, themes, downloader=None, *, control=None):
                                      "themes": [], "provenance": []}
             documents[doc_id]["provenance"].append(provenance)
             documents[doc_id]["themes"] = sorted(set(documents[doc_id]["themes"]) | set(source["themes"]))
+            successful += 1
+            print(
+                f"[CORPUS OK] {source['id']} concluída em "
+                f"{time.perf_counter() - source_started:.1f}s",
+                flush=True
+            )
         except Exception as exc:
-            # Uma fonte inválida não impede o registo das restantes; a cobertura bloqueia a execução.
+            # Uma fonte inválida não impede o registo das restantes.
+            # As falhas são registadas e a cobertura mínima determina se o corpus é utilizável.
             failures.append({"id": source["id"], "themes": source["themes"], "error": str(exc)})
+            print(f"[CORPUS ERRO] {source['id']}: {type(exc).__name__}: {exc}", flush=True)
+        print(
+            f"[CORPUS PROGRESSO] {position}/{total_sources} | "
+            f"sucesso: {successful} | falhas: {len(failures)} | "
+            f"documentos únicos: {len(documents)}",
+            flush=True
+        )
     docs = sorted(documents.values(), key=lambda doc: doc["id"])
     coverage = coverage_rows(docs, themes, failures)
     value = {"version": 1, "documents": docs, "coverage": coverage, "failures": failures,
-             "complete": bool(docs) and not failures and all(row["cobertura_minima"] for row in coverage)}
+             "complete": bool(docs) and all(row["cobertura_minima"] for row in coverage)}
     value["sha256"] = fingerprint(value)
     save_json(out / "corpus.json", value)
     with (out / "coverage.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=["Tema", "documentos", "dominios", "caracteres", "falhas", "cobertura_minima"])
         writer.writeheader()
         writer.writerows(coverage)
+    elapsed = time.perf_counter() - started
+    complete_themes = sum(bool(row["cobertura_minima"]) for row in coverage)
+    print(
+        f"\\n[CORPUS FINAL] {len(docs)} documentos únicos | "
+        f"{successful}/{total_sources} fontes processadas sem erro | "
+        f"{len(failures)} falhas | temas cobertos: {complete_themes}/{len(coverage)} "
+        f"| duração: {elapsed:.1f}s",
+        flush=True
+    )
+    print(f"[CORPUS FINAL] Completo: {value['complete']}", flush=True)
+    print(f"[CORPUS FINAL] Relatório de cobertura: {out / 'coverage.csv'}", flush=True)
+    if failures:
+        print(f"[CORPUS FINAL] Detalhes das falhas: {out / 'corpus.json'}", flush=True)
     return out / "corpus.json"
 
 

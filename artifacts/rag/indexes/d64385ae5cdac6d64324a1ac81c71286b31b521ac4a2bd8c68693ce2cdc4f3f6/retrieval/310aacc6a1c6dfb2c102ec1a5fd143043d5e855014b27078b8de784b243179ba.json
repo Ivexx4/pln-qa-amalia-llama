@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o conceito de \"pós-modernidade\" na filosofia?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cfc0f25e7a4cfe6a4a20e101c1c0349f1adc428a66a08331385923af97773954",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 108362,
+      "end": 109293,
+      "text": "on 26 December 2021. Retrieved 6 November 2023.\n- Shiraev, Eric (2010). A History of Psychology: A Global Perspective: A Global Perspective. SAGE. ISBN 978-1-4129-7383-0. Retrieved 19 July 2023.\n- Kane, Robert (2013). \"7.1 Incompatibilism\". In Sider, Theodore; Hawthorne, John; Zimmerman, Dean W. (eds.). Contemporary Debates in Metaphysics. John Wiley & Sons. ISBN 978-1-118-71232-0. Retrieved 10 November 2023.\n- Silverman, Hugh J.; Welton, Donn (1988). Postmodernism and Continental Philosophy. State University of New York Press. ISBN 978-0-88706-521-7. Retrieved 15 November 2023.\n- Simpson, John A. (2002). \"Philosophy\". Oxford English Dictionary: Version 3.0: Upgrade Version. Oxford University Press. ISBN 978-0-19-521889-3.\n- Singer, Marcus G. (1974). \"The Many Methods of Sidgwick's Ethics\". Monist. 58 (3): 420–448. doi:10.5840/monist197458326.\n- Singh, Rana P. B. (2014). \"3. Rethinking Development in India\". In Simon,",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.537421464920044,
+      "rank": 1
+    },
+    {
+      "id": "0beec736537e531561d07cd30984dc093cc5ca0d324fde2cabe132deffb7c459",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3429,
+      "end": 4254,
+      "text": "philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7] This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4874367117881775,
+      "rank": 2
+    },
+    {
+      "id": "db9e2e20d2f16036f45c644b1199d5bda7fd0d975538e7bf525485b0d7ec87f9",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 47150,
+      "end": 47865,
+      "text": "Graham 2023, Lead Section, 1. Presocratic Thought\n- Duignan 2010, pp. 9–11\n- ↑\n- Graham 2023, Lead Section, 2. Socrates, 3. Plato, 4. Aristotle\n- Grayling 2019, Socrates, Plato, Aristotle\n- ↑\n- Long 1986, p. 1\n- Blackson 2011, Chapter 10\n- Graham 2023, 6. Post-Hellenistic Thought\n- ↑\n- Duignan 2010, p. 9\n- Lagerlund 2020, p. v\n- Marenbon 2023, Lead Section\n- MacDonald & Kretzmann 1998, Lead Section\n- ↑\n- Grayling 2019, Part II: Medieval and Renaissance Philosophy\n- Adamson 2019, pp. 3–4\n- ↑\n- Parkinson 2005, pp. 1, 3\n- Adamson 2022, pp. 155–157\n- Grayling 2019, Philosophy in the Renaissance\n- Chambre et al. 2023, Renaissance Philosophy\n- ↑\n- Grayling 2019, The Rise of Modern Thought; The Eighteenth-century",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4843760132789612,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "44b519a9c4c75d1a6799a4b4787fc440657dbfd8f25444f41841faa4068ee102",
+  "seconds": 0.09004269994329661
+}

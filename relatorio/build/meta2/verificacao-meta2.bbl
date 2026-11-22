@@ -1,0 +1,194 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{nhs_bexiga}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=ed9b988abfc61d76585170a0df2374ff}{%
+           family={{Cambridge University Hospitals NHS Foundation Trust}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{fullhash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{fullhashraw}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{bibnamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorbibnamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authornamehash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorfullhash}{ed9b988abfc61d76585170a0df2374ff}
+      \strng{authorfullhashraw}{ed9b988abfc61d76585170a0df2374ff}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.cuh.nhs.uk/patient-information/bladder-care-and-management/}}
+      \field{note}{Consultado em linha}
+      \field{title}{Bladder care and management}
+    \endentry
+    \entry{lin_rouge_2004}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=bc6dfe0750848d77d639c1de6b9934e4}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Chin-Yew},
+           giveni={C\bibinithyphendelim Y\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Association for Computational Linguistics}%
+      }
+      \strng{namehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{fullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{bibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorbibnamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authornamehash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhash}{bc6dfe0750848d77d639c1de6b9934e4}
+      \strng{authorfullhashraw}{bc6dfe0750848d77d639c1de6b9934e4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Text Summarization Branches Out}
+      \field{title}{{ROUGE}: A Package for Automatic Evaluation of Summaries}
+      \field{year}{2004}
+      \field{pages}{74\bibrangedash 81}
+      \range{pages}{8}
+    \endentry
+    \entry{santos_albertina_2024}{misc}{}{}
+      \name{author}{8}{}{%
+        {{hash=0e443c6e6c71fdcaea1d34f80c7828a8}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Rodrigo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=60ebe5837c97aa9c72d385cb1f5e295f}{%
+           family={Rodrigues},
+           familyi={R\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=304f7071a38066558051be0e48ecd9f2}{%
+           family={Gomes},
+           familyi={G\bibinitperiod},
+           given={Luís},
+           giveni={L\bibinitperiod}}}%
+        {{hash=b46215306b00bef8ab13b04703461abe}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5c1b45a759f9340c8c399bf3549fb40d}{%
+           family={Branco},
+           familyi={B\bibinitperiod},
+           given={António},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ede1ccd82bd2901311d022bef86b2fd2}{%
+           family={Cardoso},
+           familyi={C\bibinitperiod},
+           given={Henrique\bibnamedelima Lopes},
+           giveni={H\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=be3998b99fae4640d54c019c5b56187d}{%
+           family={Osório},
+           familyi={O\bibinitperiod},
+           given={Tomás\bibnamedelima Freitas},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=873aa05881bee968997e708969dd4bfb}{%
+           family={Leite},
+           familyi={L\bibinitperiod},
+           given={Bernardo},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{fullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{fullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{bibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorbibnamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authornamehash}{a88dd9c574cedb2ef0114c5594d6694e}
+      \strng{authorfullhash}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \strng{authorfullhashraw}{f875b581104cfb40eb6c525f7dc1ab4d}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{title}{Fostering the Ecosystem of Open Neural Encoders for Portuguese with {Albertina PT-*} Family}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2403.01897
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2403.01897
+      \endverb
+    \endentry
+    \entry{zhang_bertscore_2020}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=733e3732b7e3ce5cf2b04cf5e9bd9cf1}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Tianyi},
+           giveni={T\bibinitperiod}}}%
+        {{hash=68f7171bfe61e73c62ff3ffc4c84e5ab}{%
+           family={Kishore},
+           familyi={K\bibinitperiod},
+           given={Varsha},
+           giveni={V\bibinitperiod}}}%
+        {{hash=5d3c3a632d3c15054a532172777a7e40}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod}}}%
+        {{hash=68a0238356fbd88b34be8886f25938a7}{%
+           family={Weinberger},
+           familyi={W\bibinitperiod},
+           given={Kilian\bibnamedelima Q.},
+           giveni={K\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=bda57b6734e461152eada7e447798ca8}{%
+           family={Artzi},
+           familyi={A\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{fullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{fullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{bibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorbibnamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authornamehash}{b7341c276394125587ea24e5ba844df4}
+      \strng{authorfullhash}{0f3fc6c6b2643b223fd923710ae91526}
+      \strng{authorfullhashraw}{0f3fc6c6b2643b223fd923710ae91526}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{{BERTScore}: Evaluating Text Generation with {BERT}}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+      \verb{url}
+      \verb https://openreview.net/forum?id=SkeHuCVFDr
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

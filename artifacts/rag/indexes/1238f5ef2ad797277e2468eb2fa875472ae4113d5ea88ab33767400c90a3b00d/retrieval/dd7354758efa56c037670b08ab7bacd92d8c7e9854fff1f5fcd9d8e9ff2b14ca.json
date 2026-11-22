@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o nome da parte onde o tenista segura a raquete?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "20f745e16323a733b02f300cf9c2850cd88ce4dd212b0b6b255c554fc4d02081",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 11761,
+      "end": 12523,
+      "text": "Tennis Hall of Fame, a nonprofit museum in Newport, Rhode Island.[51] The building contains a large collection of tennis memorabilia as well as a hall of fame honouring prominent members and tennis players from all over the world.[52]\nEquipment\nPart of the appeal of tennis stems from the simplicity of equipment required for play. Beginners need only a racket and balls.[1]\nRackets\nThe components of a tennis racket include a handle, known as the grip, connected to a neck which joins a roughly elliptical frame that holds a matrix of tightly pulled strings. For the first 100 years of the modern game, rackets were made of wood and of standard size, and strings were of animal gut. Laminated wood construction yielded more strength in rackets used through most",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6678429841995239,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "c75932179eed9a649edad4afb829516c67ffa1b783029e42e9f13403205b431c",
+  "seconds": 0.022334799985401332
+}

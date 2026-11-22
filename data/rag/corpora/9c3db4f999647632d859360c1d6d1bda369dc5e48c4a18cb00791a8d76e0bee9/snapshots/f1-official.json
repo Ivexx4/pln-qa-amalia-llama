@@ -1,0 +1,25 @@
+{
+  "source": {
+    "id": "f1-official",
+    "themes": [
+      "F1"
+    ],
+    "url": "https://www.fia.com/regulation/category/110/technical-regulations",
+    "title": "FIA Formula One World Championship — Technical Regulations",
+    "language": "en",
+    "author": "Fédération Internationale de l'Automobile (FIA)",
+    "license": "Consultar os termos da fonte",
+    "specialist": true
+  },
+  "location": "https://www.fia.com/regulation/category/110/technical-regulations",
+  "sections": [
+    {
+      "section": "Conteúdo principal",
+      "page": 0,
+      "text": "One of the FIA's key objectives is to encourage and implement the adoption of common regulations for all forms of motor sports and series across the world. This section contains the wide range of FIA Sporting and Technical Regulations in an easily downloadable format."
+    }
+  ],
+  "sections_sha256": "4537ff8feb3594a9fb034625a9c9381681979ad4fb71672d7cd3a639816611d5",
+  "raw_sha256": "958825d3d2ae9da0f610ae8ce903c07da57bfb65540d49f5d6691ef131affe18",
+  "retrieved_at": "2026-11-21T01:50:48.814861+00:00"
+}

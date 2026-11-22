@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Como se chama a técnica de pintura que usa tinta diluída em água sobre papel?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b73367d5556ebc93f793d92d10c5abc5335004be99b343d6a85aff3e137af1d3",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 0,
+      "end": 875,
+      "text": "History of painting\n| History of art |\n|---|\n| Art history |\nThe history of painting reaches back in time to artifacts and artwork created by pre-historic artists, and spans all cultures. It represents a continuous, though periodically disrupted, tradition from Antiquity. Across cultures, continents, and millennia, the history of painting consists of an ongoing river of creativity that continues into the 21st century.[1] Until the early 20th century it relied primarily on representational, religious and classical motifs, after which time more purely abstract and conceptual approaches gained favor.\nDevelopments in Eastern painting historically parallel those in Western painting, in general, a few centuries earlier.[2] African art, Jewish art, Islamic art, Indonesian art, Indian art,[3] Chinese art, and Japanese art[4] each had significant influence on Western art,",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5066340565681458,
+      "rank": 1
+    },
+    {
+      "id": "a137d62e14897906d7c0e8b06f7cd291b75ba10aefaa4fb3492ab85db62d2ee8",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 122599,
+      "end": 123529,
+      "text": "of fluxus, abstract expressionism, Color Field painting, hard-edge painting, minimal art, op art, pop art, photorealism and New Realism extended the boundaries of contemporary art in the mid-1960s through the 1970s.[124] Lyrical Abstraction is a type of freewheeling abstract painting that emerged in the mid-1960s when abstract painters returned to various forms of painterly, pictorial, expressionism with a predominate focus on process, gestalt and repetitive compositional strategies in general.\nLyrical Abstraction shares similarities with color field painting and abstract expressionism, Lyrical Abstraction as exemplified by the 1968 Ronnie Landfield painting For William Blake, (above) especially in the freewheeling usage of paint – texture and surface. Direct drawing, calligraphic use of line, the effects of brushed, splattered, stained, squeegeed, poured, and splashed paint superficially resemble the effects seen in",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.49511218070983887,
+      "rank": 2
+    },
+    {
+      "id": "e29cc19da92b8aee7e10857ec29ac39bd3860c304628c860a7b6f7db759dcf31",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 118277,
+      "end": 119124,
+      "text": "Although sometimes the term used for it is perceptual abstraction.\nOp art is a method of painting concerning the interaction between illusion and picture plane, between understanding and seeing.[117] Op art works are abstract, with many of the better known pieces made in only black and white. When the viewer looks at them, the impression is given of movement, hidden images, flashing and vibration, patterns, or alternatively, of swelling or warping.\nColor Field painting sought to rid art of superfluous rhetoric. Artists like Clyfford Still, Mark Rothko, Hans Hofmann, Morris Louis, Jules Olitski, Kenneth Noland, Helen Frankenthaler, John Hoyland, Larry Zox, and others often used greatly reduced references to nature, and they painted with a highly articulated and psychological use of color. In general these artists eliminated recognizable",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4891899824142456,
+      "rank": 3
+    },
+    {
+      "id": "ac872eef5c93ddfa7d32b2b59a7c68091251b38e62239afb531d21727c17efbd",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 23701,
+      "end": 24440,
+      "text": "pasted over a wooden base. Then chalk powder or zinc oxide is mixed with water-soluble adhesive and applied on the base. To make the base smoother, a mild abrasive is sometimes used. After the drawing is made, decoration of the jewellery and the apparels in the image is done with semi-precious stones. Laces or threads are also used to decorate the jewellery. On top of this, the gold foils are pasted. Finally, dyes are used to add colors to the figures in the paintings.\nMadras School\n[edit]\nDuring British rule in India, the crown found that Madras had some of the most talented and intellectual artistic minds in the world. As the British had also established a huge settlement in and around Madras, Georgetown was chosen to establish",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.487196683883667,
+      "rank": 4
+    },
+    {
+      "id": "cfdb365ab20ab8d8b2129d9a839ea4e51f45ca810fbc2110baa3f751d2ef7f1d",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 17147,
+      "end": 18041,
+      "text": "in general, Japanese painting developed through a long history of synthesis and competition between native Japanese aesthetics and adaptation of imported ideas. Ukiyo-e, or \"pictures of the floating world,\" is a genre of Japanese woodblock prints (or \"woodcuts\") and paintings produced between the 17th and 20th centuries, featuring motifs of landscapes, theater, and courtesan districts. It is the main artistic genre of Japanese woodblock printing. Japanese printmaking, especially from the Edo period, exerted enormous influence on French painting over the 19th century. While in the 19th century, Japanese painters developed a new painting technique called yōga that borrowed heavily from western painting techniques and materials, such notable artists include Harada Naojirō, Fujishima Takeji, and Kuroda Seiki.\nKorean\n[edit]\nKorean painting, as an independent form, began around 108 B.C.,",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4795657992362976,
+      "rank": 5
+    },
+    {
+      "id": "bb81ad830c178f3a7c54ed64b9ff74b55ed9e6147eb5ae439b1879303969e4b8",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 101470,
+      "end": 102335,
+      "text": "Jules Olitski, Kenneth Noland, Helen Frankenthaler, Larry Zox, and others often used greatly reduced references to nature, and they painted with a highly articulated and psychological use of color. In general these artists eliminated recognizable imagery. In Mountains and Sea, from 1952, a seminal work of Color Field painting by Helen Frankenthaler the artist used the stain technique for the first time.\nIn Europe there was the continuation of Surrealism, Cubism, Dada and the works of Matisse. Also in Europe, Tachisme (the European equivalent to Abstract expressionism) took hold of the newest generation. Serge Poliakoff, Nicolas de Staël, Georges Mathieu, Vieira da Silva, Jean Dubuffet, Yves Klein and Pierre Soulages among others are considered important figures in post-war European painting.\nEventually abstract painting in America evolved into movements",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.47586286067962646,
+      "rank": 6
+    },
+    {
+      "id": "e3743e7628131c96ba88ef6b71749e74272344e623b381f4a71f7382794e38c0",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 131352,
+      "end": 132382,
+      "text": "left to judge merit.\nHard-edge painting, geometric abstraction, appropriation, hyperrealism, photorealism, expressionism, minimalism, Lyrical Abstraction, pop art, op art, abstract expressionism, Color Field painting, monochrome painting, neo-expressionism, collage, intermedia painting, assemblage painting, digital painting, postmodern painting, neo-Dada painting, shaped canvas painting, environmental mural painting, traditional figure painting, landscape painting, portrait painting, are a few continuing and current directions in painting at the beginning of the 21st century.\nAmericas\n[edit]\nDuring the period before and after European exploration and settlement of the Americas, including North America, Central America, South America and the Islands of the Caribbean, the Antilles, the Lesser Antilles and other island groups, indigenous native cultures produced creative works including architecture, pottery, ceramics, weaving, carving, sculpture, painting and murals as well as other religious and utilitarian objects.",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.47366583347320557,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c65d11f87b67b1be72746633ad423963b39eee6db4d27702201b4daf49235726",
+  "seconds": 0.18576839996967465
+}

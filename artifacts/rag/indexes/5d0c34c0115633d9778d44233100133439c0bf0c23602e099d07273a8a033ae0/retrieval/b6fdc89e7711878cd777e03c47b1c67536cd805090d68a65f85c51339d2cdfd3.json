@@ -1,0 +1,224 @@
+{
+  "identity": {
+    "question": "Segundo John Stuart Mill, qual é o princípio que dita a moralidade de uma ação?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "669afface95d0fc8662feceb0aa4ed4ca8c83aafa6e02c29ca805e850475a57d",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 0,
+      "end": 3281,
+      "text": "\" />\nEste artigo apresenta uma síntese das aberturas do Parlamento nos quatro momentos inaugurais dos períodos da Monarquia Constitucional, 1.ª República, Estado Novo e Democracia.\nO início das assembleias constituintes foram momentos solenes e festivos, mas também de esperança das populações que acolhiam a elaboração de uma Constituição como uma oportunidade de ver os seus problemas resolvidos. Apenas a Assembleia Nacional de 1935 não teve poderes constituintes, uma vez que a Constituição de 1933, elaborada pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, foi plebiscitada.\nCortes Gerais e Extraordinárias da Nação Portuguesa | 1821\nA Revolução de 1820 esteve na origem do primeiro Parlamento português, as Cortes Constituintes, tendo como missão primordial a elaboração de uma Constituição.\nAs eleições em Portugal Continental (1) para a formação das Cortes Constituintes, denominadas Cortes Gerais e Extraordinárias da Nação Portuguesa, realizaram-se em dezembro de 1820 e os trabalhos do primeiro Parlamento português decorreram entre 24 de janeiro de 1821 e 4 de novembro de 1822.\nA Livraria do Convento das Necessidades foi o local escolhido para acolher as Cortes Constituintes.\nEsta assembleia constituinte, embora com a incumbência primeira de elaborar uma Constituição, designou desde logo um novo governo, a Regência, substituindo a Junta Provisional do Governo Supremo do Reino, que tinha dirigido o país desde o triunfo da Revolução. Legislou igualmente de forma soberana sobre os mais variados assuntos de natureza política, económica e social e impôs ao Rei D. João VI o seu regresso do Brasil – onde se havia refugiado com a corte após as invasões francesas - para prestar juramento das Bases da Constituição.\nInstituiu-se, assim, o primeiro sistema de governo parlamentar controlado por uma assembleia que viria a aprovar, em 23 de setembro, a Constituição de 1822.\nApós a sessão preparatória de 24 de janeiro para verificação dos mandatos dos Deputados, a sessão inaugural das Cortes Constituintes teve lugar dois dias depois, pelas 14h30, na Livraria do Convento das Necessidades, conforme descrito na ata da reunião:\n“Aos 26 dias do mês de janeiro de 1821, nesta Cidade de Lisboa, Paço e Sala das Cortes, reunidos os Senhores Deputados, cujos Diplomas e Poderes tinham sido verificados e havidos por legais na Sessão Preparatória do dia 24; e, achando-se presente em seus respetivos lugares a Junta Provisional do Governo Supremo do Reino, e a Preparatória das Cortes, abriu-se a Sessão pelas duas horas e meia da tarde”.\nO Presidente do Governo, Conde de Sampaio, dirigiu-se aos 74 Deputados presentes:\n“Ilustres Representantes da Nação Portuguesa: Chegou por fim o dia venturoso que os Portugueses tão ansiosamente desejavam, e que vai a coroar seus ardentes votos, e suas lisonjeiras esperanças; dia para sempre glorioso e memorável, que fará a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "e37fbfdcb2319196f1876f099de05f8d8f4e26cd15117f7240577e8bd856d07a",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 99711,
+      "end": 102499,
+      "text": "whether it would be good if everyone acted on my maxim, or whether I would like it, but only whether it would be possible for my maxim to be willed as a universal law. This gets at the form, not the matter or content, of the maxim. A maxim has morally permissible form, for Kant, only if it could be willed as a universal law. If my maxim fails this test, as this one does, then it is morally impermissible for me to act on it.\nIf my maxim passes the universal law test, then it is morally permissible for me to act on it, but I fully exercise my autonomy only if my fundamental reason for acting on this maxim is that it is morally permissible or required that I do so. Imagine that I am moved by a feeling of sympathy to formulate the maxim to help someone in need. In this case, my original reason for formulating this maxim is that a certain feeling moved me. Such feelings are not entirely within my control and may not be present when someone actually needs my help. But this maxim passes Kant’s test: it could be willed as a universal law that everyone help others in need from motives of sympathy. So it would not be wrong to act on this maxim when the feeling of sympathy so moves me. But helping others in need would not fully exercise my autonomy unless my fundamental reason for doing so is not that I have some feeling or desire, but rather that it would be right or at least permissible to do so. Only when such a purely formal principle supplies the fundamental motive for my action do I act autonomously.\nSo the moral law is a law of autonomy in the sense that “freedom and unconditional practical law reciprocally imply each another” (5:29). Even when my maxims are originally suggested by my feelings and desires, if I act only on morally permissible (or required) maxims because they are morally permissible (or required), then my actions will be autonomous. And the reverse is true as well: for Kant this is the only way to act autonomously.[22]\n6. The highest good and practical postulates\nKant holds that reason unavoidably produces not only consciousness of the moral law but also the idea of a world in which there is both complete virtue and complete happiness, which he calls the highest good. Our duty to promote the highest good, on Kant’s view, is the sum of all moral duties, and we can fulfill this duty only if we believe that the highest good is a possible state of affairs. Furthermore, we can believe that the highest good is possible only if we also believe in the immortality of the soul and the existence of God, according to Kant. On this basis, he claims that it is morally necessary to believe in the immortality of the soul and the existence of God, which he calls postulates of pure practical reason. This section briefly outlines Kant’s view of",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "12dee61187243d59a87f7cdc2d5df4a6fbf647fe25f58e8f62cef5e9b9eaa591",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 102139,
+      "end": 105113,
+      "text": "believe that the highest good is possible only if we also believe in the immortality of the soul and the existence of God, according to Kant. On this basis, he claims that it is morally necessary to believe in the immortality of the soul and the existence of God, which he calls postulates of pure practical reason. This section briefly outlines Kant’s view of the highest good and his argument for these practical postulates in the Critique of Practical Reason and other works.\n6.1 The highest good\nIn the previous section we saw that, on Kant’s view, the moral law is a purely formal principle that commands us to act only on maxims that have what he calls lawgiving form, which maxims have only if they can be willed as universal laws. Moreover, our fundamental reason for choosing to act on such maxims should be that they have this lawgiving form, rather than that acting on them would achieve some end or goal that would satisfy a desire (5:27). For example, I should help others in need not, at bottom, because doing so would make me feel good, even if it would, but rather because it is right; and it is right (or permissible) to help others in need because this maxim can be willed as a universal law.\nAlthough Kant holds that the morality of an action depends on the form of its maxim rather than its end or goal, he nevertheless claims both that every human action has an end and that we are unavoidably concerned with the consequences of our actions (4:437; 5:34; 6:5–7, 385). This is not a moral requirement but simply part of what it means to be a rational being. Moreover, Kant also holds the stronger view that it is an unavoidable feature of human reason that we form ideas not only about the immediate and near-term consequences of our actions, but also about ultimate consequences. This is the practical manifestation of reason’s general demand for what Kant calls “the unconditioned” (5:107–108).[23] In particular, since we naturally have desires and inclinations, and our reason has “a commission” to attend to the satisfaction of our desires and inclinations, on Kant’s view we unavoidably form an idea of the maximal satisfaction of all our inclinations and desires, which he calls happiness (5:61, 22, 124). This idea is indeterminate, however, since nobody can know “what he really wishes and wills” and thus what would make him completely happy (4:418). We also form the idea of a moral world or realm of ends, in which everyone acts only in accordance with maxims that can be universal laws (A808/B836, 4:433ff.).\nBut neither of these ideas by itself expresses our unconditionally complete end, as human reason demands in its practical use. A perfectly moral world by itself would not constitute our “whole and complete good […] even in the judgment of an impartial reason,” because it is human nature also to need happiness (5:110, 25). And happiness by itself would not be unconditionally good, because moral virtue is a condition of worthiness",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "2aa5e30218e44054feef49d706fa2c28a0da3ff4eea3034aa054bc2df1165f59",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 11298,
+      "end": 14536,
+      "text": "Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP) com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "1b9e340042238eff2d3c9953405269aa5f77256ae96b7c76e9bbb9d334ab43c2",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 69530,
+      "end": 72634,
+      "text": "because it is a habit containing the precepts of the natural law, which are the first principles of human actions.\"[187][188]\nAccording to Thomas,\nall acts of virtue are prescribed by the natural law: since each one's reason naturally dictates to him to act virtuously. But if we speak of virtuous acts, considered in themselves, i.e., in their proper species, thus not all virtuous acts are prescribed by the natural law: for many things are done virtuously, to which nature does not incline at first; but that, through the inquiry of reason, have been found by men to be conducive to well living.\nTherefore, we must determine if we are speaking of virtuous acts as under the aspect of virtuous or as an act in its species.[189]\nThomas defined the four cardinal virtues as prudence, temperance, justice, and fortitude. The cardinal virtues are natural and revealed in nature, and they are binding on everyone. There are, however, three theological virtues: faith, hope, and charity. Thomas also describes the virtues as imperfect (incomplete) and perfect (complete) virtues. A perfect virtue is any virtue with charity, charity completes a cardinal virtue. A non-Christian can display courage, but it would be courage with temperance. A Christian would display courage with charity. These are somewhat supernatural and are distinct from other virtues in their object, namely, God:\nNow the object of the theological virtues is God Himself, Who is the last end of all, as surpassing the knowledge of our reason. On the other hand, the object of the intellectual and moral virtues is something comprehensible to human reason. Therefore the theological virtues are specifically distinct from the moral and intellectual virtues.[190]\nThomas Aquinas wrote \"[Greed] is a sin against God, just as all mortal sins, in as much as man condemns things eternal for the sake of temporal things.\"[191]\nFurthermore, in his Treatise on Law, Thomas distinguished four kinds of law: eternal, natural, human, and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe desires to live and to procreate are counted by Thomas among those basic (natural) human values on which all human values are based. According to Thomas, all human tendencies are geared towards",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "d3bf2cb4ab316e0c58204f82066812942ef92b06e5c59fac1ecbdfae1a5e9f89",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 5668,
+      "end": 8958,
+      "text": "eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo povo e pelas forças militares de terra e mar, e reunida para definir e exercer a consciente soberania, tendo em vista manter a integridade de Portugal, consolidar a paz e a confiança na justiça, e o bem-estar e progresso do Povo Português - proclama e decreta:\n1.° Fica para sempre abolida a monarquia e banida a dinastia de Bragança.\n2.° A forma de Governo de Portugal é a de República Democrática.\n3.° São declarados beneméritos da Pátria todos aqueles que para depor a monarquia heroicamente combateram até conquistar a vitória, consagrando-se para todo o sempre, com piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das Sessões, ouviram-se “vivas à República, às nações estrangeiras, a Portugal independente, à Pátria livre”. De seguida, a República foi proclamada na varanda do Palácio dos Cortes perante uma multidão que saudava o novo regime.\nA Constituição foi aprovada no dia 21 de agosto de 1911, consagrando uma organização política, em que o Congresso da República, composto por duas câmaras (Câmara dos Deputados e Senado), tinha a supremacia legislativa.\nO Presidente da República era eleito pelo Congresso para um mandato de quatro anos e tinha funções representativas, não tendo qualquer autoridade sobre o Congresso da República.\nO primeiro Presidente da República, Manuel de Arriaga, foi eleito pela Assembleia Nacional Constituinte na sessão de 24 de agosto de 1911.\nApesar de consagrar direitos e garantias individuais, a Constituição republicana não instituiu o sufrágio universal, pois não conferia direito de voto às mulheres, aos analfabetos e, em parte, aos militares.\nA Constituição de 1911 vigorou na prática até ao Golpe de 28 de Maio de 1926, que determinou a dissolução do Parlamento e instituiu uma ditadura militar.\nO primeiro texto constitucional teve várias alterações e esteve suspenso durante a ditadura de Pimenta de Castro, em 1915, e no período do sidonismo.\nAssembleia Nacional | 1935\nApós o Golpe Militar de 28 de Maio de 1926, não foi eleita uma assembleia constituinte para elaborar e aprovar o texto constitucional e o Parlamento manteve-se encerrado até 1935.\nO projeto de Constituição foi elaborado pelo Presidente do Conselho de Ministros, António de Oliveira Salazar, contando apenas com o apoio de uma pequena",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "6539774e4532b87b057140d65ebaa79be8b78759cffb55cab72309a93b141ab6",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 94769,
+      "end": 97655,
+      "text": "goal of my action. For example, if I desire some coffee, then I may act on the maxim to go to a cafe and buy some coffee in order to gratify that desire.\nSecond, Kant distinguishes between two basic kinds of principles or rules that we can act on: what he calls material and formal principles. To act in order to satisfy some desire, as when I act on the maxim to go for coffee at a cafe, is to act on a material principle (5:21ff.). Here the desire (for coffee) fixes the goal, which Kant calls the object or matter of the action, and the principle says how to achieve that goal (go to a cafe). Corresponding to material principles, on Kant’s view, are what he calls hypothetical imperatives. A hypothetical imperative is a principle of rationality that says I should act in a certain way if I choose to satisfy some desire. If maxims in general are rules that describe how one does act, then imperatives in general prescribe how one should act. An imperative is hypothetical if it says how I should act only if I choose to pursue some goal in order to gratify a desire (5:20). This, for example, is a hypothetical imperative: if you want coffee, then go to the cafe. This hypothetical imperative applies to you only if you desire coffee and choose to gratify that desire.\nIn contrast to material principles, formal principles describe how one acts without making reference to any desires. This is easiest to understand through the corresponding kind of imperative, which Kant calls a categorical imperative. A categorical imperative commands unconditionally that I should act in some way. So while hypothetical imperatives apply to me only on the condition that I have and set the goal of satisfying the desires that they tell me how to satisfy, categorical imperatives apply to me no matter what my goals and desires may be. Kant regards moral laws as categorical imperatives, which apply to everyone unconditionally. For example, the moral requirement to help others in need does not apply to me only if I desire to help others in need, and the duty not to steal is not suspended if I have some desire that I could satisfy by stealing. Moral laws do not have such conditions but rather apply unconditionally. That is why they apply to everyone in the same way.\nThird, insofar as I act only on material principles or hypothetical imperatives, I do not act freely, but rather I act only to satisfy some desire(s) that I have, and what I desire is not ultimately within my control. To some limited extent we are capable of rationally shaping our desires, but insofar as we choose to act in order to satisfy desires we are choosing to let nature govern us rather than governing ourselves (5:118). We are always free in the sense that we always have the capacity to govern ourselves rationally instead of letting our desires set our ends for us. But we may (freely) fail to exercise that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0de55234bb0f699218b865bff82fe2962f4b297676cdae31cb990b8329b2a6f4",
+  "seconds": 0.07930179999675602
+}

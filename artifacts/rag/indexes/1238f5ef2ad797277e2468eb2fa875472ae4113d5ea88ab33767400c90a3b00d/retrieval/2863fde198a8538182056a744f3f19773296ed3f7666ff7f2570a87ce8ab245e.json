@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "question": "Qual movimento filosófico questiona a validade do conhecimento absoluto?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ca2aa8478b70d8c9c93b0a8278f08492b5bcc97188f36b4297270b6e8c79ea99",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1620,
+      "end": 2431,
+      "text": "Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.48913145065307617,
+      "rank": 1
+    },
+    {
+      "id": "ba7140aba97da8b59360505742601b57956316bd6408d5e5db1283d950793ca6",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 0,
+      "end": 882,
+      "text": "Philosophy\n| Part of a series on |\n| Philosophy |\n|---|\nPhilosophy (from Ancient Greek philosophía, lit. 'love of wisdom') is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, reason, language, and value. It is a rational and critical inquiry that reflects on its methods and assumptions.\nHistorically, many of the individual sciences, such as physics and psychology, formed part of philosophy. However, they are considered separate academic disciplines in the modern sense of the term. Influential traditions in the history of philosophy include Western, Arabic–Persian, Indian, and Chinese philosophy. Western philosophy originated in Ancient Greece and covers a wide area of philosophical subfields. A central topic in Arabic–Persian philosophy is the relation between reason and revelation. Indian philosophy combines the",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4860265851020813,
+      "rank": 2
+    },
+    {
+      "id": "ba1549243711632a32e56863e057a602d4e1b93a3ed83be622c871a6ad0a3df7",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 37094,
+      "end": 37948,
+      "text": "possible experience, […and] that such cognition reaches appearances only, leaving the thing in itself as something actual for itself but uncognized by us” (Bxix–xx). That is, Kant’s constructivist foundation for scientific knowledge restricts science to the realm of appearances and implies that transcendent metaphysics – i.e., a priori knowledge of things in themselves that transcend possible human experience – is impossible. In the Critique Kant thus rejects the insight into an intelligible world that he defended in the Inaugural Dissertation, and he now claims that rejecting knowledge about things in themselves is necessary for reconciling science with traditional morality and religion. This is because he claims that belief in God, freedom, and immortality have a strictly moral basis, and yet adopting these beliefs on moral grounds would be",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.48374640941619873,
+      "rank": 3
+    },
+    {
+      "id": "c933dda3d7800ea721d0dc9b8e37b0a98b9cd54354c2c231251cd763b7c12043",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 14921,
+      "end": 15767,
+      "text": "Shankara (c. 700–750 CE), who held that everything is one and that the impression of a universe consisting of many distinct entities is an illusion.[68] A slightly different perspective was defended by Ramanuja (1017–1137 CE),[c] who founded the school of Vishishtadvaita Vedanta and argued that individual entities are real as aspects or parts of the underlying unity.[70] He also helped to popularize the Bhakti movement, which taught devotion toward the divine as a spiritual path and lasted until the 17th to 18th centuries CE.[71] The modern period began roughly 1800 CE and was shaped by encounters with Western thought.[72] Philosophers tried to formulate comprehensive systems to harmonize diverse philosophical and religious teachings. For example, Swami Vivekananda (1863–1902 CE) used the teachings of Advaita Vedanta to argue that all",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4807378053665161,
+      "rank": 4
+    },
+    {
+      "id": "e008f0c2b73b2a598b5cb7d5566e7ab9e941a92ae93192a76cb06352de178081",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 61379,
+      "end": 62219,
+      "text": "about the necessary and universal truth expressed in this principle of apperception, and a priori knowledge cannot be based on experience.\nKant may have developed this thread of his argument in the transcendental deduction after reading Johann Nicolaus Tetens (1736–1807) rather than through a direct encounter with Locke’s texts (Tetens 1777, Kitcher 2011). On the subject of self-consciousness, Tetens was a follower of Locke and also engaged with Hume’s arguments for rejecting a continuing self. So Kant’s actual opponents in the deduction may have been Lockean and Humean positions as represented by Tetens, as well as rationalist views that Kant would have encountered directly in texts by Leibniz, Wolff, and some of their followers.\n4.2 Objectivity and judgment\nOn the basis of this formal idealist conception of self-consciousness,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4796600937843323,
+      "rank": 5
+    },
+    {
+      "id": "3fd6d83414c8020c91828587b6955d70dd8a29c06568d62c4fe853e63debeeae",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 79119,
+      "end": 79949,
+      "text": "of the soul, the world-whole, and God; and these ideas unavoidably produce the illusion that we have a priori knowledge about transcendent objects corresponding to them. This is an illusion, however, because in fact we are not capable of a priori knowledge about any such transcendent objects. Nevertheless, Kant attempts to show that these illusory ideas have a positive, practical use. He thus reframes Leibniz-Wolffian special metaphysics as a practical science that he calls the metaphysics of morals. On Kant’s view, our ideas of the soul, the world-whole, and God provide the content of morally justified beliefs about human immortality, human freedom, and the existence of God, respectively; but they are not proper objects of speculative knowledge.[20]\n5.2 Freedom\nThe most important belief about things in themselves that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4755856990814209,
+      "rank": 6
+    },
+    {
+      "id": "04e9bdf40b0e57e52cb3804ed3f2b4177de7145d9d0c5dd9e29ed525f920011e",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 20565,
+      "end": 21351,
+      "text": "as its extent and boundaries, all, however, from principles” (Axii. See also Bxiv; and 4:255–257). Thus metaphysics for Kant concerns a priori knowledge, or knowledge whose justification does not depend on experience; and he associates a priori knowledge with reason. The project of the Critique is to examine whether, how, and to what extent human reason is capable of a priori knowledge.\n2.1 The crisis of the Enlightenment\nTo understand the project of the Critique better, let us consider the historical and intellectual context in which it was written.[5] Kant wrote the Critique toward the end of the Enlightenment, which was then in a state of crisis. Hindsight enables us to see that the 1780’s was a transitional decade in which the cultural balance shifted decisively away from",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.47267770767211914,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "eba226830a03f5eebd930679da381721506156fb1455c549d6fcaa07086a23dd",
+  "seconds": 0.10235940001439303
+}

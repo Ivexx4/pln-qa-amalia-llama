@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Qual foi o nome da equipa que venceu o primeiro EuroBasket?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5b35e3267cd5445801ff7e86265a810de722c077abd22c28cf88166a106a08f8",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 6540,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte | 1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a primeira Constituição republicana.\nA lei eleitoral determinava que apenas os cidadãos alfabetizados e os chefes de família maiores de 21 anos poderiam votar.\nAproveitando o facto de a lei não especificar que apenas os cidadãos do sexo masculino tinham capacidade eleitoral, Carolina Beatriz Ângelo, médica, republicana, sufragista e chefe de família foi a primeira mulher a votar em Portugal.\nÀ exceção de um Deputado eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.18885836784046567,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "f00db958de693273dbb6adbec2d9d1cedb04ee33d49bfc439e23b0b3c9b67795",
+  "seconds": 0.002436499926261604
+}

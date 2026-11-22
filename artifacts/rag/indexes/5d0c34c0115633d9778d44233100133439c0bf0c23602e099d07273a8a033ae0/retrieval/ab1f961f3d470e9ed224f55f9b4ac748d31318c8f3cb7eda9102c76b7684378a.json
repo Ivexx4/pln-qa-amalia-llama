@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "13dbc7cc4911c2a895b79344515e7af8670c484a98749086a40351546a180e02",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 27079,
+      "end": 30275,
+      "text": "November 2020.\n- ↑ \"Climate of Angra do Heroísmo, Azores\". weather-atlas.com. Retrieved 8 November 2020.\n- ↑ \"Climate of Funchal, Madeira\". weather-atlas.com. Retrieved 8 November 2020.\n- ↑ \"8 coisas que provavelmente não sabe sobre Portugal. Está mais urbano, tem mais floresta, mas a agricultura perdeu-se\" [8 things you probably don't know about Portugal. It is more urban, has more forest, but agriculture has declined].\n- ↑ \"35.8% da Europa\" [35.8% of Europe].\n- ↑ \"Propriedades das florestas\" [Forest ownership]. Retrieved 16 August 2017.\n- ↑ \"Occupação por arvores (pag 4/10)\" [Tree occupation (page 4/10)] (PDF). Archived from the original (PDF) on 25 November 2011. Retrieved 27 April 2026.\n- ↑ João Domingues da Almeida. \"Algumas novidades para a flora de Portugal continental\" [Some novelties for the flora of mainland Portugal] (PDF) (in Portuguese). Retrieved 16 May 2012.\n- ↑ \"A Floresta de Eucalipto (pag 6/10)\" [The eucalyptus forest (page 6/10)] (PDF). Archived from the original (PDF) on 25 November 2011. Retrieved 27 April 2026.\n- ↑ \"SInBAD - Sistema Integrado para Bibliotecas e Arquivos Digitais\" [SInBAD - Integrated System for Libraries and Digital Archives]. biblioteca.sinbad.ua.pt. Archived from the original on 22 October 2008. Retrieved 28 April 2010.\n- ↑ \"Elmcare.com - Dutch Elm Disease\". www.elmcare.com. Retrieved 28 April 2010.\n- ↑ \"Patrimonio de la Humanidad\" [World Heritage]. Archived from the original on 18 April 2012. Retrieved 16 May 2012.\n- ↑ \"Europe & North America (261 biosphere reserves in 33 countries)\". UNESCO. Retrieved 16 May 2012.\n- ↑ \"The Annotated Ramsar List: Portugal\". Ramsar Convention on Wetlands. Archived from the original on 15 November 2012. Retrieved 16 May 2012.\n- ↑ \"{+} Urso-pardo\" [Brown bear] (in Portuguese). Archived from the original on 9 May 2013. Retrieved 13 January 2012.\n- ↑ \"Atlas_aves - ICNB\" [Bird Atlas - ICNB] (in Portuguese). Archived from the original on 20 December 2011. Retrieved 13 January 2012.\n- 1 2 Ciência Hoje (18 October 2007). \"Mais de 60 por cento dos peixes de água doce em risco de extinção em Portugal\" [More than 60 percent of freshwater fish at risk of extinction in Portugal] (in Portuguese). Retrieved 30 May 2012.\n- ↑ \"Carta Piscícola Nacional\" [National Fisheries Map] (in Portuguese). Autoridade Florestar Nacional. 22 June 2009. Archived from the original on 29 December 2011. Retrieved 13 January 2012.\n- ↑ \"Reservas Naturais - ICNB\" [Natural Reserves - ICNB] (in Portuguese). Archived from the original on 21 July 2011. Retrieved 13 January 2012.\n- ↑ \"Parque Nacional - ICNB\" [National Park - ICNB] (in Portuguese). Archived from the original on 28 February 2010. Retrieved 13 January 2012.\n- ↑ \"Parques Naturais - ICNB\" [Natural Parks - ICNB] (in Portuguese). Archived from the original on 30 May 2008. Retrieved 13 January 2012.\n- ↑ \"Reservas Naturais - ICNB\" [Natural Reserves - ICNB] (in Portuguese). Archived from the original on 4 September 2010. Retrieved 13 January 2012.\n- ↑ \"Monumentos Naturais - ICNB\" [Natural Monuments - ICNB] (in Portuguese). Archived from the original on 4 September 2010. Retrieved 13 January 2012.\n- ↑ \"Paisagens Protegidas - ICNB\" [Protected Landscapes",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.027417840375586856,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "07dae4a6beb39d701bfafbe4ab6aada9b574f97113bb68518a226d5cd1f8c900",
+  "seconds": 0.015231399913318455
+}

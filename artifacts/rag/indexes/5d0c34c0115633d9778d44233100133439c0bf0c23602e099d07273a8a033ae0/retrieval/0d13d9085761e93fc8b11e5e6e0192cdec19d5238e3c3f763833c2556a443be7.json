@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5af2c49bd66c446d003360bfa81a8f25873945778b1aa1d7dd5edcf6e0ee38ea",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 88002,
+      "end": 91287,
+      "text": "the European Economic Community and left the European Free Trade Association which had been founded by Portugal and its partners in 1960. The country joined the euro in 1999. The Portuguese Empire ended de facto in 1999 when Macau was returned to China, and de jure in 2002 when East Timor became independent.\nSocio-economic evolution\n[edit]\nEconomic development was one of the major objectives of the Carnation Revolution and it was widely perceived that the new democracy would have the same unfortunate fate of the previous democratic regimes in Portugal (Constitutional Monarchy and First Republic) if, like them, it failed to provide economic development and decent standards of living to its citizens.[168] Relative to Western Europe, Portugal remained stagnant (and thus poor and underdeveloped) for most of the Estado Novo regime (particularly in the first 30 years), but the modernization of the economy and development of the country still started in the last years of the regime, with a period of strong growth from 1961 to 1973. However, the gap between Portugal and most of Western Europe was still abysmal by the mid-1970s.[169] this was partly demonstrated by the diffusion of various consumer goods in households, which was lower in the late Seventies than in most Western European countries. In 1977, for example, only 37.3% of households had a car, 19% a washing machine, 37% a TV, 33% a still camera, and 45% a transistor radio.[170]\nOverall, the Third Republic gave continuity to the growth started in the 1960s and was marked by a major socio-economic development (particularly until the early 2000s).[169] GDP per capita rose from 50% of EC-12 average in 1970[171] to 70% in 2000,[171][169] which nonetheless represented an approach to the Western European standards of living without precedents in the previous centuries. Concurrent with the economic development, the Third Republic also witnessed major improvements in health, education, infrastructure, housing and welfare.[172][168] However, as of 2019, Portugal still has not converged with the most advanced economies of Central and Northern Europe, as the economy has been stagnant since the early 2000s.\nThe Portuguese economy declined in the centuries following the end of the Age of Discoveries[173] and neither the Constitutional Monarchy (1834–1910) nor the First Republic (1910–1926) were able to put the country in the path to industrialization and development. While António de Oliveira Salazar managed to discipline the Portuguese public finances in the 1930s, the first three decades of the Estado Novo regime were also marked by a relative stagnation and underdevelopment. While Western world enjoyed strong economic growth, Portugal remained behind.[174] As such, by 1960 the Portuguese GDP per capita was only 38% of the EC-12 average,[175] and Portugal was one of the most backward countries in Europe.[176] However, things started to change in the late Estado Novo: starting in the early 1960s, Portugal entered in a period of robust economic growth and structural modernization, owing to a liberalization of the economy and the rise of a new elite (which was developmental, technocratic and politically liberal).[177][178] As an expression of such economic opening, in 1960 Portugal was one",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5532788038253784,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "1801a414212048c5bff698a9e0e1a5b24d3ee17ea51d92173533f135c227fd56",
+  "seconds": 0.015469199977815151
+}

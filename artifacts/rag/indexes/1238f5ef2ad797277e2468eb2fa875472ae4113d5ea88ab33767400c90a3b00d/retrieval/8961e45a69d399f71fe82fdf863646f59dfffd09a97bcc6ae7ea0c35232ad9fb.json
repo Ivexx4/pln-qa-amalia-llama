@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Qual a importância da Associação Académica de Coimbra para a vida estudantil?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2e81a0e66f97f6cf17798f276fe44f7e0a287942877bbf78cc66278ed41e4f04",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 3706,
+      "end": 4009,
+      "text": "have just joined the Academy.\nIt all culminates in the Latada Parade, with the baptism on the banks of the Mondego and the Insignia Ceremony.\nPoster and programme of the Festa das Latas e Imposição de Insígnias, 10 to 16 November 1993.\nHistory and images: Associação Académica de Coimbra (academica.pt).",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.5459218621253967,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "1c9eb1e5b6a79a0d7a71ef3fda8d190966b0fe7a1801401daaa1bc4c3a773135",
+  "seconds": 0.03750209999270737
+}

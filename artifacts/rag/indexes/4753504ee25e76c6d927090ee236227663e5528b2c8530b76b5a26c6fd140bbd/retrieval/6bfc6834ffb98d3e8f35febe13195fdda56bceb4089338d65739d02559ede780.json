@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é a região de Portugal Continental com maior precipitação média anual?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b936cce9375692ad193f3c22eed582e4873c56427293029a1b94bf2088e5cc73",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 12438,
+      "end": 13912,
+      "text": "an apparent heat burst (see the Highest temperature recorded on Earth). Such temperatures are not validated since these were measured in enclosures that were much more susceptible to solar radiation and/or in enclosed gardens which tend to heat up a lot more than in the open where temperatures should be measured. There are also records of −17.5 °C (0.5 °F) from a Polytechnic Institute in Bragança, and below −20 °C (−4.0 °F) in Serra da Estrela, which have no official value since they were not recorded by IPMA.\nThe annual average rainfall in continental Portugal varies from around 3,000 mm (118.1 in) in a few mountain tops in the north at Peneda-Gerês National Park to around 450 mm (17.7 in) in inland parts of Alentejo. In Macaronesia however, Pico Island holds the record with upwards of 5,000 mm (196.9 in) in the higher altitudes and the Savage Islands around 200 mm (7.9 in). Portugal as a whole is amongst the sunniest areas in Europe, with around 2300–3200 hours of sunshine a year, an average of 4-6h in winter and 10-12h in the summer. The sea surface temperature is higher in the south coast where it varies from 15.5–16 °C (59.9–60.8 °F) in January to 21–23 °C (69.8–73.4 °F) in August, occasionally reaching 25 °C (77 °F); on the west coast the sea surface temperature is around 14–16 °C (57.2–60.8 °F) in winter and 18–20 °C (64–68 °F) in the summer.[18]\n| Climate data for Continental Portugal, 1991-2020 normals, 2003-present extremes |  |  |  |  |  |",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.6172122955322266,
+      "rank": 1
+    },
+    {
+      "id": "ebfaef201759a8d2c3a0988ec2a28a641d3d69b2f76c24b67f7ebece550cae09",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 14793,
+      "end": 16124,
+      "text": "| 11.2 (52.2) | 14.0 (57.2) | 15.8 (60.4) | 15.9 (60.6) | 14.2 (57.6) | 11.6 (52.9) | 7.9 (46.2) | 5.6 (42.1) | 10.2 (50.3) |\n| Record low °C (°F) | −10.2 (13.6) | −10.2 (13.6) | −12.9 (8.8) | −4.8 (23.4) | −2.2 (28.0) | −0.9 (30.4) | 1.5 (34.7) | 2.7 (36.9) | −0.8 (30.6) | −3.1 (26.4) | −10.9 (12.4) | −9.0 (15.8) | −12.9 (8.8) |\n| Average precipitation mm (inches) | 105.0 (4.13) | 73.4 (2.89) | 77.5 (3.05) | 75.5 (2.97) | 61.9 (2.44) | 21.3 (0.84) | 9.9 (0.39) | 13.6 (0.54) | 42.6 (1.68) | 109.2 (4.30) | 114.1 (4.49) | 115.5 (4.55) | 819.5 (32.27) |\n| Average relative humidity (%) | 85 | 82 | 79 | 76 | 72 | 65 | 57 | 56 | 63 | 76 | 83 | 85 | 73 |\n| Source: IPMA,[19][20] Portal do Clima (Humidity 1971-2000)[21] |  |  |  |  |  |  |  |  |  |  |  |  |  |\nClimate change\n[edit]\nClimate change in Portugal is causing rising temperatures and longer-lasting heat waves, decreases in average rainfall and increases in the number of extremely rainy days (causing droughts and floods), and rising sea levels which will threaten the country's many coastal populations.[22][23] Portugal is among the countries worst affected by wild fires.[24][23]\nIn 2023 Portugal emitted around 339 million tonnes of greenhouse gases (about 5 tonnes per person), equivalent to around 1% of global total emissions.[25] As a EU member state, Portugal",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5958178043365479,
+      "rank": 2
+    },
+    {
+      "id": "fc8aa1f0a6791b30e304bbb62fd31ab4d0ef2e72496ca04c57945cbe36b13bc9",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7004,
+      "end": 8554,
+      "text": "three main river systems drain the differing geomorphological terrains:[4]\n- the Northern Meseta (with a mean altitude of 800 metres (2,600 ft)) is drained by the Douro River (running east to west);\n- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela (the highest mountains in mainland Portugal at 1,993 m). A full list of rivers is available in List of rivers of Portugal.\nNo large natural lakes exist in Continental Portugal, and the largest inland water surfaces are dam-originated reservoirs, such as the Alqueva Reservoir, which is the largest artificial lake in Europe, with 83 kilometers in length and 250 square kilometres in area.[15] However, there are several small freshwater lakes in Portugal, the most notable of which are located in Serra da Estrela, Lake Comprida (Lagoa Comprida) and Lake Escura (Lagoa Escura), which were formed from",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5879045724868774,
+      "rank": 3
+    },
+    {
+      "id": "35bd179ea2b3c90f2ec3d7eeed33a165ebdc9f02997f6ae70a1bd2ddc29dae89",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 17049,
+      "end": 18208,
+      "text": "|  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |\n| Average ultraviolet index | 2 | 3 | 5 | 7 | 8 | 9 | 9 | 8 | 7 | 5 | 3 | 2 | 6 |\n| Source: weather-atlas[32] |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Climate data for Madeira |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |\n| Average ultraviolet index | 3 | 5 | 6 | 8 | 9 | 10 | 10 | 10 | 8 | 6 | 4 | 3 | 7 |\n| Source: weather-atlas[33] |  |  |  |  |  |  |  |  |  |  |  |  |  |\nForest\n[edit]\nIn 2017, the area occupied by forest in mainland Portugal was 39.0% (3,472,459 hectares).[34]\nPortugal has one of the largest forested areas in Europe (35.8%).[35]\nAbout 85% of Portugal's forest is privately owned, only 3% belongs to the Portuguese state, and the remaining 12% are communal lands belonging to local communities.[36]\nSpecies distribution\n[edit]\n| Forest in mainland Portugal (2001)[37] |  |  |\n|---|---|---|\n| Forest species | % forest area |",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5455080270767212,
+      "rank": 4
+    },
+    {
+      "id": "6df76a0fa875c07f605f887bd6f8f5a7fadd0d520e2a224dd1607ce75cc76b9a",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 0,
+      "end": 1477,
+      "text": "Geography of Portugal\n| Geography of Portugal |  |\n|---|---|\n| Continent | Europe |\n|---|---|\n| Region | Southern Europe North Africa Iberian Peninsula Macaronesia |\n| Coordinates | 39°22′13.65″N 8°8′25.13″W / 39.3704583°N 8.1403139°W |\n| Area | Ranked 109th |\n| • Total | 92,391 km2 (35,672 sq mi) |\n| • Land | 9% |\n| • Water | .45% |\n| Coastline | 1,794 km (1,115 mi) |\n| Borders | Total land borders: Portugal-Spain border (1214 km) |\n| Highest point | Mount Pico (Azores) 2,351 m (7,713 ft) Torre (Iberian Peninsula) 1,993 m (6,539 ft) |\n| Lowest point | Sea level (Atlantic Ocean) |\n| Longest river | Tagus (275 km within Portugal) |\n| Largest lake | Lake Alqueva |\n| Exclusive economic zone | 1,727,408 km2 (666,956 mi2) |\nPortugal is a coastal nation in western Europe, located at the western end of the Iberian Peninsula, bordering Spain (on its northern and eastern frontiers: a total of 1,215 kilometres (755 mi)). The Portuguese territory also includes a series of archipelagos in the Atlantic Ocean (the Azores and Madeira), which are strategic islands along the North Atlantic. The extreme south is not too far from the Strait of Gibraltar, leading to the Mediterranean Sea. In total, the country occupies an area of 92,090 square kilometres (35,560 sq mi) of which 91,470 square kilometres (35,320 sq mi) is land and 620 square kilometres (240 sq mi) water.[2]\nDespite these definitions, the Portugal-Spain border remains an unresolved territorial dispute between",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5425387620925903,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "e43a5aecd3bae63ac9111d2719abd92da04eefd32c2abf4649ec98d020743d58",
+  "seconds": 0.018691500066779554
+}

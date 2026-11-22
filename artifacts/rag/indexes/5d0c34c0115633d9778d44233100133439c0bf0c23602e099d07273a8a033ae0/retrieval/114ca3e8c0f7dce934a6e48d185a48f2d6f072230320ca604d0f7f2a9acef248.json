@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "O que significa a sigla LFP, nas baterias dos carros elétricos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5327ef43e7f2fcf7e639615e15d1ef7ba866b956dd1471f4029416a1036aa708",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66549,
+      "end": 69658,
+      "text": "LPI Hybrid, which is the first mass production hybrid electric vehicle to run on liquefied petroleum gas (LPG).[75]\nHydrogen\n[edit]\nHydrogen can be used in cars in two ways: a source of combustible heat, or a source of electrons for an electric motor. The burning of hydrogen is not being developed in practical terms; it is the hydrogen fuel-cell electric vehicle (HFEV) which is garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction to the ionized water molecule.\nAn HFEV is an all-electric car featuring an open-source battery in the form of a hydrogen tank and the atmosphere. HFEVs may also comprise closed-cell batteries for the purpose of power storage from regenerative braking, but this does not change the source of the motivation. It implies the HFEV is an electric car with two types of batteries. Since HFEVs are purely electric, and do not contain any type of heat engine, they are not hybrids.\nSolar power\n[edit]\nSome vehicles like mostly cars and occasionally other vehicles combine the solar photovoltaic cell propulsion system with an electric battery that is charged by the solar panel or sometimes like plug-in hybrid vehicles can also be charged from the power grid. These types of vehicles are technically hybrids, although they consist of two types of cells, since both of them use different fuels. The advantage of combining the two systems is that the vehicle can function with the battery if there is no sunlight and also reduces the risk of getting stuck on the road in case of a battery depletion since the solar panels charge the battery simultaneously.\nBio-fuels\n[edit]\nHybrid vehicles might use an internal combustion engine running on biofuels, such as a flexible-fuel engine running on ethanol or engines running on biodiesel. In 2007 Ford produced 20 demonstration Escape Hybrid E85s for real-world testing in fleets in the U.S.[236][237] Also as a demonstration project, Ford delivered in 2008 the first flexible-fuel plug-in hybrid SUV to the U.S. Department of Energy (DOE), a Ford Escape Plug-in Hybrid, capable of running on petrol or E85.[238]\nThe Chevrolet Volt plug-in hybrid electric vehicle would be the first commercially available flex-fuel plug-in hybrid capable of adapting the propulsion to the biofuels used in several world markets such as the ethanol blend E85 in the U.S., or E100 in Brazil, or biodiesel in Sweden.[239][240] The Volt will be",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5154155492782593,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "0970d5593379a9b9f9e284d0e61cfe3932417aa8a298bb58e8692446293b58cd",
+  "seconds": 0.010748600005172193
+}

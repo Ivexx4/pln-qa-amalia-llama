@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual o animal com maior esperança de vida?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "69854ad1a1937c4dcdc751afa5702588835b6987cbdf6a777e7e91f0c6addc6e",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 9179,
+      "end": 12621,
+      "text": "other biological processes such as locomotion.[47][48] Of the 550 gigatons of carbon biomass on Earth, animals account for 2 gigatons.[49] Some benthic animals living close to hydrothermal vents and cold seeps on the dark sea floor consume organic matter produced through chemosynthesis (via oxidising inorganic compounds such as hydrogen sulfide) by archaea and bacteria.[50]\nAnimals originated in the ocean; all extant animal phyla, except for Micrognathozoa and Onychophora, feature at least some marine species. However, several lineages of arthropods begun to colonise land around the same time as land plants, between 510 and 471 million years ago, during the Late Cambrian or Early Ordovician periods.[51] Vertebrates such as the lobe-finned fish Tiktaalik started to move on to land in the late Devonian, about 375 million years ago.[52][53]\nAnimals occupy virtually all of earth's habitats and microhabitats, with faunas adapted to salt water, hydrothermal vents, fresh water, hot springs, swamps, forests, pastures, deserts, air, and the interiors of other organisms.[54] Animals are however not particularly heat tolerant; very few of them can survive at constant temperatures above 50 °C (122 °F)[55] or in the most extreme cold deserts of continental Antarctica.[56]\nThe collective global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62] and one of the smallest species (Myxobolus szekeli) is no more than 8.5 μm when fully grown.[63]\n- The blue whale is the largest animal that has ever lived; it can be up to 33.6 metres (110 ft) long.\nNumbers and habitats of major phyla\nThe following table lists estimated numbers of described extant species for the major animal phyla,[64] along with their principal habitats (terrestrial, fresh water,[65] and marine),[66] and free-living or parasitic ways of life.[67] Species estimates shown here are based on numbers described scientifically; much larger estimates have been calculated based on various means of prediction, and these can vary wildly. For instance, around 25,000–27,000 species of nematodes have been described, while published estimates of the total number of nematode species include 10,000–20,000; 500,000; 10 million; and 100 million.[68] Using patterns within the taxonomic hierarchy, the total number of animal species—including those not yet described—was calculated to be about 7.77 million in 2011.[69][70][a]\n| Phylum | Example | Species | Land | Sea | Freshwater | Free-living | Parasitic |\n|---|---|---|---|---|---|---|---|\n| Arthropoda |  | 1,257,000[64] | Yes 1,000,000 (insects)[72] | Yes >40,000 (Malac- ostraca)[73] | Yes 94,000[65] |",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5600454807281494,
+      "rank": 1
+    },
+    {
+      "id": "d0e8aced5f8c789f39997c2050023f83711cbab4ae28e09b533b3b117bff5904",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 3316,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members have a bilaterally symmetric and significantly cephalised body plan, and the vast majority of bilaterians belong to two large clades: the protostomes, which include organisms such as arthropods, molluscs, flatworms, annelids and nematodes; and the deuterostomes, which include echinoderms, hemichordates and chordates, the last of which contains the vertebrates. The much smaller basal phylum Xenacoelomorpha have an uncertain position within Bilateria.\nAnimals are first represented in the fossil record in the Ediacaran period, with most modern animal phyla appearing as marine species in the Cambrian explosion, which began around 539 million years ago (Mya), and most classes during the Ordovician radiation 485.4 Mya. Common to all living animals, 6,331 groups of genes have been identified that may have arisen from a single common ancestor that lived about 650 Mya during the Cryogenian period.\nHistorically, Aristotle divided animals into those with blood and those without. Carl Linnaeus created the first hierarchical biological classification for animals in 1758 with his Systema Naturae, which Jean-Baptiste Lamarck expanded into 14 phyla by 1809. In 1874, Ernst Haeckel divided the animal kingdom into the multicellular Metazoa (now synonymous with Animalia) and the Protozoa, single-celled organisms no longer considered animals. In modern times, the biological classification of animals relies on advanced techniques, such as molecular phylogenetics, which are effective at demonstrating the evolutionary relationships between taxa.\nHumans make use of many other animal species for food (including meat, eggs, and dairy products), for materials (such as leather, fur, and wool), as pets and as working animals for transportation, and services. Dogs, the",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5544641017913818,
+      "rank": 2
+    },
+    {
+      "id": "19a260164b442cbd43d06eefbe91167f25185e98fab6b9d6b940cd11c50db27e",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 30051,
+      "end": 33410,
+      "text": "chase down and retrieve animals,[187] and birds of prey to catch birds and mammals,[188] while tethered cormorants have been used to catch fish.[189] Poison dart frogs have been used to poison the tips of blowpipe darts.[190][191] A wide variety of animals are kept as pets, from invertebrates such as tarantulas, octopuses, and praying mantises,[192] reptiles such as snakes and chameleons,[193] and birds including canaries, parakeets, and parrots[194] all finding a place. However, the most kept pet species are mammals, namely dogs, cats, and rabbits.[195][196][197] There is a tension between the role of animals as companions to humans, and their existence as individuals with rights of their own.[198]\nA wide variety of terrestrial and aquatic animals are hunted for sport.[199]\nSymbolic uses\nThe signs of the Western and Chinese zodiacs are based on animals.[200][201] In China and Japan, the butterfly has been seen as the personification of a person's soul,[202] and in classical representation the butterfly is also the symbol of the soul.[203][204]\nAnimals have been the subjects of art from the earliest times, both historical, as in ancient Egypt, and prehistoric, as in the cave paintings at Lascaux. Major animal paintings include Albrecht Dürer's 1515 The Rhinoceros, and George Stubbs's c. 1762 horse portrait Whistlejacket.[205] Insects, birds and mammals play roles in literature and film,[206] such as in giant bug movies.[207][208][209]\nAnimals including insects[202] and mammals[210] feature in mythology and religion. The scarab beetle was sacred in ancient Egypt,[211] and the cow is sacred in Hinduism.[212] Among other mammals, deer,[210] horses,[213] lions,[214] bats,[215] bears,[216] and wolves[217] are the subjects of myths and worship.\nSee also\n- Animal coloration – General appearance of an animal\n- Ethology – Study of animal behaviour\n- Lists of organisms by population\n- World Animal Day – Observed on 4 October\nNotes\n- ↑ The application of DNA barcoding to taxonomy further complicates this; a 2016 barcoding analysis estimated a total count of nearly 100,000 insect species for Canada alone, and extrapolated that the global insect fauna must be in excess of 10 million species, of which nearly 2 million are in a single fly family known as gall midges (Cecidomyiidae).[71]\n- ↑ Not including parasitoids.[67]\n- ↑ Compare File:Annelid redone w white background.svg for a more specific and detailed model of a particular phylum with this general body plan.\n- ↑ In his History of Animals and Parts of Animals.\n- ↑ The French prefix une espèce de is pejorative.[159]\nReferences\n- ↑ de Queiroz, Kevin; Cantino, Philip; Gauthier, Jacques, eds. (2020). \"Metazoa E. Haeckel 1874 [J. R. Garey and K. M. Halanych], converted clade name\". Phylonyms: A Companion to the PhyloCode (1st ed.). CRC Press. p. 1352. doi:10.1201/9780429446276. ISBN 978-0-429-44627-6. S2CID 242704712.\n- ↑ \"animalia\". Merriam-Webster.com Dictionary. Merriam-Webster. OCLC 1032680871. Retrieved 12 May 2024.\n- ↑ Cresswell, Julia (2010). \"Animal\". The Oxford Dictionary of Word Origins (2nd ed.). New York: Oxford University Press. ISBN 978-0-19-954793-7. 'having the breath of life', from anima 'air, breath, life'.\n- ↑ \"Animal\". The American Heritage Dictionary (4th ed.). Houghton Mifflin. 2006.\n- ↑ \"Animal\". English Oxford Living Dictionaries. Archived",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5412184596061707,
+      "rank": 3
+    },
+    {
+      "id": "938b608bc170c4eeef68d91a420201962443847732d568e66689b465b76cbe02",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 0,
+      "end": 2879,
+      "text": "Hope the blue whale: How the largest animal in the world came to the Natural History Museum\nBy James Ashworth, Josh Davis and Katie Pavid\nEvery visitor coming through our main doors is greeted with the sight of Hope the blue whale diving down towards them. It’s been this way since 2017. But Hope’s tale begins long ago, far beyond these walls.\nDiscover how science and storytelling have revealed more about Hope’s life and how she ended up as the largest of our more than 80 million specimens.\nSome stories are bigger than others – and there’s nothing bigger than a blue whale!\nOn the morning of 25 March 1891, a blue whale migrating up the east coast of Ireland was caught out by the low tide and stranded on a sandbar near the harbour town of Wexford.\nThe locals rushed down to the beach, taking great interest in the 25.2-metre-long leviathan. The whale wasn’t yet fully grown, but unfortunately its youth wasn’t enough to help it escape the shallows.\nAfter two days on the sandbar, a lifeboat pilot named Ned Wickham finally put the poor animal out of its misery. Its body was then auctioned off and processed, until all that was left was a 4.5-tonne skeleton.\nWe purchased the skeleton, which we’ve since named Hope the whale, and it arrived in South Kensington a year later. For almost 130 years, that was everything we knew about this blue whale’s life.\nThat was until 2017 when, as part of a project to display Hope in Hintze Hall new research revealed previously unexplored chapters of her life. From the memories of the Wickham family to cutting-edge science, we’re now able to tell Hope’s story in greater detail than ever before.\nHope’s story begins out in the open waters of the Atlantic Ocean. As a newborn calf, she would already have weighed about 2.7 tonnes – that’s around the same as a hippo!\nThought to have been around 15 years old at the time of her death, Hope was likely born sometime around 1876. This was the same year that the first telephone call was made, Heinz ketchup was first sold and Mark Twain’s The Adventures of Tom Sawyer was first published.\nThe years that followed Hope’s birth are still a mystery, and we’re only able to pick up her story again at the age of eight. This is because scientists were able to use her baleen to investigate the last seven years of her life.\nBaleen are the long, flexible plates inside the mouths of blue whales that they use to filter feed krill out of seawater. They’re made of keratin, the same material that makes up our own hair and fingernails.\nDr Natalie Cooper, one of our scientists who studied Hope’s hidden history, says that baleen incorporates certain molecules as the whale grows, preserving a biological record of its life.\n“The nice thing about keratin is that once it’s laid down, it doesn’t change,” says Natalie.\n“Bones and blood will turn over in the body and be replaced, but once keratin",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.5323147177696228,
+      "rank": 4
+    },
+    {
+      "id": "c751fc8170bb505ab60996f963213d94e37b5b8a4224fa1c2282165740afdd65",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 42479,
+      "end": 45759,
+      "text": "Bibcode:2025PNAS..12215104H. doi:10.1073/pnas.2415104122. PMC 11874378. PMID 39964729.\n- 1 2 3 Wood, Gerald (1983). The Guinness Book of Animal Facts and Feats. Enfield, Middlesex: Guinness Superlatives. ISBN 978-0-85112-235-9.\n- ↑ Davies, Ella (20 April 2016). \"The longest animal alive may be one you never thought of\". BBC Earth. Archived from the original on 19 March 2018. Retrieved 1 March 2018.\n- ↑ Mazzetta, Gerardo V.; Christiansen, Per; Fariña, Richard A. (2004). \"Giants and Bizarres: Body Size of Some Southern South American Cretaceous Dinosaurs\". Historical Biology. 16 (2–4): 71–83. Bibcode:2004HBio...16...71M. doi:10.1080/08912960410001715132. S2CID 56028251.\n- ↑ Curtice, Brian (2020). Dinosaur Systematics, Diversity, & Biology (PDF). Society of Vertebrate Paleontology. p. 92. Archived (PDF) from the original on 19 October 2021. Retrieved 30 December 2022.\n- ↑ Fiala, Ivan (10 July 2008). \"Myxozoa\". Tree of Life Web Project. Archived from the original on 1 March 2018. Retrieved 4 March 2018.\n- ↑ Kaur, H.; Singh, R. (2011). \"Two new species of Myxobolus (Myxozoa: Myxosporea: Bivalvulida) infecting an Indian major carp and a cat fish in wetlands of Punjab, India\". Journal of Parasitic Diseases. 35 (2): 169–176. doi:10.1007/s12639-011-0061-4. PMC 3235390. PMID 23024499.\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Zhang, Zhi-Qiang (30 August 2013). \"Animal biodiversity: An update of classification and diversity in 2013\". Zootaxa. 3703 (1). Magnolia Press: 5. doi:10.11646/zootaxa.3703.1.3. Archived from the original on 24 April 2019. Retrieved 2 March 2018.\n- 1 2 3 4 5 6 7 8 9 10 Balian, E. V.; Lévêque, C.; Segers, H.; Martens, K. (2008). Freshwater Animal Diversity Assessment. Springer. p. 628. ISBN 978-1-4020-8259-7.\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Hogenboom, Melissa. \"There are only 35 kinds of animal and most are really weird\". BBC Earth. Archived from the original on 10 August 2018. Retrieved 2 March 2018.\n- 1 2 3 4 5 6 7 8 Poulin, Robert (2007). Evolutionary Ecology of Parasites. Princeton University Press. p. 6. ISBN 978-0-691-12085-0.\n- 1 2 3 4 Felder, Darryl L.; Camp, David K. (2009). Gulf of Mexico Origin, Waters, and Biota: Biodiversity. Texas A&M University Press. p. 1111. ISBN 978-1-60344-269-5.\n- ↑ \"How many species on Earth? About 8.7 million, new estimate says\". 24 August 2011. Archived from the original on 1 July 2018. Retrieved 2 March 2018.\n- ↑ Mora, Camilo; Tittensor, Derek P.; Adl, Sina; Simpson, Alastair G. B.; Worm, Boris (23 August 2011). Mace, Georgina M. (ed.). \"How Many Species Are There on Earth and in the Ocean?\". PLOS Biology. 9 (8) e1001127. doi:10.1371/journal.pbio.1001127. PMC 3160336. PMID 21886479.\n- ↑ Hebert, Paul D. N.; Ratnasingham, Sujeevan; Zakharov, Evgeny V.; Telfer, Angela C.; Levesque-Beaudin, Valerie; et al. (1 August 2016). \"Counting animal species with DNA barcodes: Canadian insects\". Philosophical Transactions of the Royal Society B: Biological Sciences. 371 (1702) 20150333. doi:10.1098/rstb.2015.0333. PMC 4971185. PMID 27481785.\n- ↑ Stork, Nigel E. (January 2018). \"How Many Species of Insects and Other Terrestrial Arthropods Are There on Earth?\". Annual Review of Entomology. 63 (1): 31–45. doi:10.1146/annurev-ento-020117-043348. PMID 28938083. S2CID 23755007. Stork notes that",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5311288237571716,
+      "rank": 5
+    },
+    {
+      "id": "735344d73419375e70f1a3123115c9998b9e6616a65129e6e966486552017844",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 5947,
+      "end": 9620,
+      "text": "Reproduction\nNearly all animals make use of some form of sexual reproduction.[25] They produce haploid gametes by meiosis; the smaller, motile gametes are spermatozoa and the larger, non-motile gametes are ova.[26] These fuse to form zygotes,[27] which develop via mitosis into a hollow sphere, called a blastula. In sponges, blastula larvae swim to a new location, attach to the seabed, and develop into a new sponge.[28] In most other groups, the blastula undergoes more complicated rearrangement.[29] It first invaginates to form a gastrula with a digestive chamber and two separate germ layers, an external ectoderm and an internal endoderm.[30] In most cases, a third germ layer, the mesoderm, also develops between them.[31] These germ layers then differentiate to form tissues and organs.[32]\nRepeated instances of mating with a close relative during sexual reproduction generally leads to inbreeding depression within a population due to the increased prevalence of harmful recessive traits.[33][34] Animals have evolved numerous mechanisms for avoiding close inbreeding.[35]\nSome animals are capable of asexual reproduction, which often results in a genetic clone of the parent. This may take place through fragmentation; budding, such as in Hydra and other cnidarians; or parthenogenesis, where fertile eggs are produced without mating, such as in aphids.[36][37]\nEcology\nAnimals are categorised into ecological groups depending on their trophic levels and how they consume organic material. Such groupings include carnivores (further divided into subcategories such as piscivores, insectivores, ovivores, etc.), herbivores (subcategorised into folivores, graminivores, frugivores, granivores, nectarivores, algivores, etc.), omnivores, fungivores, scavengers/detritivores,[38] and parasites.[39]\nInteractions between animals of each biome form complex food webs within that ecosystem. In carnivorous or omnivorous species, predation is a consumer–resource interaction where the predator feeds on another organism, its prey,[40] who often evolves anti-predator adaptations to avoid being fed upon. Selective pressures imposed on one another lead to an evolutionary arms race between predator and prey, resulting in various antagonistic/competitive coevolutions.[41][42] Almost all multicellular predators are animals.[43] Some consumers use multiple methods; for example, in parasitoid wasps, the larvae feed on the hosts' living tissues, killing them in the process,[44] but the adults primarily consume nectar from flowers.[45] Other animals may have very specific feeding behaviours, such as hawksbill sea turtles which mainly eat sponges.[46]\nMost animals rely on biomass and bioenergy produced by plants and phytoplanktons (collectively called producers) through photosynthesis. Herbivores, as primary consumers, eat the plant material directly to digest and absorb the nutrients, while carnivores and other animals on higher trophic levels indirectly acquire the nutrients by eating the herbivores or other animals that have eaten the herbivores. Animals oxidise carbohydrates, lipids, proteins and other biomolecules in cellular respiration, which allows the animal to grow and to sustain basal metabolism and fuel other biological processes such as locomotion.[47][48] Of the 550 gigatons of carbon biomass on Earth, animals account for 2 gigatons.[49] Some benthic animals living close to hydrothermal vents and cold seeps on the dark sea floor consume organic matter produced through chemosynthesis (via oxidising inorganic compounds such as hydrogen sulfide) by archaea and bacteria.[50]\nAnimals originated in the ocean; all extant animal phyla, except",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5178292989730835,
+      "rank": 6
+    },
+    {
+      "id": "d3c8ed453838453eaa5a619c1aa81d3f4d8e981d38c83c36f18ec1a01298c605",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 2872,
+      "end": 6353,
+      "text": "considered animals. In modern times, the biological classification of animals relies on advanced techniques, such as molecular phylogenetics, which are effective at demonstrating the evolutionary relationships between taxa.\nHumans make use of many other animal species for food (including meat, eggs, and dairy products), for materials (such as leather, fur, and wool), as pets and as working animals for transportation, and services. Dogs, the first domesticated animal, have been used in hunting, in security and in warfare, as have horses, pigeons and birds of prey; while other terrestrial and aquatic animals are hunted for sports, trophies or profits. Non-human animals are also an important element of human culture, having appeared in cave arts and totems since the earliest times, and are frequently featured in mythology, religion, arts, literature, heraldry, politics, and sports.\nEtymology\nThe word animal comes from the Latin noun animal of the same meaning, which is itself derived from Latin animalis 'having breath or soul'.[3] The biological definition includes all members of the kingdom Animalia.[4] In colloquial usage, the term animal is often used to refer only to nonhuman animals.[5][6][7][8] The term metazoa is derived from Ancient Greek μετα meta 'after' (in biology, the prefix meta- stands for 'later') and ζῷᾰ zōia 'animals', plural of ζῷον zōion 'animal'.[9] A metazoan is any member of the group Metazoa.[10]\nCharacteristics\nAnimals have several characteristics that they share with other living things. Animals are eukaryotic, multicellular, and aerobic, as are plants and fungi.[11] Unlike plants and algae, which produce their own food,[12] animals cannot produce their own food,[13][14] a feature they share with fungi. Animals ingest organic material and digest it internally.[15]\nStructural features\nAnimals have structural characteristics that set them apart from all other living things, such as cells being surrounded by an extracellular matrix[16] composed of collagen[17] and elastic glycoproteins,[16][17] motility to spontaneously move their bodies during at least part of their life cycle,[18] and a blastula stage during embryonic development.[19]\nTypically, there is an internal digestive chamber with either one opening (in Ctenophora, Cnidaria, and flatworms) or two openings (in most bilaterians).[20]\nDevelopment\nDevelopment in Bilateria and Cnidaria is controlled by Hox genes, which signal the times and places to develop structures such as body segments and limbs.[21][22]\nDuring development, the animal extracellular matrix forms a relatively flexible framework upon which cells can move about and be reorganised into specialised tissues and organs, making the formation of complex structures possible, and allowing cells to be differentiated.[19] The extracellular matrix may be calcified, forming structures such as shells, bones, and spicules.[23] In contrast, the cells of other multicellular organisms (primarily algae, plants, and fungi) are held in place by cell walls, and so develop by progressive growth.[24]\nReproduction\nNearly all animals make use of some form of sexual reproduction.[25] They produce haploid gametes by meiosis; the smaller, motile gametes are spermatozoa and the larger, non-motile gametes are ova.[26] These fuse to form zygotes,[27] which develop via mitosis into a hollow sphere, called a blastula. In sponges, blastula larvae swim to a new location, attach to the seabed, and develop into a",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5168993473052979,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2b4b20b250bd8faf8135998488511db29e6244be3bf1ac715bfc0b34baf8f13b",
+  "seconds": 0.04277860000729561
+}

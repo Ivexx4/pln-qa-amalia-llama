@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "question": "Em que cidade nasceu Henri Matisse?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a8fc3fe82eef2bf23c4db20a3d7908e0ea8371dfb31a83c0b2b1e4b29426165b",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 63586,
+      "end": 65299,
+      "text": "- Winslow Homer 1899\n- Paul Cézanne 1906\n20th-century modern and contemporary\n[edit]\nPioneers of the 20th century\n[edit]\nPainters such as Van Gogh, Cézanne, Gauguin, and Seurat was essential for the development of modern art. At the beginning of the 20th century Henri Matisse and several other young artists including the pre-cubist Georges Braque, André Derain, Raoul Dufy and Maurice de Vlaminck revolutionized the Paris art world with \"wild\", multi-colored, expressive, landscapes and figure paintings that the critics called Fauvism. Henri Matisse's second version of The Dance signifies a key point in his career and in the development of modern painting.[63] It reflects Matisse's incipient fascination with primitive art: the intense warm colors against the cool blue-green background and the rhythmical succession of dancing nudes convey the feelings of emotional liberation and hedonism. Pablo Picasso made his first cubist paintings based on Cézanne's idea that all depiction of nature can be reduced to three solids: cube, sphere and cone. With the painting Les Demoiselles d'Avignon 1907, Picasso dramatically created a new and radical picture depicting a raw and primitive brothel scene with five prostitutes, violently painted women, reminiscent of African tribal masks and his own new Cubist inventions. analytic Cubism was jointly developed by Pablo Picasso and Georges Braque, exemplified by Violin and Candlestick, Paris, from about 1908 through 1912. Analytic cubism, the first clear manifestation of cubism, was followed by synthetic cubism, practised by Braque, Picasso, Fernand Léger, Juan Gris, Albert Gleizes, Marcel Duchamp and countless other artists into the 1920s. Synthetic cubism is",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.47139090299606323,
+      "rank": 1
+    },
+    {
+      "id": "33a56c80b23110a3622b3c91cc712ea6d74b2a1e520c49f146f125beae734e47",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 1619,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4599772095680237,
+      "rank": 2
+    },
+    {
+      "id": "ba2aec9d4e97dccde92a97f4329002200894d264cf06d9044cda2b675b7a8279",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 0,
+      "end": 1670,
+      "text": "Immanuel Kant\nImmanuel Kant (1724–1804) is the central figure in modern philosophy. He synthesized early modern rationalism and empiricism, set the terms for much of nineteenth and twentieth century philosophy, and continues to exercise a significant influence today in metaphysics, epistemology, ethics, political philosophy, aesthetics, and other fields. The fundamental idea of Kant’s “critical philosophy” – especially in his three Critiques: the Critique of Pure Reason (1781, 1787), the Critique of Practical Reason (1788), and the Critique of the Power of Judgment (1790) – is human autonomy. He argues that the human understanding is the source of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore, scientific knowledge, morality, and religious belief are mutually consistent and secure because they all rest on the same foundation of human autonomy, which is also the final end of nature according to the teleological worldview of reflecting judgment that Kant introduces to unify the theoretical and practical parts of his philosophical system.\n1. Life and works\nImmanuel Kant was born April 22, 1724 in Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.45542120933532715,
+      "rank": 3
+    },
+    {
+      "id": "b9f559bd7f9efa90dafb6e33edb21cabf661cec7b14a962f0f40e6917ed95dba",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 1453,
+      "end": 3131,
+      "text": "its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan university town.[1]\nKant was born into an artisan family of modest means. His father was a master harness maker, and his mother was the daughter of a harness maker, though she was better educated than most women of her social class. Kant’s family was never destitute, but his father’s trade was in decline during Kant’s youth and his parents at times had to rely on extended family for financial support.\nKant’s parents were Pietist and he attended a Pietist school, the Collegium Fridericianum, from ages eight through fifteen. Pietism was an evangelical Lutheran movement that emphasized conversion, reliance on divine grace, the experience of religious emotions, and personal devotion involving regular Bible study, prayer, and introspection. Kant reacted strongly against the forced soul-searching to which he was subjected at the Collegium Fridericianum, in response to which he sought refuge in the Latin classics, which were central to the school’s curriculum. Later the mature Kant’s emphasis on reason and autonomy, rather than emotion and dependence on either authority or grace, may in part reflect his youthful reaction against Pietism. But although the young Kant loathed his Pietist schooling, he had deep respect and admiration for his parents, especially his mother, whose “genuine religiosity” he described as “not at all enthusiastic.” According to his biographer, Manfred Kuehn, Kant’s parents probably influenced him much less through their",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4543503522872925,
+      "rank": 4
+    },
+    {
+      "id": "5d646f0e0c5bb1d5c79de89cab33b497a1acb005c589daf74ab066e53b1bb1fb",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 50340,
+      "end": 52073,
+      "text": "in the Gulf Coast area, but now occur in many states.[127] Customs originated in the onetime French colonial capitals of Mobile (now in Alabama), New Orleans (Louisiana), and Biloxi (Mississippi), all of which have celebrated for many years with street parades and masquerade balls. Other major American cities with celebrations include Washington, D.C.;[128] St. Louis, Missouri;[129] San Francisco[130] and San Diego,[131] California; Galveston, Texas;[132] and Pensacola,[133] Tampa,[134]Orlando,[135] and Miami[136] in Florida.\nThe most widely known, elaborate, and popular U.S. events are in New Orleans, where krewes organize parades, balls, and other activities starting with Phunny Phorty Phellows streetcar parade on Twelfth Night and ending with the closing of Bourbon Street at midnight on Fat Tuesday.[137] It is often called \"the greatest free party on earth\".[138] Many other Louisiana cities such as Lake Charles, Baton Rouge, Shreveport, Lafayette, Mamou, Houma, and Thibodaux, most of which were under French control at one time or another, also hold Carnival celebrations.[139] On the prairie country northwest of Lafayette, Louisiana, the Cajuns celebrate the traditional Courir de Mardi Gras, which has its roots in celebrations from rural Medieval France.[140]\nIn Puerto Rico, the most popular festivals are the Carnaval de Loíza and Carnaval de Ponce. The Carnaval de Ponce (officially \"Carnaval Ponceño\") is celebrated annually in Ponce. The celebration lasts one week and ends on the day before Ash Wednesday. It is one of the oldest carnivals of the Western Hemisphere, dating to 1858.[141] Some authorities trace the Ponce Carnaval to the eighteenth century.[142][143]\nIn New York City, a Caribbean Carnival",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.45332443714141846,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "cf7085e71c7d1279a477365c766f8ae17816b481056ce6258f89b579a9d8bece",
+  "seconds": 0.015226699993945658
+}

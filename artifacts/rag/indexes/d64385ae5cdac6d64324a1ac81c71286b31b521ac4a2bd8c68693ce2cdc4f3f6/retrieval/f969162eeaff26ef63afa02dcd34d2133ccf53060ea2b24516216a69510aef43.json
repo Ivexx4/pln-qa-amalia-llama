@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "A que tipo de motor pertence o motor Wankel?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1ff2ed7bddb69975b32f553b9347091451c4c73df5000da8e7a15bfc6bbb9af1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13029,
+      "end": 13894,
+      "text": "a dynamo flywheel connected to an onboard battery. The dynamo and regenerative braking were used to charge the battery. Its electric starter was used 16 years before Cadillac's. The dynamo also provided ignition spark and powered the electric lamps. The Phaeton also had the first semi-automatic transmission (no manual clutch). The exhaust system was an integrated structural component of the vehicle. The Armstrong Phaeton's motor was too powerful; the torque damaged the carriage wheels repeatedly.[35]\nIn 1900, while employed at Lohner Coach Factory, Ferdinand Porsche developed the Mixte,[3][36] a 4WD series-hybrid version of \"System Lohner–Porsche\" electric carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5027490854263306,
+      "rank": 1
+    },
+    {
+      "id": "2357ce82a520b7d1dee589f862766685087b3ee63b013e550696beaba462baf9",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13694,
+      "end": 14466,
+      "text": "carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of Germany/Belgium introduced a hybrid vehicle with an electric motor/generator, batteries, and a small petrol engine. It used the electric motor to charge its batteries at cruise speed and used both motors to accelerate or climb a hill. The Pieper factory was taken over by Impéria, after Pieper died.[39] The 1915 Dual Power, made by the Woods Motor Vehicle electric car maker, had a four-cylinder ICE and an electric motor. Below 15 mph (24 km/h) the electric motor alone drove the vehicle, drawing power from a battery pack, and above this speed the \"main\" engine cut in",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.482704758644104,
+      "rank": 2
+    },
+    {
+      "id": "0d4fc7dd1bee02950aeee4d0ac87a70fe472893fba1205b5bd3c62034146dd35",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 15433,
+      "end": 16274,
+      "text": "by a cylinder of compressed air which was re-charged by small air pumps activated by vibrations of the chassis and the brakes and by igniting oxyhydrogen gas. No production beyond the prototype was reported.[citation needed]\nDuring the Second World War, Ferdinand Porsche sought to use his firm's experience in hybrid drivetrain design for powering armoured fighting vehicles for Nazi Germany. A series of designs, starting with the VK 3001 (P), the unsuccessful VK 4501 (P) heavy tank prototype (which became the Elefant tank destroyer) and concluding with the heaviest armoured fighting vehicle ever prototyped, the Panzerkampfwagen Maus of nearly 190 tonnes in weight, were just two examples of a number of planned Wehrmacht \"weapons systems\" (including the highly-\"electrified\" subsystems on the Fw 191 bomber project), crippled in their",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4717479944229126,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "20ead86e064ced0020c7aa8aaef5bd071e5fbab5f418bfde48c996e2455b7dee",
+  "seconds": 0.0766297000227496
+}

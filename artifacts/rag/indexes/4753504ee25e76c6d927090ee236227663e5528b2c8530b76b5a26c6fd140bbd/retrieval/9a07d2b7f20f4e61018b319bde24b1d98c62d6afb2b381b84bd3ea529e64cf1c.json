@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "60d82e9fd52f88f5202923ebf8b121b673e96d8f24d269e54d64087524622929",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47404,
+      "end": 49056,
+      "text": "on a knock-out basis. These include the domestic cup, which may be open to all eligible teams in a country's league system—both professional and amateur—and is organised by the national federation.[190]\nSome countries' top divisions feature highly-paid star players; in smaller countries, lower divisions, and many women's clubs, players may be part-timers with a second job, or amateurs. The top five European leagues – Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues had a total wage cost in excess of €600 million.[192] These leagues also generated a combined €17.2 billion in revenue in the 2021–22 season from television contracts, matchday tickets, sponsorships, and other sources.[193] In the 2022–23 season, clubs in Europe's \"big five\" leagues had an aggregate wage cost of €13 billion, with each league spending more than €1.8 billion in wages. In contrast, the combined revenue of these leagues was €19.6 billion.[194]\nVariants and casual play\nVariants of association football have been codified for teams of reduced size, such as five-a-side football; for non-traditional playing environments, including beach soccer, futsal and indoor soccer; and for athletes with disabilities (Paralympic football).\nStreet football can be played with only minimal equipment – a basic game can be played on almost any open area of reasonable size with just a ball made from almost any material and items to mark the positions of the goalposts.[195][196] Such informal games can have team sizes that",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.59458327293396,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "e502c2bb77eaf10adf3493bff10703a0ba097dd3b2ac238880c4215876ef97ab",
+  "seconds": 0.016650700010359287
+}

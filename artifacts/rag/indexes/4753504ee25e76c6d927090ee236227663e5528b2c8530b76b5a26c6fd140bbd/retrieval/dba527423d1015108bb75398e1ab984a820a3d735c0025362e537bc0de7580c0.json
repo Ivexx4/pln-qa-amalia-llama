@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Que motor gráfico é amplamente usado em jogos?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "462601b8ecd8ba709f182e372d720abcdb4e5960eba154a59b7f5c84475d6743",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 58603,
+      "end": 60261,
+      "text": "for. Instead, many games simulated 3D effects such as by using parallax rendering of different background layers, scaling of sprites as they moved towards or away from the player's view, or other rendering methods such as the SNES's Mode 7. These tricks to simulate 3D-rendered graphics through 2D systems are generally referred to as 2.5D graphics.\nTrue real-time 3D rendering using polygons were soon popularized by Yu Suzuki's Sega AM2 games Virtua Racing (1992) and Virtua Fighter (1993), both running on the Sega Model 1 arcade system board;[129] some of the Sony Computer Entertainment (SCE) staff involved in the creation of the original PlayStation video game console credit Virtua Fighter as inspiration for the PlayStation's 3D graphics hardware. According to SCE's former producer Ryoji Akagawa and chairman Shigeo Maruyama, the PlayStation was originally being considered as a 2D-focused hardware, and it wasn't until the success of Virtua Fighter in the arcades that they decided to design the PlayStation as a 3D-focused hardware.[130] Texture mapping and texture filtering were soon popularized by 3D racing and fighting games.[131]\nHome video game consoles such as the PlayStation, the Sega Saturn, and Nintendo 64 also became able to produce texture-mapped 3D graphics. Nintendo had already released Star Fox in 1993 which included the Super FX graphics co-processor chip built into the game cartridge to support polygonal rendering for the SNES, and the Nintendo 64 included a graphics coprocessor on the console directly.\nOn personal computers, John Carmack and John Romero of id Software had been experimenting with real-time rendering of",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6040802001953125,
+      "rank": 1
+    },
+    {
+      "id": "5836031567851530e592b927b71e3cfa8d4e196a3cdd05a9111b90222f5e3db1",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 61457,
+      "end": 63108,
+      "text": "as with the Doom engine, id licensed the Quake engine, leading to a further growth in first-person shooters.[132] By 1997, the first consumer dedicated 3D graphics cards were available on the market driven by the demand for first-person shooters, and numerous 3D game engines were created in the years that followed, including Unreal Engine, GoldSrc, and CryEngine, and establishing 3D as the new standard in most computer video games.[132]\nResurgence and decline of arcades\nThe 1991 release of Capcom's Street Fighter II popularized competitive one-on-one fighting games.[134] Its success led to a wave of other popular fighting games, such as Mortal Kombat and The King of Fighters. Sports games such as NBA Jam also briefly became popular in arcades during this period.\nFurther drawing players from arcades were the latest home consoles which were now capable of playing \"arcade-accurate\" games, including the latest 3D games. Increasing numbers of players waited for popular arcade games to be ported to consoles rather than pumping coins into arcade kiosks.[135] This trend increased with the introduction of more realistic peripherals for computer and console game systems such as force feedback aircraft joysticks and racing wheel/pedal kits, which allowed home systems to approach some of the realism and immersion formerly limited to the arcades.[citation needed] To remain relevant, arcade manufacturers such as Sega and Namco continued pushing the boundaries of 3D graphics beyond what was possible in homes. Virtua Fighter 3 for the Sega Model 3, for instance, stood out for having real-time 3D graphics approaching the quality of CGI full",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5767345428466797,
+      "rank": 2
+    },
+    {
+      "id": "51835d02c9e0275d0ed2c2d4db9c734eb51ef1d3f8c48fb04147a39aa0bca5c8",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 68639,
+      "end": 70277,
+      "text": "screen, starting with Meridian 59 in 1996 and popularized by the success of Ultima Online in 1997 and EverQuest and Asheron's Call in 1999. Online connective play also became important in genres like FPS and RTS, allowing players to connect to human opponents over phone and Internet connectivity. Some companies have created clients to help with connectivity, such as Blizzard Entertainment's Battle.net.\nDuring the 1990s, Microsoft introduced its initial versions of the Microsoft Windows operating system for personal computers, a graphical user interface intended to replace MS-DOS. Game developers found it difficult to program for some of the earlier versions of Windows, as the operating system tended to block their programmatic access to input and output devices. Microsoft developed DirectX in 1995, later integrated into Microsoft Windows 95 and future Windows products, as a set of libraries to give game programmers direct access to these functions. This also helped to provide a standard interface to normalize the wide array of graphics and sound cards available for personal computers by this time, further aiding in ongoing game development.[145]\n32- and 64-bit home consoles\nSony's introduction of the first PlayStation in 1994 had hampered both Nintendo and Sega's console war, as well as made it difficult for new companies to enter the market. The PlayStation brought in not only the revolution in CD-ROM media but built-in support for polygonal 3D graphics rendering. Atari attempted to re-enter the market with the 32-bit Atari Jaguar in 1993, but it lacked the game libraries offered by Nintendo, Sega or Sony. The",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5596656799316406,
+      "rank": 3
+    },
+    {
+      "id": "0b752e3e31459ccabf493dfae1a81dbff72a92d5fb08895bb896bbb707b4769b",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 60057,
+      "end": 61655,
+      "text": "the SNES, and the Nintendo 64 included a graphics coprocessor on the console directly.\nOn personal computers, John Carmack and John Romero of id Software had been experimenting with real-time rendering of 3D games through Hovertank 3D and Catacomb 3-D. These led to the release of Wolfenstein 3D in 1992, considered to be the original first-person shooter as it rendered the game's world fast enough to keep up with the player's movements. However, at this point, Wolfenstein 3D's maps were restricted to a single flat level.[132] Improvements would come with Ultima Underworld from Blue Sky Productions, which included floors of different heights and ramps, which took longer to render but was considered acceptable in the role-playing game, and id's Doom, adding lighting effects among other features, but still with limitations that maps were effectively two-dimensional and with most enemies and objects represented by sprites in-game. id had created one of the first game engines that separated the content from the gameplay and rendering layers, and licensed this engine to other developers, resulting in games such as Heretic and Hexen, while other game developers built their own engines based on the concepts of the Doom engine, such as Duke Nukem 3D and Marathon.[133] In 1996, id's Quake was the first computer game with a true 3D game engine with in-game character and object models, and as with the Doom engine, id licensed the Quake engine, leading to a further growth in first-person shooters.[132] By 1997, the first consumer dedicated 3D graphics cards were available on the market",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5592377185821533,
+      "rank": 4
+    },
+    {
+      "id": "7765f7002d8e020be518922ac65120f40599d16eaf66de8dc4c94b7fe4fd56a5",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 48846,
+      "end": 50312,
+      "text": "developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to heavily rely on marketing the system as a \"16 bit\" system to differentiate it from the 8-bit NES. This ploy led to the use of processor bit size as a key factor in marketing video game consoles over the next decade, a period known as the \"bit wars\".[111]\nSega released its next console, the Mega Drive in Japan in 1988, and rebranded as the Sega Genesis for its North American launch in 1989. Sega wanted to challenge the NES's dominance in the United States with the Genesis, and the initial campaign focused on the 16-bit power of the Genesis over the NES as well as a new line of sports games developed for the console. Failing to make a significant dent in NES' dominance, Sega hired Tom Kalinske to president of Sega of America to run a new campaign. Among Kalinske's changes was a significant price reduction in the console, and the bundling of Sega's newest game Sonic the Hedgehog, featuring Sega's newest mascot of the same name, with the console. Kalinske's changes gave Genesis the edge over the NES by 1991 and led off the start of a console war between",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5572992563247681,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "17252bf531fd40a243ab2a91244b17cae7fe336d102770adba6a097716d23323",
+  "seconds": 0.018270700005814433
+}

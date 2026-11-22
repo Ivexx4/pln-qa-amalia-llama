@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "79b2871100b38ebc4fb2e78fd2adfbb60c95bd371971755b59d81a08670d25c8",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 1478,
+      "end": 2266,
+      "text": "the two countries. Portugal does not recognise the border between Caia and Ribeira de Cuncos River deltas, since the beginning of the 1801 occupation of Olivenza by Spain. This territory, though under de facto Spanish occupation, remains a de jure part of Portugal, consequently no border is henceforth recognised in this area.[3]\nPhysical\n[edit]\nPortugal is located on the western coast of the Iberian Peninsula and plateau, that divides the inland Mediterranean Sea from the Atlantic Ocean. It is located on the Atlantic coast of this plateau and crossed by several rivers which have their origin in Spain. Most of these rivers flow from east to west disgorging in the Atlantic; from north to south, the primary rivers are the Minho, Douro, Mondego, Tagus and the Guadiana.[4]\nCoastline",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5136957168579102,
+      "rank": 1
+    },
+    {
+      "id": "c916671e341915d7b254ba3abcb4ee0b9bab33097fe8bbce73ee102aac38432e",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7203,
+      "end": 7953,
+      "text": "- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5120306611061096,
+      "rank": 2
+    },
+    {
+      "id": "6ee558b668aa54d2b2c52da639dfb41224b4dffb9a68d2d15935d6c601fef6f8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 3162,
+      "end": 3939,
+      "text": "a settlement where present-day's conurbation of Porto and Vila Nova de Gaia (or simply, Gaia) stand, along the banks of river Douro in the north of what is now Portugal.\nPorto stems from the Latin word for port or harbour, portus, with the second element Cale's meaning and precise origin being less clear. The mainstream explanation points to an ethnonym derived from the Callaeci also known as the Gallaeci peoples, who occupied the north-west of the Iberian Peninsula.[4] The names Cale and Callaici are the origin of today's Gaia and Galicia.[5][6] Another theory proposes that Cale or Calle is a derivation of the Celtic word for 'port',[7] like the Irish caladh or Scottish Gaelic cala.[8] These explanations, would require the pre-Roman language of the area to have been",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4691234827041626,
+      "rank": 3
+    },
+    {
+      "id": "65a9db298fb9b8badab949bfead4695e86a99c544b58a9831374f01d3e38dfdc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 10518,
+      "end": 11295,
+      "text": "(South-east Atlantic)\n- Atlântico Sul (South Atlantic)\nThe Amazon River is the widest and second longest river (behind the Nile) in the world. This huge river drains the greater part of the world's rainforests. Another major river, the Paraná, has its source in Brazil. It forms the border of Paraguay and Argentina, then winds its way through Argentina and into the Atlantic Ocean, along the southern coast of Uruguay.\nSoil and vegetation\n[edit]\nBrazil's tropical soils produce almost 210 million tons of grain crops per year,[7] from about 70 million hectares of crops.[8] The country also has the 5th largest arable land area in the world.[9] Burning also is used traditionally to remove tall, dry, and nutrient-poor grass from pasture at the end of the dry season.[1] Until",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4531283974647522,
+      "rank": 4
+    },
+    {
+      "id": "cad1ee243042c2753117ac880651914c5ab0f0a03b4556804868f43c5dbe47ab",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 7133,
+      "end": 7942,
+      "text": "river system in Brazil is the Amazon, which originates in the Andes and receives tributaries from a basin that covers 45.7% of the country, principally the north and west.[1] The main Amazon river system is the Amazonas-Solimões-Ucayali axis (the 6,762-kilometer (4,202 mi)-long Ucayali is a Peruvian tributary), flowing from west to east.[1] Through the Amazon Basin flows one-fifth of the world's fresh water.[1] A total of 3,615 kilometers (2,246 mi) of the Amazon are in Brazilian territory.[1] Over this distance, the waters decline only about 100 meters (330 ft).[1] The major tributaries on the southern side are, from west to east, the Javari, Juruá, Purus (all three of which flow into the western section of the Amazon called the Solimões), Madeira, Tapajós, Xingu, and Tocantins.[1] On the northern",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4529118537902832,
+      "rank": 5
+    },
+    {
+      "id": "54c488b76f8f27ead8e637125096d5f1e319f5cfcb4b58d2aae384dd7549cb55",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 10007,
+      "end": 10764,
+      "text": "\"Port\" in English-speaking countries). There are several varieties of Port wine: some of the most popular are the Tawny, White, Ruby, and Late Bottled Vintage (L.B.V.). Wine cellars where port wine is stored to mature can be visited all year around in order to get information about the history of Port Wine and the Douro region.[5][6]\nMoscatel\n[edit]\nMoscatel is a liqueurous wine from the Setúbal Peninsula. Although the region has produced wines since the dawn of nationality, it was in 1797 that the wines of Setúbal were first mentioned. There is another variety of Moscatel wine, the \"Moscatel de Favaios\", in the Região Demarcada do Douro, it is made from a different casta, and the \"Galego\" (white), while Moscatel Roxo is made upon a casta with the",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.4461175203323364,
+      "rank": 6
+    },
+    {
+      "id": "aa6fac312868886c4477adb5a40b2eebda6954e763dbad670c5782262470cb85",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 7943,
+      "end": 8790,
+      "text": "side, the largest tributaries are the Branco, Japurá, Jari, and Rio Negro.[1] The above-mentioned tributaries carry more water than the Mississippi (its discharge is less than one-tenth that of the Amazon).[1] The Amazon and some of its tributaries, called \"white\" rivers, bear rich sediments and hydrobiological elements.[1] The black-white and clear rivers—such as the Negro, Tapajós, and Xingu—have clear (greenish) or dark water with few nutrients and little sediment.[1]\nThe major river system in the Northeast is the Rio São Francisco, which flows 1,609 kilometers (1,000 mi) northeast from the south-central region.[1] Its basin covers 7.6% of the national territory.[1] Only 277 kilometers (172 mi) of the lower river are navigable for oceangoing ships.[1] The Paraná system covers 14.5% of the country.[1] The Paraná flows south among the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.44033509492874146,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f2b4725cde1c10f1eaac68ac0461cc7b10f861b81cb8fece9028cc77fc2e9065",
+  "seconds": 0.08532369998283684
+}

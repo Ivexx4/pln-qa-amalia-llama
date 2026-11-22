@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual é a pista mais extensa do calendário da Fórmula 1?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "hybrid",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "788a2b817601854cf534b86e8de162b66e6007c2ca19fc274ac9ca365fc0ae90",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 2669,
+      "end": 4285,
+      "text": "is the hub of Formula One racing, with six out of the eleven teams based there.\nHistory\nFormula One originated from the World Manufacturers' Championship (1925–1927) and European Drivers' Championship (1931–1939). The formula is a set of rules that all participants' cars must follow. Before World War II, several Grand Prix racing organisations made suggestions for a new championship to replace the European Championship, but due to the suspension of racing during the conflict, a new International Formula for cars did not become formalised until after the war. Formula One was a formula agreed upon in 1946 to officially become effective in 1947. The first Grand Prix in accordance with the new regulations was the 1946 Turin Grand Prix, anticipating the formula's official start. The new World Championship was instituted to commence in 1950.[1][2][3]\nThe first world championship race, the 1950 British Grand Prix, took place at Silverstone Circuit in the United Kingdom on 13 May 1950.[4] Giuseppe Farina, competing for Alfa Romeo, won the first Drivers' World Championship, narrowly defeating his teammate Juan Manuel Fangio. Fangio won the championship in 1951, 1954, 1955, 1956, and 1957.[5] This set the record for the most World Championships won by a single driver, a record that stood for 46 years until Michael Schumacher won his sixth championship in 2003.[5]\nA Constructors' Championship was added in the 1958 season. Stirling Moss, despite often being regarded as one of the greatest Formula One drivers in the 1950s and 1960s, never won the Formula One championship.[6] Between 1955 and 1961, Moss",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "81c11e1dd3a6761a236b162df8dc7f2a88d57fdbc55d36e5fef6274d32075477",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 2894,
+      "end": 4492,
+      "text": "a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "8c45b7e92de1d54f266e38b82cde657db20e6820d27bef8d81e6a3120e5297df",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 42729,
+      "end": 44273,
+      "text": "has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been run during the day, until the inaugural Singapore Grand Prix hosted the first Formula One night race in 2008,[209] which was followed by the day–night Abu Dhabi Grand Prix in 2009[210] and the Bahrain Grand Prix, which was converted to a night race in 2014.[211] Other Grands Prix in Asia have had their start times adjusted to benefit the European television audience.[212]\nContracted Grands Prix\nThe following twenty-three Grands Prix have contracts to be hosted at the listed circuits for the 2026 season:\nThe following Grands Prix are contracted for the 2027 season:\nThe African Grand Prix is to be hosted for the first time in Rwanda, approximately 40 kilometres south of the capital Kigali, in the early 2030s on a 10 year contract.[241]\nCircuits\nFormula One races are held on Grade One tracks, the highest grade-rating issued by the FIA for tracks.[242] Under the current regulations, circuit layouts and lap distances may vary considerably, provided that each Grand Prix covers a total race distance of 305 km (190 mi).[243][j] Most tracks are run in a clockwise direction, but a few are run anticlockwise.[245]\nA typical circuit features a stretch of straight road on which the starting grid is situated, with the pit lane normally located right next to it.[246] The pit lane is home to each team's garage, where cars are stored and",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4d82ea312a938d552fb1ae61c0a97e622b05114e310f9a1e279aa167c01f28b3",
+  "seconds": 0.031072599929757416
+}

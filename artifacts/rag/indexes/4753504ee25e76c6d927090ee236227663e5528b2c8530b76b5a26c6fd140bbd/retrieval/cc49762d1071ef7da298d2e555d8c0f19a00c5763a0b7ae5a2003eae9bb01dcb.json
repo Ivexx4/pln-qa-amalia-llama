@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f129d88c57424714dc50dd5e9028f092da97090ecd06dbfe7a85004efd6b17e2",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 71599,
+      "end": 73341,
+      "text": "and gathering treats for the Fastelavn feast. One popular custom is the fastelavnsris, a switch that children use to flog their parents to wake them up on Fastelavns Sunday.[188]\nNorway\n[edit]\nIn Norway, students having seen celebrations in Paris introduced Carnival processions, masked balls, and Carnival balls to Christiana in the 1840s and 1850s. From 1863, the artist federation Kunstnerforeningen held annual Carnival balls in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5383126735687256,
+      "rank": 1
+    },
+    {
+      "id": "a017014ec7429b6ed4ee964997a0853ab4cd2557fd294b132843a9147ec45f51",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 105571,
+      "end": 107187,
+      "text": "Calaverades (\"Baron of mocturnal debaucheries\"), and Senyor de l'alt Plàtan florit, dels barraquers i gamberrades i artista d'honor dalt del llit (\"Lord of the tall blooming Banana, of the voyeurs and punks and the artist of honor upon the bed\").[270]\nThe King presides over a period of misrule in which conventional social rules may be broken and reckless behavior is encouraged. Festivities are held in the open air, beginning with a cercavila, a ritual procession throughout the town to call everyone to attend. Rues of masked revelers dance alongside. On Thursday, Dijous Gras (Fat Thursday) is celebrated, also called 'omelette day' (el dia de la truita), on which coques (de llardons, butifarra d'ou, butifarra), and omelettes are eaten. The festivities end on Ash Wednesday with elaborate funeral rituals marking the death of King Carnival, who is typically burned on a pyre in what is called the \"burial of the sardine\" (enterrament de la sardina), or, in Vilanova, as l'enterro.[271]\nThe Carnival of Vilanova i la Geltrú has a documented history from 1790[272] and is one of the richest in the variety of its acts and rituals. It adopts an ancient style in which satire, the grotesque body[4] (particularly cross-dressing and displays of exaggerated bellies, noses, and phalli), and, above all, active participation are valued over glamorous, media-friendly spectacles that Vilanovins mock as \"thighs and feathers\".[273] It is best known for Les Comparses, a tumultuous dance held on Sunday in which thousands of dancers in traditional dresses and Mantons de Manila (Manila Shawls), organized into groups of",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5366005301475525,
+      "rank": 2
+    },
+    {
+      "id": "0356e7675b4c7c56933083d024b8021d8d64feb2caf86e0f148ef0586819cfd7",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 15699,
+      "end": 17353,
+      "text": "traditions of Caribbean Carnival; however, the Carnivals now celebrated at Notting Hill, Leeds, Yorkshire, and other places became divorced from their religious origin and became secular events that take place in the summer months.[citation needed]\nTheories\n[edit]\nInterpretations of Carnival present it as a social institution that degrades or \"uncrowns\" the higher functions of thought, speech, and the soul by translating them into the grotesque body, which serves to renew society and the world,[4] as a release for impulses that threaten the social order that ultimately reinforces social norms,[50] as a social transformation,[51] or as a tool for different groups to focus attention on conflicts and incongruities by embodying them in \"senseless\" acts.[52]\nFurthermore, some cultures use Carnival as a method of empowering themselves in spite of social conflicts. For example, when the Caribbean Carnival was established as a result of French settlers, even the slaves had their version of the masquerade, where they would reverse roles to mock those of higher social status.[53] Along with empowering individuals for a period of time, despite their typical status, Carnival brings communities together. In a day where all are meant to perform a \"mask\" that differs from their typical identity, all members of a society are able to connect through their theatricality and satire.[54]\nMircea Eliade, historian of religions, writes: \"Any new year is a revival of time at its beginning, a repetition of the cosmogony. Ritual fights between two groups of extras, the presence of the dead, Saturnalia and orgies, are all elements which indicate that at",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5249364972114563,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "87930d37c0c6111fec96e73d39a08cfd22436ca7ac83754ab72ecb91b02c2f6b",
+  "seconds": 0.2514161999570206
+}

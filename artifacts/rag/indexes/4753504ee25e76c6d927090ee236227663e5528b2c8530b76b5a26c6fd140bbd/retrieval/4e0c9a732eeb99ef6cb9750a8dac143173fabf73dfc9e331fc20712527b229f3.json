@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2e61252593d7c881b166972160d03e0ef849fab3aa77dfe81af27a41b3740781",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 28705,
+      "end": 29982,
+      "text": "atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has the 10th largest Exclusive Economic Zone of 3,830,955 km2 (1,479,140 mi2).\nReferences\n[edit]\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6588180661201477,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "c5ee59ca17932f6f38dd933125a9f86334621298b52403776fa2aba35497bcf8",
+  "seconds": 0.01775110000744462
+}

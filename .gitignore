@@ -6,22 +6,10 @@ __pycache__/
 
 # Resultados: versionar apenas manifestos, tabelas e o detalhe por resposta.
 # As restantes saídas (caches JSONL, figuras) ficam fora do repositório.
-results/**
-!results/**/
-!results/meta2/**/manifest.json
-!results/meta2/**/all_results.csv
-!results/meta2/**/tabela_*.csv
-!results/rag/**/manifest.json
-!results/rag/**/all_results.csv
-!results/rag/**/tabela_*.csv
-!results/rag/**/campaign.json
-!results/rag/**/selection.json
-!results/rag/**/ranking_*.csv
+
 
 # Documentos externos, índices e anotações humanas permanecem locais.
-data/rag/
-artifacts/rag/
-relatorio/build/
+
 
 # Caches de previsões/vereditos e eventuais modelos
 results/**/*.jsonl

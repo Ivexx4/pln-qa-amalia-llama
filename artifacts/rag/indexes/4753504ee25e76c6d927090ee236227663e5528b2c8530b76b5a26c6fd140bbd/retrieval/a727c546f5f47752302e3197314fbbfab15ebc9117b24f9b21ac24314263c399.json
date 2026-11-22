@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o maior rio do Brasil e da América do Sul?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "073b56d966bff2c841cdc6d859917f00101d812c90743d80e91e52794f645fad",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 8381,
+      "end": 10078,
+      "text": "few nutrients and little sediment.[1]\nThe major river system in the Northeast is the Rio São Francisco, which flows 1,609 kilometers (1,000 mi) northeast from the south-central region.[1] Its basin covers 7.6% of the national territory.[1] Only 277 kilometers (172 mi) of the lower river are navigable for oceangoing ships.[1] The Paraná system covers 14.5% of the country.[1] The Paraná flows south among the Río de la Plata Basin, reaching the Atlantic between Argentina and Uruguay.[1] The headwaters of the Paraguai, the Paraná's major eastern tributary, constitute the Pantanal, the largest contiguous wetlands in the world, covering as much as 230,000 square kilometers (89,000 sq mi).[1]\nBelow their descent from the highlands, many of the tributaries of the Amazon are navigable.[1] Upstream, they generally have rapids or waterfalls, and boats and barges also must face sandbars, trees, and other obstacles.[1] Nevertheless, the Amazon is navigable by oceangoing vessels as far as 3,885 kilometers (2,414 mi) upstream, reaching Iquitos in Peru.[1] The Amazon river system was the principal means of access until new roads became more important.[1] Hydroelectric projects include Itaipu, in Paraná, with 12,600 MW; Tucuruí, in Pará, with 7,746 MW; and Paulo Afonso, in Bahia, with 3,986 MW.[1]\nNatural resources\n[edit]\nNatural resources in Brazil include bauxite, gold, iron ore, manganese, nickel, phosphates, platinum, tin, clay, rare earth elements, uranium, petroleum, hydropower, and timber.[6]\nRivers and lakes\n[edit]\nAccording to organs of the Brazilian government there are 12 major hydrographic regions in Brazil. Seven of these are river basins named after their main rivers; the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6675615310668945,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "83e9a1b6240ec8f197bf601185ef3f12715d462c921b4a90723f6db50aa1d8d9",
+  "seconds": 0.01799570000730455
+}

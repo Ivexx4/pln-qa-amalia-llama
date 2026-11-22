@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Quem é o autor da obra \"Os Lusíadas\"?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "261b35dbf01e1c326842e61a2f77d40901da7eee55a7c758dab0f5deaf1d7a0d",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1451,
+      "end": 3074,
+      "text": "law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n| Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.41365957260131836,
+      "rank": 1
+    },
+    {
+      "id": "33a56c80b23110a3622b3c91cc712ea6d74b2a1e520c49f146f125beae734e47",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 1619,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4124490022659302,
+      "rank": 2
+    },
+    {
+      "id": "b8125d6b50c965b197ebf86172ddae0bba3c013e515996033f68dd3ecfbd4d53",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 65396,
+      "end": 66968,
+      "text": "Archived 10 October 2017 at the Wayback Machine.\n- Cicero, Tusculanae resons. See original text in the Latin Library Archived 15 October 2017 at the Wayback Machine.\n- Herodotus, The Histories, I. See original text in the Sacred Texts Archived 16 November 2017 at the Wayback Machine.\n- Hesiod, Works and Days. Translated into English Archived 12 May 2015 at the Wayback Machine by Hugh G. Evelyn-White.\n- Hesiod (1914). . Translated by Hugh Gerard Evelyn-White – via Wikisource.\n- Homer, Iliad. See original text in Perseus Project Archived 27 March 2008 at the Wayback Machine.\n- Homeric Hymn to Aphrodite. Translated into English by Gregory Nagy.\n- Homeric Hymn to Demeter. See original text in Perseus project Archived 11 February 2021 at the Wayback Machine.\n- Homeric Hymn to Hermes. See the English translation in the Medieval and Classical Literature Library Archived 25 October 2008 at the Wayback Machine.\n- Ovid, Metamorphoses. See original text in the Latin Library Archived 23 October 2017 at the Wayback Machine.\n- Pausanias, Description of Greece See original text in Perseus Project Archived 20 July 2021 at the Wayback Machine.\n- Pindar, Pythian Odes, Pythian 4: For Arcesilas of Cyrene Chariot Race 462 BC. See original text in the Perseus Project Archived 17 September 2008 at the Wayback Machine.\n- Plato, Apology. See original text in Perseus Project Archived 17 September 2008 at the Wayback Machine.\n- Plato, Theaetetus. See original text in Perseus Project Archived 29 March 2008 at the Wayback Machine.\nSecondary sources\n- Ackerman, Robert (1991).",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.40643346309661865,
+      "rank": 3
+    },
+    {
+      "id": "baa1c1da8e32438c5215f17dcc64f43303a31a62a8c669c2b17b049465404a45",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 2870,
+      "end": 4478,
+      "text": "Nevertheless, the only general mythographical handbook to survive from Greek antiquity was the Library of Pseudo-Apollodorus. This work attempts to reconcile the contradictory tales of the poets and provides a grand summary of traditional Greek mythology and heroic legends.[7]: 1 Apollodorus of Athens lived from c. 180 BC to c. 125 BC and wrote on many of these topics. His writings may have formed the basis for the collection; however, the \"Library\" discusses events that occurred long after his death, hence the name Pseudo-Apollodorus.\nAmong the earliest literary sources are Homer's two epic poems, the Iliad and the Odyssey. Other poets completed the Epic Cycle, but these later and lesser poems now are lost almost entirely. Despite their traditional name, the Homeric Hymns have no direct connection with Homer. The oldest are choral hymns from the earlier part of the so-called Lyric age.[8]: 7 Hesiod, a possible contemporary with Homer, offers in his Theogony (Origin of the Gods) the fullest account of the earliest Greek myths, dealing with the creation of the world, the origin of the gods, Titans, and Giants, as well as elaborate genealogies, folktales, and aetiological myths. Hesiod's Works and Days, a didactic poem about farming life, also includes the myths of Prometheus, Pandora, and the Five Ages. The poet advises on the best way to succeed in a dangerous world, rendered yet more dangerous by its gods.[3]\nLyrical poets often took their subjects from myth, but their treatment became gradually less narrative and more allusive. Greek lyric poets, including Pindar, Bacchylides and",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.39749324321746826,
+      "rank": 4
+    },
+    {
+      "id": "6aa462fa8b97e8daef5958a23f5201614c1f5e651c03606e64fd3efd3fd35a67",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 4260,
+      "end": 5982,
+      "text": "rendered yet more dangerous by its gods.[3]\nLyrical poets often took their subjects from myth, but their treatment became gradually less narrative and more allusive. Greek lyric poets, including Pindar, Bacchylides and Simonides, and bucolic poets such as Theocritus and Bion, relate individual mythological incidents.[9]: xii Additionally, myth was central to classical Athenian drama. The tragic playwrights Aeschylus, Sophocles, and Euripides took most of their plots from myths of the age of heroes and the Trojan War. Many of the great tragic stories (e.g. Agamemnon and his children, Oedipus, Jason, Medea, etc.) took on their classic form in these tragedies. The comic playwright Aristophanes also used myths, in The Birds and The Frogs.[8]: 8\nHistorians Herodotus and Diodorus Siculus, and geographers Pausanias and Strabo, who traveled throughout the Greek world and noted the stories they heard, supplied numerous local myths and legends, often giving little-known alternative versions.[9]: xii Herodotus in particular, searched the various traditions he encountered and found the historical or mythological roots in the confrontation between Greece and the East.[10]: 60 [11]: 22 Herodotus attempted to reconcile origins and the blending of differing cultural concepts.\nThe poetry of the Hellenistic and Roman ages was primarily composed as a literary rather than cultic exercise. Nevertheless, it contains many important details that would otherwise be lost. This category includes the works of:\n- The Roman poets Ovid, Statius, Valerius Flaccus, Seneca and Virgil with Servius's commentary.\n- The Greek poets of the Late Antique period: Nonnus, Antoninus Liberalis, and Quintus Smyrnaeus.\n- The Greek poets of",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.382509708404541,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "171b71bfc577ae52e6c3d8ce08a15ca484b49f17b6afd86be9aaea0906da6611",
+  "seconds": 0.018650899990461767
+}

@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Quantos deuses principais compunham o panteão olímpico?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "da34c4c4a55abb6a2060dd60ec03f16ea4e3fb7670de3648ec20e5543bd81f54",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 1788,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9 pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides,",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.6232160329818726,
+      "rank": 1
+    },
+    {
+      "id": "fb8f6e57bc7927ba331275a242b18f680931748c277ae8227d558df347b04b4f",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 17023,
+      "end": 18684,
+      "text": "residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and others. In addition, there were the dark powers of the underworld, such as the Erinyes (or Furies), said to pursue those guilty of crimes against blood-relatives.[29] In order to honor the Ancient Greek pantheon, poets composed the Homeric Hymns (a group of thirty-three songs).[30] Gregory Nagy (1992) regards \"the larger Homeric Hymns as simple preludes (compared with Theogony), each of which invokes one god.\"[31]: 54\nThe gods of Greek mythology are described as having essentially corporeal but ideal bodies. According to Walter Burkert, the defining characteristic of Greek anthropomorphism is that \"the Greek gods are persons, not abstractions, ideas or concepts.\"[19]: 182 Regardless of their underlying forms, the Ancient Greek gods have many fantastic abilities; most significantly, the gods are not affected by disease and can be wounded only under highly unusual circumstances. The Greeks considered immortality as the distinctive characteristic of their gods; this immortality, as well as unfading youth, was insured by the constant use of nectar and ambrosia, by which the divine blood was renewed in their veins.[28]: 4\nEach god descends from their own genealogy, pursues differing interests, has a certain area of expertise, and is governed by",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.598132312297821,
+      "rank": 2
+    },
+    {
+      "id": "75f5f614ba4ad1bbc439f29e96c52fd7a9676b83a998f3187507938b3883d30b",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 7125,
+      "end": 8724,
+      "text": "held every four years starting in 776 BC.[2] For the first thirteen Olympics, the stadion footrace was the only event contested,[12]: 145 [21] and victory in that sprint was so valued that the next Olympiad was named after the winner, e.g. \"the third year of the eighteenth Olympiad when Ladas of Argos won the stadion.\"[12]: 145 The Ancient Games varied over time, but they came to feature running events, a pentathlon (consisting of a jumping event, discus and javelin throws, a foot race, and wrestling), boxing, wrestling, pankration, and equestrian events.[22][23] Tradition has it that Coroebus, a cook from the city of Elis, was the first Olympic champion,[24] which indicates that the competition was not limited to the aristocracy.[12]: 50–51\nThe Olympics were of fundamental religious importance, and the sporting events, which were held alongside ritual sacrifices honouring both Zeus (whose famous statue by Phidias stood in his temple at Olympia) and Pelops (divine hero and mythical king of Olympia), did not start until the festival's second day.[11]: 15 (Pelops was famous for his chariot race with King Oenomaus of Pisatis.[25]) The winners of the events were admired and immortalised in poems and statues.[26] Although a wreath made from the sacred olive tree in the precinct of Zeus was the only official prize at the Olympic Games, winners' fame brought them economic wealth, too, in the form of subsidies from their hometowns and wealthy sponsors. See, e.g., Finley and Pleket,[11]: 24, 76–82 and Perrottet[12]: 13–14 The Games were held every four years, and this period, known",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5609749555587769,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "9d7972f49de09e7c0e457a01b5998f0acbb509fe351e167035f5305dd212eaa8",
+  "seconds": 0.06531909992918372
+}

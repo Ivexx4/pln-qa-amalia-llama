@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Na visão de Karl Popper, qual é o critério para que uma teoria possa ser considerada científica?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "88f1a40781933e0c5cab0d1604949d9e3799d7365872d55a0a00517af3388a62",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 6206,
+      "end": 7005,
+      "text": "Some definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole or as the attempt to answer the big questions.[21] Such an approach is pursued by Immanuel Kant, who holds that the task of philosophy is united by four questions: \"What can I know?\", \"What should I do?\", \"What may I hope?\", and \"What is the human being?\"[22] Both approaches have the problem that they are usually either too wide, by including non-philosophical disciplines, or too narrow, by excluding some philosophical subdisciplines.[23]\nMany definitions of philosophy emphasize its intimate relation to science.[24] In this sense, philosophy is sometimes understood as a proper science in its own right.",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5489063858985901,
+      "rank": 1
+    },
+    {
+      "id": "ba1549243711632a32e56863e057a602d4e1b93a3ed83be622c871a6ad0a3df7",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 37094,
+      "end": 37948,
+      "text": "possible experience, […and] that such cognition reaches appearances only, leaving the thing in itself as something actual for itself but uncognized by us” (Bxix–xx). That is, Kant’s constructivist foundation for scientific knowledge restricts science to the realm of appearances and implies that transcendent metaphysics – i.e., a priori knowledge of things in themselves that transcend possible human experience – is impossible. In the Critique Kant thus rejects the insight into an intelligible world that he defended in the Inaugural Dissertation, and he now claims that rejecting knowledge about things in themselves is necessary for reconciling science with traditional morality and religion. This is because he claims that belief in God, freedom, and immortality have a strictly moral basis, and yet adopting these beliefs on moral grounds would be",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5395217537879944,
+      "rank": 2
+    },
+    {
+      "id": "3d9ec7e2549cf9bda392879f35e586c924d917aceb8bce98d6d7ec992fb01973",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 7877,
+      "end": 8855,
+      "text": "view, philosophy is conceptual analysis, which involves finding the necessary and sufficient conditions for the application of concepts.[30] Another definition characterizes philosophy as thinking about thinking to emphasize its self-critical, reflective nature.[31] A further approach presents philosophy as a linguistic therapy. According to Ludwig Wittgenstein, for instance, philosophy aims at dispelling misunderstandings to which humans are susceptible due to the confusing structure of ordinary language.[32]\nPhenomenologists, such as Edmund Husserl, characterize philosophy as a \"rigorous science\" investigating essences.[33] They practice a radical suspension of theoretical assumptions about reality to get back to the \"things themselves\"; that is, as originally given in experience. They contend that this base-level of experience provides the foundation for higher-order theoretical knowledge and that one needs to understand the former to understand the latter.[34]",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5332610011100769,
+      "rank": 3
+    },
+    {
+      "id": "9d96a64b3011a2d137202fa009bffd9bebbb40ef8343af3fc94ec5553d2e024f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3639,
+      "end": 4493,
+      "text": "This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5316601395606995,
+      "rank": 4
+    },
+    {
+      "id": "a71129029b39593e809c0dd0e54da4416316de16af058208cb8e42a110fe8df8",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 4494,
+      "end": 5374,
+      "text": "several general features: it is a form of rational inquiry, it aims to be systematic, and it tends to critically reflect on its own methods and presuppositions.[11] It requires thinking attentively, long and carefully, about the provocative, vexing, and enduring problems central to the human condition.[12]\nThe philosophical pursuit of wisdom involves asking general and fundamental questions. It often does not result in straightforward answers but may help a person to better understand the topic, examine their life, dispel confusion, and overcome prejudices and self-deceptive ideas associated with common sense.[13] For example, Socrates stated that \"the unexamined life is not worth living\" to highlight the role of philosophical inquiry in understanding one's own existence.[14][15] According to Bertrand Russell,[16]\nthe man who has no tincture of philosophy goes through",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5291222333908081,
+      "rank": 5
+    },
+    {
+      "id": "1fe9ef43d12057f1369ee5704307d6ea06fc90ffda9c3bc5e5bb0059e6674a6b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 30994,
+      "end": 31756,
+      "text": "to the Critique, a priori knowledge is possible only if and to the extent that the sensible world itself depends on the way the human mind structures its experience.\nKant characterizes this new constructivist view of experience in the Critique through an analogy with the revolution wrought by Copernicus in astronomy:\nUp to now it has been assumed that all our cognition must conform to\nthe objects; but all attempts to find out something about them a\npriori through concepts that would extend our cognition have, on this\npresupposition, come to nothing. Hence let us once try whether we do\nnot get farther with the problems of metaphysics by assuming that the\nobjects must conform to our cognition, which would agree better with\nthe requested possibility of an",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.523141086101532,
+      "rank": 6
+    },
+    {
+      "id": "fe6715d6da76cad4b078cb280359670f7b1b9ceca2237e8f5051c9443813fe16",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 7006,
+      "end": 7876,
+      "text": "According to some naturalistic philosophers, such as W. V. O. Quine, philosophy is an empirical yet abstract science that is concerned with wide-ranging empirical patterns instead of particular observations.[25] Science-based definitions usually face the problem of explaining why philosophy in its long history has not progressed to the same extent or in the same way as the sciences.[26] This problem is avoided by seeing philosophy as an immature or provisional science whose subdisciplines cease to be philosophy once they have fully developed.[27] In this sense, philosophy is sometimes described as \"the midwife of the sciences\".[28]\nOther definitions focus on the contrast between science and philosophy. A common theme among many such conceptions is that philosophy is concerned with meaning, understanding, or the clarification of language.[29] According to one",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5218623280525208,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b569618335c634661564aec562a2147f25ea3118f5b2815ef5765be210856bc9",
+  "seconds": 0.08660239994060248
+}

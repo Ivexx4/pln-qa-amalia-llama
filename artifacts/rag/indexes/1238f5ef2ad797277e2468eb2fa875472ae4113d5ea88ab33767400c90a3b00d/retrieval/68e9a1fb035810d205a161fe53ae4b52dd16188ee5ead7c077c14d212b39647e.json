@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1e4b5ae16df845d6c30b5b55cbfd251d700e4300e4fcb20ef21bfce4b3253f3a",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 5308,
+      "end": 6221,
+      "text": "Pinot noir, Alicante-Bouschet, Grand noir, Moreto, Syrah; white varieties Arinto, Fernão Pires, Rabo-de-Ovelha, Tália, Trincadeira-das-Pratas, Vital, Verdelho, Tamarez, Cerceal branco, Alicante branco, Chardonnay, Malvasia-Rei, Pinot blanc, Sauvignon, Alvarinho, Moscatel-Graúdo, Síria, Viosinho.\nAppellation system\n[edit]\nThe appellation system of the Douro region was created nearly two hundred years before that of France, in order to protect its superior wines from inferior ones. The quality and great variety of wines in Portugal are due to noble castas, microclimates, soils and proper technology.[citation needed]\nOfficial designations:\n- Quality Wine Produced in a Specific Region (QWPSR) or VQPRD - Vinho de Qualidade Produzido em Região Demarcada\n- These are the most protected wine and indicates a specific vineyard, such as Port Wine, Vinhos Verdes, and Alentejo Wines. These wines are labeled D.O.C.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5831738114356995,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "85fb78c1c71f1d4be9b41f9a44c281492ea2f4c25ac57261a21fee35c4f281cb",
+  "seconds": 0.041987800039350986
+}

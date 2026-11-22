@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual a cor da língua de uma girafa?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "02c10c0bf807f8f2fc25a3d2b9d7a046f4bf421b9a665ac2100edd9bfb25576c",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 31541,
+      "end": 33184,
+      "text": "and mammals[210] feature in mythology and religion. The scarab beetle was sacred in ancient Egypt,[211] and the cow is sacred in Hinduism.[212] Among other mammals, deer,[210] horses,[213] lions,[214] bats,[215] bears,[216] and wolves[217] are the subjects of myths and worship.\nSee also\n- Animal coloration – General appearance of an animal\n- Ethology – Study of animal behaviour\n- Lists of organisms by population\n- World Animal Day – Observed on 4 October\nNotes\n- ↑ The application of DNA barcoding to taxonomy further complicates this; a 2016 barcoding analysis estimated a total count of nearly 100,000 insect species for Canada alone, and extrapolated that the global insect fauna must be in excess of 10 million species, of which nearly 2 million are in a single fly family known as gall midges (Cecidomyiidae).[71]\n- ↑ Not including parasitoids.[67]\n- ↑ Compare File:Annelid redone w white background.svg for a more specific and detailed model of a particular phylum with this general body plan.\n- ↑ In his History of Animals and Parts of Animals.\n- ↑ The French prefix une espèce de is pejorative.[159]\nReferences\n- ↑ de Queiroz, Kevin; Cantino, Philip; Gauthier, Jacques, eds. (2020). \"Metazoa E. Haeckel 1874 [J. R. Garey and K. M. Halanych], converted clade name\". Phylonyms: A Companion to the PhyloCode (1st ed.). CRC Press. p. 1352. doi:10.1201/9780429446276. ISBN 978-0-429-44627-6. S2CID 242704712.\n- ↑ \"animalia\". Merriam-Webster.com Dictionary. Merriam-Webster. OCLC 1032680871. Retrieved 12 May 2024.\n- ↑ Cresswell, Julia (2010). \"Animal\". The Oxford Dictionary of Word Origins (2nd ed.). New York: Oxford University Press.",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.46313321590423584,
+      "rank": 1
+    },
+    {
+      "id": "e013db1d1bbae7af6ee468a5b61b09e4bcaaeeb886f20be315e8ccf482205314",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 12183,
+      "end": 13651,
+      "text": "million; and 100 million.[68] Using patterns within the taxonomic hierarchy, the total number of animal species—including those not yet described—was calculated to be about 7.77 million in 2011.[69][70][a]\n| Phylum | Example | Species | Land | Sea | Freshwater | Free-living | Parasitic |\n|---|---|---|---|---|---|---|---|\n| Arthropoda |  | 1,257,000[64] | Yes 1,000,000 (insects)[72] | Yes >40,000 (Malac- ostraca)[73] | Yes 94,000[65] | Yes[66] | Yes >45,000[b][67] |\n| Mollusca |  | 85,000[64] 107,000[74] | 35,000[74] | 60,000[74] | 5,000[65] 12,000[74] | Yes[66] | >5,600[67] |\n| Chordata |  | >70,000[64][75] | 23,000[76] | 13,000[76] | 18,000[65] 9,000[76] | Yes | 40 (catfish)[77][67] |\n| Platyhelminthes |  | 29,500[64] | Yes[78] | Yes[66] | 1,300[65] | Yes[66] 3,000–6,500[79] | >40,000[67] 4,000–25,000[79] |\n| Nematoda |  | 25,000[64] | Yes (soil)[66] | 4,000[68] | 2,000[65] | 11,000[68] | 14,000[68] |\n| Annelida |  | 17,000[64] | Yes (soil)[66] | Yes[66] | 1,750[65] | Yes | 400[67] |\n| Cnidaria |  | 16,000[64] |  | Yes[66] | Few[66] | Yes[66] | >1,350 (Myxozoa)[67] |\n| Porifera |  | 10,800[64] |  | Yes[66] | 200–300[65] | Yes | Yes[80] |\n| Echinodermata |  | 7,500[64] |  | 7,500[64] |  | Yes[66] |  |\n| Bryozoa |  | 6,000[64] |  | Yes[66] | 60–80[65] | Yes |  |\n| Rotifera |  | 2,000[64] |  | >400[81] | 2,000[65] | Yes | Yes[82] |\n| Nemertea |  | 1,350[83][84] |  | Yes | Yes | Yes |  |\n| Tardigrada |  | 1,335[64] | Yes[85] (moist plants) | Yes |",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4492543935775757,
+      "rank": 2
+    },
+    {
+      "id": "de5c0fac6241df98108e6b92a853b22e2b7690b6eb0aa315e019f2477e53c504",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10720,
+      "end": 12407,
+      "text": "is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62] and one of the smallest species (Myxobolus szekeli) is no more than 8.5 μm when fully grown.[63]\n- The blue whale is the largest animal that has ever lived; it can be up to 33.6 metres (110 ft) long.\nNumbers and habitats of major phyla\nThe following table lists estimated numbers of described extant species for the major animal phyla,[64] along with their principal habitats (terrestrial, fresh water,[65] and marine),[66] and free-living or parasitic ways of life.[67] Species estimates shown here are based on numbers described scientifically; much larger estimates have been calculated based on various means of prediction, and these can vary wildly. For instance, around 25,000–27,000 species of nematodes have been described, while published estimates of the total number of nematode species include 10,000–20,000; 500,000; 10 million; and 100 million.[68] Using patterns within the taxonomic hierarchy, the total number of animal species—including those not yet described—was calculated to be about 7.77 million in 2011.[69][70][a]\n| Phylum | Example",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4410667419433594,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "461d7931955c4b9506d78cc7695619a43704c17d72ea1bd4fbe6a5a9153ef735",
+  "seconds": 0.0772799999685958
+}

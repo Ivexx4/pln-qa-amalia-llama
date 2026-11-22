@@ -1,0 +1,105 @@
+{
+  "identity": {
+    "question": "Segundo John Stuart Mill, qual é o princípio que dita a moralidade de uma ação?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "dde45b7f1d27e163089dfd949f73af03aa61707b903c6955ecec83f37efb5acb",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 93392,
+      "end": 94104,
+      "text": "conclusion that morality and freedom reciprocally imply one another, which is sometimes called the reciprocity thesis (Allison 1990). On this view, to act morally is to exercise freedom, and the only way to fully exercise freedom is to act morally. Kant’s arguments for this view differ in these texts, but the general structure of his argument in the Critique of Practical Reason may be summarized as follows.\nFirst, it follows from the basic idea of having a will that to act at all is to act on some principle, or what Kant calls a maxim. A maxim is a subjective rule or policy of action: it says what you are doing and why. Kant gives as examples the maxims “to let no insult pass unavenged” and “to increase",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5850100517272949,
+      "rank": 1
+    },
+    {
+      "id": "ef2d414147c30b238ef98d215f151a0f123501f565dd4d89b8e1fed4dc00507f",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 101214,
+      "end": 101971,
+      "text": "act autonomously.\nSo the moral law is a law of autonomy in the sense that “freedom and unconditional practical law reciprocally imply each another” (5:29). Even when my maxims are originally suggested by my feelings and desires, if I act only on morally permissible (or required) maxims because they are morally permissible (or required), then my actions will be autonomous. And the reverse is true as well: for Kant this is the only way to act autonomously.[22]\n6. The highest good and practical postulates\nKant holds that reason unavoidably produces not only consciousness of the moral law but also the idea of a world in which there is both complete virtue and complete happiness, which he calls the highest good. Our duty to promote the highest good, on",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5679305195808411,
+      "rank": 2
+    },
+    {
+      "id": "171c54b605f8a917ea6a7a87dc1a595fba47f8eb5e443cb130df72fb79f3b46b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 75115,
+      "end": 75882,
+      "text": "morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5606632232666016,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "9ef931da9ce02551268fb98ff228f1086747cfb446ef1201f327bc133b2d2972",
+  "seconds": 0.1337614000076428
+}

@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Que conceito é central na filosofia de Nietzsche?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b03c0c7b11d7004df765f9caff459aec370408b33189dd6313ed6be15ab64d34",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 73467,
+      "end": 75114,
+      "text": "for nature, i.e., without understanding there would not be any nature at all” (A125–126).\n5. Morality and freedom\nHaving examined two central parts of Kant’s positive project in theoretical philosophy from the Critique of Pure Reason, transcendental idealism and the transcendental deduction, let us now turn to his practical philosophy in the Critique of Practical Reason. Since Kant’s philosophy is deeply systematic, this section begins with a preliminary look at how his theoretical and practical philosophy fit together (see also section 7).\n5.1 Theoretical and practical autonomy\nThe fundamental idea of Kant’s philosophy is human autonomy. So far we have seen this in Kant’s constructivist view of experience, according to which our understanding is the source of the general laws of nature. “Autonomy” literally means giving the law to oneself, and on Kant’s view our understanding provides laws that constitute the a priori framework of our experience. Our understanding does not provide the matter or content of our experience, but it does provide the basic formal structure within which we experience any matter received through our senses. Kant’s central argument for this view is the transcendental deduction, according to which it is a condition of self-consciousness that our understanding constructs experience in this way. So we may call self-consciousness the highest principle of Kant’s theoretical philosophy, since it is (at least) the basis for all of our a priori knowledge about the structure of nature.\nKant’s moral philosophy is also based on the idea of autonomy. He holds that there is a single fundamental principle of",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5801061391830444,
+      "rank": 1
+    },
+    {
+      "id": "ae3541f955a3447f74115599f79f9d7577689002aca293c8dbaa81ef0409cc16",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 6206,
+      "end": 7876,
+      "text": "Some definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole or as the attempt to answer the big questions.[21] Such an approach is pursued by Immanuel Kant, who holds that the task of philosophy is united by four questions: \"What can I know?\", \"What should I do?\", \"What may I hope?\", and \"What is the human being?\"[22] Both approaches have the problem that they are usually either too wide, by including non-philosophical disciplines, or too narrow, by excluding some philosophical subdisciplines.[23]\nMany definitions of philosophy emphasize its intimate relation to science.[24] In this sense, philosophy is sometimes understood as a proper science in its own right. According to some naturalistic philosophers, such as W. V. O. Quine, philosophy is an empirical yet abstract science that is concerned with wide-ranging empirical patterns instead of particular observations.[25] Science-based definitions usually face the problem of explaining why philosophy in its long history has not progressed to the same extent or in the same way as the sciences.[26] This problem is avoided by seeing philosophy as an immature or provisional science whose subdisciplines cease to be philosophy once they have fully developed.[27] In this sense, philosophy is sometimes described as \"the midwife of the sciences\".[28]\nOther definitions focus on the contrast between science and philosophy. A common theme among many such conceptions is that philosophy is concerned with meaning, understanding, or the clarification of language.[29] According to one",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5581934452056885,
+      "rank": 2
+    },
+    {
+      "id": "49ebace1b8aa70021c730f15040d6671738d4dcbe58ad2aca78ac5e8e222e332",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 79119,
+      "end": 80647,
+      "text": "of the soul, the world-whole, and God; and these ideas unavoidably produce the illusion that we have a priori knowledge about transcendent objects corresponding to them. This is an illusion, however, because in fact we are not capable of a priori knowledge about any such transcendent objects. Nevertheless, Kant attempts to show that these illusory ideas have a positive, practical use. He thus reframes Leibniz-Wolffian special metaphysics as a practical science that he calls the metaphysics of morals. On Kant’s view, our ideas of the soul, the world-whole, and God provide the content of morally justified beliefs about human immortality, human freedom, and the existence of God, respectively; but they are not proper objects of speculative knowledge.[20]\n5.2 Freedom\nThe most important belief about things in themselves that Kant thinks only practical philosophy can justify concerns human freedom. Freedom is important because, on Kant’s view, moral appraisal presupposes that we are free in the sense that we have the ability to do otherwise. To see why, consider Kant’s example of a man who commits a theft (5:95ff.). Kant holds that in order for this man’s action to be morally wrong, it must have been within his control in the sense that it was within his power at the time not to have committed the theft. If this was not within his control at the time, then, while it may be useful to punish him in order to shape his behavior or to influence others, it nevertheless would not be correct to say that his action was",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5552436113357544,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "b7dc6bc25ec1bdccdcb7d23ff64445386e354347236f26e4198853736b290319",
+  "seconds": 0.08885380008723587
+}

@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual é o sistema responsável pelo controlo dos movimentos voluntários?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b927ba8e8a7469a2434f2e013bb065fadf7d987347507b8a63df3355d6b90bb9",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 27248,
+      "end": 30640,
+      "text": "Los Angeles, so the IOC took the unusual step of simultaneously awarding both the 2024 Games to Paris and the 2028 Games to Los Angeles. Both of the bids were praised for their high-tech plans and innovative ways of using a record-breaking number of existing and temporary facilities.[94]\nInternational Olympic Committee\nThe Olympic Movement encompasses a large number of national and international sporting organisations and federations, recognised media partners, as well as athletes, officials, judges, and every other person and institution that agrees to abide by the rules of the Olympic Charter.[95] As the umbrella organisation of the Olympic Movement, the International Olympic Committee (IOC) is responsible for selecting the host city, overseeing the planning of the Olympic Games, updating and approving the Olympic sports programme, and negotiating sponsorship and broadcasting rights.[96]\nThe Olympic Movement is made of three main elements:\n- International Federations (IFs) are the governing bodies that supervise a sport at an international level. For example, the International Federation of Association Football (FIFA) is the international governing body for association football, and the Fédération Internationale de Volleyball is the international governing body for volleyball. There are currently 35 IFs in the Olympic Movement, representing each of the Olympic sports.[97]\n- National Olympic Committees (NOCs) represent and regulate the Olympic Movement within each country. For example, the Hellenic Olympic Committee (HOC) is the NOC of Greece, officially the Hellenic Republic. There are currently 206 NOCs recognised by the IOC.[98][99]\n- Organising Committees for the Olympic Games (OCOGs) are temporary committees responsible for the organisation of each Olympic Games. OCOGs are dissolved after each Games once the final report is delivered to the IOC.[100]\nFrench and English are the official languages of the Olympic Movement. The other language used at each Olympic Games is the language of the host country (or languages, if a country has more than one official language apart from French or English). Every proclamation (such as the announcement of each country during the parade of nations in the opening ceremony) is spoken in these three (or more) languages, or the main two depending on whether the host country is an English or French speaking country. These languages were spoken in the traditional order: French is always spoken first, followed by English, and then the dominant language of the host nation (when this is not English or French).[101]\nIn March 2025, Kirsty Coventry made history by becoming the first woman and the first African to be elected as President of the IOC. Coventry embodies high aspirations, envisioning a future where the Olympics serve as a symbol of global unity, weaving together diverse cultures and nations through athletic excellence. Coventry's leadership is set to ensure that every nation has an equal chance to shine on the Olympic stage, separating sports from politics. Coventry's plans align with the IOC's broader efforts to strengthen global partnerships, particularly with BRICS nations, while reinforcing its role as a global unifier, promoting peace and development through sports.[102][103]\nAllegations of bribery and corruption\nThe IOC has often been accused of being an intractable organisation, with",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4809727668762207,
+      "rank": 1
+    },
+    {
+      "id": "d7ea1225ba095152ce9fb87f026e988ac0f848e874c42dea92848c440ea7dbe4",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 81580,
+      "end": 84467,
+      "text": "and voluntary bodily movements, then on this view free actions are just voluntary bodily movements. Kant ridicules this view as a “wretched subterfuge” that tries to solve an ancient philosophical problem “with a little quibbling about words” (ibid.). This view, he says, assimilates human freedom to “the freedom of a turnspit,” or a projectile in flight, or the motion of a clock’s hands (5:96–97). The proximate causes of these movements are internal to the turnspit, the projectile, and the clock at the time of the movement. This cannot be sufficient for moral responsibility.\nWhy not? The reason, Kant says, is ultimately that the causes of these movements occur in time. Return to the theft example. A compatibilist would say that the thief’s action is free because its proximate cause is inside him, and because the theft was not an involuntary convulsion but a voluntary action. The thief decided to commit the theft, and his action flowed from this decision. According to Kant, however, if the thief’s decision is a natural phenomenon that occurs in time, then it must be the effect of some cause that occurred in a previous time. This is an essential part of Kant’s Newtonian worldview and is grounded in the a priori laws (specifically, the category of cause and effect) in accordance with which our understanding constructs experience: every event has a cause that begins in an earlier time. If that cause too was an event occurring in time, then it must also have a cause beginning in a still earlier time, etc. All natural events occur in time and are thoroughly determined by causal chains that stretch backwards into the distant past. So there is no room for freedom in nature, which is deterministic in a strong sense.\nThe root of the problem, for Kant, is time. Again, if the thief’s choice to commit the theft is a natural event in time, then it is the effect of a causal chain extending into the distant past. But the past is out of his control now, in the present. Once the past is past, he can’t change it. On Kant’s view, that is why his actions would not be in his control in the present if they are determined by events in the past. Even if he could control those past events in the past, he cannot control them now. But in fact past events were not in his control in the past either if they too were determined by events in the more distant past, because eventually the causal antecedents of his action stretch back before his birth, and obviously events that occurred before his birth were never in his control. So if the thief’s choice to commit the theft is a natural event in time, then it is not now and never was in his control, and he could not have done otherwise than to commit the theft. In that case, it would be a mistake to hold him morally responsible for it.\nCompatibilism, as Kant understands it, therefore locates the issue in the wrong place.",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4749565124511719,
+      "rank": 2
+    },
+    {
+      "id": "303d7162873d98aeca275af249821d518fb346e5315c864f0cd08f447aa94ad5",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 3196,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.45408785343170166,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "628a142942ce314cd6619525499392c87e428b31bb71aad18fd5587acd364684",
+  "seconds": 0.09430809994228184
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Em que década começou a produção regular da série \"Os Simpsons\"?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "85377628e5900b1b70ccaecbe11f026ce05d31cef9307952ba4ede187d1a1211",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 69224,
+      "end": 70048,
+      "text": "was often the more old-fashioned films that produced the studios' biggest successes. Productions like Mary Poppins (1964), My Fair Lady (1964) and The Sound of Music (1965) were among the biggest money-makers of the decade. The growth in independent producers and production companies, and the increase in the power of individual actors also contributed to the decline of traditional Hollywood studio production.\nThere was also an increasing awareness of foreign language cinema in the United States during this period. During the late 1950s and 1960s, the French New Wave directors such as François Truffaut and Jean-Luc Godard produced films such as Les quatre cents coups, Breathless and Jules et Jim which broke the rules of Hollywood cinema's narrative structure. As well, audiences were becoming aware of Italian films",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.46702975034713745,
+      "rank": 1
+    },
+    {
+      "id": "d03469b7706e0ab60a89f31974cf2bcf7ed44ba114a8975b59f9d6e3591def77",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 12938,
+      "end": 13700,
+      "text": "in box office than in live gate receipts and was the longest film produced at the time. Audiences had probably been drawn to the Corbett-Fitzsimmons film en masse because James J. Corbett (a.k.a. Gentleman Jim) had become a matinee idol since he had played a fictionalized version of himself in a stage play.[34]\nFrom 1910 on, regular newsreels were exhibited and soon became a popular way of discovering the news before the advent of television – the British Antarctic Expedition to the South Pole was filmed for the newsreels as were the suffragette demonstrations that were happening at the same time. F. Percy Smith was an early nature documentary pioneer working for Charles Urban when he pioneered the use of time lapse and micro cinematography in his 1910",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.457521915435791,
+      "rank": 2
+    },
+    {
+      "id": "520d12570c9d854523ff59f52892791fb0fecb9d57a2e7bda178ba0c0bc97b10",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 10426,
+      "end": 11235,
+      "text": "expertise from William Kennedy Dickson and crafted a mechanism that came to be known as the Latham loop, which allowed for longer continuous runtimes and was less abrasive on the celluloid film.[27]\nThe first public screening by Auguste and Louis Lumière, on December 28, 1895, consisted of ten films and lasted roughly 20 minutes. It mainly presented actualities, such as Workers Leaving the Lumière Factory, but the show also included the staged comedy L'Arroseur Arrosé.[28] The Cinématographe was an instant success, bringing in an average of 2,500 to 3,000 francs daily by the end of January 1896.[12] Following the first screening, the order and selection of films were changed often.[16] Following the success of their 1895 screening, The Lumière brothers sent cameramen across the world to capture new",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.45527368783950806,
+      "rank": 3
+    },
+    {
+      "id": "005d1e1df610df2e9a1645b06e54275e99681d2a31a63391da96c26830ee50d5",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 29552,
+      "end": 30432,
+      "text": "film industry as the companies moved towards the wider production of feature films.[44]\nDuring the 1900s, the leader in the United States was the French group Pathé, which held almost 50% of the global market on its own.[74][75]\nAustralia: Limelight Department\nOne of the largest early film studios was the Limelight Department of The Salvation Army in Melbourne. The company unofficially started in 1891 with the production of lantern slides and released about 300 films of various lengths between 1898 and 1910, many for their own evangelistic purposes, but also for private clients and government contracts. Notable productions include the feature-length multi-media presentation Soldiers of the Cross (1900) and the short Bushranging in North Queensland (Joseph Perry, 1904, considered the first bushranger drama).[citation needed]\nContinued international growth (1900s–1910s)",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.44546210765838623,
+      "rank": 4
+    },
+    {
+      "id": "b3c41c108b9d0299b945cbe717dfac5bdd0462e0517732a28aa701711fcf5ec3",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 85354,
+      "end": 86149,
+      "text": "the cinema and on home video.\nFilmmakers associated with the Danish film movement Dogme 95 introduced a manifesto aimed to purify filmmaking. Its first few films gained worldwide critical acclaim, after which the movement slowly faded out.\nScorsese's Goodfellas was released in 1990. It is considered by many as one of the greatest movies to be made, particularly in the gangster genre. It is also considered by many to be the highest point of Scorsese's career.\nMajor American studios began to create their own \"independent\" production companies to finance and produce non-mainstream fare. One of the most successful independents of the 1990s, Miramax Films, was bought by Disney the year before the release of Tarantino's runaway hit Pulp Fiction in 1994. The same year marked the beginning of",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.44368553161621094,
+      "rank": 5
+    },
+    {
+      "id": "25706dc160f63139952bdb02cf7c29935f3977a3e3cd5538dbfa96b513d9fc80",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 62496,
+      "end": 63284,
+      "text": "Cinerama, and Todd-AO boasted a \"bigger is better\" approach to marketing films to a dwindling US audience. This resulted in the revival of epic films to take advantage of the new big screen formats. Some of the most successful examples of these Biblical and historical spectaculars include The Ten Commandments (1956), The Vikings (1958), Ben-Hur (1959), Spartacus (1960) and El Cid (1961). Also during this period a number of other significant films were produced in Todd-AO, developed by Mike Todd shortly before his death, including Oklahoma! (1955), Around the World in 80 Days (1956), South Pacific (1958) and Cleopatra (1963) plus many more.\nGimmicks also proliferated to lure in audiences. The fad for 3-D film would last for only two years, 1952–1954, and helped sell House of Wax",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4402913451194763,
+      "rank": 6
+    },
+    {
+      "id": "d6b4632ee887a6a8ca6321f06aaa44571ce00cdd1c25268fe29924e6d494f564",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 59242,
+      "end": 60011,
+      "text": "and The Body Snatcher. The decade probably also saw the so-called \"women's pictures\", such as Now, Voyager, Random Harvest and Mildred Pierce at the peak of their popularity.\n1946 saw RKO Radio releasing It's a Wonderful Life directed by Italian-born filmmaker Frank Capra. Soldiers returning from the war would provide the inspiration for films like The Best Years of Our Lives, and many of those in the film industry had served in some capacity during the war. Samuel Fuller's experiences in World War II would influence his largely autobiographical films of later decades such as The Big Red One. The Actors Studio was founded in October 1947 by Elia Kazan, Robert Lewis, and Cheryl Crawford, and the same year Oskar Fischinger filmed Motion Painting No. 1.\nIn 1943,",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4393733739852905,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2d3d17596a0a860a554bdacf62fc847bde1aaac0e9d645a76c6066f66941a7bf",
+  "seconds": 0.22618450003210455
+}

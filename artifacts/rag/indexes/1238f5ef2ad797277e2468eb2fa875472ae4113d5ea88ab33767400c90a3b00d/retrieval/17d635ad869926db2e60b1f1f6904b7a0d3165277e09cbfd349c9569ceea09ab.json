@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é a área territorial do Brasil em km²",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "56cff0d5921b56afcc511017cb01d127b3ec2d9a97122b43a929ddb7f9500e2b",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 1425,
+      "end": 2200,
+      "text": "and severe oil spills |\n| Exclusive economic zone | 3,830,955 km2 (1,479,140 mi2) |\nThe country of Brazil occupies roughly half of South America, bordering the Atlantic Ocean. Brazil covers a total area of 8,514,215 km2 (3,287,357 sq mi) which includes 8,456,510 km2 (3,265,080 sq mi) of land and 55,455 km2 (21,411 sq mi) of water. The highest point in Brazil is Pico da Neblina at 2,994 m (9,823 ft). Brazil is bordered by the countries of Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, and French Guiana.\nMuch of the climate is tropical, with the south being relatively temperate. The largest river in Brazil, and the second longest in the world, is the Amazon.\nSize and geographical location\n[edit]\nBrazil occupies most of the eastern",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6895278692245483,
+      "rank": 1
+    },
+    {
+      "id": "437766a527737cc8fc059feab1606424921ea7801fc12b1c23c1c548ce12fc03",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 0,
+      "end": 623,
+      "text": "Geography of Brazil\n| Geography of Brazil |  |\n|---|---|\n| Continent | South America |\n|---|---|\n| Coordinates | 10°S 55°W / 10°S 55°W |\n| Area | Ranked 5th |\n| • Total | 8,514,877 km2 (3,287,612 sq mi) |\n| • Land | 99.34% |\n| • Water | 0.66% |\n| Coastline | 7,491 km (4,655 mi) |\n| Borders | Argentina 1,263 km (785 mi) Bolivia 3,403 km (2,115 mi) Colombia 1,790 km (1,110 mi) French Guiana 649 km (403 mi) Guyana 1,308 km (813 mi) Paraguay 1,371 km (852 mi) Peru 2,659 km (1,652 mi) Suriname 515 km (320 mi) Uruguay 1,050 km (650 mi) Venezuela 2,137 km (1,328 mi) |\n| Highest point | Pico da Neblina 2,995.30 m (9,827 ft)",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6642671823501587,
+      "rank": 2
+    },
+    {
+      "id": "0f396bc11883fb1b3d551dc7b86e2e0f47d9d7d2a450fed5f5318362a98831cc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 3825,
+      "end": 4699,
+      "text": "question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has the 10th largest Exclusive Economic Zone of 3,830,955 km2 (1,479,140 mi2).\nBrazil's 49 major ecosystems include the Amazon Basin, Pantanal, Cerrado, Caatinga, Atlantic Forest, and Pampas, each contributing uniquely to the country's rich biodiversity and environmental diversity. In Brazil forest cover is around 59% of the total land area, equivalent to 496,619,600 hectares (ha) of forest in 2020, down from 588,898,000 hectares (ha) in 1990. In 2020, naturally regenerating forest covered 485,396,000 hectares (ha) and planted forest covered 11,223,600 hectares (ha). Of the naturally regenerating forest 44% was reported to be primary forest (consisting of native tree species with clearly visible indications of human activity) and around 30% of the forest",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6600832939147949,
+      "rank": 3
+    },
+    {
+      "id": "310770867f2b7a1c8906bf739adc9f794c97ee82c61165f46ce87531c7997edc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 23848,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest,",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6210492849349976,
+      "rank": 4
+    },
+    {
+      "id": "ec9ce52a0c4eee72cfe07545ea9b3e3925dd7efd03249c9f257b6dec12ff1c55",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 2201,
+      "end": 2995,
+      "text": "part of the South American continent and its geographic heartland and various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China and the United States.[1] The national territory extends 4,397.53 kilometers (2,732 mi) from north to south (5°16'10\" N to 33°45'03\" S latitude), and 4,320.53 kilometers (2,685 mi) from east to west (34°47'35\" W to 73°58'59\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6194161176681519,
+      "rank": 5
+    },
+    {
+      "id": "32cef10560fc3371e1598b4639bba32a32266659b4a244c3393ebb4efc701211",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 28705,
+      "end": 29539,
+      "text": "atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6096233129501343,
+      "rank": 6
+    },
+    {
+      "id": "eb49081ad52dd064ea5d4a518bec1db193e9cdd9428e8988b8569ef831156f7b",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 20529,
+      "end": 21402,
+      "text": "boundaries do not necessarily coincide with ecological boundaries, however.[1] In addition to differences in physical environment, patterns of economic activity and population settlement vary widely among the regions.[1] The principal ecological characteristics of each of the five major regions, as well as their principal socioeconomic and demographic features, are summarized below.[1]\nCenter-West\n[edit]\nThe Center-West consists of the states of Goiás, Mato Grosso, Mato Grosso do Sul (separated from Mato Grosso in 1979) and the Federal District, where Brasília is located, the national capital.[1] Until 1988 Goiás State included the area that then became the state of Tocantins in the North.[1]\nThe Center-West has 1,612,077 square kilometers (622,426 sq mi) and covers 18.9% of the national territory.[1] Its main biome is the cerrado, the tropical savanna in which",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6038228273391724,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "527a560cef4e6ab865b461034431e4beda34a09cfcb1e26460e6a96f53b525d4",
+  "seconds": 0.09066009998787194
+}

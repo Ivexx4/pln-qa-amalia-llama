@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que país se encontra o Festival de Jazz de Montreux?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "35630f497776817cc1d2d32e46ce68a65c26afb568f9d6c4369f1708cfc4e770",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 51037,
+      "end": 51862,
+      "text": "Phellows streetcar parade on Twelfth Night and ending with the closing of Bourbon Street at midnight on Fat Tuesday.[137] It is often called \"the greatest free party on earth\".[138] Many other Louisiana cities such as Lake Charles, Baton Rouge, Shreveport, Lafayette, Mamou, Houma, and Thibodaux, most of which were under French control at one time or another, also hold Carnival celebrations.[139] On the prairie country northwest of Lafayette, Louisiana, the Cajuns celebrate the traditional Courir de Mardi Gras, which has its roots in celebrations from rural Medieval France.[140]\nIn Puerto Rico, the most popular festivals are the Carnaval de Loíza and Carnaval de Ponce. The Carnaval de Ponce (officially \"Carnaval Ponceño\") is celebrated annually in Ponce. The celebration lasts one week and ends on the day before Ash",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "0f1db1540bd69174dc713d7cc1a5e38bf9ae960398a531007b0aaf894571a89d",
+  "seconds": 0.03505469998344779
+}

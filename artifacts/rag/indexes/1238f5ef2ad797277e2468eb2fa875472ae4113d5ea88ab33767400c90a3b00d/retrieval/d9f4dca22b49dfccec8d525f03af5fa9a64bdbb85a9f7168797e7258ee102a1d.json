@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual o animal mais rápido do mundo?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f8ae4e36a54b1220525bd274572ecb18d42a59735d59edad198c978b0af71cf7",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10474,
+      "end": 11349,
+      "text": "global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62]",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.514153778553009,
+      "rank": 1
+    },
+    {
+      "id": "a368dfb9102be66d453c09b729ab6dc19a157cee17e6aa564623c022c9f6e73f",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 744,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5033392906188965,
+      "rank": 2
+    },
+    {
+      "id": "be8e4e71fbcf76a593c4010a52dabadfb7e808924a2b83d5fd04ea917c94ed88",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 4146,
+      "end": 5039,
+      "text": "'after' (in biology, the prefix meta- stands for 'later') and ζῷᾰ zōia 'animals', plural of ζῷον zōion 'animal'.[9] A metazoan is any member of the group Metazoa.[10]\nCharacteristics\nAnimals have several characteristics that they share with other living things. Animals are eukaryotic, multicellular, and aerobic, as are plants and fungi.[11] Unlike plants and algae, which produce their own food,[12] animals cannot produce their own food,[13][14] a feature they share with fungi. Animals ingest organic material and digest it internally.[15]\nStructural features\nAnimals have structural characteristics that set them apart from all other living things, such as cells being surrounded by an extracellular matrix[16] composed of collagen[17] and elastic glycoproteins,[16][17] motility to spontaneously move their bodies during at least part of their life cycle,[18] and a blastula stage during",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.49931180477142334,
+      "rank": 3
+    },
+    {
+      "id": "b5771d7ac85b5e9e7713d9a13e630a77940106cd81d6185f2633604857a8be5f",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 30051,
+      "end": 30887,
+      "text": "chase down and retrieve animals,[187] and birds of prey to catch birds and mammals,[188] while tethered cormorants have been used to catch fish.[189] Poison dart frogs have been used to poison the tips of blowpipe darts.[190][191] A wide variety of animals are kept as pets, from invertebrates such as tarantulas, octopuses, and praying mantises,[192] reptiles such as snakes and chameleons,[193] and birds including canaries, parakeets, and parrots[194] all finding a place. However, the most kept pet species are mammals, namely dogs, cats, and rabbits.[195][196][197] There is a tension between the role of animals as companions to humans, and their existence as individuals with rights of their own.[198]\nA wide variety of terrestrial and aquatic animals are hunted for sport.[199]\nSymbolic uses\nThe signs of the Western and Chinese",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4930448532104492,
+      "rank": 4
+    },
+    {
+      "id": "d3079c83c08870732a1a979b798596d76a87f6136c46252932fa62b9d8e2855a",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 745,
+      "end": 1547,
+      "text": "that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4804801344871521,
+      "rank": 5
+    },
+    {
+      "id": "616c49180fe278b9b8a27c2570d9c73e79bee4e1a997b261d87eb22f0131cacd",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 42479,
+      "end": 43388,
+      "text": "Bibcode:2025PNAS..12215104H. doi:10.1073/pnas.2415104122. PMC 11874378. PMID 39964729.\n- 1 2 3 Wood, Gerald (1983). The Guinness Book of Animal Facts and Feats. Enfield, Middlesex: Guinness Superlatives. ISBN 978-0-85112-235-9.\n- ↑ Davies, Ella (20 April 2016). \"The longest animal alive may be one you never thought of\". BBC Earth. Archived from the original on 19 March 2018. Retrieved 1 March 2018.\n- ↑ Mazzetta, Gerardo V.; Christiansen, Per; Fariña, Richard A. (2004). \"Giants and Bizarres: Body Size of Some Southern South American Cretaceous Dinosaurs\". Historical Biology. 16 (2–4): 71–83. Bibcode:2004HBio...16...71M. doi:10.1080/08912960410001715132. S2CID 56028251.\n- ↑ Curtice, Brian (2020). Dinosaur Systematics, Diversity, & Biology (PDF). Society of Vertebrate Paleontology. p. 92. Archived (PDF) from the original on 19 October 2021. Retrieved 30 December 2022.\n- ↑ Fiala, Ivan (10 July 2008).",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.478379487991333,
+      "rank": 6
+    },
+    {
+      "id": "c9607550410472bda44e226a7aa28896d5491fd824e667968d9e5004c8d758ff",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 3317,
+      "end": 4145,
+      "text": "first domesticated animal, have been used in hunting, in security and in warfare, as have horses, pigeons and birds of prey; while other terrestrial and aquatic animals are hunted for sports, trophies or profits. Non-human animals are also an important element of human culture, having appeared in cave arts and totems since the earliest times, and are frequently featured in mythology, religion, arts, literature, heraldry, politics, and sports.\nEtymology\nThe word animal comes from the Latin noun animal of the same meaning, which is itself derived from Latin animalis 'having breath or soul'.[3] The biological definition includes all members of the kingdom Animalia.[4] In colloquial usage, the term animal is often used to refer only to nonhuman animals.[5][6][7][8] The term metazoa is derived from Ancient Greek μετα meta",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4749983549118042,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0e73394b9575d3de5f07b8247c3d9d102a008d5a6640c97d7c0386a03a8b5012",
+  "seconds": 0.10442540002986789
+}

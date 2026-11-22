@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que país se celebra a festividade de Inti Raymi?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e95703fa0b992cccd4ec74f8e9ec9a278b3b273a886d23d3d92d4fbf790b7bd7",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 54775,
+      "end": 56423,
+      "text": "Roman Catholic tradition known as Intruz which means \"swindler\" in Konkani while Entrudo is the appropriate word in Portuguese for \"Carnival\". The present commercial version of the Goan carnival (King Momo, floats, etc.) was created based on the Rio Carnival only in the 1960s as a means of attracting tourism.[150] The largest celebration takes place in the capital Panaji. The commercial Carnival festivities occur during the three days and nights preceding Ash Wednesday. Sixtus Eric Dias from Candolim was the King Momo for the Carnival 2021. All-night parades occur throughout the state with bands, dances, and floats. Grand balls are held in the evenings.[151]\nIndonesia\n[edit]\nIn Indonesia, the word \"carnival\" or karnaval is not related to pre-Lent festivities, but more to festivals in general, especially those with processions and extravagant costumes. One of the largest carnivals in Indonesia is the Solo Batik Carnival, held in Solo, Central Java. The Jember Fashion Carnaval is held in Jember, East Java.[152]\nThe Roman Catholic community of Kupang, East Nusa Tenggara, held an Easter procession in form of an Easter Carnival called Pawai Paskah Kupang.[153]\nIsrael\n[edit]\nPhilippines\n[edit]\nIn the Philippines, the Manila Carnival (Philippine Spanish: Carnaval de Manila) was formerly a major annual event in Manila during the early American colonial period up to the time before the Second World War. It was organized by the American colonial administration to showcase the economic development of the Philippines. The highlight of the event is the crowning of the Carnival Queens, which is the precursor of later national pageants",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5037878751754761,
+      "rank": 1
+    },
+    {
+      "id": "3d4562e081197b4fcf70b171f46152d1c100889413723c2cdce226fbd8464761",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 41754,
+      "end": 43393,
+      "text": "or fourth Saturday of every May to commemorate San Isidro.[103][104] It is the largest Carnival celebration in Central America.[105][106]\nJamaica\n[edit]\nThe Jamaica Carnival is a week-long celebration that takes place near the end of March or beginning of April, right after Easter.[107] Music like dancehall, reggae and soca revelry are usually involved in the parade and dances.\nMexico\n[edit]\nIn Mexico, Carnaval is celebrated in about 225 cities and towns. The largest are in Mazatlán and the city of Veracruz, with others in Baja California and Yucatán. The larger city Carnavals employ costumes, elected queens, and parades with floats, but Carnaval celebrations in smaller and rural areas vary widely depending on the level of European influence during Mexico's colonial period. The largest of these is in Huejotzingo, Puebla, where most townspeople take part in mock combat with rifles shooting blanks, roughly based on the Battle of Puebla. Other important states with local traditions include Morelos, Oaxaca, Tlaxcala, and Chiapas.[108] Carnaval of Campeche goes back 400 years, to 1582.[109]\nNicaragua\n[edit]\nOn the Caribbean coast of Bluefields, Nicaragua, Carnival is better known as \"Palo de Mayo\" (or Mayo Ya!) and is celebrated every day of May.[110]\nIn Managua, it is celebrated for two days. There it is named Alegria por la vida (\"Joy for Life\") and features a different theme each year. Another festival in Managua celebrates patron saint Domingo de Guzman and lasts ten days.[111]\nPanama\n[edit]\nTraditionally beginning on Friday and ending on the Tuesday before Ash Wednesday, \"los Carnavales\", as Panamanians refer to",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4590641260147095,
+      "rank": 2
+    },
+    {
+      "id": "02acab2372ef4ae93e72de1687cfb6d9ad35ad08fa239271f1c69bf13d912b9f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 40279,
+      "end": 41976,
+      "text": "of the Carnival, dances, and a variety of games.[98][99]\nHaiti\n[edit]\nCarnival in Haiti started in 1804 in the capital Port-au-Prince after the declaration of independence. The Port-au-Prince Carnival is one of the largest in North America. It is known as Kanaval in the Creole language. It starts in January, known as \"Pre-Kanaval\", while the main carnival activities begin in February. In July 2012, Haiti had another carnival called Kanaval de Fleur. Beautiful costumes, floats, Rara festival parades,[100] masks, foods, and popular rasin music (such as Boukman Eksperyans, Foula Vodoule, Tokay, Boukan Ginen, and Eritaj) and kompa bands (such as T-Vice, Djakout No. 1, Sweet Micky, Kreyòl La, D.P. Express, Mizik Mizik, Ram, T-Micky, Carimi, Djakout Mizik, and Scorpio Fever) play for dancers in the streets of the plaza of Champ-de-Mars, Port-au-Prince. A song competition takes place.[citation needed]\nOther places in Haiti celebrate carnival, including Jacmel and Aux Cayes. In 2013, Kanaval was celebrated in Okap (Cap-Haïtien).[101]\nCarnival finishes on Ash Wednesday, followed by rara festival, another parading musical tradition known mainly in Haiti and in the Dominican Republic. This festival emphasises religion. Songs are composed each year, and bands play bamboo tubes (vaksin) and homemade horns (konèt). Rara is also performed in Prospect and Central Park in summertime New York.[102]\nHonduras\n[edit]\nIn La Ceiba in Honduras, Carnival is held on the third or fourth Saturday of every May to commemorate San Isidro.[103][104] It is the largest Carnival celebration in Central America.[105][106]\nJamaica\n[edit]\nThe Jamaica Carnival is a week-long celebration that takes place near",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4567757248878479,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "001a5967493bfbfdb7e92f92e7ad69376745fdfff4f157b83d449e3c155e8964",
+  "seconds": 0.08910260000266135
+}

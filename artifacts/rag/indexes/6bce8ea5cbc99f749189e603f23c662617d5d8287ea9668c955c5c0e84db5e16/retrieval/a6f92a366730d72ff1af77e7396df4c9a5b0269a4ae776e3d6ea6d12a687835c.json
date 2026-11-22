@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem é considerado o primeiro chefe de cozinha modernista do movimento cozinheiro francês?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7e4ed09759ad186eaa9b9b4693e909b2f172743c24346e5e06c12265d8f4ccb6",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 900,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.029083245521601686,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "689ae06418142340ce45a6f8d140672c101279a998067f454bd327531bbdae5c",
+  "seconds": 0.07776689995080233
+}

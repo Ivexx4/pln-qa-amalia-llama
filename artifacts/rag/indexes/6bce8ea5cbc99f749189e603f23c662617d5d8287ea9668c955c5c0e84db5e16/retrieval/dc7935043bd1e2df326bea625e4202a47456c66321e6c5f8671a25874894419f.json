@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7e4ed09759ad186eaa9b9b4693e909b2f172743c24346e5e06c12265d8f4ccb6",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 900,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4643639326095581,
+      "rank": 1
+    },
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.4390292763710022,
+      "rank": 2
+    },
+    {
+      "id": "ab3da0a14db7d6c807095ac375c793792c05aebb680701c7eb4a82541e1e84f0",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 409,
+      "end": 1203,
+      "text": "the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy,",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.43147724866867065,
+      "rank": 3
+    },
+    {
+      "id": "d0455a7e7a42caf601ed6e25db0fa5b2cc1182c8c199f53c4641e8efa4b0823a",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 0,
+      "end": 756,
+      "text": "Festa das Latas e Imposição de Insígnias, or simply Latada, is Coimbra's oldest student festival and marks the start of every academic year.\n1872\nThe name came from the racket\nThe Latadas are very old festivities, recorded since the mid-19th century. They took place on the day of each Faculty's last exam: at night, the freshmen took to the streets equipped with pots, tin cans, horns, pipes and chamber pots, to pester the classmates who had not yet finished the academic year.\nFrom the racket came the name, and from the prank came the tradition that precedes the Queima das Fitas.\n“Latas”, in the Coimbra press, 1872: the students “dragging them along the pavement, or banging them, or whistling and playing pipes, make up the most infernal charivari”.",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.3991277813911438,
+      "rank": 4
+    },
+    {
+      "id": "0d41491b4fb92c7659d9c8f1a0240fee60f47c857db6c37c4f4ddc4113d3af7c",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 34608,
+      "end": 35407,
+      "text": "the Battle of Aljubarrota. With this battle, the House of Aviz became the ruling house of Portugal.\nThe new ruling dynasty would proceed to push Portugal to the limelight of European politics and culture, creating and sponsoring works of literature, like the Crónicas d'el Rei D. João I by Fernão Lopes, the first riding and hunting manual Livro da ensinança de bem cavalgar toda sela and O Leal Conselheiro both by King Edward of Portugal[77][78][79] and the Portuguese translations of Cicero's De Oficiis and Seneca's De Beneficiis by the well traveled Prince Peter of Coimbra, as well as his magnum opus Tratado da Vertuosa Benfeytoria.[80] In an effort of solidification and centralization of royal power the monarchs of this dynasty also ordered the compilation, organization and publication of",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.3943023681640625,
+      "rank": 5
+    },
+    {
+      "id": "c13e25ca826b973faac7c04b59de713e1b8ecd17d6b50dd8475d38db21ce93b8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 7515,
+      "end": 8384,
+      "text": "by hands, feet, and sticks.[36] As with pre-codified mob football, the antecedent of all modern football codes, these mediaeval games involved more handling of the ball than kicking it.[37][3]\nModern era\nThe Cambridge rules, first drawn up at the University of Cambridge in 1848, were particularly influential in the development of subsequent codes, including association football. The Cambridge rules were written at Trinity College, Cambridge, at a meeting attended by representatives from Eton, Harrow, Rugby, Winchester, and Shrewsbury schools. They were not universally adopted. During the 1850s, many clubs unconnected to schools or universities were formed throughout the English-speaking world to play various forms of football. Some came up with their own distinct codes of rules, most notably the Sheffield Football Club, formed by former public school pupils",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.38546937704086304,
+      "rank": 6
+    },
+    {
+      "id": "3b3e0beab64ba6a608c61e97e581ce62e2bcda130bd2d62d615f333d5f28f14a",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 3329,
+      "end": 4009,
+      "text": "how the Festa das Latas e Imposição de Insígnias was born.\nProgramme of the Freshman Welcome, Coimbra, 5 to 9 January 1984, organised by the AAC.\nToday\nThe festival that welcomes you in\nToday the Latada is the festival that welcomes the freshmen of the University of Coimbra. For a week, sports events, cultural happenings and concert nights celebrate the arrival of those who have just joined the Academy.\nIt all culminates in the Latada Parade, with the baptism on the banks of the Mondego and the Insignia Ceremony.\nPoster and programme of the Festa das Latas e Imposição de Insígnias, 10 to 16 November 1993.\nHistory and images: Associação Académica de Coimbra (academica.pt).",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.38281118869781494,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ff0f63cc8e79b3db1fff28b56f30680e91aa19e3f2bf680b131dff5daeb68510",
+  "seconds": 0.10597469995263964
+}

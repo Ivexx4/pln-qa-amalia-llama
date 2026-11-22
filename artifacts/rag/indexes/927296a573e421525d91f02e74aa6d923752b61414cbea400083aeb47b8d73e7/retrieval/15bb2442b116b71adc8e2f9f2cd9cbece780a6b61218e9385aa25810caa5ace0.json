@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Onde é que o ténis teve origem?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "39d657eda68002c21a884736ff3393e1279f93a4978371858a87fcdf622603bd",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 0,
+      "end": 2956,
+      "text": "Tennis\n| Tennis |  |\n|---|---|\n| Highest governing body | World Tennis |\n|---|---|\n| First played | 19th century, Birmingham, England, United Kingdom |\n| Characteristics |  |\n| Contact | No |\n| Team members | Singles or doubles |\n| Mixed-sex | Yes, separate tours and mixed doubles |\n| Type | Outdoor or indoor |\n| Equipment | Ball, racket, net |\n| Venue | Tennis court |\n| Glossary | Glossary of tennis terms |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Part of Summer Olympic programme from 1896 to 1924 Demonstration sport in the 1968 and 1984 Summer Olympics Part of Summer Olympic programme since 1988 |\n| Paralympic | Part of Summer Paralympic programme since 1992 |\nTennis is a racket sport that is played either individually against a single opponent (singles) or between two teams of two players each (doubles). Each player uses a tennis racket strung with a cord to strike a hollow rubber ball covered with felt over or around a net and into the opponent's court. The objective is to manoeuvre the ball in such a way that the opponent is not able to play a valid return. If a player is unable to return the ball successfully, the opponent scores a point.[1][2]\nTennis can be played by anyone who can hold a racket, including wheelchair users and those who are blind or with low vision, and is played by people at every level of society and across all ages. The original forms of tennis developed in France during the late Middle Ages.[3] The modern form of tennis originated in Birmingham, England, in the late 19th century as lawn tennis.[4] It had close connections to various field (lawn) games such as croquet and bowls as well as to the older racket sport today called real tennis.[5]\nThe rules of modern tennis have changed little since the 1890s. The two exceptions are the server needing to have one foot on the ground at all times prior to 1961,[6][7] and the adoption of the tiebreak in the 1970s.[8] In 2006, professional tennis adopted electronic review technology coupled with a point-challenge system known as Hawk-Eye[9][10], which has increasingly been succeeded by fully automated Electronic Line Calling (ELC Live) systems.\nTennis has millions of recreational players and is a popular spectator sport worldwide.[9] The four Grand Slam tournaments, also known as \"majors\", are especially popular and are considered the epitome of competitive tennis. The four Grand Slam tournaments are the Australian Open, played on hardcourts; the French Open, played on red clay courts; Wimbledon, played on grass courts; and the US Open, also played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin lay in 12th-century northern France, where a ball was struck with the palm of the hand.[11] Louis X of France was a keen player of jeu de paume (\"game of the palm\"),",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.7443872094154358,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "e7fafbaed810212c997a08102e1f5f81f27625a7e6e0b4c25911c5f275308eee",
+  "seconds": 0.05340450000949204
+}

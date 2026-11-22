@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual Foi o primeiro jogo FPS?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "aa0dc63440f511279c6ff60951bfe285069d7ca9316e0e5c822b256d472dc18c",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 4143,
+      "end": 4973,
+      "text": "games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6010396480560303,
+      "rank": 1
+    },
+    {
+      "id": "9bac249319112351f406db0a056ce39a58800d65b4919ac2818781a52f0d2cb6",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 66224,
+      "end": 66997,
+      "text": "the game for free outside of shipping charges. If the consumer liked the game, they could then pay for the full game. This model was later expanded to basically include the \"demo\" version of a game on the insert CD-ROM media for gaming magazines, and then later as digital downloads from various sites like Tucows. id Software is credited with successfully implementing the idea for both Wolfenstein 3D and Doom, which was later used by Apogee (now 3D Realms), Epic MegaGames (now Epic Games).[140]\nSeveral key genres were established during this period. Wolfenstein 3D and Doom are the formative games of the first-person shooter (FPS); the genre itself had gone by \"Doom clones\" until about 2000 when FPS became the more popular term.[141] Graphic adventure games rose to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5779381990432739,
+      "rank": 2
+    },
+    {
+      "id": "967a4ede4b4b4922bd4fc67187754967fae8099642797b9bd7d7aa731ae293e1",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 6688,
+      "end": 7581,
+      "text": "Spacewar! was developed for the PDP-1 minicomputer at MIT by Steve Russell and colleagues.[17] It became the first widely shared video game, circulating across universities that had PDP-1 computers.[18] Modifications introduced features like a moving starfield, simulated gravity, and external controllers.[19] Despite the PDP-1's high cost and rarity, Spacewar! inspired others in programming communities to create their own games.[19] During the 1960s, other games also appeared on mainframes, including The Sumerian Game by Mabel Addis[4] and early simulations written in general-purpose languages like BASIC.[20] In 1966, while working at Sanders Associates, Ralph Baer began developing a television-based interactive game system. With a small team, he created the \"Brown Box\" prototype by 1968. It could run multiple games, including forms of table tennis and volleyball, directly on a TV",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5733650326728821,
+      "rank": 3
+    },
+    {
+      "id": "5f2a79c0e10675e9abb8798052809a2670794d6072e3bd8a8a6234f02215e366",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 68639,
+      "end": 69491,
+      "text": "screen, starting with Meridian 59 in 1996 and popularized by the success of Ultima Online in 1997 and EverQuest and Asheron's Call in 1999. Online connective play also became important in genres like FPS and RTS, allowing players to connect to human opponents over phone and Internet connectivity. Some companies have created clients to help with connectivity, such as Blizzard Entertainment's Battle.net.\nDuring the 1990s, Microsoft introduced its initial versions of the Microsoft Windows operating system for personal computers, a graphical user interface intended to replace MS-DOS. Game developers found it difficult to program for some of the earlier versions of Windows, as the operating system tended to block their programmatic access to input and output devices. Microsoft developed DirectX in 1995, later integrated into Microsoft Windows 95",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5708707571029663,
+      "rank": 4
+    },
+    {
+      "id": "48007fefb12c1dbd9516b63bfb27d9862b781acb95d109d8eaf45ae06ac79ba7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 80720,
+      "end": 81595,
+      "text": "as a way of innovating. Massively multiplayer online role-playing games (MMORPGs) featured significant PC games like RuneScape, EverQuest, and Ultima Online, with World of Warcraft as one of the most successful.[163] Other large-scale massively-multiplayer online games also were released, such as Second Life which focused mostly on social interactions with virtual player avatars and user creations, rather than any gameplay elements.[164]\nHistorically, console-based MMORPGs have been few due to the lack of bundled Internet connectivity options for the platforms. This made it hard to establish a large enough subscription community to justify the development costs. The first significant console MMORPGs were Phantasy Star Online on the Sega Dreamcast (which had a built in modem and aftermarket Ethernet adapter), followed by Final Fantasy XI for the Sony PlayStation 2",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5645978450775146,
+      "rank": 5
+    },
+    {
+      "id": "468253242d3a01d1824a522eee737132e6a8cbb29d7ef7924b826d40fb0e061e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 35341,
+      "end": 36168,
+      "text": "were popular, and several development houses emerged developing arcade clones and new games for these platforms. These companies included HAL Laboratory, Square, and Enix, which all later became some of the first third-party developers for the Nintendo Famicom after its release in 1983.[28]\nGames from this period include the first Ultima by Richard Garriott and the first Wizardry from Sir-Tech, both fundamental role-playing games on the personal computer. The space trading and combat simulation game Elite by David Braben and Ian Bell introduced a number of new graphics and gameplay features, and is considered one of the first open world and sandbox games.[81] Early installments in a number of long-running franchises such as Castlevania, Metal Gear, Bubble Bobble, Gradius, as well as ports of console games and visual",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5614274740219116,
+      "rank": 6
+    },
+    {
+      "id": "59652bed8b14134749285d8071836ef82798c6cec1663a59b3004ec16e68a8ee",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 0,
+      "end": 747,
+      "text": "History of video games\n| Part of a series on the |\n| History of video games |\n|---|\nThe history of video games began in the 1950s and 1960s as computer scientists began designing simple games and simulations on minicomputers and mainframes. Spacewar! was developed by Massachusetts Institute of Technology (MIT) student hobbyists in 1962 as one of the first such games on a video display. The first consumer video game hardware was released in the early 1970s. The first home video game console was the Magnavox Odyssey, and the first arcade video games were Computer Space and Pong. After its home console conversions, numerous companies sprang up to capture Pong's success in both the arcade and the home by cloning the game, causing a series of",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5604073405265808,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "8569b8f7bbe74c4be27cea12687c3fb099d3cb472aaf50b4bbe428f60fe55e14",
+  "seconds": 0.10604649991728365
+}

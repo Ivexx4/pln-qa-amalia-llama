@@ -1,11 +1,13 @@
-\section{Introdução}
+% ===============================================================================
+% meta3/sections/Introducao.tex — Introdução
+% ===============================================================================
 
-Este relatório compila todo o trabalho desenvolvido ao longo das três metas do projeto da unidade curricular de Processamento de Linguagem Natural (PLN), focado na aplicação e avaliação de Modelos de Linguagem de Grande Escala (\textit{LLMs}) na língua portuguesa[cite: 2].
+\section{Introdução}\label{sec:introducao}
+Este relatório apresenta o trabalho que realizei na unidade curricular de Processamento de Linguagem Natural (2026/2027), na Licenciatura em Inteligência Artificial e Ciência de Dados da FCTUC, centrado na tarefa de \textbf{Resposta Automática a Perguntas} factuais de resposta curta em português europeu:
+\begin{itemize}
+    \item \textbf{Meta~1:} criação de um conjunto inicial de 22 pares pergunta-resposta (máximo de uma frase por resposta) sobre o tema \emph{Cibersegurança}, combinando elaboração manual (\texttt{HUM}) e geração automática (\texttt{LLM}) através do modelo AMALIA (\texttt{teex/amalia:q4\_K\_M}) via Ollama, com validação humana, consulta de fontes e compilação docente num corpus comum.
+    \item \textbf{Meta~2:} avaliação sem recuperação externa (\texttt{B0}) de dois LLMs abertos locais com menos de 21B de parâmetros --- AMALIA (\texttt{teex/amalia:q4\_K\_M}) e Llama~3.1~8B (\texttt{llama3.1:8b}) --- sobre o conjunto global da turma (453 entradas em 23 temas), utilizando métricas lexicais, \textit{BERTScore} (\textit{Albertina~100M~PTPT}) e um juiz automático (\textit{Qwen~2.5~7B}).
+    \item \textbf{Meta~3:} extensão e otimização da tarefa através de \textit{Retrieval-Augmented Generation} (RAG) documental sobre uma base vetorial externa, com os mesmos modelos geradores, e comparação sistemática face à linha de base \texttt{B0}.
+\end{itemize}
 
-Na \textbf{Meta 1}, construiu-se um conjunto de perguntas factuais de resposta curta e respetivas respostas, combinando criação manual (\texttt{HUM}) e geração automática (\texttt{LLM}) através do modelo \textbf{AMALIA}, posteriormente integrado num conjunto de dados global da turma.
-
-Na \textbf{Meta 2}, abordou-se a tarefa de Resposta Automática a Perguntas, avaliando o desempenho dos modelos \textbf{AMALIA} e \textbf{Llama 3.1 8B} sobre as $453$ entradas do conjunto de dados (totalizando $906$ respostas), analisando variações por tema e pela origem da pergunta com recurso a um codificador especializado em português europeu.
-
-Por fim, na \textbf{Meta 3}, estendeu-se essa arquitetura através da técnica de \textit{Retrieval-Augmented Generation} (\textbf{RAG}), recolhendo documentos sobre temas do conjunto de dados e criando uma base de dados vetorial para combinar recuperação de informação com os mesmos modelos.
-
-Ao longo do documento, descrevem-se o conjunto de dados, as opções metodológicas, os resultados comparativos entre as duas abordagens, a análise de erros e as principais conclusões.
+O relatório organiza-se em conjunto de dados (Secção~\ref{sec:dados}), metodologia (Secção~\ref{sec:metodologia}), experiências e resultados (Secção~\ref{sec:experiencias-resultados}), análise de erros e limitações (Secção~\ref{sec:erros}) e balanço, desafios e conclusões (Secção~\ref{sec:conclusoes}).

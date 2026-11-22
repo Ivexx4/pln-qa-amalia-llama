@@ -1,0 +1,25 @@
+{
+  "source": {
+    "id": "cyber-cisa",
+    "themes": [
+      "Cibersegurança"
+    ],
+    "url": "https://www.nist.gov/cyberframework",
+    "title": "Cybersecurity Framework",
+    "language": "en",
+    "author": "National Institute of Standards and Technology (NIST)",
+    "license": "Consultar os termos da fonte",
+    "specialist": true
+  },
+  "location": "https://www.nist.gov/cyberframework",
+  "sections": [
+    {
+      "section": "Conteúdo principal",
+      "page": 0,
+      "text": "An official website of the United States government\nHere’s how you know\nOfficial websites use .gov\nA .gov website belongs to an official government organization in the United States.\nSecure .gov websites use HTTPS\nA lock (\n) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.\nhttps://www.nist.gov/cyberframework\nCybersecurity Framework\nHelping organizations to better understand and improve their management of cybersecurity risk\nCSF 2.0\nFor industry, government, and organizations to reduce cybersecurity risks\nNIST has published Cybersecurity White Paper 50, Small Business Cybersecurity: Non-Employer Firms. The report is designed to help small businesses use the NIST Cybersecurity Framework (CSF) 2.0 to manage their cybersecurity risks. The document is tailored to the smallest of businesses — those with no employees other than the owner, or “non-employer” firms as defined by the U.S. Small Business Administration.\nThe final version of CSF 2.0 Informative References Quick‑Start Guide has published. This document explains how to find, filter, and apply informative references using NIST tools. The document also provides two sample use cases along with examples of how super intelligence (SI) tools can support reference data use when implemented with continuous evaluation and improvement."
+    }
+  ],
+  "sections_sha256": "b9539ce3292e655fb670bae31cb3d21684c8b3b4fe08b9da9747d3e1ead6d304",
+  "raw_sha256": "a4f7afe84f81132d438c69ec24277a15a841fe019cb4038b77e5fb7298c27817",
+  "retrieved_at": "2026-11-21T01:50:15.738659+00:00"
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quem foi a pessoa mais velha a ganhar Óscar?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1d103f1da185cc2e9cb46f8d155f23b0f012579cf472e22bfc4a907f87cc63cb",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 12017,
+      "end": 12837,
+      "text": "for Grand Prix wins, wins in a season, and most Drivers' Championships.[36] Schumacher's championship streak ended on 25 September 2005, when Renault driver Fernando Alonso became Formula One's youngest champion at that time (until Lewis Hamilton in 2008 and followed by Sebastian Vettel in 2010).[37] In 2006, Renault and Alonso won both titles again.[38][39] Schumacher retired at the end of 2006, after 16 years in Formula One, but came out of retirement for the 2010 season, racing for the newly formed Mercedes works team, following the rebrand of Brawn GP.[40]\nDuring this period, FIA frequently changed the championship rules with the intention of improving the on-track action and cutting costs.[41] Team orders, legal since the championship started in 1950, were banned in 2002, after several incidents in which",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.445528507232666,
+      "rank": 1
+    },
+    {
+      "id": "b29522f2dafb5e630a181112922cf06d001daf27daa9ce6d3de079bdf5fcd26c",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91904,
+      "end": 92677,
+      "text": "as Aladdin, and The Lion King. Film series based on young adult novels became popular, shifting from fantasy to dystopian sci-fi. Notable series included The Hunger Games.\nThe Tale of Princess Kaguya, Summer 1993, Leave No Trace and Minding the Gap achieved 100% ratings on Rotten Tomatoes. Other acclaimed films included Mad Max: Fury Road, The Social Network, and Get Out. Films like Portrait of a Lady on Fire, The Tree of Life, Moonlight, and Parasite were frequently listed in critics' polls for the best films of the 2010s. In 2010, the first woman to win the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4424460530281067,
+      "rank": 2
+    },
+    {
+      "id": "1fb52089413b38db5eaf05a365282b67074159b8a1327fc78e9c9c03dd84ca59",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 64097,
+      "end": 64912,
+      "text": "the Tramp (1955), and Sleeping Beauty (1959). He began, however, getting more involved in live action films, producing classics like 20,000 Leagues Under the Sea (1954), and Old Yeller (1957). Television began competing seriously with films projected in theatres, but surprisingly it promoted more filmgoing rather than curtailing it.\nLimelight has been noted for spanning three centuries of film and theatrical history through the careers of its two lead actors, Charlie Chaplin and Claire Bloom. Chaplin made his stage debut in 1897 at the age of eight as a member of the clog-dancing troupe the Eight Lancaster Lads. Bloom continued acting into the 21st century, appearing in film and television productions through 2022, including The King's Speech (2010).\nGolden age of Asian cinema\n[edit]\nFollowing the end of",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.43916964530944824,
+      "rank": 3
+    },
+    {
+      "id": "639ad61e616fab612a4aa2d8132a3f41f23d047f1e1e4018e13967352a52a15c",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 3895,
+      "end": 4692,
+      "text": "the most World Championships won by a single driver, a record that stood for 46 years until Michael Schumacher won his sixth championship in 2003.[5]\nA Constructors' Championship was added in the 1958 season. Stirling Moss, despite often being regarded as one of the greatest Formula One drivers in the 1950s and 1960s, never won the Formula One championship.[6] Between 1955 and 1961, Moss finished second in the championship four times and in third the other three times.[7][8] Fangio won 24 of the 52 races he entered—still the record for the highest Formula One winning percentage by an individual driver.[9]\nPromoters also held races non-championship races under Formula One regulations for many years.[10] These events often took place on circuits that were not always suitable for the World",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.43826329708099365,
+      "rank": 4
+    },
+    {
+      "id": "78400d6e6de1b796a075f74155307516b69d0ee02c4e1bce9416496b9c104724",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 49256,
+      "end": 50011,
+      "text": "van Eyck, 1434\n- Rogier van der Weyden, c. 1435\n- Hugo van der Goes, c. 1470\n- Dieric Bouts, 1464–1467\n- Hans Memling, c. 1466–1473\n- Petrus Christus, c. 1470\n- Hieronymus Bosch, c. 1480–1505\n- Fra Angelico, 1425–1428\n- Paolo Uccello, c. 1470\n- Masaccio, 1426–1427\n- Jean Fouquet, 1450\n- Andrea Mantegna, c. 1458–1460\n- Piero della Francesca, 1463–1465\n- Sandro Botticelli, 1483–1485\n- Leonardo da Vinci, 1503–1506\n- Raphael, 1505–1506\n- Michelangelo, c. 1511\n- Lucas Cranach the Elder, c. 1530\n- Albrecht Dürer, 1500\n- Matthias Grünewald, 1512–1516\n- Giovanni Bellini, c. 1480\n- Giorgione, c. 1505\n- Titian, 1520–1523\n- École de Fontainebleau, 1530\n- Bronzino, 1540–1545\n- Pieter Bruegel, 1565\n- Hans Holbein the Younger, 1527\n- Jacopo Tintoretto, 1582\n-",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4282832145690918,
+      "rank": 5
+    },
+    {
+      "id": "47229a164c7cc8e8e084bf2d3b48bdc2a63cfa782a5f7a18a963a922a85741b0",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 52746,
+      "end": 53507,
+      "text": "of sound until the late 1940s. The American cinema reached its peak of efficiently manufactured glamour and global appeal during this period. The top actors of the era are now thought of as the classic film stars, such as Clark Gable, Katharine Hepburn, Humphrey Bogart, Greta Garbo, and the greatest box office draw of the 1930s, child performer Shirley Temple.\nCreative impact of sound\n[edit]\nCreatively, however, the rapid transition was a difficult one, and in some ways, film briefly reverted to the conditions of its earliest days. The late '20s were full of static, stagey talkies as artists in front of and behind the camera struggled with the stringent limitations of the early sound equipment and their own uncertainty as to how to use the new medium.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.42604124546051025,
+      "rank": 6
+    },
+    {
+      "id": "1ccce2186ebba182d7dcc0780764e30d38ceb56280815a939d3ed38fa77e6c85",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 89472,
+      "end": 90220,
+      "text": "the most awarded country at the Academy Award for Best Foreign Language Film, with 14 awards won, 3 Special Awards and 31 nominations.\nIn 2003, there was a revival in 3D film popularity the first being James Cameron's Ghosts of the Abyss which was released as the first full-length 3-D IMAX feature filmed with the Reality Camera System. This camera system used the latest HD video cameras, not film, and was built for Cameron by Emmy nominated Director of Photography Vince Pace, to his specifications. The same camera system was used to film Spy Kids 3D: Game Over (2003), Aliens of the Deep IMAX (2005), and The Adventures of Sharkboy and Lavagirl in 3-D (2005).\nAfter James Cameron's 3D film Avatar became the highest-grossing film of all time,",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4243471622467041,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "4b67cfd88d667b7446f72ecf369469088335b1dd9c0c8d71697f3900ea209bc7",
+  "seconds": 0.09721919998992234
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem eram os Primordiais?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "196a15bcfd828abeab2b0b6f9276772de126ceb02507deb2db08e6d0342e8d87",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 6493,
+      "end": 10005,
+      "text": "\"Old Robin of Portingale\", an English Child ballad. Portingal and variants were also used in Scots[18] and survive in the Cornish name for the country, Portyngal.\nEarly history\n[edit]\nThe early history of Portugal is shared with the rest of the Iberian Peninsula located in southwestern Europe. The name of Portugal derives from the joined Romano-Celtic name Portus Cale. The region was settled by Pre-Celts and Celts, giving origin to peoples like the Gallaeci, Lusitanians,[21] Celtici and Cynetes (also known as Conii).[22] Some coastal areas were visited by Phoenicians-Carthaginians and Ancient Greeks. It was incorporated in the Roman Republic dominions as Lusitania and part of Gallaecia, after 45 BC until 298 AD.\nPrehistory\n[edit]\nThe region of present-day Portugal was inhabited by humans since circa 400,000 years ago, when Homo heidelbergensis entered the area. The oldest human fossil found in Portugal is the 400,000-year-old Aroeira 3 H. Heidelbergensis skull discovered in the Cave of Aroeira in 2014.[23] Later Neanderthals roamed the northern Iberian peninsula and a tooth has been found at Nova da Columbeira cave in Estremadura.[24] Homo sapiens sapiens arrived in Portugal around 35,000 years ago, spreading and roaming the border-less region of the northern Iberian peninsula.[24][25] These were subsistence societies and although they did not establish prosperous settlements, they did form organized societies. Neolithic Portugal experimented with domestication of herding animals, the raising of some cereal crops and fluvial or marine fishing.[24]\nPre-Celtic tribes inhabited Portugal leaving a cultural footprint. The Cynetes developed a written language, leaving many stelae, which are mainly found in the south of Portugal. Early in the first millennium BC, waves of Celts invaded Portugal from Central Europe and inter-married with the local populations, forming different tribes.[26] Another theory suggests that Celts inhabited western Iberia / Portugal well before any large Celtic migrations from Central Europe.[27] A number of linguists expert in ancient Celtic have presented compelling evidence that the Tartessian language, once spoken in parts of SW Spain and SW Portugal, is at least proto-Celtic in structure.[28]\nThe Celtic presence in Portugal is traceable, in broad outline, through archaeological and linguistic evidence. They dominated much of northern and central Portugal; but in the south, they were unable to establish their stronghold, which retained its non-Indo-European character until the Roman conquest.[29] In southern Portugal, some small, semi-permanent commercial coastal settlements were also founded by Phoenician-Carthaginians.\nModern archaeology and research shows a Portuguese root to the Celts in Portugal and elsewhere.[30] During that period and until the Roman invasions, the Castro culture (a variation of the Urnfield culture also known as Urnenfelderkultur) was prolific in Portugal and modern Galicia.[31][32] This culture, together with the surviving elements of the Atlantic megalithic culture[33] and the contributions that come from the more Western Mediterranean cultures, ended up in what has been called the Cultura Castreja or Castro Culture.[34][35] This designation refers to the characteristic Celtic populations called 'dùn', 'dùin' or 'don' in Gaelic and that the Romans called castrae in their chronicles.[36]\nBased on the Roman chronicles about the Callaeci peoples, along with the Lebor Gabála Érenn[37] narrations and the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.45449841022491455,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "8b13e61b170b97d8c3935c2c23a673b66cd3e476a53178a916398b5f9adc1669",
+  "seconds": 0.04900910006836057
+}

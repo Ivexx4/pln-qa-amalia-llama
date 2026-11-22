@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o mamífero que dorme menos horas por dia?",
+    "index": "6b5a81d22cb17bc10b704e953fa67fca186468ffe617aad1018c0e883983aa90",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "655354f8dda213e78d2cf98de6436bd9a7dbc14e874cc4ebe0af9bb4fbd6d56a",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 6783,
+      "end": 8740,
+      "text": "close relative during sexual reproduction generally leads to inbreeding depression within a population due to the increased prevalence of harmful recessive traits.[33][34] Animals have evolved numerous mechanisms for avoiding close inbreeding.[35]\nSome animals are capable of asexual reproduction, which often results in a genetic clone of the parent. This may take place through fragmentation; budding, such as in Hydra and other cnidarians; or parthenogenesis, where fertile eggs are produced without mating, such as in aphids.[36][37]\nEcology\nAnimals are categorised into ecological groups depending on their trophic levels and how they consume organic material. Such groupings include carnivores (further divided into subcategories such as piscivores, insectivores, ovivores, etc.), herbivores (subcategorised into folivores, graminivores, frugivores, granivores, nectarivores, algivores, etc.), omnivores, fungivores, scavengers/detritivores,[38] and parasites.[39]\nInteractions between animals of each biome form complex food webs within that ecosystem. In carnivorous or omnivorous species, predation is a consumer–resource interaction where the predator feeds on another organism, its prey,[40] who often evolves anti-predator adaptations to avoid being fed upon. Selective pressures imposed on one another lead to an evolutionary arms race between predator and prey, resulting in various antagonistic/competitive coevolutions.[41][42] Almost all multicellular predators are animals.[43] Some consumers use multiple methods; for example, in parasitoid wasps, the larvae feed on the hosts' living tissues, killing them in the process,[44] but the adults primarily consume nectar from flowers.[45] Other animals may have very specific feeding behaviours, such as hawksbill sea turtles which mainly eat sponges.[46]\nMost animals rely on biomass and bioenergy produced by plants and phytoplanktons (collectively called producers) through photosynthesis.",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4586402177810669,
+      "rank": 1
+    },
+    {
+      "id": "9189e5f4413d6bbc73dcd1e6c21635123bd76445922d2b1ad1c3177905f48a56",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 1547,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.45626503229141235,
+      "rank": 2
+    },
+    {
+      "id": "43c1b6bbbc1cb380412da782d2a8f896bc9b371d795e08997231a5dea9589469",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 20505,
+      "end": 22211,
+      "text": "move using large arrays of cilia, called swimming plates.[126] Almost all comb jellies are predatory. They are unique in having colloblasts, structures on their tentacles that help them catch prey.[127] They have nerve cells, but lack a brain or central nervous system. Instead their nerves are arranged into a nerve net. Their nerves are very different from those of other animals, and evidence suggests that their nerves developed independently of the nerves of other animals.[128]\nCnidaria\nLike Ctenophora, Cnidaria are radially symmetric and have digestive chambers with a single opening, which serves as both mouth and anus.[124] They also have distinct tissues that are not organised into discrete organs.[125] Members of the group Anthozoa, such as sea anemones, coral, and sea pens only are sessile polyps. Most members of Medusozoa, including jellyfish and most hydrozoans, have a polyp form as well, but also have a motile medusae stage.[129] The medusae stage are commonly known as jellyfish. Cnidaria are diploblastic, having only two main germ layers, ectoderm and endoderm.[130]\nPlacozoa\nThe tiny placozoans have no permanent digestive chamber and no symmetry; they superficially resemble amoebae.[131][132] Their phylogeny is poorly defined, and under active research.[114][133]\nBilateria\nThe remaining animals, the great majority—comprising some 29 phyla and over a million species—form the Bilateria clade, which have a bilaterally symmetric body plan. The Bilateria are triploblastic, with three well-developed germ layers, and their tissues form distinct organs. The digestive chamber has two openings, a mouth and an anus, and in the Nephrozoa there is an internal body cavity, a coelom",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4551154375076294,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "d5404611a095e3f57d393b31a496abbfcc0978e131c6bd07c5b37942d909ae12",
+  "seconds": 0.06650079996325076
+}

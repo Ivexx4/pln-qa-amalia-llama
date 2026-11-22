@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Quem foi o primeiro-ministro de Portugal após a implantação da República?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "541ebde3167e494b67298204a6841d6fa9648a54b8b0991a0d4820d167154638",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 7112,
+      "end": 8743,
+      "text": "piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das Sessões, ouviram-se “vivas à República, às nações estrangeiras, a Portugal independente, à Pátria livre”. De seguida, a República foi proclamada na varanda do Palácio dos Cortes perante uma multidão que saudava o novo regime.\nA Constituição foi aprovada no dia 21 de agosto de 1911, consagrando uma organização política, em que o Congresso da República, composto por duas câmaras (Câmara dos Deputados e Senado), tinha a supremacia legislativa.\nO Presidente da República era eleito pelo Congresso para um mandato de quatro anos e tinha funções representativas, não tendo qualquer autoridade sobre o Congresso da República.\nO primeiro Presidente da República, Manuel de Arriaga, foi eleito pela Assembleia Nacional Constituinte na sessão de 24 de agosto de 1911.\nApesar de consagrar direitos e garantias individuais, a Constituição republicana não instituiu o sufrágio universal, pois não conferia direito de voto às mulheres, aos analfabetos e, em parte, aos militares.\nA Constituição de 1911 vigorou na prática até ao Golpe de 28 de Maio de 1926, que determinou a dissolução do Parlamento e instituiu uma ditadura militar.\nO primeiro texto constitucional teve várias alterações e esteve suspenso durante a ditadura de Pimenta de Castro, em 1915, e no período do sidonismo.\nAssembleia Nacional | 1935\nApós o Golpe Militar de 28 de Maio de 1926, não foi eleita uma assembleia constituinte para elaborar e aprovar o texto",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.5633664131164551,
+      "rank": 1
+    },
+    {
+      "id": "4eb8b884788242f90c1a30692324c931d1ea04a787b6fdfe87f81cf99dec6eb3",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 5668,
+      "end": 7323,
+      "text": "eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo povo e pelas forças militares de terra e mar, e reunida para definir e exercer a consciente soberania, tendo em vista manter a integridade de Portugal, consolidar a paz e a confiança na justiça, e o bem-estar e progresso do Povo Português - proclama e decreta:\n1.° Fica para sempre abolida a monarquia e banida a dinastia de Bragança.\n2.° A forma de Governo de Portugal é a de República Democrática.\n3.° São declarados beneméritos da Pátria todos aqueles que para depor a monarquia heroicamente combateram até conquistar a vitória, consagrando-se para todo o sempre, com piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.5327066779136658,
+      "rank": 2
+    },
+    {
+      "id": "0e854edbb59b835712fa4d268c7f35da2caa5d5cd91f0aa0a5118447d006f248",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 67351,
+      "end": 68923,
+      "text": "the coast of Dahomey, was also under Portuguese rule. In addition, Portugal still ruled the Asian territories of Portuguese India, Portuguese Timor and Portuguese Macau.\nOn 1 February 1908, King Dom Carlos I of Portugal and his heir apparent and his eldest son, Prince Royal Dom Luís Filipe, Duke of Braganza, were assassinated in Lisbon in the Terreiro do Paço by two Portuguese republican activist revolutionaries, Alfredo Luís da Costa and Manuel Buíça. Under his rule, Portugal had been declared bankrupt twice – first on 14 June 1892, and then again on 10 May 1902 – causing social turmoil, economic disturbances, angry protests, revolts and criticism of the monarchy. His second and youngest son, Manuel II of Portugal, became the new king, but was eventually overthrown by the 5 October 1910 Portuguese republican revolution, which abolished the monarchy and installed a republican government in Portugal, causing him and his royal family to flee into exile in London, England.\nThe First Republic (1910–1926)\n[edit]\nThe First Republic has, over the course of the recent past, been neglected by many historians in favor of the Estado Novo. As a result, it is difficult to attempt a global synthesis of the republican period in view of the important gaps that still persist in our knowledge of its political history. As far as the 5 October 1910 Revolution is concerned, a number of valuable studies have been made,[125] first among which ranks Vasco Pulido Valente's polemical thesis. This historian posited the Jacobin and urban nature of the revolution carried out",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5141685009002686,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "720b257633e3aa8e769e73082477993c83f1ac0d7c8549e8cc7db6136300a7c7",
+  "seconds": 0.053894300013780594
+}

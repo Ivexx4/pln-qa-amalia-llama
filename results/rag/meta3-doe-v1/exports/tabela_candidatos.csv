@@ -1,0 +1,649 @@
+Modelo,Run,method,top_k,chunk_words,overlap_words,context_chars,screen,full
+teex/amalia:q4_K_M,C-329aeee5c0d0564b7c76,dense,1,128,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-b90131d3cc2cb6c096cb,dense,1,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ad0b7013d5befb3b4e15,dense,1,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-950cac8b86a54ee08077,dense,1,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-be08ea58eba0991a946f,dense,1,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-676e5b4660b62b4bc01b,dense,1,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2aaddfb195e5e3f80642,dense,1,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f35672bfadf1c68bc06d,dense,1,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8cfb969c03476e33ec62,dense,1,128,64,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-abd01b6bdd4a311e06a2,dense,1,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ee5b663fc71963c5c6c8,dense,1,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b3c911984f8477cacbc4,dense,1,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-aad14ff9840c175f5399,dense,1,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-28318de6de0c79150f8c,dense,1,256,32,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-d44fe485e85a2c66160c,dense,1,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9f4fdc94b0b5368e4ca4,dense,1,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c10e579f343d4f868ea4,dense,1,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-79eea8bc9e46de49a382,dense,1,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5f02f2b0fde3b8723df7,dense,1,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ab30868ecf79c03e820a,dense,1,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c42c6358ca74a73c4aa7,dense,1,512,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-46f32caec712ee40d48d,dense,1,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-604d74a684815f928193,dense,1,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6c15a70812f6229a9545,dense,1,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d111651b6f14e925e433,dense,1,512,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-fb4e31eefd4aa261e38b,dense,1,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6d6adec7d0c18c0e4756,dense,1,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f5ec74e469e216ca7a40,dense,3,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f7fc2796d35ad0e27d48,dense,3,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-46db8bdd5e89b2c6110f,dense,3,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d3ebac4e63451bfda5a7,dense,3,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-92af9e654a0b533c5e14,dense,3,128,32,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-b308b1858e41a256734a,dense,3,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2cd3cc2a0d3c90c3a190,dense,3,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c318f40bbaba5dd75a48,dense,3,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0c0dacb9ec901c7be200,dense,3,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d81b8d2c637211082ece,dense,3,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-47f84a92502fbade9751,dense,3,256,0,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-2eed5a45460c611d4770,dense,3,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a47ea906225c15d247f2,dense,3,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a9de03c483554c29bba8,dense,3,256,32,8000,completo,completo
+teex/amalia:q4_K_M,C-d20d26a7f9484fa268cf,dense,3,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-694af14fe303c6315958,dense,3,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9cbdfa221d180ff9e277,dense,3,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d537224a458d46677b8b,dense,3,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c2724763c8e43c1e5131,dense,3,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-73edda9b95aa96aff5f9,dense,3,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6cd1dc1ac86bd96b453e,dense,3,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3b574863ef08fe66908d,dense,3,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d93f219bfb387ea11f5b,dense,3,512,32,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-8015ca3c841af8199caf,dense,3,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ac463f4442fae309e3b5,dense,3,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-7f618152fb464b4f8fa1,dense,3,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5121a4af8e7fa1119623,dense,3,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d75bcbbe8ef4d20bbdf1,dense,5,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-289feef84c98aafef3e3,dense,5,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9684de41a00886758910,dense,5,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4ab15b4f1691e2a4be91,dense,5,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a4a876617de4eaf5277e,dense,5,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9302f57047b01296fdbe,dense,5,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f0c9ec8817889a66dc3c,dense,5,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1a6265311a6fb07c938d,dense,5,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ed65fc76b4b904a49efd,dense,5,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5f567a4dba1d2f819a26,dense,5,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8ceaaa897a4b18047b31,dense,5,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-19057e5fb93fff7b5954,dense,5,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3a56f1985fc6cde41950,dense,5,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-138dbc6db52dbb90cecf,dense,5,256,32,8000,completo,completo
+teex/amalia:q4_K_M,C-ae8006c75b12573cdf55,dense,5,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-58687cd718bc38bdc7ee,dense,5,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5887f6f5d9dba973ab6d,dense,5,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ff79420ca037a8d06cf6,dense,5,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b1a2ce83efdddec32e2b,dense,5,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-7ddac77dc49500afc4c4,dense,5,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-48f47ecca4780eb7439e,dense,5,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3f3b9f994879056529e2,dense,5,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0de6b7e16538c5e072d5,dense,5,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6d326ce17174474edfe5,dense,5,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e33255ebadf1ebc3a374,dense,5,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d2af07c6bd48bf80ee84,dense,5,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cea1f2c015cf8914d182,dense,5,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b31551061735c116f77f,dense,7,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b50a03d8240d61a9b484,dense,7,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cdf88667ac110bf7817f,dense,7,128,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-7d0a9972b2adfc65fb53,dense,7,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fb1e1ab55e0f4d0d7c4d,dense,7,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-60202270601f2ef5bec7,dense,7,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-99cdabd6e8d48293299e,dense,7,128,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-a839ce4d96c33d61dd62,dense,7,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-69f6ddf19efdd67bdf50,dense,7,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-10c4b657cc5c51755f2e,dense,7,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-29a6e29d7ec269e84cb1,dense,7,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a474ca3cae93d32344e2,dense,7,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3c26f7a1fba94178abb9,dense,7,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2c838b7bcd762389301e,dense,7,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1f21f4db6dd56cb33df6,dense,7,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0451f41eeb938883ddbe,dense,7,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9812f934d60af37342d1,dense,7,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b08d9eb7b9646fcaa0f3,dense,7,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a25bdc02b990e9415bd0,dense,7,512,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-9e7de4e0f66179283bf1,dense,7,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-45862a0b7d2be60b09b2,dense,7,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-bd59a36b768466dc5524,dense,7,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2a435320e400a01b5be9,dense,7,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3d5c39bd0f61da6dbea2,dense,7,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8212f5229cdef87730a1,dense,7,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a8713655e873467bb6d9,dense,7,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3525eb4db1ebf4853890,dense,7,512,64,12000,completo,completo
+teex/amalia:q4_K_M,C-103726090d93c5c8fd09,tfidf,1,128,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-f1c41bbe9ad6aad01d19,tfidf,1,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-666b27f08af7c90861f1,tfidf,1,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1fd9dff1c257449b4f41,tfidf,1,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0ff747431b8bb304aae1,tfidf,1,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-74a74aefe1ca85a1bf67,tfidf,1,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-559cd91b57994c43ad6f,tfidf,1,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-03666ad17e9f2d9fd47b,tfidf,1,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0f95f8a94f704b1b231c,tfidf,1,128,64,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-c575acdd2a814a22bd88,tfidf,1,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4a5f237750785e5918e2,tfidf,1,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5c662108dae5dda3f0bb,tfidf,1,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8902b9a7132df4ac642b,tfidf,1,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8579d5a862ac671bf8dc,tfidf,1,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4e93c20699e1184a8f53,tfidf,1,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b6754e399ea7e47303cb,tfidf,1,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-db44482812bdaecc090d,tfidf,1,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ebd43a882095783917b6,tfidf,1,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cf10eb2c72f95a1bdf50,tfidf,1,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-868ec7a882fa000c9cb3,tfidf,1,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-85ab493f47dce3324d9d,tfidf,1,512,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-310733bcd9f618ac2ad6,tfidf,1,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c45d89ced8f14504327f,tfidf,1,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-93c92744e4eafbaca951,tfidf,1,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d4a99eb75ec9fb857aee,tfidf,1,512,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-c72873099a9f848e9591,tfidf,1,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-26bc7316d987f71bde52,tfidf,1,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-188bd3ed0e541785e9b5,tfidf,3,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-81bc318ccefb9376282c,tfidf,3,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a1d819bc95b1fb3858e7,tfidf,3,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-46246ab588431cbd01e9,tfidf,3,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ebf80635670fa15a1f0a,tfidf,3,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2c4e75f858973507d11a,tfidf,3,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-010d408e93d7a77d2aa8,tfidf,3,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2db04bbb197ee714705d,tfidf,3,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-59e32a817a8e039eec19,tfidf,3,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0eb2ae329b23737b58c2,tfidf,3,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6932b01017126f318ef1,tfidf,3,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0d0a0a6b009a297f9233,tfidf,3,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-145973c2d519ec0e7359,tfidf,3,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4c5fd44842acec6e725a,tfidf,3,256,32,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-a14c18e6fb68180f4c8b,tfidf,3,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-83d5a8a5f6f35aa4f76c,tfidf,3,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d14ada1a98e13ba5017d,tfidf,3,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5f884001542b070fad64,tfidf,3,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8f5077d50b7aefd062be,tfidf,3,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-750c2e9246dd675ff7ff,tfidf,3,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c6ac49f6b7d6dbc74670,tfidf,3,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-976781e6b41e1a0c77fb,tfidf,3,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f3c9c2a73a6d712f0518,tfidf,3,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-c76d1c68b239efd67c65,tfidf,3,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4dcaabd9759188f2a59e,tfidf,3,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b83f3780846d5fc8c244,tfidf,3,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-69658687d08af4553b08,tfidf,3,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9cb6953ad9470fc658d0,tfidf,5,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1e3e31c368e57cfb1d2c,tfidf,5,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8f8ec91f1fdcd9b75678,tfidf,5,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-90ff20668f2b4df511cb,tfidf,5,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-acf4ee08dd38dafd5e93,tfidf,5,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d76b621f6ab19adf7292,tfidf,5,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-026b16181d244bd85898,tfidf,5,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e7d75debd36db174d8ef,tfidf,5,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e952629c48c7f3660377,tfidf,5,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d89f3d7281aa2a4d39e4,tfidf,5,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-58013b1bd2fd71224958,tfidf,5,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-51829b2b67da36b1099f,tfidf,5,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e714aaf43e95c081548e,tfidf,5,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-764c943971e4003f0306,tfidf,5,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-78ea012b38df7658f129,tfidf,5,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-96ad0abda975c45ccbeb,tfidf,5,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6830109f4aa7e4ea7f2a,tfidf,5,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-634a1742068984cb5e2c,tfidf,5,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-72242815e7e854f7e951,tfidf,5,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2d523faeddb322e43326,tfidf,5,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-553fef844ae130d14bde,tfidf,5,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-94e8eb0ea8fa87d0d19a,tfidf,5,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fd6ee83d3a1804cbadc2,tfidf,5,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-77bc1a6f8a98badf5bb8,tfidf,5,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5d5ac7a79076803050d7,tfidf,5,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-be13f41c007842c9b780,tfidf,5,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a053273f801cd9e67bb3,tfidf,5,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-40f9d71528788c4cf586,tfidf,7,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-93d34760e2fe80917678,tfidf,7,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b82dc076b4acd02ee3fc,tfidf,7,128,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-e8906c0d9b4bdb9b75ed,tfidf,7,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f1638ee12bbb87e4c70c,tfidf,7,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8b35cc429af01fa6bb3d,tfidf,7,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b64c3a4bb494c949c162,tfidf,7,128,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-bb0bf82b9b14f32dea25,tfidf,7,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0f4227c309866a123096,tfidf,7,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-182296ace24a3276daf1,tfidf,7,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-99dcccb1e84ca830846b,tfidf,7,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a720ad0711894a877c9f,tfidf,7,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-577b13042613b23a0f25,tfidf,7,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5133c14652b5f5f36464,tfidf,7,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e81e0e31ef79d111d40a,tfidf,7,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0fbba1bb3645c39aae55,tfidf,7,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-85ebd9581669b50e4155,tfidf,7,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-69501c7856377e971bba,tfidf,7,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e1895d3e60357534937c,tfidf,7,512,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-9221eff0bb3dc9e789ff,tfidf,7,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-92dd616243277b87f233,tfidf,7,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-19bb645c7428e44e5396,tfidf,7,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8fe8c5786ee774fb5149,tfidf,7,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1c52cf3caa1eb6ec3e4b,tfidf,7,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a96c13c5785b4bc29b87,tfidf,7,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0b366a2fc4382846f25b,tfidf,7,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0d22382d4f05078ed9d4,tfidf,7,512,64,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-0ae7ee1c13c82d33417f,hybrid,1,128,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-e9cffcb406da370b560b,hybrid,1,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-958dc92c7941e17c38ca,hybrid,1,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-50fc0403195df83a8b4d,hybrid,1,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-52590b8b66e31fdb10c3,hybrid,1,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8b369bdae4e2bb91b670,hybrid,1,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a138e1bfbcf24ae04c2a,hybrid,1,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9368a37a94300996b180,hybrid,1,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9a19862731aa63a317ae,hybrid,1,128,64,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-8269e25115c2b111a9b4,hybrid,1,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-46d8c9ceaa3b8b3049df,hybrid,1,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2fab19d222d708dd801c,hybrid,1,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0759b66c0dd061a9e453,hybrid,1,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-23219a63b76b37e21000,hybrid,1,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-631bc98912629d085a9c,hybrid,1,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-903e2858e60b7d04c331,hybrid,1,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6b051e99eea7a2266cd3,hybrid,1,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5bc9fcef1be553dc854e,hybrid,1,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cea3d6febd90bddf6494,hybrid,1,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d1922247b02664d48a67,hybrid,1,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-12b36fb96f92bf9a5df0,hybrid,1,512,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-90cdcb220d3bb65a9e6d,hybrid,1,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e5096abf4869d8308583,hybrid,1,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-367f33bc5493c4ea7ea8,hybrid,1,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-46f7774faf83a74af75f,hybrid,1,512,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-8927a0dc8824bdb371ab,hybrid,1,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-f68550e3a985aed4a20d,hybrid,1,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-31fb1d1b817087b1e9a6,hybrid,3,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-980a6bd9aab83b6135dc,hybrid,3,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-10d79ff2cf9d415e123f,hybrid,3,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-76771c58f81aa566da7c,hybrid,3,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fa1ef2edcfdbd8e28629,hybrid,3,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-a155cf683418e0f330b8,hybrid,3,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-56b0c98bc4e5afcc5b56,hybrid,3,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0a4de3442c1b9fb31443,hybrid,3,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-63f4cdc4e562fa75a5ee,hybrid,3,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4fa7b6e114bdeb4748d6,hybrid,3,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-443033ad2f475b981b50,hybrid,3,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fe7e66e9999fd479e3a4,hybrid,3,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-945ba6812d16009b6792,hybrid,3,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ee51b32ef2c867c96370,hybrid,3,256,32,8000,completo,não avaliado
+teex/amalia:q4_K_M,C-81ef6579c40a1323b523,hybrid,3,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-445845d9241248932dad,hybrid,3,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e291c97c01b6cad1af35,hybrid,3,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0eaf306173c1b0f66f04,hybrid,3,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1963beef438752197b30,hybrid,3,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e80c218032ab55be6c58,hybrid,3,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2ee62a102084d09f8ffd,hybrid,3,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2bd8e06c3fd207cd43fc,hybrid,3,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1b42811af5bc69cd67ec,hybrid,3,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5452aa425d865ce3baa2,hybrid,3,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-94e3e4e8ca584ff43d63,hybrid,3,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-85100476fe6a6078bd93,hybrid,3,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-464fca80791cd164b99a,hybrid,3,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-89e8b409860376fcc66d,hybrid,5,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0d273e959a1a09b67002,hybrid,5,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0908937808778df755b3,hybrid,5,128,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d1c257b63096bbd5362f,hybrid,5,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3fdee0f3fe7bc0cff933,hybrid,5,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-faa7a73b346dd2d0ab7c,hybrid,5,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fcad601ca4d631891d28,hybrid,5,128,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4deb30c3eb696cf8cc44,hybrid,5,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4ee746355011712fd25b,hybrid,5,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-34eb080bb508d65c6667,hybrid,5,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-129d2ed0b5b31eff3d99,hybrid,5,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8ba0ea77d5d0ec8a840d,hybrid,5,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-bb81ba6323216198dfd1,hybrid,5,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9c4b0c99f9ee7d233244,hybrid,5,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-72b3b2698688e1017841,hybrid,5,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8ab5a50b4d49416ee411,hybrid,5,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-13789007cc85c8aa758d,hybrid,5,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-2a07707b0a93032ae06b,hybrid,5,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-b1435a799a58bf9dd9ac,hybrid,5,512,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-338ac33348c98ff210d5,hybrid,5,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-8a930c44674569801e6f,hybrid,5,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-64403d998511c197b5a0,hybrid,5,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-47202cdc73865b438f75,hybrid,5,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d671a1662ee392c3586a,hybrid,5,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-fb44dfd335771ae2426b,hybrid,5,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cb10c37b181e5f90d53d,hybrid,5,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-94dd65c1c4c7f345318b,hybrid,5,512,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-7036eb94bb0f4ae4e8b8,hybrid,7,128,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-0d530f46e3012340f627,hybrid,7,128,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-800faf70bbdd3aeadd52,hybrid,7,128,0,12000,completo,não avaliado
+teex/amalia:q4_K_M,C-7e69cf6b999d0c3fb330,hybrid,7,128,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ce868b3a71387f834014,hybrid,7,128,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-e54ade88c08d3e0f6ac2,hybrid,7,128,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9666de454369a8cd17e9,hybrid,7,128,64,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-9c2a34559a71e9e68908,hybrid,7,128,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-87bee73c89b7115af531,hybrid,7,128,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-ac756e905637f0ece5fe,hybrid,7,256,0,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-90a051ce17ee52827406,hybrid,7,256,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cddffa920f0314fb0667,hybrid,7,256,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9306f8e78f91cdda4fe2,hybrid,7,256,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-80b4ce9219a18ceda651,hybrid,7,256,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6d77b22eb0b15a59125d,hybrid,7,256,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-cd5a17876b2e54c83d02,hybrid,7,256,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-4a6280cf99bb38720058,hybrid,7,256,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-d782b5f72a9a38a2a2bd,hybrid,7,256,64,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1f75926fb69b0680c374,hybrid,7,512,0,4000,completo,não avaliado
+teex/amalia:q4_K_M,C-e7784c4df995429dfa0e,hybrid,7,512,0,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-1ade9b6c70d5d22dfafd,hybrid,7,512,0,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-9b546be3234ce9316de9,hybrid,7,512,32,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-7048180753aa1cf82d8e,hybrid,7,512,32,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-74995c2aa469183952a8,hybrid,7,512,32,12000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-5d4b606291f395d4a187,hybrid,7,512,64,4000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-6191badaac29252c9be0,hybrid,7,512,64,8000,não avaliado,não avaliado
+teex/amalia:q4_K_M,C-3c63964e0c326a6afe1e,hybrid,7,512,64,12000,completo,não avaliado
+llama3.1:8b,C-329aeee5c0d0564b7c76,dense,1,128,0,4000,completo,não avaliado
+llama3.1:8b,C-b90131d3cc2cb6c096cb,dense,1,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-ad0b7013d5befb3b4e15,dense,1,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-950cac8b86a54ee08077,dense,1,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-be08ea58eba0991a946f,dense,1,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-676e5b4660b62b4bc01b,dense,1,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-2aaddfb195e5e3f80642,dense,1,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-f35672bfadf1c68bc06d,dense,1,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-8cfb969c03476e33ec62,dense,1,128,64,12000,completo,não avaliado
+llama3.1:8b,C-abd01b6bdd4a311e06a2,dense,1,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-ee5b663fc71963c5c6c8,dense,1,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-b3c911984f8477cacbc4,dense,1,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-aad14ff9840c175f5399,dense,1,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-28318de6de0c79150f8c,dense,1,256,32,8000,completo,não avaliado
+llama3.1:8b,C-d44fe485e85a2c66160c,dense,1,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-9f4fdc94b0b5368e4ca4,dense,1,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-c10e579f343d4f868ea4,dense,1,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-79eea8bc9e46de49a382,dense,1,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-5f02f2b0fde3b8723df7,dense,1,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-ab30868ecf79c03e820a,dense,1,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-c42c6358ca74a73c4aa7,dense,1,512,0,12000,completo,não avaliado
+llama3.1:8b,C-46f32caec712ee40d48d,dense,1,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-604d74a684815f928193,dense,1,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-6c15a70812f6229a9545,dense,1,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-d111651b6f14e925e433,dense,1,512,64,4000,completo,não avaliado
+llama3.1:8b,C-fb4e31eefd4aa261e38b,dense,1,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-6d6adec7d0c18c0e4756,dense,1,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-f5ec74e469e216ca7a40,dense,3,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-f7fc2796d35ad0e27d48,dense,3,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-46db8bdd5e89b2c6110f,dense,3,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-d3ebac4e63451bfda5a7,dense,3,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-92af9e654a0b533c5e14,dense,3,128,32,8000,completo,não avaliado
+llama3.1:8b,C-b308b1858e41a256734a,dense,3,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-2cd3cc2a0d3c90c3a190,dense,3,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-c318f40bbaba5dd75a48,dense,3,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-0c0dacb9ec901c7be200,dense,3,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-d81b8d2c637211082ece,dense,3,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-47f84a92502fbade9751,dense,3,256,0,8000,completo,não avaliado
+llama3.1:8b,C-2eed5a45460c611d4770,dense,3,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-a47ea906225c15d247f2,dense,3,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-a9de03c483554c29bba8,dense,3,256,32,8000,completo,completo
+llama3.1:8b,C-d20d26a7f9484fa268cf,dense,3,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-694af14fe303c6315958,dense,3,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-9cbdfa221d180ff9e277,dense,3,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-d537224a458d46677b8b,dense,3,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-c2724763c8e43c1e5131,dense,3,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-73edda9b95aa96aff5f9,dense,3,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-6cd1dc1ac86bd96b453e,dense,3,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-3b574863ef08fe66908d,dense,3,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-d93f219bfb387ea11f5b,dense,3,512,32,8000,completo,completo
+llama3.1:8b,C-8015ca3c841af8199caf,dense,3,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-ac463f4442fae309e3b5,dense,3,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-7f618152fb464b4f8fa1,dense,3,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-5121a4af8e7fa1119623,dense,3,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-d75bcbbe8ef4d20bbdf1,dense,5,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-289feef84c98aafef3e3,dense,5,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-9684de41a00886758910,dense,5,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-4ab15b4f1691e2a4be91,dense,5,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-a4a876617de4eaf5277e,dense,5,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-9302f57047b01296fdbe,dense,5,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-f0c9ec8817889a66dc3c,dense,5,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-1a6265311a6fb07c938d,dense,5,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-ed65fc76b4b904a49efd,dense,5,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-5f567a4dba1d2f819a26,dense,5,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-8ceaaa897a4b18047b31,dense,5,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-19057e5fb93fff7b5954,dense,5,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-3a56f1985fc6cde41950,dense,5,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-138dbc6db52dbb90cecf,dense,5,256,32,8000,completo,não avaliado
+llama3.1:8b,C-ae8006c75b12573cdf55,dense,5,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-58687cd718bc38bdc7ee,dense,5,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-5887f6f5d9dba973ab6d,dense,5,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-ff79420ca037a8d06cf6,dense,5,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-b1a2ce83efdddec32e2b,dense,5,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-7ddac77dc49500afc4c4,dense,5,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-48f47ecca4780eb7439e,dense,5,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-3f3b9f994879056529e2,dense,5,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-0de6b7e16538c5e072d5,dense,5,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-6d326ce17174474edfe5,dense,5,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-e33255ebadf1ebc3a374,dense,5,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-d2af07c6bd48bf80ee84,dense,5,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-cea1f2c015cf8914d182,dense,5,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-b31551061735c116f77f,dense,7,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-b50a03d8240d61a9b484,dense,7,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-cdf88667ac110bf7817f,dense,7,128,0,12000,completo,completo
+llama3.1:8b,C-7d0a9972b2adfc65fb53,dense,7,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-fb1e1ab55e0f4d0d7c4d,dense,7,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-60202270601f2ef5bec7,dense,7,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-99cdabd6e8d48293299e,dense,7,128,64,4000,completo,não avaliado
+llama3.1:8b,C-a839ce4d96c33d61dd62,dense,7,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-69f6ddf19efdd67bdf50,dense,7,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-10c4b657cc5c51755f2e,dense,7,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-29a6e29d7ec269e84cb1,dense,7,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-a474ca3cae93d32344e2,dense,7,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-3c26f7a1fba94178abb9,dense,7,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-2c838b7bcd762389301e,dense,7,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-1f21f4db6dd56cb33df6,dense,7,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-0451f41eeb938883ddbe,dense,7,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-9812f934d60af37342d1,dense,7,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-b08d9eb7b9646fcaa0f3,dense,7,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-a25bdc02b990e9415bd0,dense,7,512,0,4000,completo,não avaliado
+llama3.1:8b,C-9e7de4e0f66179283bf1,dense,7,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-45862a0b7d2be60b09b2,dense,7,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-bd59a36b768466dc5524,dense,7,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-2a435320e400a01b5be9,dense,7,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-3d5c39bd0f61da6dbea2,dense,7,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-8212f5229cdef87730a1,dense,7,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-a8713655e873467bb6d9,dense,7,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-3525eb4db1ebf4853890,dense,7,512,64,12000,completo,não avaliado
+llama3.1:8b,C-103726090d93c5c8fd09,tfidf,1,128,0,4000,completo,não avaliado
+llama3.1:8b,C-f1c41bbe9ad6aad01d19,tfidf,1,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-666b27f08af7c90861f1,tfidf,1,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-1fd9dff1c257449b4f41,tfidf,1,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-0ff747431b8bb304aae1,tfidf,1,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-74a74aefe1ca85a1bf67,tfidf,1,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-559cd91b57994c43ad6f,tfidf,1,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-03666ad17e9f2d9fd47b,tfidf,1,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-0f95f8a94f704b1b231c,tfidf,1,128,64,12000,completo,não avaliado
+llama3.1:8b,C-c575acdd2a814a22bd88,tfidf,1,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-4a5f237750785e5918e2,tfidf,1,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-5c662108dae5dda3f0bb,tfidf,1,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-8902b9a7132df4ac642b,tfidf,1,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-8579d5a862ac671bf8dc,tfidf,1,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-4e93c20699e1184a8f53,tfidf,1,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-b6754e399ea7e47303cb,tfidf,1,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-db44482812bdaecc090d,tfidf,1,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-ebd43a882095783917b6,tfidf,1,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-cf10eb2c72f95a1bdf50,tfidf,1,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-868ec7a882fa000c9cb3,tfidf,1,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-85ab493f47dce3324d9d,tfidf,1,512,0,12000,completo,não avaliado
+llama3.1:8b,C-310733bcd9f618ac2ad6,tfidf,1,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-c45d89ced8f14504327f,tfidf,1,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-93c92744e4eafbaca951,tfidf,1,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-d4a99eb75ec9fb857aee,tfidf,1,512,64,4000,completo,não avaliado
+llama3.1:8b,C-c72873099a9f848e9591,tfidf,1,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-26bc7316d987f71bde52,tfidf,1,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-188bd3ed0e541785e9b5,tfidf,3,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-81bc318ccefb9376282c,tfidf,3,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-a1d819bc95b1fb3858e7,tfidf,3,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-46246ab588431cbd01e9,tfidf,3,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-ebf80635670fa15a1f0a,tfidf,3,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-2c4e75f858973507d11a,tfidf,3,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-010d408e93d7a77d2aa8,tfidf,3,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-2db04bbb197ee714705d,tfidf,3,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-59e32a817a8e039eec19,tfidf,3,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-0eb2ae329b23737b58c2,tfidf,3,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-6932b01017126f318ef1,tfidf,3,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-0d0a0a6b009a297f9233,tfidf,3,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-145973c2d519ec0e7359,tfidf,3,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-4c5fd44842acec6e725a,tfidf,3,256,32,8000,completo,não avaliado
+llama3.1:8b,C-a14c18e6fb68180f4c8b,tfidf,3,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-83d5a8a5f6f35aa4f76c,tfidf,3,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-d14ada1a98e13ba5017d,tfidf,3,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-5f884001542b070fad64,tfidf,3,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-8f5077d50b7aefd062be,tfidf,3,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-750c2e9246dd675ff7ff,tfidf,3,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-c6ac49f6b7d6dbc74670,tfidf,3,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-976781e6b41e1a0c77fb,tfidf,3,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-f3c9c2a73a6d712f0518,tfidf,3,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-c76d1c68b239efd67c65,tfidf,3,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-4dcaabd9759188f2a59e,tfidf,3,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-b83f3780846d5fc8c244,tfidf,3,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-69658687d08af4553b08,tfidf,3,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-9cb6953ad9470fc658d0,tfidf,5,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-1e3e31c368e57cfb1d2c,tfidf,5,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-8f8ec91f1fdcd9b75678,tfidf,5,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-90ff20668f2b4df511cb,tfidf,5,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-acf4ee08dd38dafd5e93,tfidf,5,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-d76b621f6ab19adf7292,tfidf,5,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-026b16181d244bd85898,tfidf,5,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-e7d75debd36db174d8ef,tfidf,5,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-e952629c48c7f3660377,tfidf,5,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-d89f3d7281aa2a4d39e4,tfidf,5,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-58013b1bd2fd71224958,tfidf,5,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-51829b2b67da36b1099f,tfidf,5,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-e714aaf43e95c081548e,tfidf,5,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-764c943971e4003f0306,tfidf,5,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-78ea012b38df7658f129,tfidf,5,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-96ad0abda975c45ccbeb,tfidf,5,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-6830109f4aa7e4ea7f2a,tfidf,5,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-634a1742068984cb5e2c,tfidf,5,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-72242815e7e854f7e951,tfidf,5,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-2d523faeddb322e43326,tfidf,5,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-553fef844ae130d14bde,tfidf,5,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-94e8eb0ea8fa87d0d19a,tfidf,5,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-fd6ee83d3a1804cbadc2,tfidf,5,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-77bc1a6f8a98badf5bb8,tfidf,5,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-5d5ac7a79076803050d7,tfidf,5,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-be13f41c007842c9b780,tfidf,5,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-a053273f801cd9e67bb3,tfidf,5,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-40f9d71528788c4cf586,tfidf,7,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-93d34760e2fe80917678,tfidf,7,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-b82dc076b4acd02ee3fc,tfidf,7,128,0,12000,completo,não avaliado
+llama3.1:8b,C-e8906c0d9b4bdb9b75ed,tfidf,7,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-f1638ee12bbb87e4c70c,tfidf,7,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-8b35cc429af01fa6bb3d,tfidf,7,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-b64c3a4bb494c949c162,tfidf,7,128,64,4000,completo,não avaliado
+llama3.1:8b,C-bb0bf82b9b14f32dea25,tfidf,7,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-0f4227c309866a123096,tfidf,7,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-182296ace24a3276daf1,tfidf,7,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-99dcccb1e84ca830846b,tfidf,7,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-a720ad0711894a877c9f,tfidf,7,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-577b13042613b23a0f25,tfidf,7,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-5133c14652b5f5f36464,tfidf,7,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-e81e0e31ef79d111d40a,tfidf,7,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-0fbba1bb3645c39aae55,tfidf,7,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-85ebd9581669b50e4155,tfidf,7,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-69501c7856377e971bba,tfidf,7,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-e1895d3e60357534937c,tfidf,7,512,0,4000,completo,não avaliado
+llama3.1:8b,C-9221eff0bb3dc9e789ff,tfidf,7,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-92dd616243277b87f233,tfidf,7,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-19bb645c7428e44e5396,tfidf,7,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-8fe8c5786ee774fb5149,tfidf,7,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-1c52cf3caa1eb6ec3e4b,tfidf,7,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-a96c13c5785b4bc29b87,tfidf,7,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-0b366a2fc4382846f25b,tfidf,7,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-0d22382d4f05078ed9d4,tfidf,7,512,64,12000,completo,não avaliado
+llama3.1:8b,C-0ae7ee1c13c82d33417f,hybrid,1,128,0,4000,completo,não avaliado
+llama3.1:8b,C-e9cffcb406da370b560b,hybrid,1,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-958dc92c7941e17c38ca,hybrid,1,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-50fc0403195df83a8b4d,hybrid,1,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-52590b8b66e31fdb10c3,hybrid,1,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-8b369bdae4e2bb91b670,hybrid,1,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-a138e1bfbcf24ae04c2a,hybrid,1,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-9368a37a94300996b180,hybrid,1,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-9a19862731aa63a317ae,hybrid,1,128,64,12000,completo,não avaliado
+llama3.1:8b,C-8269e25115c2b111a9b4,hybrid,1,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-46d8c9ceaa3b8b3049df,hybrid,1,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-2fab19d222d708dd801c,hybrid,1,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-0759b66c0dd061a9e453,hybrid,1,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-23219a63b76b37e21000,hybrid,1,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-631bc98912629d085a9c,hybrid,1,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-903e2858e60b7d04c331,hybrid,1,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-6b051e99eea7a2266cd3,hybrid,1,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-5bc9fcef1be553dc854e,hybrid,1,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-cea3d6febd90bddf6494,hybrid,1,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-d1922247b02664d48a67,hybrid,1,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-12b36fb96f92bf9a5df0,hybrid,1,512,0,12000,completo,não avaliado
+llama3.1:8b,C-90cdcb220d3bb65a9e6d,hybrid,1,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-e5096abf4869d8308583,hybrid,1,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-367f33bc5493c4ea7ea8,hybrid,1,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-46f7774faf83a74af75f,hybrid,1,512,64,4000,completo,não avaliado
+llama3.1:8b,C-8927a0dc8824bdb371ab,hybrid,1,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-f68550e3a985aed4a20d,hybrid,1,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-31fb1d1b817087b1e9a6,hybrid,3,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-980a6bd9aab83b6135dc,hybrid,3,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-10d79ff2cf9d415e123f,hybrid,3,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-76771c58f81aa566da7c,hybrid,3,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-fa1ef2edcfdbd8e28629,hybrid,3,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-a155cf683418e0f330b8,hybrid,3,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-56b0c98bc4e5afcc5b56,hybrid,3,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-0a4de3442c1b9fb31443,hybrid,3,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-63f4cdc4e562fa75a5ee,hybrid,3,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-4fa7b6e114bdeb4748d6,hybrid,3,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-443033ad2f475b981b50,hybrid,3,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-fe7e66e9999fd479e3a4,hybrid,3,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-945ba6812d16009b6792,hybrid,3,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-ee51b32ef2c867c96370,hybrid,3,256,32,8000,completo,não avaliado
+llama3.1:8b,C-81ef6579c40a1323b523,hybrid,3,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-445845d9241248932dad,hybrid,3,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-e291c97c01b6cad1af35,hybrid,3,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-0eaf306173c1b0f66f04,hybrid,3,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-1963beef438752197b30,hybrid,3,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-e80c218032ab55be6c58,hybrid,3,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-2ee62a102084d09f8ffd,hybrid,3,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-2bd8e06c3fd207cd43fc,hybrid,3,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-1b42811af5bc69cd67ec,hybrid,3,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-5452aa425d865ce3baa2,hybrid,3,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-94e3e4e8ca584ff43d63,hybrid,3,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-85100476fe6a6078bd93,hybrid,3,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-464fca80791cd164b99a,hybrid,3,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-89e8b409860376fcc66d,hybrid,5,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-0d273e959a1a09b67002,hybrid,5,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-0908937808778df755b3,hybrid,5,128,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-d1c257b63096bbd5362f,hybrid,5,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-3fdee0f3fe7bc0cff933,hybrid,5,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-faa7a73b346dd2d0ab7c,hybrid,5,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-fcad601ca4d631891d28,hybrid,5,128,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-4deb30c3eb696cf8cc44,hybrid,5,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-4ee746355011712fd25b,hybrid,5,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-34eb080bb508d65c6667,hybrid,5,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-129d2ed0b5b31eff3d99,hybrid,5,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-8ba0ea77d5d0ec8a840d,hybrid,5,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-bb81ba6323216198dfd1,hybrid,5,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-9c4b0c99f9ee7d233244,hybrid,5,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-72b3b2698688e1017841,hybrid,5,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-8ab5a50b4d49416ee411,hybrid,5,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-13789007cc85c8aa758d,hybrid,5,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-2a07707b0a93032ae06b,hybrid,5,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-b1435a799a58bf9dd9ac,hybrid,5,512,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-338ac33348c98ff210d5,hybrid,5,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-8a930c44674569801e6f,hybrid,5,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-64403d998511c197b5a0,hybrid,5,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-47202cdc73865b438f75,hybrid,5,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-d671a1662ee392c3586a,hybrid,5,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-fb44dfd335771ae2426b,hybrid,5,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-cb10c37b181e5f90d53d,hybrid,5,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-94dd65c1c4c7f345318b,hybrid,5,512,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-7036eb94bb0f4ae4e8b8,hybrid,7,128,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-0d530f46e3012340f627,hybrid,7,128,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-800faf70bbdd3aeadd52,hybrid,7,128,0,12000,completo,não avaliado
+llama3.1:8b,C-7e69cf6b999d0c3fb330,hybrid,7,128,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-ce868b3a71387f834014,hybrid,7,128,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-e54ade88c08d3e0f6ac2,hybrid,7,128,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-9666de454369a8cd17e9,hybrid,7,128,64,4000,completo,não avaliado
+llama3.1:8b,C-9c2a34559a71e9e68908,hybrid,7,128,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-87bee73c89b7115af531,hybrid,7,128,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-ac756e905637f0ece5fe,hybrid,7,256,0,4000,não avaliado,não avaliado
+llama3.1:8b,C-90a051ce17ee52827406,hybrid,7,256,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-cddffa920f0314fb0667,hybrid,7,256,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-9306f8e78f91cdda4fe2,hybrid,7,256,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-80b4ce9219a18ceda651,hybrid,7,256,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-6d77b22eb0b15a59125d,hybrid,7,256,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-cd5a17876b2e54c83d02,hybrid,7,256,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-4a6280cf99bb38720058,hybrid,7,256,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-d782b5f72a9a38a2a2bd,hybrid,7,256,64,12000,não avaliado,não avaliado
+llama3.1:8b,C-1f75926fb69b0680c374,hybrid,7,512,0,4000,completo,não avaliado
+llama3.1:8b,C-e7784c4df995429dfa0e,hybrid,7,512,0,8000,não avaliado,não avaliado
+llama3.1:8b,C-1ade9b6c70d5d22dfafd,hybrid,7,512,0,12000,não avaliado,não avaliado
+llama3.1:8b,C-9b546be3234ce9316de9,hybrid,7,512,32,4000,não avaliado,não avaliado
+llama3.1:8b,C-7048180753aa1cf82d8e,hybrid,7,512,32,8000,não avaliado,não avaliado
+llama3.1:8b,C-74995c2aa469183952a8,hybrid,7,512,32,12000,não avaliado,não avaliado
+llama3.1:8b,C-5d4b606291f395d4a187,hybrid,7,512,64,4000,não avaliado,não avaliado
+llama3.1:8b,C-6191badaac29252c9be0,hybrid,7,512,64,8000,não avaliado,não avaliado
+llama3.1:8b,C-3c63964e0c326a6afe1e,hybrid,7,512,64,12000,completo,não avaliado

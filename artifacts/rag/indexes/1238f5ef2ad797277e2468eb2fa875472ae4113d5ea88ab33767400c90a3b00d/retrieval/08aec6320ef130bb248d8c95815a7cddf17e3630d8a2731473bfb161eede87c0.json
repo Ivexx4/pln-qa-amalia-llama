@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o atleta que mais vezes subiu ao pódio sem nunca ganhar uma medalha de ouro olímpica?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f3130017446d93af2bda44305d937c5c75839af407a9337377319884bfe57a40",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 54522,
+      "end": 55348,
+      "text": "the Olympics. Top-ranked singles players that are usually rivals on the professional circuit, such as Boris Becker and Michael Stich, and Roger Federer and Stan Wawrinka have formed a rare doubles partnership for the Olympics. Unlike professional tennis tournaments (see below) where singles players receive much more prize money than doubles players, an Olympic medal for both singles and doubles has similar prestige. The Olympics is more of a priority for doubles champions while singles champions often skip the tournament.[116][117] While the ATP has voted for Olympic results to count towards player ranking points, WTA players voted against it.[118]\nFor the 2000 Olympics, Lisa Raymond was passed over for Team USA in favour of Serena Williams by captain Billie Jean King, even though Raymond was the top-ranked doubles",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.46463149785995483,
+      "rank": 1
+    },
+    {
+      "id": "72f4d7360627a2e130c0e302a9f6337533c3a98fd97ce290a9c9249ac9e274f2",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 66027,
+      "end": 66845,
+      "text": "their national anthems. Additionally, the audience was prohibited from waving Russian and Belarusian flags.[222] The ban was lifted in July 2026, allowing Russian athletes to compete at the 2028 Summer Olympics.[223] The ban on Belarusian athletes was previously lifted in May.\nUse of performance-enhancing drugs\nIn the early 20th century, many Olympic athletes began using drugs to improve their athletic abilities. For example, in 1904, Thomas Hicks, a gold medallist in the marathon, was given strychnine by his coach (at the time, taking different substances was allowed, as there was no data regarding the effect of these substances on a body of an athlete).[224] The only Olympic death linked to performance enhancing occurred at the 1960 Summer Olympics in Rome. A Danish cyclist, Knud Enemark Jensen, fell from",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.45911169052124023,
+      "rank": 2
+    },
+    {
+      "id": "639ad61e616fab612a4aa2d8132a3f41f23d047f1e1e4018e13967352a52a15c",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 3895,
+      "end": 4692,
+      "text": "the most World Championships won by a single driver, a record that stood for 46 years until Michael Schumacher won his sixth championship in 2003.[5]\nA Constructors' Championship was added in the 1958 season. Stirling Moss, despite often being regarded as one of the greatest Formula One drivers in the 1950s and 1960s, never won the Formula One championship.[6] Between 1955 and 1961, Moss finished second in the championship four times and in third the other three times.[7][8] Fangio won 24 of the 52 races he entered—still the record for the highest Formula One winning percentage by an individual driver.[9]\nPromoters also held races non-championship races under Formula One regulations for many years.[10] These events often took place on circuits that were not always suitable for the World",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4519650936126709,
+      "rank": 3
+    },
+    {
+      "id": "0d5006d5ce8effaf7831ebf0ff7ca1c43d9f390673dfe748ba1af183501d54ee",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 83029,
+      "end": 83848,
+      "text": "events contested by a single-elimination tournament (most notably boxing), third place might not be determined and the losers of both semi-finals each receive a bronze medal.\nAt the 1896 Olympics, only the winner and runner-up of each event received medals—silver for first and bronze for second, with no gold medals awarded. The current three-medal format was introduced at the 1904 Olympics.[294] From 1948 onward, athletes placing fourth, fifth, and sixth have received certificates, which came to be known officially as Olympic diplomas; from 1984, these have also been awarded to the seventh- and eighth-place finishers. At the 2004 Summer Olympics in Athens, the gold, silver, and bronze medal winners were also presented with olive wreaths.[295] The IOC does not keep statistics of medals won on a national level",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.44818150997161865,
+      "rank": 4
+    },
+    {
+      "id": "268b6b613473545121cc6cd16a829e19b9eca9e249a243d5d82ef8949156cfb5",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 53718,
+      "end": 54521,
+      "text": "Carl \"Mike\" Bryan). Woodbridge has disliked the term \"doubles 'specialists'\", saying that he and Woodforde \"set a singles schedule and doubles fitted in around that\", although later in Woodbridge's career he focused exclusively on doubles as his singles ranking fell too low that it was no longer financially viable to recover at that age. Woodbridge noted that while top singles players earn enough that they do not need to nor want to play doubles, he suggested that lower-ranked singles players outside the Top Ten should play doubles to earn more playing time and money.[116][117]\nOlympics\nThe Olympics doubles tennis tournament necessitates that both members of a doubles pairing be from the same country, hence several top professional pairs such as Jamie Murray and Bruno Soares cannot compete in",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4312114715576172,
+      "rank": 5
+    },
+    {
+      "id": "09f037ea9f7bc006a399c3d0fa5357654c68bf3c05ac3b9aa56f4c7d7aa8bf7a",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 60008,
+      "end": 60794,
+      "text": "of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4303257465362549,
+      "rank": 6
+    },
+    {
+      "id": "88da5535080bb7dd2ecfff28eceeabb6305bb8dd87a1545e62a555a2ef35eee9",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 54586,
+      "end": 55421,
+      "text": "advantage over those who practised it merely as a hobby.[184]\nThe exclusion of professionals caused several controversies throughout the history of the modern Olympics. The 1912 Olympic pentathlon and decathlon champion Jim Thorpe was stripped of his medals when it was discovered that he had taken expense money playing semi-professional baseball before the Olympics. His medals were posthumously restored by the IOC in 1983 after a ruling found that the decision to strip him of his medals fell outside of the required 30-day period.[185] Swiss and Austrian skiers boycotted the 1936 Winter Olympics in support of their skiing teachers, who were not allowed to compete because they earned money with their sport and were thus considered professionals.[186]\nThe advent of the state-sponsored \"full-time amateur athlete\" of the Eastern",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.42925703525543213,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ac18824ef2cb28a228c05835b570c9c19c8df38f7ec280cce248792a17e3af15",
+  "seconds": 0.10912610008381307
+}

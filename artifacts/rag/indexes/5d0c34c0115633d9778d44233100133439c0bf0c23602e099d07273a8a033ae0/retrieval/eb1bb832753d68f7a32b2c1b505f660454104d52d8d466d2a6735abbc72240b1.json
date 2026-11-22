@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual o prémio mais valorizado no mundo da cinema?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2ba52239a571aa9a0f86e773ccaf161178ecfa7cbe5a4b896a602a8bd5e60de6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 77038,
+      "end": 80202,
+      "text": "films, largely due to its reinvention by Bruce Lee, who departed from the artistic style of traditional Chinese martial arts films and added a much greater sense of realism to them with his Jeet Kune Do style. This began with The Big Boss (1971), which was a major success across Asia. However, he did not gain fame in the Western world until shortly after his death in 1973, when Enter the Dragon was released. The film went on to become the most successful martial arts film in cinematic history, popularized the martial arts film genre across the world, and cemented Bruce Lee's status as a cultural icon. Hong Kong action cinema, however, was in decline due to a wave of \"Bruceploitation\" films. This trend eventually came to an end in 1978 with the martial arts comedy films, Snake in the Eagle's Shadow and Drunken Master, directed by Yuen Woo-ping and starring Jackie Chan, laying the foundations for the rise of Hong Kong action cinema in the 1980s.\nWhile the musical film genre had declined in Hollywood by this time, musical films were quickly gaining popularity in the cinema of India, where the term \"Bollywood\" was coined for the growing Hindi film industry in Bombay (now Mumbai) that ended up dominating South Asian cinema, overtaking the more critically acclaimed Bengali film industry in popularity. Hindi filmmakers combined the Hollywood musical formula with the conventions of ancient Indian theatre to create a new film genre called \"Masala\", which dominated Indian cinema throughout the late 20th century.[135] These \"Masala\" films portrayed action, comedy, drama, romance and melodrama all at once, with \"filmi\" song and dance routines thrown in. This trend began with films directed by Manmohan Desai and starring Amitabh Bachchan, who remains one of the most popular film stars in South Asia. The most popular Indian film of all time was Sholay (1975), a \"Masala\" film inspired by a real-life dacoit as well as Kurosawa's Seven Samurai and the Spaghetti Westerns.\nThe end of the decade saw the first major international marketing of Australian cinema, as Peter Weir's films Picnic at Hanging Rock and The Last Wave and Fred Schepisi's The Chant of Jimmie Blacksmith gained critical acclaim. In 1979, Australian filmmaker George Miller also garnered international attention for his violent, low-budget action film Mad Max.\n1980s\n[edit]\nDuring the 1980s, audiences begin increasingly watching films on their home VCRs. In the early part of that decade, the film studios tried legal action to ban home ownership of VCRs as a violation of copyright, which proved unsuccessful. Eventually, the sale and rental of films on home video became a significant \"second venue\" for exhibition of films, and an additional source of revenue for the film industries. Direct-to-video (niche) markets usually offered lower quality, cheap productions that were not deemed very suitable for the general audiences of television and theatrical releases.\nThe Lucas–Spielberg combine would dominate \"Hollywood\" cinema for much of the 1980s, and led to much imitation. Two follow-ups to Star Wars, three to Jaws, and three Indiana Jones films helped to make sequels",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.028594771241830064,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "4cbcda3d6134858db6b8516b92cd5c6ccec84ecf9bfca2748dd6669eeb9e113c",
+  "seconds": 0.018418299965560436
+}

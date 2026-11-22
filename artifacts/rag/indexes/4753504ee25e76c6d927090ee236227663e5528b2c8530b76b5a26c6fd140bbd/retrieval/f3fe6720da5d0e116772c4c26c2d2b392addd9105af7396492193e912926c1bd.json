@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Em que cidade se destacou Johannes Vermeer?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b71d7a03f7cd39133498e518dafe43546cffa373d12e0b3a0546b15efb099e78",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 44326,
+      "end": 45947,
+      "text": "this new medium the painters of this period were capable of creating richer colors with a deep intense tonality. The illusion of glowing light with a porcelain-like finish characterized Early Netherlandish painting and was a major difference to the matte surface of tempera paint used in Italy.[49] Unlike the Italians, whose work drew heavily from the art of Ancient Greece and Rome, the northerners retained a stylistic residue of the sculpture and illuminated manuscripts of the Middle Ages (especially its naturalism). The most important artist of this time was Jan van Eyck, whose work ranks among the finest made by artists who are now known as Early Netherlandish painters or Flemish Primitives (since most artists were active in cities in modern day Flanders). The first painter of this period was the Master of Flémalle, nowadays identified as Robert Campin, whose work follows the art of the International Gothic. Another important painter of this period was Rogier van der Weyden, whose compositions stressed human emotion and drama, demonstrated for instance in his Descent from the Cross, which ranks among the most famous works of the 15th century and was the most influential Netherlandish painting of Christ's crucifixion. Other important artists from this period are Hugo van der Goes (whose work was highly influential in Italy), Dieric Bouts (who was among the first northern painters to demonstrate the use of a single vanishing point),[49] Petrus Christus,[50] Hans Memling[51] and Gerard David.\nIn Italy, the art of Classical antiquity inspired a style of painting that emphasized the ideal. Artists",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4055345058441162,
+      "rank": 1
+    },
+    {
+      "id": "2485fcfa1fc4ef0d07b0faaa1da351dd3765b04fa88fbbc2673ea442f9efd63f",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 45733,
+      "end": 47487,
+      "text": "demonstrate the use of a single vanishing point),[49] Petrus Christus,[50] Hans Memling[51] and Gerard David.\nIn Italy, the art of Classical antiquity inspired a style of painting that emphasized the ideal. Artists such as Paolo Uccello, Masaccio, Fra Angelico, Piero della Francesca, Andrea Mantegna, Filippo Lippi, Sandro Botticelli, Leonardo da Vinci, Michelangelo Buonarroti, and Raphael took painting to a higher level through the use of perspective, the study of human anatomy and proportion, and through their development of an unprecedented refinement in drawing and painting techniques. A somewhat more naturalistic style emerged in Venice. Painters of the Venetian school, such as Giovanni Bellini, Giorgione, Titian, Tintoretto, and Veronese, were less concerned with precision in their drawing than with the richness of color and unity of effect that could be achieved by a more spontaneous approach to painting.[citation needed]\nFlemish, Dutch and German painters of the Renaissance such as Hans Holbein the Younger, Albrecht Dürer, Lucas Cranach, Matthias Grünewald, Hieronymus Bosch, and Pieter Bruegel represent a different approach from their Italian colleagues, one that is more realistic and less idealized. Genre painting became a popular idiom amongst the Northern painters like Pieter Bruegel.[citation needed]\nThe French tradition of International Gothic, will develop a new style by integrating the strong chromatic tones of Gothic with the Italian perspective and volumes of the Quattrocento, as well as the naturalistic innovations of the Flemish primitives, called the École de Tours. Its main representatives are Jean Fouquet, Barthélemy d'Eyck from the Netherlands, Jean and François Clouet, Jean Perreal, Nicolas Froment and",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.40037786960601807,
+      "rank": 2
+    },
+    {
+      "id": "e78b1be199c17d8ce8a7f279d5ae027f0015be4612f4167fe64695982e177cb0",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 51721,
+      "end": 53465,
+      "text": "of everyday subjects were popular with middle-class collectors, and many painters became specialists in genre, others in landscape or seascape or still life. Vermeer, Gerard ter Borch, and Pieter de Hooch brought great technical refinement to the painting of domestic scenes, as did Willem Claesz. Heda to still life. In contrast, Rembrandt excelled in painting every type of subject, and developed an individual painterly style in which the chiaroscuro and dark backgrounds derived from Caravaggio and the Utrecht Caravaggists lose their theatrical quality.[citation needed]\nDuring the 18th century, Rococo followed as a lighter extension of Baroque, often frivolous and erotic. Rococo developed first in the decorative arts and interior design in France. Louis XV's succession brought a change in the court artists and general artistic fashion. The 1730s represented the height of Rococo development in France exemplified by the works of Antoine Watteau and François Boucher. Rococo still maintained the Baroque taste for complex forms and intricate patterns, but by this point, it had begun to integrate a variety of diverse characteristics, including a taste for Oriental designs and asymmetric compositions.[citation needed]\nThe Rococo style spread with French artists and engraved publications. It was readily received in the Catholic parts of Germany, Bohemia, and Austria, where it was merged with the lively German Baroque traditions. German Rococo was applied with enthusiasm to churches and palaces, particularly in the south, while Frederician Rococo developed in the Kingdom of Prussia.[citation needed]\nThe French masters Watteau, Boucher and Fragonard represent the style, as do Giovanni Battista Tiepolo and Jean-Baptiste-Siméon",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.3865102529525757,
+      "rank": 3
+    },
+    {
+      "id": "d0e87eba8f76f6c72f997c202ce5fba1559d8132b4d892e23132b1842e6e48b7",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89639,
+      "end": 91108,
+      "text": "The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where it was exhibited for nearly thirty years. Finally in accord with Pablo Picasso's wish to give the painting to the people of Spain as a gift, it was sent to Spain in 1981.\nDuring the Great Depression of the 1930s, through the years of World War II American art was characterized by Social Realism and American Scene Painting in the work of Grant Wood, Edward Hopper, Ben Shahn, Thomas Hart Benton, and several others. Nighthawks (1942) is a painting by Edward Hopper that portrays people sitting in a downtown diner late at night. It is not only Hopper's most famous painting, but one of the most recognizable in American art. It is currently in the collection of the Art Institute of Chicago. The scene was inspired by a diner (since demolished) in Greenwich Village, Hopper's home neighborhood in Manhattan. Hopper began painting it immediately after the attack on Pearl Harbor. After this event there was a large feeling of gloominess over the country, a feeling that is portrayed in the painting. The urban street is empty outside the diner, and inside none of the three patrons is apparently looking or talking to",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.3861044645309448,
+      "rank": 4
+    },
+    {
+      "id": "a51fd008b79656cc7af6246d8098b12f22ea1ed7cbac292f60f7c393fb5aff07",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 90928,
+      "end": 92481,
+      "text": "over the country, a feeling that is portrayed in the painting. The urban street is empty outside the diner, and inside none of the three patrons is apparently looking or talking to the others but instead is lost in their own thoughts. This portrayal of modern urban life as empty or lonely is a common theme throughout Hopper's work.\nThe Dynamic for artists in Europe during the 1930s deteriorated rapidly as the Nazi's power in Germany and across Eastern Europe increased. The climate became so hostile for artists and art associated with Modernism and abstraction that many left for the Americas. Degenerate art was a term adopted by the Nazi regime in Germany for virtually all modern art. Such art was banned on the grounds that it was un-German or Jewish Bolshevist in nature, and those identified as degenerate artists were subjected to sanctions. These included being dismissed from teaching positions, being forbidden to exhibit or to sell their art, and in some cases being forbidden to produce art entirely.\nDegenerate Art was also the title of an exhibition, mounted by the Nazis in Munich in 1937, consisting of modernist artworks chaotically hung and accompanied by text labels deriding the art. Designed to inflame public opinion against modernism, the exhibition subsequently traveled to several other cities in Germany and Austria. German artist Max Beckmann and scores of others fled Europe for New York. In New York City a new generation of young and exciting Modernist painters led by Arshile Gorky, Willem de Kooning, and others were",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.3849160671234131,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "b1c8b5d58be34f133be09a2fced250243f8595276c4c87f7707035edd2566f1f",
+  "seconds": 0.01597469998523593
+}

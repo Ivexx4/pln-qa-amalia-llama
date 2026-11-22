@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é a cor predominante do equipamento da seleção dos Países Baixos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cc9441ce41224eb2fe3679682408f8618f2ddea42ae5f933b72626a8cad12ec6",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 43259,
+      "end": 44030,
+      "text": "and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.47405409812927246,
+      "rank": 1
+    },
+    {
+      "id": "c29c263ede15c265a9b1dd542f8dd82ae3fabf57cb25464b76e77de3e121e8bc",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 15673,
+      "end": 16511,
+      "text": "hybrid strings is Roger Federer, using natural gut strings in his mains and polyester strings in his crosses.[60]\nBalls\nTennis balls were originally made of cloth strips stitched together with thread and stuffed with feathers.[61] Modern tennis balls are made of hollow vulcanized rubber with a felt coating. Traditionally white, the predominant colour was gradually changed to optic yellow in the latter part of the 20th century to allow for improved visibility. Tennis balls must conform to certain criteria for size, weight, deformation, and bounce to be approved for regulation play. The International Tennis Federation (ITF) defines the official diameter as 65.41–68.58 mm (2.575–2.700 in). Balls must weigh between 56.0 and 59.4 g (1.98 and 2.10 oz).[62] Tennis balls were traditionally manufactured in the United States and Europe.",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4676225781440735,
+      "rank": 2
+    },
+    {
+      "id": "810660046ee52ce569b4e260b21b3c4151747d8a68eedf68b6aaebadde33378b",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 23980,
+      "end": 24807,
+      "text": "variety of positions in which the outfield (non-goalkeeper) players are strategically placed by a coach, these positions are not defined or required by the Laws.[110]\nThe basic equipment or kit players are required to wear includes a shirt, shorts,[d] socks, footwear and adequate shin guards. Wearing an athletic supporter with protective cup is recommended for male players by medical experts and professionals.[120][121] Headgear is not a required piece of equipment, but players may choose to wear it to protect themselves from head injury.[122] Players are forbidden to wear or use anything that is dangerous to themselves or another player, such as jewellery or watches. The goalkeeper must wear clothing that is easily distinguishable from that worn by the other players and the match officials.[123]\nA number of players",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.46050214767456055,
+      "rank": 3
+    },
+    {
+      "id": "3299624a87cb41ef1da35fadf01bcc5dab8bc302d2d2430cbc828935916a97fb",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42441,
+      "end": 43258,
+      "text": "incurs none of the cost, yet controls all the rights and profits from the Olympic symbols. The IOC also takes a percentage of all sponsorship and broadcast income.[125]: 194 Host cities continue to compete ardently for the right to host the Games, even though there is no certainty that they will earn back their investments.[125]: 194–195 Research has shown that trade is around 30 percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.45640039443969727,
+      "rank": 4
+    },
+    {
+      "id": "e6f4b29659fa8f83de60fd6739a8de895ef0c936af58a2c98e53d58687ae1b2b",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 3197,
+      "end": 4014,
+      "text": "the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.44861578941345215,
+      "rank": 5
+    },
+    {
+      "id": "fe381ddd167dcdac7ed779202a9658a8fe71a13004b63f567938d3d8b6632fe4",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 46504,
+      "end": 47374,
+      "text": "Masters.\nCurrently, the Grand Slam tournaments are the only tour events that have mixed doubles contests. Grand Slam tournaments are held in conjunction with wheelchair tennis tournaments and junior tennis competitions. These tournaments also contain their own idiosyncrasies. For example, players at Wimbledon are required to wear predominantly white. Andre Agassi chose to skip Wimbledon from 1988 through 1990 citing the event's traditionalism, particularly its \"predominantly white\" dress code.[99] Wimbledon has its own particular methods for disseminating tickets, often leading tennis fans to follow complex procedures to obtain tickets.[100]\n| Overview of Grand Slam tournaments |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| Grand Slam | First held | Held | Location | Surface | Date | Prize money |\n|---|---|---|---|---|---|---|\n| Australian Open | 1905 |",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4429047107696533,
+      "rank": 6
+    },
+    {
+      "id": "92049b5094d7b8cf36a3e8c1fdcc6cd123060c6b0d111facafcf610ee9b4b124",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 55132,
+      "end": 55963,
+      "text": "pedal when in-bounding the ball. Unicycle basketball is usually played using 24\" or smaller unicycles, and using plastic pedals, both to preserve the court and the players' shins. Popular unicycle basketball games are organized in North America.[88][dead link]\nSpin-offs from basketball that are now separate sports include:\n- Ringball, a traditional South African sport that stems from basketball, has been played since 1907. The sport is now promoted in South Africa, Namibia, Botswana, Lesotho, India, and Mauritius to establish Ringball as an international sport.\n- Korfball (Dutch: Korfbal, korf meaning 'basket') started in the Netherlands and is now played worldwide as a mixed-gender team ball game, similar to mixed netball and basketball.\n- Netball is a limited-contact team sport in which two teams of seven try to score",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.44168591499328613,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "22ecc9b50e88d877feec58b70b49ac1f1c432d5136662db0166f69e34bf3c41a",
+  "seconds": 0.09468109998852015
+}

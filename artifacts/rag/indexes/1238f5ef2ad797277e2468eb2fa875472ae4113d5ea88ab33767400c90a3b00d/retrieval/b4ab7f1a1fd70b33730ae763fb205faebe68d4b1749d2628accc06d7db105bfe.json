@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Onde é que o ténis teve origem?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "61a4cfa03c248ad136260e4afd263db234c21a7494e203cbf0b7f00c15120978",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 4457,
+      "end": 5255,
+      "text": "tennis declined, new racket sports emerged in England.[18]\nThe invention of the first lawn mower in Britain in 1830 is believed to have been a catalyst for the preparation of modern-style grass courts, sporting ovals, playing fields, pitches, greens, etc. This in turn led to the codification of modern rules for many sports, including lawn tennis, most football codes, lawn bowls and others.[19]\nOrigins of the modern game\nBetween 1859 and 1865, Harry Gem, a solicitor, and his friend Augurio Perera developed a game that combined elements of racquets and the Basque ball game pelota, which they played on Perera's croquet lawn in Birmingham, England.[20][21] In 1872, along with two local doctors, they founded the world's first tennis club on Avenue Road, Leamington Spa.[22] This is where \"lawn",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.7126553654670715,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "8b627d8a72a8486f7a571c742127774d274b78dc8ef245d4a6315d5ffa262c29",
+  "seconds": 0.03834110009483993
+}

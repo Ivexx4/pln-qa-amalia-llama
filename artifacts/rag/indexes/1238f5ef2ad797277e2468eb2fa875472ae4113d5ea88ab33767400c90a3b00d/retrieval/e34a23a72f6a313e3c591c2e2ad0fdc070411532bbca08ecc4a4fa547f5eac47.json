@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Qual é o primeiro princípio na obra \"Uma Teoria da Justiça\" de John Rawls?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "eb9d7679cacc788fa58c344862e1776dd5711c9af5bc6e97fe99931705f345eb",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 67499,
+      "end": 68337,
+      "text": "can come to know through the senses.[181]\nEthics\n[edit]\nThomas was aware that the Albigensians and the Waldensians challenged moral precepts concerning marriage and ownership of private property and that challenges could ultimately be resolved only by logical arguments based on self-evident norms. He accordingly argued, in the Summa Theologiae, that just as the first principle of demonstration is the self-evident principle of noncontradiction (\"the same thing cannot be affirmed and denied at the same time\"), the first principle of action is the self-evident Bonum precept (\"good is to be done and pursued and evil avoided\").[182]\nThis natural law precept prescribes doing and pursuing what reason knows is good while avoiding evil. Reason knows what is objectively good because good is naturally beneficial and evil is the contrary.",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5718575716018677,
+      "rank": 1
+    },
+    {
+      "id": "7e109a773fed8b337a4b6b42c707620b6ec55e169e6a0c77c24a4cb3f2902bde",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 71520,
+      "end": 72258,
+      "text": "and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5443786382675171,
+      "rank": 2
+    },
+    {
+      "id": "dde45b7f1d27e163089dfd949f73af03aa61707b903c6955ecec83f37efb5acb",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 93392,
+      "end": 94104,
+      "text": "conclusion that morality and freedom reciprocally imply one another, which is sometimes called the reciprocity thesis (Allison 1990). On this view, to act morally is to exercise freedom, and the only way to fully exercise freedom is to act morally. Kant’s arguments for this view differ in these texts, but the general structure of his argument in the Critique of Practical Reason may be summarized as follows.\nFirst, it follows from the basic idea of having a will that to act at all is to act on some principle, or what Kant calls a maxim. A maxim is a subjective rule or policy of action: it says what you are doing and why. Kant gives as examples the maxims “to let no insult pass unavenged” and “to increase",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5149880647659302,
+      "rank": 3
+    },
+    {
+      "id": "d5a808c1087a4fd4082e5124a409a3ae293b329913b199a61b79acf7f9374a83",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 120788,
+      "end": 121601,
+      "text": "particular, empirical laws, such as that fire causes smoke, which we cannot know without consulting experience. To discover these laws, we must form hypotheses and devise experiments on the assumption that nature is governed by empirical laws that we can grasp (Bxiii–xiv). Reflecting judgment makes this assumption through its principle to regard nature as purposive for our understanding, which leads us to treat nature as if its empirical laws were designed to be understood by us (5:180–181). Since this principle only regulates our cognition but is not constitutive of nature itself, this does not amount to assuming that nature really is the product of intelligent design, which according to Kant we are not justified in believing on theoretical grounds. Rather, it amounts only to approaching nature in the",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5061218738555908,
+      "rank": 4
+    },
+    {
+      "id": "9f9b062e95ea4bd8a264dc128b80a0c640adb363d223c369ffece9d5046fb8ea",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 68338,
+      "end": 69165,
+      "text": "To explain goods that are naturally self-evident, Thomas divides them into three categories: substantial goods of self-preservation desired by all; the goods common to both animals and humans, such as procreation and education of offspring; and goods characteristic of rational and intellectual beings, such as living in community and pursuing the truth about God.[183]\nTo will such natural goods to oneself and to others is to love. Accordingly, Thomas states that the love precept obligating loving God and neighbour are \"the first general principles of the natural law, and are self-evident to human reason, either through nature or through faith. Wherefore all the precepts of the decalogue are referred to these, as conclusions to general principles.\"[184][185]\nTo so focus on lovingly willing good is to focus natural law",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5039157867431641,
+      "rank": 5
+    },
+    {
+      "id": "d36bacfe17921338fc5f6c312ecef2defd65c15734289e584b8a7d98e25dafb1",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 72259,
+      "end": 72994,
+      "text": "natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe desires to live and to procreate are counted by Thomas among those basic (natural) human values on which all human values are based. According to Thomas, all human tendencies are geared towards real human goods. In this case, the human nature in question is marriage, the total gift of oneself to another that ensures a family for children and a future for mankind.[196] He defined the dual inclination of the action of love: \"towards the good which a man wishes to someone (to himself or to another) and towards that to which he wishes some good\".[197]",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4998929500579834,
+      "rank": 6
+    },
+    {
+      "id": "60ce08c72131fb91682e7b86b44e01b0979f2c441660e3fe9927933c3768c32b",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 48187,
+      "end": 48953,
+      "text": "cause)\n[edit]\nThomas's five proofs for the existence of God take some of Aristotle's assertions concerning the principles of being. For God as prima causa (\"first cause\") comes from Aristotle's concept of the unmoved mover and asserts that God is the ultimate cause of all things.[148]\nNature of Jesus Christ\n[edit]\nIn the Summa Theologiae, Thomas begins his discussion of Jesus Christ by recounting the biblical story of Adam and Eve and by describing the negative effects of original sin. The purpose of Christ's Incarnation was to restore human nature by removing the contamination of sin, which humans cannot do by themselves. \"Divine Wisdom judged it fitting that God should become man, so that thus one and the same person would be able both to restore man and",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.49808061122894287,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6440fc31b60dd655393cc2190a0fc10d3f8d77d14794b16d92af32311f9ab227",
+  "seconds": 0.11074239993467927
+}

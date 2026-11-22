@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "question": "Onde viviam os principais deuses do panteão grego?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ca91e2b1a1836440bbd867b9aac2c807864efc7ba4d972bf134d71aea0b8bcc3",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 16597,
+      "end": 17424,
+      "text": "prayers and called to witness oaths. Natural fissures were popularly regarded as entrances to the subterranean house of Hades and his predecessors, home of the dead.[27]: 45 Influences from other cultures always afforded new themes.\nGreek pantheon\nAccording to Classical-era mythology, after the overthrow of the Titans, the new pantheon of gods and goddesses was confirmed. Among the principal Greek gods were the Olympians, residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.6352266669273376,
+      "rank": 1
+    },
+    {
+      "id": "074aabf25ddb4b0ce29ef39054a363e8a81dc61b231a43a997720d5d6973b252",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 841,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.6196147203445435,
+      "rank": 2
+    },
+    {
+      "id": "f7db5f0496a7e667a65bb86cd1f70600c2c5d41493a3299c9db234b237f06714",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 16248,
+      "end": 17022,
+      "text": "from the poetry of Homer and Hesiod. In Homer, the Earth was viewed as a flat disk afloat on the river of Oceanus and overlooked by a hemispherical sky with sun, moon, and stars. The Sun (Helios) traversed the heavens as a charioteer and sailed around the Earth in a golden bowl at night. Sun, earth, heaven, rivers, and winds could be addressed in prayers and called to witness oaths. Natural fissures were popularly regarded as entrances to the subterranean house of Hades and his predecessors, home of the dead.[27]: 45 Influences from other cultures always afforded new themes.\nGreek pantheon\nAccording to Classical-era mythology, after the overthrow of the Titans, the new pantheon of gods and goddesses was confirmed. Among the principal Greek gods were the Olympians,",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.576266884803772,
+      "rank": 3
+    },
+    {
+      "id": "49a46e7b8f068594d33083ee776fc6a78e6ca53d1bf2dc4c6bee6e8c4cd7b303",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 17023,
+      "end": 17843,
+      "text": "residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and others. In addition, there were the dark powers of the underworld, such as the Erinyes (or Furies), said to pursue those guilty of crimes against blood-relatives.[29] In order to honor the Ancient Greek pantheon, poets composed the Homeric Hymns (a group of thirty-three songs).[30] Gregory Nagy (1992) regards \"the larger Homeric Hymns as simple preludes (compared with Theogony), each of which invokes one god.\"[31]:",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5665127635002136,
+      "rank": 4
+    },
+    {
+      "id": "a012700ccc204a5d41ded8afc58072d5c2d981c51b625b35a962ac4bf1bd16cd",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 402,
+      "end": 1272,
+      "text": "daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9 pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx,",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5437572598457336,
+      "rank": 5
+    },
+    {
+      "id": "f0f4f4633cf557563c2311901e3e9eccd50d4e717923d3aa75d3a2d3f1546218",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 842,
+      "end": 1788,
+      "text": "pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides,",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.542879581451416,
+      "rank": 6
+    },
+    {
+      "id": "c2b775ad03c97ce9c1b39451ff268722ecaaf7b2882d8fc0ad31270d32a5d382",
+      "document": "fe387a578ffd823e02307c6abc7f4f9e950a63183622b166b3353ad34a076b94",
+      "section": 0,
+      "start": 384,
+      "end": 1148,
+      "text": "held in a religious sanctuary,” Paul Christesen, professor of Ancient Greek History at Dartmouth College, USA, explained.\nAs Christesen went on to say, “it was not just a matter of playing sports”. And central to this concept was the site itself. Olympia lay on the north-western corner of the Peloponnese (currently in the Western Greece Region).\nZeus, King of the Greek Gods, was said to have taken up residence in Olympia around 1200BC when the Eleans conquered the surrounding area. The fearsome deity marked his ascension by hurling a thunderbolt into the sacred grove from his home atop Mount Olympus.\nThe city state of Elis, the administrative centre of which was about a day’s walk north from Olympia, ran the Games throughout the vast majority of its life",
+      "title": "History of the Ancient Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/ancient-olympic-games/history",
+          "title": "History of the Ancient Olympic Games",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/ancient-olympic-games/history",
+          "retrieved_at": "2026-11-21T11:50:09.936056+00:00",
+          "raw_sha256": "da2e91a623c6a4ca077433c3abf7353a3380d96bc0fbcfb74eb3e0a7a0a601fe"
+        }
+      ],
+      "score": 0.5222595930099487,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "041d13fda03b7c5840a8f33b3e2f93296c7c1c1ab4f2a5082b16f1a338ea380b",
+  "seconds": 0.08363180002197623
+}

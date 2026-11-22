@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Quem criou o Conselho de Estado após a Revolução de Abril?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5b231cd8826cbf460a755125dbb9ff10d8b2253f4de51b955cff62cf1ba0a53a",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12063,
+      "end": 15333,
+      "text": "país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários adiamentos, o Pacto MFA/Partidos, pelo qual os partidos políticos se comprometiam a respeitar no texto constitucional o poder do MFA na condução da vida política portuguesa, viabilizou a realização das eleições para a Assembleia Constituinte no dia 25 de abril de 1975.\nO Partido Socialista (PS) obteve a vitória com a eleição de 116 Deputados, seguido do Partido Popular Democrático (PPD) com 81 Deputados, do Partido Comunista Português (PCP) com 30 Deputados, do Partido do Centro Democrático e Social (CDS) com 16 Deputados, do Movimento Democrático Português (MDP-CDE) com 5 Deputados, da União Democrática Popular (UDP) com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.49595820903778076,
+      "rank": 1
+    },
+    {
+      "id": "15892fdb70f4f2ec331d94deca6b68ece58ca3f29cd4c16163049550eb76946d",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 9135,
+      "end": 12271,
+      "text": "1933. O texto foi depois submetido a plebiscito nacional, sendo que o voto era obrigatório e as abstenções foram consideradas como votos a favor.\nA Constituição previa um Parlamento monocameral – a Assembleia Nacional -, instituindo ainda a Câmara Corporativa como órgão de consulta, em representação dos interesses locais e socioeconómicos.\nEm 1934, a Assembleia Nacional foi eleita por sufrágio direto dos cidadãos maiores de 21 anos ou emancipados, embora com um colégio eleitoral muito restrito. Os analfabetos só podiam votar se pagassem impostos não inferiores a 100$00 e as mulheres no caso de possuírem curso especial, secundário ou superior.\nOs eleitos, incluindo as três primeiras mulheres Deputadas em Portugal, foram propostos pela União Nacional, organização política que se subordinava à orientação ideológica do regime.\nA primeira reunião do Parlamento teve lugar no dia 10 de janeiro de 1935, tendo-se procedido à eleição da Comissão de Verificação de Poderes e à aprovação do seu parecer. De seguida, foi eleita a Mesa, com José Alberto dos Reis a assumir a Presidência da Assembleia Nacional.\nNo seu discurso, deixava o mote do que seria a subordinação do Parlamento ao Governo:\n“É dever nosso, minhas senhoras e meus senhores, dar satisfação ao País e ao Governo, corresponder ao que um e outro esperam de nós (…).\nVamos trabalhar, meus senhores, numa casa onde se desencadearam por vezes tempestades e conflitos, onde soprou o vento, numa ou outra conjuntura, agreste e áspero da paixão partidária. A casa é a mesma, mas é necessário que o espírito e a mentalidade sejam outros. (…)\nUma assembleia que tem a designação de Assembleia Nacional e que foi eleita sob o signo da União Nacional não pode deixar de fazer, evidentemente, obra nacional. Recordemos as palavras modelares do Chefe do Governo: \"tudo pela Nação e nada contra a Nação\". Seja esse o nosso lema.”\nNo dia 11 de janeiro, realiza-se a sessão inaugural, com a presença do Presidente da República, António Óscar de Fragoso Carmona, e do Presidente do Conselho, António de Oliveira Salazar.\nO Presidente da Assembleia Nacional, José Alberto dos Reis, leu a mensagem que o Chefe do Estado dirigiu ao Parlamento, onde é feito o elogio da Ditadura Nacional e se pede à Assembleia Nacional “o reconhecimento do esforço patriótico da Ditadura e o concurso que a ela e à Câmara Corporativa será solicitado para se avançar na estrada que delineou.”\nA Assembleia Nacional reuniria pela última vez, sem quórum, na manhã de 25 de Abril de 1974, data do derrube do Estado Novo pelo Movimento das Forças Armadas.\nAssembleia Constituinte | 1975-1976\nA Revolução de 25 de Abril de 1974 marcou o início da vida democrática em Portugal. O golpe militar conduzido pelo Movimento das Forças Armadas (MFA) pôs termo ao regime autoritário do Estado Novo, abrindo caminho para a resolução do problema da guerra colonial e para a democratização e o desenvolvimento do país.\nO período pós-revolucionário caracterizou-se por um clima de tensão e instabilidade políticas que se traduziu na constituição de seis governos provisórios entre maio de 1974 e julho de 1976.\nApós vários",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.482429563999176,
+      "rank": 2
+    },
+    {
+      "id": "a7f4c4a86d1ada4fc35530efbd0ec4325a40b2a0b9aa8472b93e623d3f89ad28",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 81702,
+      "end": 85144,
+      "text": "Estado Novo (New State) in 1933, led by economist António de Oliveira Salazar. He transformed Portugal into a sort of Fascist regime that evolved into a single-party corporative regime. Portugal, although neutral, informally aided the Nationalists in the Spanish Civil War (1936–39).\nSalazar's policy after the war was to provide a certain level of liberalization in politics, in terms of organized opposition with more freedom of the press. Opposition parties were tolerated to an extent, but they were also controlled, limited, and manipulated, with the result that they split into factions and never formed a united opposition.[156]\nWorld War II\n[edit]\nPortugal was officially neutral in World War II, but in practice Salazar collaborated with the British and sold them rubber and tungsten.[157][158] In late 1943, he allowed the Allies to establish air bases in the Azores to fight German U-boats. Moreover, Salazar helped Spain avoid German control. However, as tungsten was a major product of Portugal, it was also sold to Germany until June 1944, when the threat of a German attack on Portugal was minimal.[159] Salazar worked to regain control of East Timor after the Japanese had seized it.[160] Also, he admitted several thousand Jewish refugees during the war.[citation needed] Lisbon, maintaining air connections with Britain and the U.S., became a hotbed of spies of several war parties and served as the base for the International Red Cross in its distribution of relief supplies to POWs.\nColonies\n[edit]\nIn 1961, the Portuguese army was involved in armed action in its colony in Goa against an Indian invasion (see Operation Vijay). The operations resulted in a Portuguese defeat and the loss of the colonies in India. Independence movements also became active in Portuguese Angola, Portuguese Mozambique and Portuguese Guinea; the Portuguese Colonial War started. Some 122,000 Africans died in the conflict.[161] Portugal, during this period, was never an outcast, and was a founding member of the North Atlantic Treaty Organization (NATO), the Organisation for Economic Co-operation and Development (OECD) and the European Free Trade Association (EFTA).\nAfter the death of Salazar in 1970, his replacement by Marcelo Caetano offered a certain hope that the regime would open up, the primavera marcelista (Marcelist spring). However the colonial wars in Africa continued, political prisoners remained incarcerated, freedom of association was not restored, censorship was only slightly eased and the elections remained tightly controlled.\nThe regime retained its characteristic traits: censorship, corporateness, with a market economy dominated by a handful of economical groups, continuous surveillance and intimidation of several sectors of society through the use of a political police and techniques instilling fear (such as arbitrary imprisonment, systematic political persecution and even assassination of anti-regime insurgents).\nThe Third Republic (1974–present)\n[edit]\nThe Carnation Revolution of April 25, 1974, an effectively bloodless left-wing military coup, installed the \"Third Republic\" and implemented broad democratic reforms.\nThird Portuguese Republic\n[edit]\nThe Processo Revolucionário Em Curso (Ongoing Revolutionary Process) was the tumultuous period during the Portuguese transition to democracy. It started after a failed right-wing coup d'état on March 11, 1975, and ended after a failed left-wing coup",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4712528586387634,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1319b6a9a3e3d6ada2599158acc6eac44cedec051cca1271a41372b301d786b3",
+  "seconds": 0.07706879999022931
+}

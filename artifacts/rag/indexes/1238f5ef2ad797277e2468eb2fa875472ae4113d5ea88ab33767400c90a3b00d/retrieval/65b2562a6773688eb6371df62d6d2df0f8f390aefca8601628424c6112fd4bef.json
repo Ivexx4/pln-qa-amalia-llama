@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "De acordo com John Locke, qual é o principal papel do governo?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "af0cd0c9f8cdd6d858da3a6924218f3e0031ec5f4cbec1959049b98ff8806cf5",
+      "document": "ff2f3ffbc1f321370b993f96d35732ff8e11abf419aaa016e82a383bb6edb98d",
+      "section": 0,
+      "start": 67440,
+      "end": 68255,
+      "text": "a major problem for all law enforcement agencies. \"Computer viruses switch from one country to another, from one jurisdiction to another – moving around the world, using the fact that we don't have the capability to globally police operations like this. So the Internet is as if someone [had] given free plane tickets to all the online criminals of the world.\"[221] The use of techniques such as dynamic DNS, fast flux and bullet proof servers add to the difficulty of investigation and enforcement.\nRole of government\n[edit]\nThe role of the government is to make regulations to force companies and organizations to protect their systems, infrastructure and information from any cyberattacks, but also to protect its own national infrastructure such as the national power-grid.[223]\nThe government's regulatory role",
+      "title": "Computer security",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cyber-wiki",
+          "themes": [
+            "Cibersegurança"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Computer_security",
+          "title": "Computer security",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Computer_security",
+          "retrieved_at": "2026-11-21T11:48:09.299606+00:00",
+          "raw_sha256": "e6606599d2dd7b594596d6c982a1f2370a006bd56ca65c945f891536f1f4b459"
+        }
+      ],
+      "score": 0.5151838064193726,
+      "rank": 1
+    },
+    {
+      "id": "6794dfa1a760a8bf136f245720d01ea9cb371b16dda1dcb054b8c729a557b014",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 76115,
+      "end": 76821,
+      "text": "example, he affirmed:\nJust as the government of a king is the best, so the government of a tyrant is the worst.\n— \"De Regno, Ch. 4, n. 21\" (in Latin and English).\nIt is plain, therefore, from what has been said, that a king is one who rules the people of one city or province, and rules them for the common good.\n— \"De Regno, Ch. 2, n. 15\" (in Latin and English).\nAccording to Thomas, monarchs are God's representatives in their territories, but the church, represented by the popes, is above the kings in matters of doctrine and ethics. As a consequence, worldly rulers are obliged to adapt their laws to the Catholic Church's doctrines and determinations.\nThomas said slavery was not the natural state of",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.49666130542755127,
+      "rank": 2
+    },
+    {
+      "id": "570af3a7a97fe6d0f30c38e39385266265233e5bebeb5305845338bc0da3e3ea",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 74581,
+      "end": 75368,
+      "text": "immoral for sellers to raise their prices simply because buyers were in pressing need of a product.[201][202]\nPolitical order\n[edit]\nThomas's theory of political order became highly influential. He sees man as a social being who lives in a community and interacts with its other members. That leads, among other things, to the division of labour.\nThomas made a distinction between a good man and a good citizen, which was important to the development of libertarian theory. That indicates, in the eyes of the atheist libertarian writer George H. Smith, that the sphere of individual autonomy was one which the state could not interfere with.[203]\nThomas thought that monarchy was the best form of government because a monarch does not have to form compromises with other persons. Thomas,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.48562610149383545,
+      "rank": 3
+    },
+    {
+      "id": "cf18ccb159ae566c49c41f44ade5074e7a233e33b07dbc616db4c4794160da79",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 75369,
+      "end": 76114,
+      "text": "however, held that monarchy in only a very specific sense was the best form of government—only when the king was virtuous is it the best form; otherwise if the monarch is vicious it is the worst kind (see De Regno I, Ch. 2). Moreover, according to Thomas, oligarchy degenerates more easily into tyranny than monarchy. To prevent a king from becoming a tyrant, his political powers must be curbed. Unless an agreement of all persons involved can be reached, a tyrant must be tolerated, as otherwise, the political situation could deteriorate into anarchy, which would be even worse than tyranny. In his political work De Regno, Thomas subordinated the political power of the king to the primacy of the divine and human law of God the creator. For",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4533489942550659,
+      "rank": 4
+    },
+    {
+      "id": "359ab824ccc526e82b8349f6d8a75d8affa9bc3227f2f6ad43991bd402001ffb",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 21352,
+      "end": 22149,
+      "text": "the Enlightenment toward Romanticism, but Kant did not have the benefit of such hindsight.\nThe Enlightenment was a reaction to the rise and successes of modern science in the sixteenth and seventeenth centuries. The spectacular achievements of Newton in particular engendered widespread confidence and optimism about the power of human reason to control nature and to improve human life. One effect of this new confidence in reason was that traditional authorities were increasingly questioned. Why should we need political or religious authorities to tell us how to live or what to believe, if each of us has the capacity to figure these things out for ourselves? Kant expresses this Enlightenment commitment to the sovereignty of reason in the Critique:\nOur age is the age of criticism, to which",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4525095224380493,
+      "rank": 5
+    },
+    {
+      "id": "9a6565e191724690514eafbbb452e27086a75b04969fa01832997487bb2e0773",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 22150,
+      "end": 22977,
+      "text": "everything must submit.\nReligion through its holiness and legislation through its majesty\ncommonly seek to exempt themselves from it. But in this way they\nexcite a just suspicion against themselves, and cannot lay claim to\nthat unfeigned respect that reason grants only to that which has been\nable to withstand its free and public examination. (Axi)\nEnlightenment is about thinking for oneself rather than letting others think for you, according to What is Enlightenment? (8:35). In this essay, Kant also expresses the Enlightenment faith in the inevitability of progress. A few independent thinkers will gradually inspire a broader cultural movement, which ultimately will lead to greater freedom of action and governmental reform. A culture of enlightenment is “almost inevitable” if only there is “freedom to make public use",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.45198726654052734,
+      "rank": 6
+    },
+    {
+      "id": "5fc9e24b903f6a0b549639ef5c9a0548c388878c793c619c59a137791abdf6f9",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 15458,
+      "end": 16343,
+      "text": "traditions. Pre-Lenten celebrations featured parades, costumes and masks to endure Lent's withdrawal from worldly pleasures.[49]\nOther areas developed their own traditions. In the United Kingdom, West Indian immigrants brought with them the traditions of Caribbean Carnival; however, the Carnivals now celebrated at Notting Hill, Leeds, Yorkshire, and other places became divorced from their religious origin and became secular events that take place in the summer months.[citation needed]\nTheories\n[edit]\nInterpretations of Carnival present it as a social institution that degrades or \"uncrowns\" the higher functions of thought, speech, and the soul by translating them into the grotesque body, which serves to renew society and the world,[4] as a release for impulses that threaten the social order that ultimately reinforces social norms,[50] as a social transformation,[51] or as a",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4510667324066162,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "83bba0cfad44b82b978a79f7e52f6433225d103dfe1e721622ceb2828d5585ad",
+  "seconds": 0.09895229991525412
+}

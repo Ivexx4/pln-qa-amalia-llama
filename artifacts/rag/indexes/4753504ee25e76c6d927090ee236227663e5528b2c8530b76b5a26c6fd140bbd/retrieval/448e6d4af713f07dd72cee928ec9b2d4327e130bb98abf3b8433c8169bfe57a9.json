@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "question": "Qual é a medida oficial do campo de jogo em metros, recomendado pela FIFA?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "840a4a8870814a70fbb82234c69bb4bc72ceb85b8e279c5baa4bbec152a90e60",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 26594,
+      "end": 28101,
+      "text": "Ball\nThe ball is spherical with a circumference of between 68 and 70 cm (27 and 28 in), a weight in the range of 410 to 450 g (14 to 16 oz), and a pressure between 0.6 and 1.1 standard atmospheres (8.5 and 15.6 pounds per square inch) at sea level. In the past the ball was made up of leather panels sewn together, with a latex bladder for pressurisation, but modern balls at all levels of the game are now synthetic.[129][130]\nPitch\nAs the Laws were formulated in England, and were initially administered solely by the four British football associations within IFAB, the standard dimensions of a football pitch were originally expressed in imperial units. The Laws now express dimensions with approximate metric equivalents (followed by traditional units in brackets), though use of imperial units remains popular in English-speaking countries with a relatively recent history of metrication (or only partial metrication), such as Britain.[131]\nThe length of the pitch, or field, for international adult matches is in the range of 100–110 m (110–120 yd) and the width is in the range of 64–75 m (70–80 yd). Fields for non-international matches may be 90–120 m (100–130 yd) in length and 45–90 m (50–100 yd) in width, provided the pitch does not become square. In 2008, the IFAB initially approved a fixed size of 105 m (115 yd) long and 68 m (74 yd) wide as a standard pitch dimension for international matches;[132] however, this decision was later put on hold and was never actually implemented.[133]\nThe",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6512743830680847,
+      "rank": 1
+    },
+    {
+      "id": "c866188eea95d20f36ce51655b93c9788998b2ef81ea2eff32c420408b431ec8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 1267,
+      "end": 2797,
+      "text": "million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6283409595489502,
+      "rank": 2
+    },
+    {
+      "id": "68a2ae954d12bdbe77f1dae30ce26cc141900a1ef030822388cc435551b96ec5",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 38,
+      "start": 0,
+      "end": 634,
+      "text": "36\nNote: As a guide for international competitions, the recommended minimum distance\nbetween the baselines and the backstops should be 21 feet (6.40 m) and between the\nsidelines and the sidestops the recommended minimum distance should be 12 feet\n(3.66 m).\nAs a guide for recreational and Club play, the recommended minimum distance\nbetween the baselines and the backstops should be 18 feet (5.48 m) and between the\nsidelines and the sidestops the recommended minimum distance should be 10 feet\n(3.05 m).\nAs a guide, the recommended minimum height measured at the net from the court\nsurface to the ceiling should be 29.6 feet (9.0 m).",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 39,
+      "label": "Página 39",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.6268970966339111,
+      "rank": 3
+    },
+    {
+      "id": "822cf4a6f3758242b6891c11e380a67a546d11d48ad6b432aa8b4e53a75b7473",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 27912,
+      "end": 29369,
+      "text": "m (115 yd) long and 68 m (74 yd) wide as a standard pitch dimension for international matches;[132] however, this decision was later put on hold and was never actually implemented.[133]\nThe longer boundary lines are touchlines, while the shorter boundaries (on which the goals are placed) are goal lines. A rectangular goal is positioned on each goal line, midway between the two touchlines.[134] The inner edges of the vertical goal posts must be 7.32 m (24 ft) apart, and the lower edge of the horizontal crossbar supported by the goal posts must be 2.44 m (8 ft) above the ground. Nets are usually placed behind the goal, but are not required by the Laws.[135]\nIn front of the goal is the penalty area. This area is marked by the goal line, two lines starting on the goal line 16.5 m (18 yd) from the goalposts and extending 16.5 m (18 yd) into the pitch perpendicular to the goal line, and a line joining them. This area has a number of functions, the most prominent being to mark where the goalkeeper may handle the ball and where a penalty foul by a member of the defending team becomes punishable by a penalty kick. Other markings define the position of the ball or players at kick-offs, goal kicks, penalty kicks and corner kicks.[136]\nDuration and tie-breaking methods\n90-minute ordinary time\nA standard adult football match consists of two halves of 45 minutes each. Each half runs continuously, meaning that the clock is not stopped when the ball",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6136360168457031,
+      "rank": 4
+    },
+    {
+      "id": "5d1f44e6c5cbe940152cc4c0d489527ff82f481e4e73f779d6f418565a6a4fb6",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 4,
+      "start": 0,
+      "end": 1262,
+      "text": "2\n1. THE COURT\nThe court shall be a rectangle, 78 feet (23.77 m) long and, for singles matches, 27 feet\n(8.23 m) wide. For doubles matches, the court shall be 36 feet (10.97 m) wide.\nThe court shall be divided across the middle by a net suspended by a cord or metal\ncable which shall pass over or be attached to two net posts at a height of 3½ feet\n(1.07 m). The net shall be fully extended so that it completely fills the space between\nthe two net posts, and it must be of sufficiently small mesh to ensure that a ball cannot\npass through it. The height of the net shall be 3 feet (0.914 m) at the centre, where it\nshall be held down tightly by a strap. A band shall cover the cord or metal cable and\nthe top of the net. The strap and band shall be completely white.\n• The maximum diameter of the cord or metal cable shall be 1/3 inch (0.8 cm).\n• The maximum width of the strap shall be 2 inches (5 cm).\n• The band shall be between 2 inches (5 cm) and 2½ inches (6.35 cm) deep on each\nside.\nFor doubles matches, the centres of the net posts shall be 3 feet (0.914 m) outside the\ndoubles court on each side.\nFor singles matches, if a singles net is used, the centres of the net posts shall be 3 feet\n(0.914 m) outside the singles court on each side. If a doubles",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 5,
+      "label": "Página 5",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.612132728099823,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "a57c442569b1c2d95a7446a46a47088b7f496dcee68bdeaee2560edf218e9e01",
+  "seconds": 0.024198399973101914
+}

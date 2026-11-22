@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Qual é o jogo mais vendido de sempre?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1a1a7bc1579a0f81286535d3d77f61b9ae42c1dd2f60899e419549212c51dadd",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 6541,
+      "end": 7323,
+      "text": "povo e pelas forças militares de terra e mar, e reunida para definir e exercer a consciente soberania, tendo em vista manter a integridade de Portugal, consolidar a paz e a confiança na justiça, e o bem-estar e progresso do Povo Português - proclama e decreta:\n1.° Fica para sempre abolida a monarquia e banida a dinastia de Bragança.\n2.° A forma de Governo de Portugal é a de República Democrática.\n3.° São declarados beneméritos da Pátria todos aqueles que para depor a monarquia heroicamente combateram até conquistar a vitória, consagrando-se para todo o sempre, com piedoso reconhecimento, a memória dos que morreram na mesma gloriosa empresa.”\nLogo de seguida foram aprovados dois símbolos republicanos: a Bandeira Nacional e o Hino Nacional “A Portuguesa”.\nDentro da Sala das",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.11742889222578737,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "ca01a844c427b73ad8a8b48121584882e5f6753d7d6336268438eeec81f13363",
+  "seconds": 0.00859790004324168
+}

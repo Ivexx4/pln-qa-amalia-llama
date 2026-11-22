@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "O que  é valor moral?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c8995d6190e7ff109c9e5dc3af3c0d20fe4daf57cf54d51c9939b435560b4089",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 22898,
+      "end": 23766,
+      "text": "that knowledge requires absolute certainty and that humans are unable to acquire it.[104]\nEthics\nEthics, also known as moral philosophy, studies what constitutes right conduct. It is also concerned with the moral evaluation of character traits and institutions. It explores what the standards of morality are and how to live a good life.[106] Philosophical ethics addresses such basic questions as \"Are moral obligations relative?\", \"Which has priority: well-being or obligation?\", and \"What gives life meaning?\"[107]\nThe main branches of ethics are metaethics, normative ethics, and applied ethics.[108] Metaethics asks abstract questions about the nature and sources of morality. It analyzes the meaning of ethical concepts, like right action and obligation. It also investigates whether ethical theories can be true in an absolute sense and how to acquire knowledge",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5431342124938965,
+      "rank": 1
+    },
+    {
+      "id": "171c54b605f8a917ea6a7a87dc1a595fba47f8eb5e443cb130df72fb79f3b46b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 75115,
+      "end": 75882,
+      "text": "morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5426458120346069,
+      "rank": 2
+    },
+    {
+      "id": "8a42fadf9d9ae95f338de1866dc9574f5703e3c0c31dca9d23052c7632e45540",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 70716,
+      "end": 71519,
+      "text": "courage, but it would be courage with temperance. A Christian would display courage with charity. These are somewhat supernatural and are distinct from other virtues in their object, namely, God:\nNow the object of the theological virtues is God Himself, Who is the last end of all, as surpassing the knowledge of our reason. On the other hand, the object of the intellectual and moral virtues is something comprehensible to human reason. Therefore the theological virtues are specifically distinct from the moral and intellectual virtues.[190]\nThomas Aquinas wrote \"[Greed] is a sin against God, just as all mortal sins, in as much as man condemns things eternal for the sake of temporal things.\"[191]\nFurthermore, in his Treatise on Law, Thomas distinguished four kinds of law: eternal, natural, human,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.538739025592804,
+      "rank": 3
+    },
+    {
+      "id": "4c0598b6986f93f92d2866272aa9b1e8c8696d8375af37ceb0655060267f031d",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 104718,
+      "end": 105509,
+      "text": "expresses our unconditionally complete end, as human reason demands in its practical use. A perfectly moral world by itself would not constitute our “whole and complete good […] even in the judgment of an impartial reason,” because it is human nature also to need happiness (5:110, 25). And happiness by itself would not be unconditionally good, because moral virtue is a condition of worthiness to be happy (5:111). So our unconditionally complete end must combine both virtue and happiness. In Kant’s words, “virtue and happiness together constitute possession of the highest good in a person, and happiness distributed in exact proportion to morality (as the worth of a person and his worthiness to be happy) constitutes the highest good of a possible world” (5:110–111). It is this ideal",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5382440090179443,
+      "rank": 4
+    },
+    {
+      "id": "c330415da8ee839ff642fdd68d66fb4bbc3b5c2da7b76083e9357dc4ba3c8320",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 108379,
+      "end": 109160,
+      "text": "believe that the highest good is possible, and yet to believe that the highest good is possible we must believe that the soul is immortal and that God exists, according to Kant.[26]\nConsider first Kant’s moral argument for belief in immortality. The highest good, as we have seen, would be a world of complete morality and happiness. But Kant holds that it is impossible for “a rational being of the sensible world” to exhibit “complete conformity of dispositions with the moral law,” which he calls “holiness,” because we can never extirpate the propensity of our reason to give priority to the incentives of inclination over the incentive of duty, which propensity Kant calls radical evil (5:122, 6:37). Kant claims that the moral law nevertheless requires holiness, however, and",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5099912285804749,
+      "rank": 5
+    },
+    {
+      "id": "f4dc8a3deb12316eb1c162951b0dd53adfec14bbf983b29d5dce4e4707e14efc",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 90482,
+      "end": 91226,
+      "text": "it in turn provides support for other morally grounded beliefs in God and the immortality of the soul.\nKant calls our consciousness of the moral law, our awareness that the moral law binds us or has authority over us, the “fact of reason” (5:31–32, 42–43, 47, 55). So, on his view, the fact of reason is the practical basis for our belief or practical knowledge that we are free. Kant insists that this moral consciousness is “undeniable,” “a priori,” and “unavoidable” (5:32, 47, 55). Every human being has a conscience, a common sense grasp of morality, and a firm conviction that he or she is morally accountable. We may have different beliefs about the source of morality’s authority – God, social convention, human reason. We may arrive at",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5060399174690247,
+      "rank": 6
+    },
+    {
+      "id": "1c83714e117003d6aa5178ffd7d8689a49578f976c3c2cf6161320c357f340a2",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 102500,
+      "end": 103208,
+      "text": "the highest good and his argument for these practical postulates in the Critique of Practical Reason and other works.\n6.1 The highest good\nIn the previous section we saw that, on Kant’s view, the moral law is a purely formal principle that commands us to act only on maxims that have what he calls lawgiving form, which maxims have only if they can be willed as universal laws. Moreover, our fundamental reason for choosing to act on such maxims should be that they have this lawgiving form, rather than that acting on them would achieve some end or goal that would satisfy a desire (5:27). For example, I should help others in need not, at bottom, because doing so would make me feel good, even if it would,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5044461488723755,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c22d7510e52836068e0544bcabb12a6f2931fd6e482c1e5d9f52d0ee25263447",
+  "seconds": 0.10499090002849698
+}

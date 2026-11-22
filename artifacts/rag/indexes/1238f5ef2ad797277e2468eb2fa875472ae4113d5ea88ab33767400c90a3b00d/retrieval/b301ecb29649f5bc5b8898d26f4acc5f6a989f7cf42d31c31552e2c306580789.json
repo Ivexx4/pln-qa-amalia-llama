@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual foi o primeiro país a ganhar uma medalha de ouro em natação sincronizada e em que edição?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b43f067bf7b04be86135083dede1cd4dd77b88ee4ec43c0d2cddf05cf1535259",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 752,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.515196681022644,
+      "rank": 1
+    },
+    {
+      "id": "e6f4b29659fa8f83de60fd6739a8de895ef0c936af58a2c98e53d58687ae1b2b",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 3197,
+      "end": 4014,
+      "text": "the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4982644319534302,
+      "rank": 2
+    },
+    {
+      "id": "9ee7d672ef8ce04ebd76949219d8f9aad8a2b2ece68d5f4996c4280c2e7514e3",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 82226,
+      "end": 83028,
+      "text": "in the other country, or the athlete might be unable to qualify from within their country of birth. In preparation for the 2014 Winter Olympics in Sochi, the Russian Olympic Committee naturalised a South Korean-born short-track speed-skater, Ahn Hyun-soo, and an American-born snowboarder, Vic Wild. The two athletes won five gold medals and one bronze medal between them at the 2014 Games.[292]\nChampions and medallists\nMedals are awarded to the athletes or teams who place first, second, and third in each event. The winners receive gold medals, which were solid gold until 1912, later made of gilded silver, and now gold-plated silver. Every gold medal must contain at least six grams of pure gold.[293] The runners-up are awarded silver medals and the third-place athletes receive bronze medals. In",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.49470531940460205,
+      "rank": 3
+    },
+    {
+      "id": "157d954aa4b69b2c93b9ab254b94d4df0c6c43ed12bd5a9399014357911d36ae",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 61902,
+      "end": 62745,
+      "text": "African American Jesse Owens, who won four gold medals, and Hungarian Jew Ibolya Csák.[31]: 111–112 The Soviet Union did not participate until the 1952 Summer Olympics in Helsinki. Instead, starting in 1928, the Soviets organised an international sports event called Spartakiads. During the interwar period of the 1920s and 1930s, communist and socialist organisations in several countries, including the United States, attempted to counter what they called the \"bourgeois\" Olympics with the Workers Olympics.[215][216] It was not until the 1956 Summer Games that the Soviets emerged as a sporting superpower and, in doing so, took full advantage of the publicity that came with winning at the Olympics.[217] Soviet Union's success might be attributed to a heavy state's investment in sports to fulfill its political agenda on an international",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4936809539794922,
+      "rank": 4
+    },
+    {
+      "id": "9ed0e4ccc286c049ad9471c0234b9e53aac8882e5f012304e5af59d9a109d3da",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 753,
+      "end": 1555,
+      "text": "featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC)",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4935265779495239,
+      "rank": 5
+    },
+    {
+      "id": "d406e2dfdff4c5e0a49fb45e13cc3039f5fddb4fdeb76ce8904e612cca6dbe74",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 9683,
+      "end": 10517,
+      "text": "an annual meeting near Chipping Campden, England, involving various sports. It was first organised by the lawyer Robert Dover between 1612 and 1642, with several later celebrations leading up to the present day. The British Olympic Association, in its bid for the 2012 Olympic Games in London, mentioned these games as \"the first stirrings of Britain's Olympic beginnings\".[29]\nL'Olympiade de la République, a national Olympic festival held annually from 1796 to 1798 in Revolutionary France also attempted to emulate the ancient Olympic Games.[30] The competition included several disciplines from the ancient Greek Olympics. The 1796 Games also marked the introduction of the metric system into sport.[30]\nIn 1834 and 1836, the Olympic Games were held in Ramlösa, Sweden, and in Stockholm in 1843, organised by Gustaf Johan Schartau",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4930000901222229,
+      "rank": 6
+    },
+    {
+      "id": "99032a6007256a1beddcb910b901dbf45c0b8d74551d6770c77f3bcbdbab21f3",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 78277,
+      "end": 79013,
+      "text": "the sport of curling introduced a mixed event where teams of one man and one woman competed in their own tournament for a medal. As of the 2024 Paris games, there are now 13 mixed medal events across 11 disciplines at the summer games.[277]\nWar and terrorism\nThe world wars caused three Olympiads to pass without a celebration of the Games: the 1916 Games were cancelled because of World War I, and the summer and winter games of 1940 and 1944 were cancelled because of World War II.[47] The Russo-Georgian War between Georgia and Russia erupted on the opening day of the 2008 Summer Olympics in Beijing. Both American President George W. Bush and Russian Prime Minister Vladimir Putin were attending the Olympics at that time and spoke",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.49260175228118896,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "d3913ff5f231a83778605da10b5fca79cdd5830a56363dec5b3d800c63b507e1",
+  "seconds": 0.10761419998016208
+}

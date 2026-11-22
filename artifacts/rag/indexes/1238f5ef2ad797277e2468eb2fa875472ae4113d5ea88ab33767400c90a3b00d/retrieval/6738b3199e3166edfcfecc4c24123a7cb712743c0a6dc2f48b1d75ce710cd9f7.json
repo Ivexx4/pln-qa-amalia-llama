@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Na última edição dos jogos olímpicos, que desporto teve a menor média de idades?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9ed0e4ccc286c049ad9471c0234b9e53aac8882e5f012304e5af59d9a109d3da",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 753,
+      "end": 1555,
+      "text": "featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC)",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5467206239700317,
+      "rank": 1
+    },
+    {
+      "id": "b43f067bf7b04be86135083dede1cd4dd77b88ee4ec43c0d2cddf05cf1535259",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 752,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5456584095954895,
+      "rank": 2
+    },
+    {
+      "id": "b4a0db76e017acbb5ee2a13259e54e8638009015455eccf47812111ae940d19e",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 18457,
+      "end": 19247,
+      "text": "will be shorter than the senior Games; the summer version will last twelve days, while the winter version will last nine days.[59] The IOC allows 3,500 athletes and 875 officials to participate at the Summer Youth Games, and 970 athletes and 580 officials at the Winter Youth Games.[60][61] The sports to be contested will coincide with those scheduled for the senior Games, however there will be variations on the sports including mixed NOC and mixed gender teams as well as a reduced number of disciplines and events.[62] In 2026, IOC president Kirsty Coventry announced a restructuring of the Olympic movement and a pause on awarding any future editions of the Youth Olympic Games.[63]\n21st-century Games\nOver 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5417482256889343,
+      "rank": 3
+    },
+    {
+      "id": "7ae14be3c6b4f74fe44caabfa46a485563569a91bd858e778597f40df6dcff12",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 50444,
+      "end": 51324,
+      "text": "is a Summer Olympic sport, comprising two disciplines: Greco-Roman and Freestyle. It is further broken down into fourteen events for men and four events for women, each representing a different weight class.[174] The Summer Olympics programme includes 26 sports, while the Winter Olympics programme features 15 sports.[175] Athletics, swimming, fencing, and artistic gymnastics are the only summer sports that have never been absent from the Olympic programme. Cross-country skiing, figure skating, ice hockey, Nordic combined, ski jumping, and speed skating have been featured at every Winter Olympics programme since its inception in 1924. Current Olympic sports, like badminton, basketball, and volleyball, first appeared on the programme as demonstration sports and were later promoted to full Olympic sports. Some sports that were featured in earlier Games were later dropped",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5302282571792603,
+      "rank": 4
+    },
+    {
+      "id": "533523d8884935cfd42d5b5fb3a8a6e43f1d6bb3767749943a7beaf7560ade27",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 3723,
+      "end": 4516,
+      "text": "\"The Olympic Winter Games' Foundation and Evolution\" by Annette R. Hofmann\n- At the time, the programme featured only individual events: running, boxing, wrestling, pankration, equestrianism, and the pentathlon (running, discus, javelin, long jump, wrestling). Learn more: Educational series: The Olympic Games in Antiquity (pp. 8-10) Ancient Olympic Games - The Sports Events\n- At its 1986 Session in Lausanne, the IOC decided to introduce this change. From 1924 to 1992, the Summer and Winter Games were each held in the same year, every four years. This four years period is called \"Olympiad\". The last Summer and Winter Games held in the same year were in Barcelona (Summer) and Albertville (Winter) in 1992. Since then, the Summer and Winter Games are each still held every four years but",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.5290260910987854,
+      "rank": 5
+    },
+    {
+      "id": "92f463dd82b0e57ad2c46d272247e56ee6b6beb4a3e06672f4edd77e443944c1",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 17679,
+      "end": 18456,
+      "text": "before the 2012 Games, the LOCOG chairman Lord Coe made the following statement about the Paralympics and Olympics in London:[55]\nWe want to change public attitudes towards disability, celebrate the excellence of Paralympic sport and to enshrine from the very outset that the two Games are an integrated whole.\nYouth Games\nIn 2010, the Olympic Games were complemented by the Youth Games, which give athletes between the ages of 14 and 18 the chance to compete. The Youth Olympic Games were conceived by IOC president Jacques Rogge in 2001 and approved during the 119th Congress of the IOC.[56][57] The first Summer Youth Games were held in Singapore from 14 to 26 August 2010, while the inaugural Winter Games were hosted in Innsbruck, Austria, two years later.[58] These Games",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5187182426452637,
+      "rank": 6
+    },
+    {
+      "id": "66d414156aa6583cf0a93e1a88b23658f647341b0f5bfdc48e746d3917644d4f",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 1556,
+      "end": 2342,
+      "text": "in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5183828473091125,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ea690070c89978dd944be5b234d0f15e6cedb757c6adb9e48e5a31ba448b752b",
+  "seconds": 0.09938310005236417
+}

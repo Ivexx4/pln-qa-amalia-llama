@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quantas equipas estão na Fórmula 1 em 2026?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f6910f9a3df23cf6264573b808358a2d7285f9572d131f8707b5ee1fbf814cb1",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 0,
+      "end": 711,
+      "text": "Formula One\n| Formula One |  |\n|---|---|\n| Category | Open-wheel single-seater Formula auto racing |\n|---|---|\n| Country | International |\n| Inaugural season | 1950 |\n| Drivers | 22 |\n| Constructors | 11 |\n| Engine manufacturers |  |\n| Tyre suppliers | Pirelli |\n| Drivers' champion | Kimi Antonelli (2026) (Mercedes) |\n| Constructors' champion | Mercedes (2026) |\n| Most titles |  |\n| Official website | formula1.com |\n| Current season |  |\n| This article is part of a series on |\n| Formula One |\n|---|\nFormula One (F1) is the highest class of worldwide racing for open-wheel, single-seater formula racing cars run by the Formula One Group and sanctioned by the Fédération Internationale de l'Automobile (FIA).",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6390935182571411,
+      "rank": 1
+    },
+    {
+      "id": "9df51d922eab769d8b3e65e40f4f55da8b007035e2542c352fd3c7c79a476140",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 2309,
+      "end": 3092,
+      "text": "briefly reintroduced in 2001 but were banned once more in 2004 and later 2008.\nThe cost cap as of the 2026 season stands at US$215 million, but the actual total cost of running an F1 team often exceeds that due to exclusions outside the cost cap. It is because of this that Formula One's financial and political battles are widely reported. The United Kingdom is the hub of Formula One racing, with six out of the eleven teams based there.\nHistory\nFormula One originated from the World Manufacturers' Championship (1925–1927) and European Drivers' Championship (1931–1939). The formula is a set of rules that all participants' cars must follow. Before World War II, several Grand Prix racing organisations made suggestions for a new championship to replace the European Championship,",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6348293423652649,
+      "rank": 2
+    },
+    {
+      "id": "224989a50af08d57e563c8c9c542d45c56a105884092a296142de114a10f2975",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 56273,
+      "end": 57097,
+      "text": "10 teams had signed the new Concorde Agreement.[309] This came into effect at the start of the 2021 season and changed how prize money and TV revenue are distributed.[310]\nEnvironmental impact\nFormula One has initiated a plan to become carbon neutral by 2030. By 2025, all events should have become \"sustainable\", including eliminating single-use plastics and ensuring all waste is reused, recycled, or composted.[311]\nA report conducted by Formula One estimated that the series was responsible for 256,000 tonnes of carbon dioxide emissions in the 2019 season, finding that 45% of emissions were from logistics and 0.7% were from emissions from the cars themselves.[312][313]\nIn January 2020, the FIA and Formula One signed the United Nations Sports for Climate Action framework.[314] From the 2021 season onwards, all cars",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6239418387413025,
+      "rank": 3
+    },
+    {
+      "id": "a1c5c79c09b06ad6f10fd98a908af7e737131641236f84a52d6b5b5c9e0e8a32",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 37657,
+      "end": 38505,
+      "text": "Champion was designated number one, their teammate number two, and the rest of the teams assigned ascending numbers according to the previous season's Constructors' Championship order.[171]\nAs of 2025[update], a total of 35 separate drivers have won the World Drivers' Championship, with Michael Schumacher and Lewis Hamilton holding the record for most championships, each with seven.[173] Jochen Rindt is the only posthumous World Champion, after his points total was not surpassed despite his fatal accident at the 1970 Italian Grand Prix, with 4 races remaining in the season.[174] Drivers from the United Kingdom have been the most successful in the sport, with 21 championships among 11 drivers and 332 wins as of 2026[update].[175]\nPhysical demands\nDriving in Formula One is highly demanding physically, with drivers typically burning around",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.619953453540802,
+      "rank": 4
+    },
+    {
+      "id": "53f02ce5ce2dc553f2906d128a8f68cbda9a27bda4aedb28a265bf6a3c759129",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 51293,
+      "end": 52146,
+      "text": "season, the FIA, FOM, and power unit manufacturers officially agreed to a package of amendments on in June 2026, for the 2027 and 2028 seasons. To reduce reliance on heavy battery harvesting and \"lift-and-coast\" driving, the rules shift the engine-to-hybrid power split from the initial 53/47 ratio to 58/42 in 2027, and subsequently to a 60/40 split by 2028, increasing max internal combustion output up to 450kW.[285]\nRevenue and profits\nFor much of the sport's history, engine costs varied significantly between teams. In 2006, Honda, Toyota, McLaren-Mercedes, and Ferrari each spent an estimated $200 million, Renault $125 million, while Cosworth developed its V8 for just $15 million.[286] From 2007, however, the sporting regulations banned performance-related engine development.[287] The estimated cost of running a team was approximated to £193",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6093507409095764,
+      "rank": 5
+    },
+    {
+      "id": "44e6d4bc675fc9500656bf340639bb4de90a0ac7bcb7406b95cd0a652b24dea8",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 55443,
+      "end": 56272,
+      "text": "and race pace, and in 2024, they won the Constructors' Championship. McLaren would go on to secure both championships the following year.[303]\nFuture\nThe expense of Formula One has seen the FIA and the Formula One Commission attempt to create new regulations to lower the costs for a team to compete in the sport.[304][305]\nFollowing their purchase of the commercial rights to the series in 2017,[306][307] Liberty Media announced their vision for the future of Formula One at the 2018 Bahrain Grand Prix. Their proposal identified five key areas, including streamlining the governance of the sport, emphasising cost-effectiveness, maintaining the sport's relevance to road cars, and encouraging new manufacturers to enter the championship whilst enabling them to be competitive.[308] On 19 August 2020, it was announced that all",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.606640100479126,
+      "rank": 6
+    },
+    {
+      "id": "92d4d880ffcd2da2984eea3b7466cf688cc49129c36f8beb98a09a3c1dbc28bd",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 40948,
+      "end": 41745,
+      "text": "to Formula One. Max Verstappen made his F1 debut following a single season in European F3.[197] More rarely, a driver may be picked from an even lower level, as was the case with 2007 World Champion Kimi Räikkönen, who went straight from Formula Renault to F1.[198]\nAmerican open-wheel car racing has also contributed to the Formula One grid. CART champions Mario Andretti and Jacques Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural 1950 World Championship season comprised only seven races,[200] alongside several non-championship Formula One events.[201] These, however, came to an end in 1983.[11] The 2024 season contained 24 races, the highest number of",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6056270003318787,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "607952f08ed673e917cd5976d09d8dcd0ca981fa9a01ed03620356bc3b27779f",
+  "seconds": 0.07226689998060465
+}

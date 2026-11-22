@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Qual é o conceito de \"pós-modernidade\" na filosofia?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cdb1a00f0e5454da7e2f200cbcbaaa83ae3b2620add6383301ed127f4d230946",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 38737,
+      "end": 41934,
+      "text": "things in themselves. But there are especially strong moral grounds for the belief in human freedom, which acts as “the keystone” supporting other morally grounded beliefs (5:3–4). In this way, Kant replaces transcendent metaphysics with a new practical science that he calls the metaphysics of morals. It thus turns out that two kinds of metaphysics are possible: the metaphysics of experience (or nature) and the metaphysics of morals, both of which depend on Kant’s Copernican revolution in philosophy.\n3. Transcendental idealism\nPerhaps the central and most controversial thesis of the Critique of Pure Reason is that human beings experience only appearances, not things in themselves; and that space and time are only subjective forms of human intuition that would not subsist in themselves if one were to abstract from all subjective conditions of human intuition. Kant calls this thesis transcendental idealism.[7] One of his best summaries of it is arguably the following:\nWe have therefore wanted to say that all our intuition is nothing but\nthe representation of appearance; that the things that we intuit are\nnot in themselves what we intuit them to be, nor are their relations\nso constituted in themselves as they appear to us; and that if we\nremove our own subject or even only the subjective constitution of the\nsenses in general, then all constitution, all relations of objects in\nspace and time, indeed space and time themselves would disappear, and\nas appearances they cannot exist in themselves, but only in us. What\nmay be the case with objects in themselves and abstracted from all\nthis receptivity of our sensibility remains entirely unknown to us. We\nare acquainted with nothing except our way of perceiving them, which\nis peculiar to us, and which therefore does not necessarily pertain to\nevery being, though to be sure it pertains to every human being. We\nare concerned solely with this. Space and time are its pure forms,\nsensation in general its matter. We can cognize only the former a\npriori, i.e., prior to all actual perception, and they are therefore\ncalled pure intuition; the latter, however, is that in our cognition\nthat is responsible for its being called a posteriori cognition, i.e.,\nempirical intuition. The former adheres to our sensibility absolutely\nnecessarily, whatever sort of sensations we may have; the latter can\nbe very different.\n(A42/B59–60)[8]\nKant introduces transcendental idealism in the part of the Critique called the Transcendental Aesthetic, and scholars generally agree that for Kant transcendental idealism encompasses at least the following claims:\n- In some sense, human beings experience only appearances, not things in themselves.\n- Space and time are not things in themselves, or determinations of things in themselves that would remain if one abstracted from all subjective conditions of human intuition. [Kant labels this conclusion a) at A26/B42 and again at A32–33/B49. It is at least a crucial part of what he means by calling space and time transcendentally ideal (A28/B44, A35–36/B52)].\n- Space and time are nothing other than the subjective forms of human sensible intuition. [Kant labels this conclusion b) at A26/B42 and",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.47743749618530273,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "0a56b67bf4a781a7177ccec92ab86fdf0aa678a51fad3dfb42598a672b4fd134",
+  "seconds": 0.0419044999871403
+}

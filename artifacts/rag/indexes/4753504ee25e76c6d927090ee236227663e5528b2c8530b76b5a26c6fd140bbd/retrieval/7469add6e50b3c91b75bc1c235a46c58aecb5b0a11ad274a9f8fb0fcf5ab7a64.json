@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é a pista mais extensa do calendário da Fórmula 1?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "788a2b817601854cf534b86e8de162b66e6007c2ca19fc274ac9ca365fc0ae90",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 2669,
+      "end": 4285,
+      "text": "is the hub of Formula One racing, with six out of the eleven teams based there.\nHistory\nFormula One originated from the World Manufacturers' Championship (1925–1927) and European Drivers' Championship (1931–1939). The formula is a set of rules that all participants' cars must follow. Before World War II, several Grand Prix racing organisations made suggestions for a new championship to replace the European Championship, but due to the suspension of racing during the conflict, a new International Formula for cars did not become formalised until after the war. Formula One was a formula agreed upon in 1946 to officially become effective in 1947. The first Grand Prix in accordance with the new regulations was the 1946 Turin Grand Prix, anticipating the formula's official start. The new World Championship was instituted to commence in 1950.[1][2][3]\nThe first world championship race, the 1950 British Grand Prix, took place at Silverstone Circuit in the United Kingdom on 13 May 1950.[4] Giuseppe Farina, competing for Alfa Romeo, won the first Drivers' World Championship, narrowly defeating his teammate Juan Manuel Fangio. Fangio won the championship in 1951, 1954, 1955, 1956, and 1957.[5] This set the record for the most World Championships won by a single driver, a record that stood for 46 years until Michael Schumacher won his sixth championship in 2003.[5]\nA Constructors' Championship was added in the 1958 season. Stirling Moss, despite often being regarded as one of the greatest Formula One drivers in the 1950s and 1960s, never won the Formula One championship.[6] Between 1955 and 1961, Moss",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5757409334182739,
+      "rank": 1
+    },
+    {
+      "id": "8c45b7e92de1d54f266e38b82cde657db20e6820d27bef8d81e6a3120e5297df",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 42729,
+      "end": 44273,
+      "text": "has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been run during the day, until the inaugural Singapore Grand Prix hosted the first Formula One night race in 2008,[209] which was followed by the day–night Abu Dhabi Grand Prix in 2009[210] and the Bahrain Grand Prix, which was converted to a night race in 2014.[211] Other Grands Prix in Asia have had their start times adjusted to benefit the European television audience.[212]\nContracted Grands Prix\nThe following twenty-three Grands Prix have contracts to be hosted at the listed circuits for the 2026 season:\nThe following Grands Prix are contracted for the 2027 season:\nThe African Grand Prix is to be hosted for the first time in Rwanda, approximately 40 kilometres south of the capital Kigali, in the early 2030s on a 10 year contract.[241]\nCircuits\nFormula One races are held on Grade One tracks, the highest grade-rating issued by the FIA for tracks.[242] Under the current regulations, circuit layouts and lap distances may vary considerably, provided that each Grand Prix covers a total race distance of 305 km (190 mi).[243][j] Most tracks are run in a clockwise direction, but a few are run anticlockwise.[245]\nA typical circuit features a stretch of straight road on which the starting grid is situated, with the pit lane normally located right next to it.[246] The pit lane is home to each team's garage, where cars are stored and",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5750234723091125,
+      "rank": 2
+    },
+    {
+      "id": "77cdaf3b0c63dd66e3d767fdb37f7353753fc68ecced77ab689bd99a7b2ea244",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 41333,
+      "end": 42931,
+      "text": "Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural 1950 World Championship season comprised only seven races,[200] alongside several non-championship Formula One events.[201] These, however, came to an end in 1983.[11] The 2024 season contained 24 races, the highest number of World Championship races in one season.[202]\nSix of the original seven races took place in Europe;[200] the only non-European race that counted towards the World Championship in 1950 was the Indianapolis 500, which was held to different regulations.[203] Some of these races pre-dated the formation of the World Championship, such as the French Grand Prix.[204] Over time, the F1 championship gradually expanded to other non-European countries. Argentina hosted the first South American Grand Prix in 1953, and Morocco hosted the first African Grand Prix in 1958. Asia and Oceania followed (Japan in 1976 and Australia in 1985), and the first race in the Middle East was held in 2004.[205] The 19 races of the 2014 season were spread over every populated continent except for Africa, with 10 Grands Prix held outside Europe.[66]\nThe British and Italian Grands Prix are the only events to have been held every Formula One season.[206] The Monaco Grand Prix was first held in 1929 and has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5694909691810608,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "b28952cbc41268b87fe5f21ff37bdbf8394cdecb06b42d209175cb56ca5e4389",
+  "seconds": 0.055352200055494905
+}

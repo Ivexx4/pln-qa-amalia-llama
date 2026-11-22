@@ -1,0 +1,105 @@
+{
+  "identity": {
+    "question": "Em que país nasceu Gustav Klimt?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ba2aec9d4e97dccde92a97f4329002200894d264cf06d9044cda2b675b7a8279",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 0,
+      "end": 1670,
+      "text": "Immanuel Kant\nImmanuel Kant (1724–1804) is the central figure in modern philosophy. He synthesized early modern rationalism and empiricism, set the terms for much of nineteenth and twentieth century philosophy, and continues to exercise a significant influence today in metaphysics, epistemology, ethics, political philosophy, aesthetics, and other fields. The fundamental idea of Kant’s “critical philosophy” – especially in his three Critiques: the Critique of Pure Reason (1781, 1787), the Critique of Practical Reason (1788), and the Critique of the Power of Judgment (1790) – is human autonomy. He argues that the human understanding is the source of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore, scientific knowledge, morality, and religious belief are mutually consistent and secure because they all rest on the same foundation of human autonomy, which is also the final end of nature according to the teleological worldview of reflecting judgment that Kant introduces to unify the theoretical and practical parts of his philosophical system.\n1. Life and works\nImmanuel Kant was born April 22, 1724 in Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4999459981918335,
+      "rank": 1
+    },
+    {
+      "id": "b9f559bd7f9efa90dafb6e33edb21cabf661cec7b14a962f0f40e6917ed95dba",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 1453,
+      "end": 3131,
+      "text": "its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan university town.[1]\nKant was born into an artisan family of modest means. His father was a master harness maker, and his mother was the daughter of a harness maker, though she was better educated than most women of her social class. Kant’s family was never destitute, but his father’s trade was in decline during Kant’s youth and his parents at times had to rely on extended family for financial support.\nKant’s parents were Pietist and he attended a Pietist school, the Collegium Fridericianum, from ages eight through fifteen. Pietism was an evangelical Lutheran movement that emphasized conversion, reliance on divine grace, the experience of religious emotions, and personal devotion involving regular Bible study, prayer, and introspection. Kant reacted strongly against the forced soul-searching to which he was subjected at the Collegium Fridericianum, in response to which he sought refuge in the Latin classics, which were central to the school’s curriculum. Later the mature Kant’s emphasis on reason and autonomy, rather than emotion and dependence on either authority or grace, may in part reflect his youthful reaction against Pietism. But although the young Kant loathed his Pietist schooling, he had deep respect and admiration for his parents, especially his mother, whose “genuine religiosity” he described as “not at all enthusiastic.” According to his biographer, Manfred Kuehn, Kant’s parents probably influenced him much less through their",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.47946763038635254,
+      "rank": 2
+    },
+    {
+      "id": "238ea34f510c48dc2f68532fa396b63e6fd81be2c6660a044413fa0544b3e9ee",
+      "document": "1ae1992320817da4fad0584a1c7dd8a626fd125558bbd9373a2ad29abfb73f84",
+      "section": 0,
+      "start": 1358,
+      "end": 2807,
+      "text": "Chile\n- China\n- Colombia\n- Costa Rica\n- Croatia\n- Czech Republic\n- Ecuador\n- Egypt\n- El Salvador\n- Finland\n- France\n- Germany\n- Ghana\n- Guatemala\n- India\n- Indonesia\n- Iran\n- Ireland\n- Israel\n- Italy\n- Kenya\n- Republic of Korea\n- Lithuania\n- Mexico\n- The Netherlands\n- Nigeria\n- Norway\n- Peru\n- Philippines\n- Poland\n- Portugal\n- Romania\n- Samoa\n- Slovakia\n- South Africa\n- Spain\n- Sweden\n- Switzerland\n- Taiwan\n- Thailand\n- Ukraine\n- United States\n- Vatican City\n- Venezuela\n- Vietnam\nJournals from Argentina:\n-\nDavarLogos This link opens in a new window[BC Libraries' Website | Google Scholar | Atla Religion Database | New Testament Abstracts]\n-\nHorizontes Decoloniales This link opens in a new window[BC Libraries' Website | Google Scholar | JSTOR]\n-\nIHS : Antiguos Jesuitas en Iberoamérica This link opens in a new window[BC Libraries' Website | Google Scholar | Atla Religion Database]\n-\nStromata This link opens in a new window[Google Scholar | SeLaDoc | Atla Religion Database]\n-\nStudium: Filosofía y Teología This link opens in a new window[BC Libraries' Website | Google Scholar | SeLaDoc]\n-\nTeología This link opens in a new window[BC Libraries' Website | Google Scholar | SeLaDoc | Atla Religion Database]\n-\nVida y Ética This link opens in a new window[Google Scholar]\nJournals from Australia:\n-\neJournal of Catholic Education in Australasia This link opens in a new window[BC Libraries' Website | Google Scholar]\nJournals from Austria:\n-",
+      "title": "Open Access in Theology: List of Resources",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-bc-openaccess",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://libguides.bc.edu/OA_theological_resources",
+          "title": "Open Access in Theology: List of Resources",
+          "language": "en",
+          "author": "Boston College Libraries",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://libguides.bc.edu/OA_theological_resources",
+          "retrieved_at": "2026-11-21T11:54:26.909664+00:00",
+          "raw_sha256": "cd3e037ae5e0bdb6477cead39aa72ba96566fb70e3787bbeccb044a6fa565800"
+        }
+      ],
+      "score": 0.4244515299797058,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "bdc1939c083e7d2b3a3149f7c571a8984ca8b8490273ece7c2d6dd510017b3ee",
+  "seconds": 0.03920050000306219
+}

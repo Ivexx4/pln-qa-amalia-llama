@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "question": "Qual país da Oceania é a maior economia em PIB nominal?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "310770867f2b7a1c8906bf739adc9f794c97ee82c61165f46ce87531c7997edc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 23848,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest,",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "e76d778bf1661d63b7342f08bdfb92cbe3e5939aed575d82115c1cf7c169adb5",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 36258,
+      "end": 37029,
+      "text": "sobre o primeiro século português. CITCEM - Centro de Investigação Transdisciplinar Cultura, Espaço e Memória. ISBN 978-989-8351-75-3 – via Sigarra.\n- ↑ Les origines de la mousse au chocolat\n- ↑ As 17 melhores sobremesas de Portugal\n- ↑ Rice in Portugal\n- ↑ Queijos portugueses. Infopédia [Online]. Porto: Porto Editora, 2003-2013.\n- ↑ (in Portuguese) PESSOA, M.F.; MENDES, B.; OLIVEIRA, J.S. CULTURAS MARINHAS EM PORTUGAL Archived 29 October 2008 at the Wayback Machine, \"O consumo médio anual em produtos do mar pela população portuguesa, estima-se em cerca de 58,5 kg/ por habitante sendo, por isso, o maior consumidor em produtos marinhos da Europa e um dos quatro países a nível mundial com uma dieta à base de produtos do mar.\"\n- ↑ \"Fish and seafood consumption per",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "a2e2fb18e1ddfb59c216cce3b8e7166a6545db36511920e53c9d111bf1e74bac",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12898,
+      "end": 13742,
+      "text": "com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "ec9ce52a0c4eee72cfe07545ea9b3e3925dd7efd03249c9f257b6dec12ff1c55",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 2201,
+      "end": 2995,
+      "text": "part of the South American continent and its geographic heartland and various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China and the United States.[1] The national territory extends 4,397.53 kilometers (2,732 mi) from north to south (5°16'10\" N to 33°45'03\" S latitude), and 4,320.53 kilometers (2,685 mi) from east to west (34°47'35\" W to 73°58'59\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "1091294b3b5a660ade2594d358ef773e9b9299f09e34dc6ffdf45b082ec12cc7",
+      "document": "779e30791438fef106b419b40731bee03d34787fa96942c5eef1e15b8533c83d",
+      "section": 0,
+      "start": 0,
+      "end": 821,
+      "text": "List of countries and dependencies by population (United Nations)\nAppearance\nThis is a list of countries and other inhabited territories of the world by estimated total population. It is based on estimates published by the United Nations in the 2024 revision of World Population Prospects. It presents population estimates from 1950 to the present.[2]\nList\n[edit]\nData are mid-year estimates from the United Nations and are for 2022 and 2023.[2]\nSee also\n[edit]\nWorld\n[edit]\nContinental\n[edit]\nTranscontinental\n[edit]\nSubregional\n[edit]\nOthers\n[edit]\nExplanatory notes\n[edit]\n- ↑ Refers to mainland China only. The UN source document states: \"For statistical purposes, the data for China do not include special administrative regions (SAR) of China (Hong Kong and Macau) and Taiwan.\"\n- ↑ Including Zanzibar.\n- ↑ Refers to",
+      "title": "Countries by population: United Nations",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-wiki",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "title": "Countries by population: United Nations",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "retrieved_at": "2026-11-21T11:50:39.048424+00:00",
+          "raw_sha256": "bed7ac1ff095cd71732d5341a474b66e58c7ea3c6e0dabfc5db832ac0984b8c4"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "21ee75d62b1aa7dd323a8ba4c6e5543a49714dcdf9afef282193b4c80123c3a0",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 14537,
+      "end": 15333,
+      "text": "liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "5644da7fcbaf70ac40583a3aa8356f6c0a00f25d8643f989d280602f9659c60d",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 2488,
+      "end": 3281,
+      "text": "e a Preparatória das Cortes, abriu-se a Sessão pelas duas horas e meia da tarde”.\nO Presidente do Governo, Conde de Sampaio, dirigiu-se aos 74 Deputados presentes:\n“Ilustres Representantes da Nação Portuguesa: Chegou por fim o dia venturoso que os Portugueses tão ansiosamente desejavam, e que vai a coroar seus ardentes votos, e suas lisonjeiras esperanças; dia para sempre glorioso e memorável, que fará a mais brilhante época na História da Monarquia (…) Em vossas mãos, Senhores, está ao presente a sorte desta Magnânima Nação, a felicidade da nossa cara e comum Pátria. O ilustrado zelo e patriotismo dos Portugueses a confiou à vossa virtude e sabedoria: eles não se acharão enganados em sua escolha, nem serão iludidos em suas esperanças\".\nNesta sessão, foi eleito Presidente das Cortes",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0e20daf9da1eeb234c6667740b33552855fcdae691b8a5ab48dc476f611b81b0",
+  "seconds": 0.024698799941688776
+}

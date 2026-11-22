@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Em que época foi introduzida a linha de 3 pontos na NBA?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ce67bde940ef40f859ee0a19f34cc368d3499fc05fc47073118705c99561df0f",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 2198,
+      "end": 3042,
+      "text": "or to hold the ball with both hands then resume dribbling.[6]\nThe five players on each side fall into five playing positions. The tallest player is typically the center, the second-tallest and strongest is the power forward. The small forward is a shorter, but very agile player. Lastly, the shortest players or the best ball handlers are the shooting guard and the point guard. These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5922624468803406,
+      "rank": 1
+    },
+    {
+      "id": "f85438aaaa559f769ecae0e3c80d407eeb9d216fb09fa9dd97babb81329a9b96",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 0,
+      "end": 709,
+      "text": "Basketball\n| Basketball |  |\n|---|---|\n| Highest governing body | FIBA |\n|---|---|\n| First played | December 21, 1891, Springfield, Massachusetts, U.S. |\n| Characteristics |  |\n| Contact | Limited |\n| Team members | 5 per side: point guard shooting guard small forward power forward center |\n| Mixed-sex | Yes, separate competitions |\n| Type | Indoor/Outdoor |\n| Equipment | Basketball |\n| Venue | Indoor court (mainly) or outdoor court (streetball) |\n| Glossary | Glossary of basketball |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Yes, demonstrated in the 1904 and 1924 Summer Olympics Part of the Summer Olympic program since 1936 and 3x3 basketball since 2020 |\n| Paralympic | Yes (also",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.590514063835144,
+      "rank": 2
+    },
+    {
+      "id": "02d2ebd8625577708dc69b9fb1d9f4cba674b6e1f29ca2d6bea1bc477d818469",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 10192,
+      "end": 11023,
+      "text": "league, the National Basketball League, was formed in 1898 to protect players from exploitation and to promote a less rough game. This league only lasted for five years.\nJames Naismith was instrumental in establishing college basketball. His colleague C. O. Beamis fielded the first college basketball team just a year after the Springfield YMCA game at the suburban Pittsburgh Geneva College.[33] Naismith himself later coached at the University of Kansas for six years, before handing the reins to renowned coach Forrest \"Phog\" Allen. Naismith's disciple Amos Alonzo Stagg brought basketball to the University of Chicago, while Adolph Rupp, a student of Naismith's at Kansas, enjoyed great success as coach at the University of Kentucky. On February 9, 1895, the first intercollegiate 5-on-5 game was played at Hamline University",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5733699202537537,
+      "rank": 3
+    },
+    {
+      "id": "2de98d9e7a32dcbea1420d247242df827019fbf6d42f88a89298d67d22542d23",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 17902,
+      "end": 18759,
+      "text": "Charles Barkley, Dirk Nowitzki, Pau Gasol, Nikola Jokić, Tony Parker, Manu Ginobili, Allen Iverson, Kobe Bryant, Tim Duncan, LeBron James, Stephen Curry, and Giannis Antetokounmpo. The three players who many credit with ushering the professional game to its highest level of popularity during the 1980s and 1990s are Larry Bird, Earvin \"Magic\" Johnson, and Michael Jordan.\nIn 2001, the NBA formed a developmental league, the National Basketball Development League (later known as the NBA D-League and then the NBA G League after a branding deal with Gatorade). As of the 2023–24 season, the G League has 31 teams.\nInternational basketball\nFIBA (International Basketball Federation) was formed in 1932 by eight founding nations: Argentina, Czechoslovakia, Greece, Italy, Latvia, Portugal, Romania, and Switzerland. At this time, the organization only oversaw",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5632401704788208,
+      "rank": 4
+    },
+    {
+      "id": "7fd0bbbc424538f06effa1789de0e99de3b0e32e59f1341f3fa703aa006bfaa0",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 26952,
+      "end": 27657,
+      "text": "time limits discussed in this section often vary among tournaments and organizations; international and NBA rules are used in this section.\nThe object of the game is to outscore one's opponents by throwing the ball through the opponents' basket from above while preventing the opponents from doing so on their own. An attempt to score in this way is called a shot. A successful shot is worth two points, or three points if it is taken from beyond the three-point arc 6.75 meters (22 ft 2 in) from the basket in international games[51] and 23 feet 9 inches (7.24 m) in NBA games.[52] A one-point shot can be earned when shooting from the foul line after a foul is made. After a team has scored from a field",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5514568090438843,
+      "rank": 5
+    },
+    {
+      "id": "81b14ce3b81c125cfbb0d3e3143e1414f830547ee90d13f2a998fdd542ed6b57",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 7160,
+      "end": 7924,
+      "text": "part of the original game except for the \"bounce pass\" to teammates. Passing the ball was the primary means of ball movement. Dribbling was eventually introduced but limited by the asymmetric shape of early balls.[dubious – discuss] Dribbling was common by 1896, with a rule against the double dribble by 1898.[27]\nThe peach baskets were used until 1906 when they were finally replaced by metal hoops with backboards. A further change was soon made, so the ball merely passed through. Whenever a person got the ball in the basket, their team would gain a point. Whichever team got the most points won the game.[28] The baskets were originally nailed to the mezzanine balcony of the playing court, but this proved impractical when spectators in the balcony began to",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5414299964904785,
+      "rank": 6
+    },
+    {
+      "id": "a3f3bdb6756c97be6b04c6e017a349f4677b8318f859e1a242fc43ef58ef8e36",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 53646,
+      "end": 54384,
+      "text": "an Olympic sport as early as 2016.[85] In the summer of 2017, the BIG3 basketball league, a professional 3x3 half court basketball league that features former NBA players, began. The BIG3 features several rule variants including a four-point field goal.[86]\nOther variations\nVariations of basketball with their own page or subsection include:\n- 21 (also known as American, cutthroat and roughhouse)[87]\n- 42\n- Around the World\n- Bounce\n- Firing Squad\n- Fives\n- H-O-R-S-E\n- Hotshot\n- Knockout\n- One-shot conquer\n- Steal The Bacon\n- Tip-it\n- Tips\n- \"The One\"\n- Basketball War\n- Water basketball\n- Beach basketball\n- Streetball\n- One-on-one is a variation in which two players will use only a small section of the court (often no more than a",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5383612513542175,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "4d7c32fc6d9e4a8991dcce08e60466620e5940fb2f55d2fe5636d6eb0d2fa576",
+  "seconds": 0.10056839999742806
+}

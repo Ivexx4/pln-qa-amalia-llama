@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "O que é NLP em jogos?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6b09b95b248a406e57f91a7b720bd8f9a3e46e4601e2544a3b6355251668c89d",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 59442,
+      "end": 60224,
+      "text": "private leagues with friends.\n- Popular platforms include ESPN, Yahoo Sports, Sleeper, and Fantrax.\n- Draft:\n- A draft (snake or auction) is held at the beginning of the season.\n- Participants select NBA players to form their teams.\n- Scoring Formats:\n- Points League: Players earn points based on specific stats (e.g., 2 points per rebound, 1.5 points per assist).\n- Categories League: Teams compete in specific categories (e.g., best in assists, steals).\n- Rotisserie (Roto): Teams rank in each category, and rankings are combined to determine the overall score.\n- Roster Management:\n- Teams set lineups daily or weekly, determining which players' stats will count.\n- Players can trade players, pick up free agents, or drop underperforming players.\n- Playoffs:\n- At the end of the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.503978967666626,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "76fa7d6e40a7a681992c7e3b77b94fa0cbb3934f85b84cef15a749f480ebbf06",
+  "seconds": 0.045066599966958165
+}

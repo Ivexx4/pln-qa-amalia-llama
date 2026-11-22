@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Onde viviam os principais deuses do panteão grego?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "074aabf25ddb4b0ce29ef39054a363e8a81dc61b231a43a997720d5d6973b252",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 841,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d023a40bbbfa606b1d0829a89763ed10b87a2ca74301ab0af5fb87f1b58da5b7",
+  "seconds": 0.03546639997512102
+}

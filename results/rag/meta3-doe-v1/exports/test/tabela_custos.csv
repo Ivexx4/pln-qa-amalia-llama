@@ -1,0 +1,7 @@
+,,generation_seconds,generation_seconds,retrieval_seconds,retrieval_seconds,context_chars,context_chars,prompt_eval_count,prompt_eval_count,eval_count,eval_count,used_chunks,used_chunks,retrieval_cached,retrieval_cached
+,,mean,count,mean,count,mean,count,mean,count,mean,count,mean,count,mean,count
+Run,Modelo,,,,,,,,,,,,,,
+B0,llama3.1:8b,0.7386436527441409,91,0.0,91,0.0,91,76.06593406593407,91,25.318681318681318,91,0.0,91,0.0,91
+B0,teex/amalia:q4_K_M,1.262052150548098,91,0.0,91,0.0,91,65.01098901098901,91,19.857142857142858,91,0.0,91,0.0,91
+C-3525eb4db1ebf4853890,teex/amalia:q4_K_M,4.158885050540698,91,0.00698738022717637,91,12000.0,91,3307.296703296703,91,21.307692307692307,91,4.054945054945055,91,1.0,91
+C-cdf88667ac110bf7817f,llama3.1:8b,1.6172820153853416,91,0.002335707696697132,91,5994.494505494506,91,1618.7032967032967,91,17.0,91,7.0,91,1.0,91

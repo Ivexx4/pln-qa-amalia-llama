@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que país nasceu Francisco de Goya?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "33a56c80b23110a3622b3c91cc712ea6d74b2a1e520c49f146f125beae734e47",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 1619,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy; learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.463196337223053,
+      "rank": 1
+    },
+    {
+      "id": "ea989802be8c65ee9371a226421ec8a5e7c925b5775236ac9ea210f41a0bcdff",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2711,
+      "end": 4380,
+      "text": "granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3] a settlement where present-day's conurbation of Porto and Vila Nova de Gaia (or simply, Gaia) stand, along the banks of river Douro in the north of what is now Portugal.\nPorto stems from the Latin word for port or harbour, portus, with the second element Cale's meaning and precise origin being less clear. The mainstream explanation points to an ethnonym derived from the Callaeci also known as the Gallaeci peoples, who occupied the north-west of the Iberian Peninsula.[4] The names Cale and Callaici are the origin of today's Gaia and Galicia.[5][6] Another theory proposes that Cale or Calle is a derivation of the Celtic word for 'port',[7] like the Irish caladh or Scottish Gaelic cala.[8] These explanations, would require the pre-Roman language of the area to have been a branch of Q-Celtic, which is not generally accepted because the region's pre-Roman language was Gallaecian. However, scholars like Jean Markale and Tranoy propose the Celtic branches all share the same origin, and placenames such as Cale, Gal, Gaia, Calais, Galatia, Galicia, Gaelic, Gael, Gaul (Latin: Gallia),[9] Wales, Cornwall, Wallonia and others all stem from one linguistic root.[5][10][11] Cala is sometimes considered not Celtic,",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.43091607093811035,
+      "rank": 2
+    },
+    {
+      "id": "9d51dc0d56438e55963567360f898a594f6cc7e391584f23ec985d5e3fef7751",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 2879,
+      "end": 4500,
+      "text": "numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death, Thomas was canonized as a saint by Pope John XXII.\nThomas has been described as \"the most influential thinker of the medieval period\"[12] and is generally considered to be one of the Catholic Church's greatest theologians and philosophers.[13] As one of the 38 Doctors of the Church, he is known by multiple titles, including Doctor Angelicus (\"Angelic Doctor\"), Doctor Communis (\"Universal Doctor\"), and Doctor Humanitatis (\"Doctor of Humanity\").[a]\nBiography\n[edit]\nEarly life (1225–1244)\n[edit]\nThomas Aquinas was most likely born in the family castle of Roccasecca,[14] near Aquino, controlled at that time by the Kingdom of Sicily (in present-day Lazio, Italy), c. 1225.[15] He was born to the most powerful branch of the d'Aquino family, and his father, Landulf VI of Aquino, Lord of Roccasecca, was a miles in the service of Frederick II, Holy Roman Emperor and a man of means.[16] Thomas's mother, Theodora Galluccio, Countess of Teano, belonged to the Rossi branch of the Neapolitan Caracciolo family.[17] Thomas' father was of Lombard descent, while his mother was of Norman origin.[18]\nLandulf's brother Sinibald was abbot of Monte Cassino, the oldest Benedictine monastery. Thomas was the youngest of nine children.[19] While his brothers all pursued military careers,[20] the family intended for him to follow his uncle into the abbacy;[21] this would have been a normal career path for a younger son of Southern",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4261523485183716,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "527df1ab003b7ef062bcf58d25a406f838b642853e6b04842e8d0cb4720e8104",
+  "seconds": 0.07750519993714988
+}

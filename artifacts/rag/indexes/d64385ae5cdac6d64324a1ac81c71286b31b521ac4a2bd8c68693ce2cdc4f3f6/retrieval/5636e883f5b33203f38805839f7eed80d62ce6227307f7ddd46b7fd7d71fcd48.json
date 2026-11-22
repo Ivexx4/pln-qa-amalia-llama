@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o nome da parte onde o tenista segura a raquete?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "20f745e16323a733b02f300cf9c2850cd88ce4dd212b0b6b255c554fc4d02081",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 11761,
+      "end": 12523,
+      "text": "Tennis Hall of Fame, a nonprofit museum in Newport, Rhode Island.[51] The building contains a large collection of tennis memorabilia as well as a hall of fame honouring prominent members and tennis players from all over the world.[52]\nEquipment\nPart of the appeal of tennis stems from the simplicity of equipment required for play. Beginners need only a racket and balls.[1]\nRackets\nThe components of a tennis racket include a handle, known as the grip, connected to a neck which joins a roughly elliptical frame that holds a matrix of tightly pulled strings. For the first 100 years of the modern game, rackets were made of wood and of standard size, and strings were of animal gut. Laminated wood construction yielded more strength in rackets used through most",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6678429841995239,
+      "rank": 1
+    },
+    {
+      "id": "c1a69adf0e5b59a8de63cb727765bbd51161dba5a74f90a30ffc628ec919279d",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 479,
+      "end": 1200,
+      "text": "of Summer Olympic programme from 1896 to 1924 Demonstration sport in the 1968 and 1984 Summer Olympics Part of Summer Olympic programme since 1988 |\n| Paralympic | Part of Summer Paralympic programme since 1992 |\nTennis is a racket sport that is played either individually against a single opponent (singles) or between two teams of two players each (doubles). Each player uses a tennis racket strung with a cord to strike a hollow rubber ball covered with felt over or around a net and into the opponent's court. The objective is to manoeuvre the ball in such a way that the opponent is not able to play a valid return. If a player is unable to return the ball successfully, the opponent scores a point.[1][2]\nTennis can",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6518297791481018,
+      "rank": 2
+    },
+    {
+      "id": "e7a4d6674df1b8a5de55be2ae3c003ff3873b3538c1ab09dc39799199a08dfaa",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 36481,
+      "end": 37253,
+      "text": "angle of the racket face when it hits the ball and influences the pace, spin, and placement of the shot. Players use various grips during play, including the Continental (The \"Handshake Grip\"), Eastern (either semi-eastern or full eastern, usually used for backhands), and Western (semi-western or full western, usually for forehand grips) grips. Most players change grips during a match depending on what shot they are hitting; for example, slice shots and serves call for a Continental grip.[89]\nServe\nA serve (or, more formally, a \"service\") in tennis is a shot to start a point. The serve is initiated by tossing the ball into the air and hitting it (usually near the apex of its trajectory) into the diagonally opposite service box without touching the net. The serve",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6460883617401123,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1972ad99cd158e193e8ec735714e9040972c95b331987b9930414c0cff6c9b5f",
+  "seconds": 0.07595799991395324
+}

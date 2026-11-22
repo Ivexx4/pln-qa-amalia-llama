@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual deus grego é conhecido como o deus do vinho e das festas?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c6dd28ce671a85c38abe6a01df02d31d4d294766c4800bbf9796a1d8172cb15b",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 3667,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9 pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides, Hesperus, Iris, Nephelae, Notus, Nyx, Selene, Zephyrus, Zeus (8 pages) <<more>>\nSEA GODS\nAmphitrite, Ceto, Charybdis, Doris, Eurybia, Galatea, Glaucus, Ichthyocentaurs, Leucothea, Nereids, Nereus, Palaemon, Phorcys, Poseidon (6 pages), Proteus, Psamathe, Scylla, Sirens, Telchines, Thaumas, Thetis (4 pages), Triton <<more>>\nUNDERWORLD GODS\nAcheron, Ascalaphus, Cerberus, Charon, Erinyes (6 pages), Eurynomus, Hades (6 pages), Hecate (3 pages), Judges of the Dead, Macaria, Melinoe, Menoetes, Persephone (8 pages), Styx <<more>>\nRUSTIC GODS\nBritomartis, Cabeiri, Chiron, Curetes-Dactyls, Dionysus (14 pages), Dryads, Echo, Hermes (13 pages), Naiads, Nymphs (numerous pages), Oreads, Palici, Pan, Potami, Priapus, Satyrs, Silens, Silenus, Zagreus <<more>>\nAGRARIAN GODS\nDemeter (15 pages), Despoena, Eubouleus, Iacchus, Persephone (8 pages), Plutus, Triptolemus <<more>>\nDAEMONES (SPIRITS)\nAchlys, Adicia, Aedos, Aletheia, Amphilogiae, Androctasiae, Apate, Aporia, Arete, Ate, Bia, Cacia, Caerus, Coalemus, Cratus, Deimus, Dike, Dolus, Dysnomia, Eleus, Elpis, Enyo, Eris, Erotes, Eucleia, Eunomia, Geras, Horcus, Hybris, Hypnus, Hysminae, Irene, Keres, Lethe, Limus, Litae, Lyssa, Machae, Momus, Neicea, Nemesis, Nike, Oneiri, Peitho, Penia, Pheme, Philotes, Phobus, Phonoi, Poenae, Ponus, Porus, Pseudologi, Sophrosyne, Soteria, Thanatus, Zelus <<more>>\nDEIFIED MORTALS\nAmphiaraus, Ariadne, Aristaeus, Asclepius (2 pages), Dioscuri, Ganymedes, Heracles, Ino, Leucippides, Melicertes, Oreithyia, Psyche, Trophonius <<more>>\nPHRYGIAN & THRACIAN GODS\nAgdistis, Attis, Bendis, Cotys, Cybele\nHESIOD'S FAMILY TREE OF THE GREEK GODS\nHesiod was the author of the Theogony, an ancient Greek poem describing the genealogy of the gods. A graphic chart of Hesiod's family tree can be found here.\nA larger set of family trees including all the gods not mentioned by Hesiod is available here.",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5537079572677612,
+      "rank": 1
+    },
+    {
+      "id": "2ad03d3ab9491f49f5e6cf1170fec26785a577c620d31c6fe3c7bacc38fbd2da",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 3153,
+      "end": 6362,
+      "text": "meat\"; a folk etymology derives it from carne vale, \"farewell to meat\". In either case, this signifies the approaching fast of Lent.[16] The word carne may also be translated as flesh, producing \"a farewell to the flesh\", a phrase embraced by certain Carnival celebrants to embolden the festival's carefree spirit.[16]\nOther scholars argue that the origin of the word is a common meat-based country feast (in Latin carnualia)[17] or the festival of the Navigium Isidis (\"ship of Isis\"), where the image of Isis was carried to the seashore to bless the start of sailing season.[18] The festival consisted of a parade of masks following an adorned wooden boat, called in Latin carrus navalis,[17] possibly the source of both the name and the parade floats.\nHistory\n[edit]\nOrigins\n[edit]\nThe characteristics of the celebration of Carnival take their origins from ancient European festivals, such as the Greek Dionysian (the Anthesteria) or the Roman Saturnalia. During these festivities, there was a temporary release from social obligations and hierarchies to make way for the overthrow of order, joking and debauchery. From a historical and religious point of view, the Carnival therefore represented a period of celebration, but above all of symbolic renewal, during which chaos replaced the established order, which, however, once the festive period was over, re-emerged new or renewed and guaranteed for a cycle valid until the beginning of the following Carnival.[19]\nFrom an anthropological point of view, Carnival is a reversal ritual, in which social roles are reversed and norms about desired behavior are suspended.[20][21] During antiquity, winter was thought of as the reign of the winter spirits; these needed to be driven out in order for summer to return. Carnival can thus be regarded as a rite of passage from darkness to light, from winter to summer: a fertility celebration, the first spring festival of the new year.[22]\nSeveral Germanic tribes celebrated the return of the daylight. Winter would be driven out, to make sure that fertility could return in spring.[20] A central figure of this ritual was possibly the fertility goddess Nerthus. There are some indications that the effigy of Nerthus[23] or Freyr was placed on a ship with wheels and accompanied by a procession of people in animal disguise and men in women's clothes.[24][25][26] Aboard the ship a marriage would be consummated as a fertility ritual.[27][28]\nTacitus wrote in his Germania: Ceterum nec cohibere parietibus deos neque in ullam humani oris speciem adsimulare ex magnitudine caelestium arbitrator – \"The Germans, however, do not consider it consistent with the grandeur of celestial beings to confine the gods within walls, or to liken them to the form of any human countenance.\" Germania 40: mox vehiculum et vestis et, si credere velis, numen ipsum secreto lacu abluitur – \"Afterwards the car, the vestments, and, if you like to believe it, the divinity herself, are purified in a secret lake.\"[29]\nMiddle Ages\n[edit]\nIn the Middle Ages, Carnival referred to a period following Epiphany season that reached its climax before midnight on Shrove Tuesday.[30] British historian John Bossy, in writing on the origin",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.524360716342926,
+      "rank": 2
+    },
+    {
+      "id": "b65527bdde2966b3fea343805c5770475a1e8d0051f1dfca95c609a5c531bf6f",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 15217,
+      "end": 18488,
+      "text": "some version of the Orphic theogony.[26]: 147 A silence would have been expected about religious rites and beliefs, however, and that nature of the culture would not have been reported by members of the society while the beliefs were held. After they ceased to become religious beliefs, few would have known the rites and rituals. Allusions often existed, however, to aspects that were quite public.\nImages existed on pottery and religious artwork that were interpreted and more likely, misinterpreted in many diverse myths and tales. A few fragments of these works survive in quotations by Neoplatonist philosophers and recently unearthed papyrus scraps. One of these scraps, the Derveni Papyrus, now proves that at least in the fifth-century BC a theogonic-cosmogonic poem of Orpheus was in existence.[19]: 236 [26]: 147\nThe first philosophical cosmologists reacted against, or sometimes built upon, popular mythical conceptions that had existed in the Greek world for some time. Some of these popular conceptions can be gleaned from the poetry of Homer and Hesiod. In Homer, the Earth was viewed as a flat disk afloat on the river of Oceanus and overlooked by a hemispherical sky with sun, moon, and stars. The Sun (Helios) traversed the heavens as a charioteer and sailed around the Earth in a golden bowl at night. Sun, earth, heaven, rivers, and winds could be addressed in prayers and called to witness oaths. Natural fissures were popularly regarded as entrances to the subterranean house of Hades and his predecessors, home of the dead.[27]: 45 Influences from other cultures always afforded new themes.\nGreek pantheon\nAccording to Classical-era mythology, after the overthrow of the Titans, the new pantheon of gods and goddesses was confirmed. Among the principal Greek gods were the Olympians, residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and others. In addition, there were the dark powers of the underworld, such as the Erinyes (or Furies), said to pursue those guilty of crimes against blood-relatives.[29] In order to honor the Ancient Greek pantheon, poets composed the Homeric Hymns (a group of thirty-three songs).[30] Gregory Nagy (1992) regards \"the larger Homeric Hymns as simple preludes (compared with Theogony), each of which invokes one god.\"[31]: 54\nThe gods of Greek mythology are described as having essentially corporeal but ideal bodies. According to Walter Burkert, the defining characteristic of Greek anthropomorphism is that \"the Greek gods are persons, not abstractions, ideas or concepts.\"[19]: 182 Regardless of their underlying forms, the Ancient Greek gods have many fantastic abilities; most significantly, the gods are not affected by disease and can be wounded only under highly unusual circumstances. The Greeks considered immortality as the distinctive characteristic of their gods; this immortality, as well as unfading youth, was insured by the constant use of nectar and",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5242345333099365,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "ddd03c6814c74262b9511517af00c62bb4f69ebadc5dc08bbeca4baa4d9588d8",
+  "seconds": 0.07924580003600568
+}

@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Que conceito estuda a natureza da beleza e do belo na arte?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4261b3088c09c50d89ab9bd1ea1ca8e7009875d9071b600235134bea2bf3a88e",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 29479,
+      "end": 32927,
+      "text": "philosophy.[130]\nAesthetics in the philosophical sense is the field that studies the nature and appreciation of beauty and other aesthetic properties, like the sublime.[131] Although it is often treated together with the philosophy of art, aesthetics is a broader category that encompasses other aspects of experience, such as natural beauty.[132] In a more general sense, aesthetics is \"critical reflection on art, culture, and nature\".[133] A key question in aesthetics is whether beauty is an objective feature of entities or a subjective aspect of experience.[134] Aesthetic philosophers also investigate the nature of aesthetic experiences and judgments. Further topics include the essence of works of art and the processes involved in creating them.[135]\nThe philosophy of language studies the nature and function of language. It examines the concepts of meaning, reference, and truth. It aims to answer questions such as how words are related to things and how language affects human thought and understanding. It is closely related to the disciplines of logic and linguistics.[136] The philosophy of language rose to particular prominence in the early 20th century in analytic philosophy due to the works of Frege and Russell. One of its central topics is to understand how sentences get their meaning. There are two broad theoretical camps: those emphasizing the formal truth conditions of sentences[d] and those investigating circumstances that determine when it is suitable to use a sentence, the latter of which is associated with speech act theory.[138]\nThe philosophy of mind studies the nature of mental phenomena and how they are related to the physical world.[139] It aims to understand different types of conscious and unconscious mental states, like beliefs, desires, intentions, feelings, sensations, and free will.[140] An influential intuition in the philosophy of mind is that there is a distinction between the inner experience of objects and their existence in the external world. The mind-body problem is the problem of explaining how these two types of things—mind and matter—are related. The main traditional responses are materialism, which assumes that matter is more fundamental; idealism, which assumes that mind is more fundamental; and dualism, which assumes that mind and matter are distinct types of entities. In contemporary philosophy, another common view is functionalism, which understands mental states in terms of the functional or causal roles they play.[141] The mind-body problem is closely related to the hard problem of consciousness, which asks how the physical brain can produce qualitatively subjective experiences.[142]\nThe philosophy of religion investigates the basic concepts, assumptions, and arguments associated with religion. It critically reflects on what religion is, how to define the divine, and whether one or more gods exist. It also includes the discussion of worldviews that reject religious doctrines.[143] Further questions addressed by the philosophy of religion are: \"How are we to interpret religious language, if not literally?\";[144] \"Is divine omniscience compatible with free will?\";[145] and \"Are the great variety of world religions in some way compatible in spite of their apparently contradictory theological claims?\"[146] It includes topics from nearly all branches of philosophy.[147] It differs from theology since theological debates typically take place within one",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.6165319681167603,
+      "rank": 1
+    },
+    {
+      "id": "f9f5531d16a675166e6222414fafa368c7f77109222916ebe179a61f8c964883",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 120625,
+      "end": 123843,
+      "text": "grasp the a priori laws of nature based on our categories, such as that every event has a cause. But in addition to these a priori laws nature is also governed by particular, empirical laws, such as that fire causes smoke, which we cannot know without consulting experience. To discover these laws, we must form hypotheses and devise experiments on the assumption that nature is governed by empirical laws that we can grasp (Bxiii–xiv). Reflecting judgment makes this assumption through its principle to regard nature as purposive for our understanding, which leads us to treat nature as if its empirical laws were designed to be understood by us (5:180–181). Since this principle only regulates our cognition but is not constitutive of nature itself, this does not amount to assuming that nature really is the product of intelligent design, which according to Kant we are not justified in believing on theoretical grounds. Rather, it amounts only to approaching nature in the practice of science as if it were designed to be understood by us. We are justified in doing this because it enables us to discover empirical laws of nature. But it is only a regulative principle of reflecting judgment, not genuine theoretical knowledge, that nature is purposive in this way.\nSecond, Kant thinks that aesthetic judgments about both beauty and sublimity involve a kind of purposiveness, and that the beauty of nature in particular suggests to us that nature is hospitable to our ends. According to his aesthetic theory, we judge objects to be beautiful not because they gratify our desires, since aesthetic judgments are disinterested, but rather because apprehending their form stimulates what he calls the harmonious “free play” of our understanding and imagination, in which we take a distinctively aesthetic pleasure (5:204–207, 217–218, 287). So beauty is not a property of objects, but a relation between their form and the way our cognitive faculties work. Yet we make aesthetic judgments that claim intersubjective validity because we assume that there is a common sense that enables all human beings to communicate aesthetic feeling (5:237–240, 293–296). Beautiful art is intentionally created to stimulate this universally communicable aesthetic pleasure, although it is effective only when it seems unintentional (5:305–307). Natural beauty, however, is unintentional: landscapes do not know how to stimulate the free play of our cognitive faculties, and they do not have the goal of giving us aesthetic pleasure. In both cases, then, beautiful objects appear purposive to us because they give us aesthetic pleasure in the free play of our faculties, but they also do not appear purposive because they either do not or do not seem to do this intentionally. Kant calls this relation between our cognitive faculties and the formal qualities of objects that we judge to be beautiful “subjective purposiveness” (5:221). Although it is only subjective, the purposiveness exhibited by natural beauty in particular may be interpreted as a sign that nature is hospitable to our moral interests (5:300). Moreover, Kant also interprets the experience of sublimity in nature as involving purposiveness. But in this case it is",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.559510350227356,
+      "rank": 2
+    },
+    {
+      "id": "28af47f094a0f968bb2565d051ede007fe157ef012408636b0e0f79cf313f8c1",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 30425,
+      "end": 33672,
+      "text": "such as Elizabeth Anscombe (especially in her book Intention), Thomas's principle of double effect specifically and his theory of intentional activity generally have been influential.[citation needed]\nThe cognitive neuroscientist Walter Freeman has proposed that Thomism is the philosophical system explaining cognition that is most compatible with neurodynamics.[112]\nHenry Adams's Mont Saint Michel and Chartres ends with a culminating chapter on Thomas, in which Adams calls Thomas an \"artist\" and constructs an extensive analogy between the design of Thomas's \"Church Intellectual\" and that of the gothic cathedrals of that period. Erwin Panofsky later would echo these views in Gothic Architecture and Scholasticism (1951).[113]\n20th-century philosopher Bertrand Russell criticized Thomas's philosophy. According to Russell, Thomas advocates the indissolubility of marriage \"on the ground that the father is useful in the education of the children, (a) because he is more rational than the mother, (b) because, being stronger, he is better able to inflict physical punishment.\"[114] Even though modern approaches to education do not support these views, \"No follower of Saint Thomas would, on that account, cease to believe in lifelong monogamy, because the real grounds of belief are not those which are alleged\".[114]\nThomas's aesthetic theories, especially the concept of claritas, deeply influenced the literary practice of modernist writer James Joyce, who used to extol Thomas as being second only to Aristotle among Western philosophers. Joyce refers to Thomas's doctrines in Elementa philosophiae ad mentem D. Thomae Aquinatis doctoris angelici (1898) of Girolamo Maria Mancini, professor of theology at the Collegium Divi Thomae de Urbe.[115] For example, Mancini's Elementa is referred to in Joyce's Portrait of the Artist as a Young Man.[116]\nThe influence of Thomas's aesthetics can also be found in the works of the Italian semiotician Umberto Eco, who wrote an essay on aesthetic ideas in Thomas (published in 1956 and republished in 1988 in a revised edition).[117]\nIn arts\n[edit]\nAccording to Alfredo Cattabiani:[118]\nAn attribute often found in his portraits is a ray of light on the saint's chest or shoulder: often the rays emanate from the book of the Summa that is open on his chest. But the radiating light [...] is not the only attribute: often a dove appears as a symbol of the Holy Spirit, sometimes a lily to emphasise his chastity or a chalice; and finally a model of a church as in the panel of the Dominican saints in the sacristy of Santa Maria Novella in Florence.\nAquinas is often depicted in a Dominican habit with a cincture that refers to his prayers to God for being kept in perpetual virginity.[119] The chalice refers to his doctrine of Eucharistic transubstantiation.\nTheology\n[edit]\n| Part of a series on |\n| Catholic philosophy |\n|---|\nThomas Aquinas viewed theology, \"the sacred doctrine\", as a science,[75] by which he meant a field of study in which humanity could learn more by its own efforts (as opposed to being totally dependent on having divine revelation planted into our minds). For Thomas, the raw material data of this field consists of written scripture and the tradition of the Catholic",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.529265284538269,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4da034ea0a15050154f18451ea1151ddc661ed86fbebae66e1bbfee23735648c",
+  "seconds": 0.08141840004827827
+}

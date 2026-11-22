@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "bef4a3559da8381a6158eada72bee3ff2dd44453d874554efb2fed11d907fa7f",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 2227,
+      "end": 2959,
+      "text": "held in Athens. Learn more: Factsheet: the Olympic Games of Antiquity Education series: The Olympic Games in Antiquity\n- Women competed for the first time at the 1900 Games in Paris. Of a total of 997 athletes, 22 women competed in five sports: tennis, sailing, croquet, equestrianism and golf. The IOC is committed to gender equality in sport. The Olympic Charter, Chapitre 1, Rule 2.8, states that the IOC's role is: “to encourage and support the promotion of women in sport at all levels and in all structures with a view to implementing the principle of equality of men and women.” With the addition of women’s boxing to the Olympic programme, the 2012 Games in London were the first in which women competed in all the sports on",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.6679799556732178,
+      "rank": 1
+    },
+    {
+      "id": "b43f067bf7b04be86135083dede1cd4dd77b88ee4ec43c0d2cddf05cf1535259",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 752,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6357569694519043,
+      "rank": 2
+    },
+    {
+      "id": "2df47358643e136a661c07c4975c9f1577f10b415b7049273e8ef7248fa9e0fd",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 2960,
+      "end": 3722,
+      "text": "the programme. Since 1991, any new sport seeking to join the Olympic programme must have women’s competitions. At the 2028 Games in Los Angeles, women are expected to account for 50.5 per cent of all participants. Learn more: Factsheet: Women in the Olympic Movement Reference documents on the history of sports at the Summer Games Reference documents on the history of sports at the Winter Games\n- The first Winter Games were held in Chamonix (France), in 1924. Initially called the “International Winter Sports Week”, this event was renamed the “1st Olympic Winter Games” only in 1926 at the IOC Session in Lisbon. The decision to create a separate Winter Games cycle was taken at the 1925 IOC Session in Prague. Learn more: Factsheet: The Olympic Winter Games",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.6210399866104126,
+      "rank": 3
+    },
+    {
+      "id": "d688b436ce4edfc3120503d0346c0111fc423cc0baff6ef73892fa0697cf75fa",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 74246,
+      "end": 75079,
+      "text": "an anti-doping rule violation.[261][262]\nSex discrimination\nWomen were first allowed to compete at the 1900 Summer Olympics in Paris, but at the 1992 Summer Olympics 35 countries were still only fielding all-male delegations.[263] This number dropped rapidly over the following years. In 2000, Bahrain sent two women competitors for the first time: Fatema Hameed Gerashi and Mariam Mohamed Hadi Al Hilli.[264] In 2004, Robina Muqimyar and Fariba Rezayee became the first women to compete for Afghanistan.[265] In 2008, the United Arab Emirates sent female athletes for the first time; Maitha Al Maktoum competed in taekwondo, and Latifa Al Maktoum in equestrian. Both athletes were from Dubai's ruling family.[266]\nBy 2010, only three countries had never sent female athletes to the Games: Brunei, Saudi Arabia, and Qatar. Brunei had",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6002716422080994,
+      "rank": 4
+    },
+    {
+      "id": "7dbcafb868b17fea05893fbb1f5b0568c64b9a42b8fe27665c6eb9af29cccad5",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 19540,
+      "end": 20337,
+      "text": "FIBA World Championship for women, now known as the FIBA Women's Basketball World Cup, was held in Chile. Women's basketball was added to the Olympics in 1976, which were held in Montreal, Quebec, Canada with teams such as the Soviet Union, Brazil, and Australia rivaling the American squads.\nIn 1989, FIBA allowed professional NBA players to participate in the Olympics for the first time. Prior to the 1992 Summer Olympics, only European and South American teams were allowed to field professionals in the Olympics. The United States' dominance continued with the introduction of the original Dream Team. In the 2004 Athens Olympics, the United States suffered its first Olympic loss while using professional players, falling to Puerto Rico (in a 19-point loss) and Lithuania in group games, and",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5873878002166748,
+      "rank": 5
+    },
+    {
+      "id": "9ed0e4ccc286c049ad9471c0234b9e53aac8882e5f012304e5af59d9a109d3da",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 753,
+      "end": 1555,
+      "text": "featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC)",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5771243572235107,
+      "rank": 6
+    },
+    {
+      "id": "31c5262ac8ed6a1ab4ec07b41d1f39a3b2d3bbd0d0b8bb1fbf6d1350f03db76c",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 19248,
+      "end": 20055,
+      "text": "combined, in 40 different sports and 448 events.[64][65] The Summer Olympics have grown from 241 participants representing 14 nations in 1896, to more than 11,300 competitors representing 206 nations in 2020.[66] The scope and scale of the Winter Olympics is smaller; for example, Beijing hosted 2,971 athletes from 91 nations in 2022. Most of the athletes and officials are housed in the Olympic Village for the duration of the Games. This accommodation centre is designed to be a self-contained home for all Olympic participants, and is furnished with cafeterias, health clinics, and locations for religious expression.[67] The 2024 Summer Olympics were the first Olympics in history to reach full gender parity on the field of play, with equal numbers of male and female athletes.[68]\nThe IOC has allowed",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5739679336547852,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "39b8858e15bd1b2fe95809ee89cfec5cb69bc3287f7bd104c375bd6db1dbde0b",
+  "seconds": 0.1286756000481546
+}

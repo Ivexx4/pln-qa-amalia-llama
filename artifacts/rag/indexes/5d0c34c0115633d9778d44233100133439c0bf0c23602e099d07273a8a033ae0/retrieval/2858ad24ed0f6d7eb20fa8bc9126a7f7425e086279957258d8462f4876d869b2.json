@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Que doutrina filosófica sustenta que a verdade é percebida através de intuições racionais?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cb85f0f472165eb77272d85aed20245953685ccc0db330b14e308ad2fb871adb",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 34093,
+      "end": 37422,
+      "text": "doctrine by suggesting that rational thinking and the study of nature, like revelation, were valid ways to understand truths pertaining to God. According to Thomas, God reveals himself through nature, so to study nature is to study God. The ultimate goals of theology, in Thomas's mind, are to use reason to grasp the truth about God and to experience salvation through that truth. The central thought is \"gratia non tollit naturam, sed perficit\" ('grace does not destroy nature, but perfects it').[75]\nRevelation\n[edit]\nThomas believed that truth is known through reason, rationality (natural revelation) and faith (supernatural revelation). Supernatural revelation has its origin in the inspiration of the Holy Spirit and is made available through the teaching of the prophets, summed up in Holy Scripture, and transmitted by the Magisterium, the sum of which is called \"Tradition\". Natural revelation is the truth available to all people through their human nature and powers of reason. For example, he felt this applied to rational ways to know the existence of God.\nThough one may deduce the existence of God and his Attributes (Unity, Truth, Goodness, Power, Knowledge) through reason, certain specifics may be known only through the special revelation of God through Jesus Christ. The major theological components of Christianity, such as the Trinity, the Incarnation, and charity are revealed in the teachings of the church and the scriptures and may not otherwise be deduced.[120] However, Thomas also makes a distinction between \"demonstrations\" of sacred doctrines and the \"persuasiveness\" of those doctrines.[121] The former is akin to something like \"certainty\", whereas the latter is more probabilistic in nature.[121]\nIn other words, Thomas thought Christian doctrines were \"fitting\" to reason (i.e. reasonable), even though they cannot be demonstrated beyond a reasonable doubt.[121] In fact, the Summa Theologica is filled with examples of Thomas arguing that we would expect certain Christian doctrines to be true, even though these expectations are not demonstrative (i.e. 'fitting' or reasonable).[122] For example, Thomas argues that we would expect God to become incarnate, and we would expect a resurrected Christ to not stay on Earth.[122][123]\nReconciling faith and reason\n[edit]\nAccording to Thomas, faith and reason complement rather than contradict each other, each giving different views of the same truth. A discrepancy between faith and reason arises from a shortcoming of either natural science or scriptural interpretation. Faith can reveal a divine mystery that eludes scientific observation. On the other hand, science can suggest where fallible humans misinterpret a scriptural metaphor as a literal statement of fact.[124]\nGod\n[edit]\nAugustine of Hippo's reflection on divine essentiality, or essentialist theology, would influence Richard of Saint Victor, Alexander of Hales and Bonaventure. By this method, the essence of God is defined by what God is, and also by describing what God is not (negative theology). Thomas took the text of Exodus beyond the explanation of essential theology. He bridged the gap of understanding between the being of essence and the being of existence. In Summa Theologica, the way is prepared with the proofs for the existence of God. All that remained was to",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.594397246837616,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "bc2584f8f95398f3d88e1544d7725f8ebdf29551cc3776c2e91afeb3239da084",
+  "seconds": 0.01717769994866103
+}

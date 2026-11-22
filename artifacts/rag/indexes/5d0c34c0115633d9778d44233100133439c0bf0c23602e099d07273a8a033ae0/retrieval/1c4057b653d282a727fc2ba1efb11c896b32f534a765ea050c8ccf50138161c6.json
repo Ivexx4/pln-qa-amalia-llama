@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "O que é NLP em jogos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c3cf040140758bc467785cc7e94be00aec98b1f760a3889d5f17539a7c9524b0",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 11762,
+      "end": 14987,
+      "text": "with top-down dungeon crawls like The Dungeon (1975) and The Game of Dungeons (1975), more commonly referred to today by their filenames, pedit5 and dnd, PLATO RPGs soon transitioned to a first-person perspective with games like Moria (1975), Oubliette (1977), and Avatar (1979), which often allowed multiple players to join forces to battle monsters and complete quests together. Like Adventure, these games ultimately inspired some of the earliest personal computer games.\nThe first arcade video games and home consoles\nThe modern video game industry grew out of the concurrent development of the first arcade video game and the first home video game console in the early 1970s in the United States.\nThe arcade video game industry grew out of the pre-existing arcade game industry, which was previously dominated by electro-mechanical games (EM games). Following the arrival of Sega's EM game Periscope (1966), the arcade industry was experiencing a \"technological renaissance\" driven by \"audio-visual\" EM novelty games, establishing the arcades as a healthy environment for the introduction of commercial video games in the early 1970s.[22] In the late 1960s, a college student Nolan Bushnell had a part-time job at an arcade where he became familiar with EM games, watching customers play and helping to maintain the machinery while learning how it worked and developing his understanding of how the game business operates.[23]\nIn 1966, while working at Sanders Associates, Ralph Baer came up with an idea for an entertainment device that could be hooked up to a television monitor. Presenting this to his superiors at Sanders and getting their approval, he, along with William Harrison and William Rusch, refined Baer's concept into the \"Brown Box\" prototype of a home video game console that could play a simple table tennis game. The three patented the technology, and Sanders, not in the commercialization business, sold licenses to the patents to Magnavox to commercialize. With Baer's help, Magnavox developed the Magnavox Odyssey, the first commercial home console, in 1972.\nConcurrently, Nolan Bushnell and Ted Dabney had the idea of making a coin-operated system to run Spacewar! By 1971, the two had developed Computer Space with Nutting Associates, the first arcade video game.[24] Bushnell and Dabney struck out on their own and formed Atari. Bushnell, inspired by the table tennis game on the Odyssey, hired Allan Alcorn to develop an arcade version of the game, this time using discrete transistor–transistor logic (TTL) electronic circuitry. Atari's Pong was released in late 1972 and is considered the first successful arcade video game. It ignited the growth of the arcade game industry in the United States from both established coin-operated game manufacturers like Williams, Chicago Coin, and the Midway subsidiary of Bally Manufacturing, and new startups such as Ramtek and Allied Leisure. Many of these were Pong clones using ball-and-paddle controls, and led to saturation of the market in 1974, forcing arcade game makers to try to innovate new games in 1975. Many of the newer companies created in the wake of Pong failed to innovate on their own and shut down, and by the end of 1975, the arcade",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.029827662395050816,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "dcddf42a3e94b1a2707fa8a47e59f12e1c09b6d9b16504a8d3c424041d4fa532",
+  "seconds": 0.018512100097723305
+}

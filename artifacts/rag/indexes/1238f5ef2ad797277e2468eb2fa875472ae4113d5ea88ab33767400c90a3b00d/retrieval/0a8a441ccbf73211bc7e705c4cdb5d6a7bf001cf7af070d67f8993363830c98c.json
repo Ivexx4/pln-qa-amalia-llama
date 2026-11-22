@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Que motor gráfico é amplamente usado em jogos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4208dc2630376afd37a1c055d5e297220cc2c3824580d1fbca2c01d3b12fee8a",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 61278,
+      "end": 62077,
+      "text": "the Doom engine, such as Duke Nukem 3D and Marathon.[133] In 1996, id's Quake was the first computer game with a true 3D game engine with in-game character and object models, and as with the Doom engine, id licensed the Quake engine, leading to a further growth in first-person shooters.[132] By 1997, the first consumer dedicated 3D graphics cards were available on the market driven by the demand for first-person shooters, and numerous 3D game engines were created in the years that followed, including Unreal Engine, GoldSrc, and CryEngine, and establishing 3D as the new standard in most computer video games.[132]\nResurgence and decline of arcades\nThe 1991 release of Capcom's Street Fighter II popularized competitive one-on-one fighting games.[134] Its success led to a wave of other popular",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6038229465484619,
+      "rank": 1
+    },
+    {
+      "id": "7b262b280b93e520b16419498547c9889d5da2709eb561a6895cb66fb9481cc0",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 93490,
+      "end": 94311,
+      "text": "4K (3840 × 2160 pixels), which itself stressed the need for more powerful GPU cards with faster processors and larger memory. Game engines such as Unreal, Unity, and DirectX have added support for improved texture mapping to support high-resolution textures to give photorealistic graphics in games.\nMicrosoft and Sony both released their next console generations, the Xbox One and PlayStation 4, in 2013. Both expanded on features from their previous consoles with the added support for high-resolution graphics, and more support for digital distribution of content with additional storage space. The Xbox One had an initial flubbed launch, as Microsoft wanted to require users to be always connected to the Internet, along with persistent use of the Kinect motion sensor, which in turn would have given certain benefits",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5781397223472595,
+      "rank": 2
+    },
+    {
+      "id": "3ea4f9ec2bd46e0efbc1e2989fc85f2f8342f2bb9cd86fafc19f45d6d83af7f4",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 58799,
+      "end": 59626,
+      "text": "rendering methods such as the SNES's Mode 7. These tricks to simulate 3D-rendered graphics through 2D systems are generally referred to as 2.5D graphics.\nTrue real-time 3D rendering using polygons were soon popularized by Yu Suzuki's Sega AM2 games Virtua Racing (1992) and Virtua Fighter (1993), both running on the Sega Model 1 arcade system board;[129] some of the Sony Computer Entertainment (SCE) staff involved in the creation of the original PlayStation video game console credit Virtua Fighter as inspiration for the PlayStation's 3D graphics hardware. According to SCE's former producer Ryoji Akagawa and chairman Shigeo Maruyama, the PlayStation was originally being considered as a 2D-focused hardware, and it wasn't until the success of Virtua Fighter in the arcades that they decided to design the PlayStation as a",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5776972770690918,
+      "rank": 3
+    },
+    {
+      "id": "ded60bccfef270a18b5238a06f979c2da111fc6502c97aee7186d67f50d4e97f",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 48432,
+      "end": 49246,
+      "text": "the first mainstream stealth game.[107]\nWith Nintendo's dominance, Japan became the epicenter of the video game market, as many of the former American manufacturers had exited the market by the end of the 1980s.[108] At the same time, software developers from the home computer side recognized the strength of the consoles, and companies like Epyx, Electronic Arts, and LucasArts began devoting their attention to developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5707566738128662,
+      "rank": 4
+    },
+    {
+      "id": "cb0ff4cc29f1d262da0ebc2d318322ae84a6d3bfb59d3e1e838f625a6450181c",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 59627,
+      "end": 60449,
+      "text": "3D-focused hardware.[130] Texture mapping and texture filtering were soon popularized by 3D racing and fighting games.[131]\nHome video game consoles such as the PlayStation, the Sega Saturn, and Nintendo 64 also became able to produce texture-mapped 3D graphics. Nintendo had already released Star Fox in 1993 which included the Super FX graphics co-processor chip built into the game cartridge to support polygonal rendering for the SNES, and the Nintendo 64 included a graphics coprocessor on the console directly.\nOn personal computers, John Carmack and John Romero of id Software had been experimenting with real-time rendering of 3D games through Hovertank 3D and Catacomb 3-D. These led to the release of Wolfenstein 3D in 1992, considered to be the original first-person shooter as it rendered the game's world fast",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5693685412406921,
+      "rank": 5
+    },
+    {
+      "id": "81464a26a2d925bab9392b8cb6a7da2126d278d88d314299738c9664d1d42ea7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 113774,
+      "end": 114613,
+      "text": "the apparent framerate or resolution for game graphics, such as NVidia's Deep Learning Super Sampling and AMD's FidelityFX Super Resolution.[251] The AI boom took off significantly with the development of generative AI tools including large language models and image and video generation. Worldwide technologies rapidly pushed for the creation and adaption of AI, leading to significant growth of data centers to support AI platforms. This led to a global memory shortage, given most of the memory was being bought for AI data centers, which carried over to other computer components including CPUs and GPUs. Coupled the global chip shortage from the COVID pandemic, costs for gaming hardware grew significantly. Among other vendors, Sony, Nintendo, and Microsoft announced price increases on their consoles starting in 2025 to account for",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5645876526832581,
+      "rank": 6
+    },
+    {
+      "id": "78820d90c0453cde782a1f48820a81b3c9768291c8218805bb8f857de80d01aa",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 72647,
+      "end": 73451,
+      "text": "consoles and PCs, and an increasingly competitive market for portable game systems. The impact of wider availability of the Internet led to new gameplay changes, changes in gaming hardware and the introduction of online services for consoles.\nThe phenomenon of user-created video game modifications (commonly referred to as \"mods\") for games, one trend that began during the Wolfenstein 3D and Doom-era, continued into the start of the 21st century. The most famous example is that of Counter-Strike; released in 1999, it is still one of the most popular online first-person shooters, even though it was created as a mod for Half-Life by two independent programmers. Eventually, game designers realized the potential of mods and custom content in general to enhance the value of their games, and so began",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5542314648628235,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "4fe30ea540783415adf48bf6a440bcd0701da862ed95cb301b1a568835de5af3",
+  "seconds": 0.09865029994398355
+}

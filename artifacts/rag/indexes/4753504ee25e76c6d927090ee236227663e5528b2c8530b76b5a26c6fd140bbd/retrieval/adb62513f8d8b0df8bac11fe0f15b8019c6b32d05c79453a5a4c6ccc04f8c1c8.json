@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Em que ano foi introduzida a medalha de bronze?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4562723b1e230d1ea3c794b8c787a1b4c724068386e04cc96f049891121ce47d",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 82636,
+      "end": 84260,
+      "text": "medallists\nMedals are awarded to the athletes or teams who place first, second, and third in each event. The winners receive gold medals, which were solid gold until 1912, later made of gilded silver, and now gold-plated silver. Every gold medal must contain at least six grams of pure gold.[293] The runners-up are awarded silver medals and the third-place athletes receive bronze medals. In events contested by a single-elimination tournament (most notably boxing), third place might not be determined and the losers of both semi-finals each receive a bronze medal.\nAt the 1896 Olympics, only the winner and runner-up of each event received medals—silver for first and bronze for second, with no gold medals awarded. The current three-medal format was introduced at the 1904 Olympics.[294] From 1948 onward, athletes placing fourth, fifth, and sixth have received certificates, which came to be known officially as Olympic diplomas; from 1984, these have also been awarded to the seventh- and eighth-place finishers. At the 2004 Summer Olympics in Athens, the gold, silver, and bronze medal winners were also presented with olive wreaths.[295] The IOC does not keep statistics of medals won on a national level (except for team sports), but the NOCs and the media record medal statistics and use them as a measure of each nation's success.[296]\nNations\nParticipants\nAs of the 2020 Summer Games in Tokyo, all of the current 207 NOCs (and 19 obsolete NOCs) have participated in at least one edition of the Summer Olympics. Competitors from five nations—Australia, France,[d] Great Britain,[e] Greece, and Switzerland[f]—have",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5689549446105957,
+      "rank": 1
+    },
+    {
+      "id": "56cded03b90bfa1c9963e82b56a6f28a2f2b02fae0188229e52f7ca39eeaad76",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 9890,
+      "end": 11553,
+      "text": "day. The British Olympic Association, in its bid for the 2012 Olympic Games in London, mentioned these games as \"the first stirrings of Britain's Olympic beginnings\".[29]\nL'Olympiade de la République, a national Olympic festival held annually from 1796 to 1798 in Revolutionary France also attempted to emulate the ancient Olympic Games.[30] The competition included several disciplines from the ancient Greek Olympics. The 1796 Games also marked the introduction of the metric system into sport.[30]\nIn 1834 and 1836, the Olympic Games were held in Ramlösa, Sweden, and in Stockholm in 1843, organised by Gustaf Johan Schartau and others. The Games were attended by 25,000 spectators at most.[31]\nIn 1850, an Olympian Class was started by William Penny Brookes at Much Wenlock, in Shropshire, England. In 1859, Brookes changed the name to the Wenlock Olympian Games. This annual sports festival continues to this day.[32]: 144 The Wenlock Olympian Society was founded by Brookes on 15 November 1860.[33]: 28\nBetween 1862 and 1867, Liverpool held an annual Grand Olympic Festival. Devised by John Hulley and Charles Pierre Melly, these games were the first to be wholly amateur in nature and international in outlook, although only 'gentlemen amateurs' could compete.[34][35] The programme of the first modern Olympiad in Athens in 1896 was almost identical to that of the Liverpool Olympics.[36] In 1865 Hulley, Brookes and E. G. Ravenstein founded the National Olympian Association in Liverpool, a forerunner of the British Olympic Association. Its articles of foundation provided the framework for the International Olympic Charter.[33]: 24 In 1866, a national",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.498978853225708,
+      "rank": 2
+    },
+    {
+      "id": "6b83ebd761582306bfe18fbd19b5f461fc1bffd0a4e154b7b0e1f7fe4b5cc9f7",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 1555,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC)",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4963730573654175,
+      "rank": 3
+    },
+    {
+      "id": "9d43a2241707abf7df0dae4885bcb2f864bc7bce3f27eb6de210dc03f8c55f30",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 2767,
+      "end": 4433,
+      "text": "Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories are often allowed to field their own teams. This growth has created numerous challenges and controversies, including boycotts, doping, match fixing, bribery, and terrorism. Every two years, the Olympics and its media exposure provide athletes with the chance to attain national and international fame. The Games also provide an opportunity for the host city and country to showcase themselves to the world.\nThe Olympic",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4936893582344055,
+      "rank": 4
+    },
+    {
+      "id": "ab0a816693312e65a0a364ba10626d93d5e792596f594dbf1ec417d3b2f47a72",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 49825,
+      "end": 51544,
+      "text": "during the medal ceremonies, assisting the officials who present the medals and acting as flag-bearers.[170] In the Summer Olympics, each medal ceremony is held at the venue where the event has taken place,[171] but the ceremonies at the Winter Olympics are usually held in a special \"plaza\".[172]\nThe practice of awarding Olympic medals at podium ceremonies was established at the 1932 Winter Olympics, based on pedestals used at the 1930 British Empire Games, as proposed by Melville Marks Robinson.[173]\nSports\nThe Olympic Games programme consists of 35 sports, 30 disciplines and 408 events. For example, wrestling is a Summer Olympic sport, comprising two disciplines: Greco-Roman and Freestyle. It is further broken down into fourteen events for men and four events for women, each representing a different weight class.[174] The Summer Olympics programme includes 26 sports, while the Winter Olympics programme features 15 sports.[175] Athletics, swimming, fencing, and artistic gymnastics are the only summer sports that have never been absent from the Olympic programme. Cross-country skiing, figure skating, ice hockey, Nordic combined, ski jumping, and speed skating have been featured at every Winter Olympics programme since its inception in 1924. Current Olympic sports, like badminton, basketball, and volleyball, first appeared on the programme as demonstration sports and were later promoted to full Olympic sports. Some sports that were featured in earlier Games were later dropped from the programme.[176]\nOlympic sports are governed by international sports federations (IFs) recognised by the IOC as the global supervisors of those sports. There are 35 federations represented at the IOC.[177] There",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4895184636116028,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "6e139f0e34517393f30b68b75fd7f94570e4424d0b244d57333bc26864534de5",
+  "seconds": 0.018592899898067117
+}

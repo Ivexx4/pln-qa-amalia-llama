@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Quem foi a primeira mulher portuguesa a ganhar uma medalha de ouro olímpica?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "24508c3ff67b69823c16d3f4fb4d0e82209fa027e180155036b4263dd7bf172b",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 1304,
+      "end": 2784,
+      "text": "heart was laid to rest in Olympia, Greece, in the marble stele which commemorates the revival of the Olympic Games. Learn more: Educational series: The modern Olympic Games, p. 4 Pierre de Coubertin's writings\n- The history of the Games goes back around 3,000 years, to the Peloponnese in Ancient Greece. Sports contests organised at Olympia took place every four years and acquired the name Olympic Games. We do not know exactly when they started, but the date of 776 BC is often cited in written sources. The exact reasons for the birth of the Games are still unknown, as history has become mixed up with mythology. The four-year interval between the Ancient Games editions was named an “Olympiad”, and was used for dating purposes at the time: time was counted in Olympiads rather than years. In 1894, Pierre de Coubertin launched his plan to revive the Olympic Games, and in 1896 the first Games of the modern era were held in Athens. Learn more: Factsheet: the Olympic Games of Antiquity Education series: The Olympic Games in Antiquity\n- Women competed for the first time at the 1900 Games in Paris. Of a total of 997 athletes, 22 women competed in five sports: tennis, sailing, croquet, equestrianism and golf. The IOC is committed to gender equality in sport. The Olympic Charter, Chapitre 1, Rule 2.8, states that the IOC's role is: “to encourage and support the promotion of women in sport at all levels and in all structures with a view to implementing the principle of",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.44894057512283325,
+      "rank": 1
+    },
+    {
+      "id": "cb534cfd4907ebdcc0f9535fd889971e9af081154f78ba9c60a03a5ce6344403",
+      "document": "e5b9e171b3029eb74557cb4a5058ffabb6c40a3d8efd502e4e37ea1250464af9",
+      "section": 0,
+      "start": 2610,
+      "end": 4153,
+      "text": "2.8, states that the IOC's role is: “to encourage and support the promotion of women in sport at all levels and in all structures with a view to implementing the principle of equality of men and women.” With the addition of women’s boxing to the Olympic programme, the 2012 Games in London were the first in which women competed in all the sports on the programme. Since 1991, any new sport seeking to join the Olympic programme must have women’s competitions. At the 2028 Games in Los Angeles, women are expected to account for 50.5 per cent of all participants. Learn more: Factsheet: Women in the Olympic Movement Reference documents on the history of sports at the Summer Games Reference documents on the history of sports at the Winter Games\n- The first Winter Games were held in Chamonix (France), in 1924. Initially called the “International Winter Sports Week”, this event was renamed the “1st Olympic Winter Games” only in 1926 at the IOC Session in Lisbon. The decision to create a separate Winter Games cycle was taken at the 1925 IOC Session in Prague. Learn more: Factsheet: The Olympic Winter Games \"The Olympic Winter Games' Foundation and Evolution\" by Annette R. Hofmann\n- At the time, the programme featured only individual events: running, boxing, wrestling, pankration, equestrianism, and the pentathlon (running, discus, javelin, long jump, wrestling). Learn more: Educational series: The Olympic Games in Antiquity (pp. 8-10) Ancient Olympic Games - The Sports Events\n- At its 1986 Session in Lausanne, the IOC decided to",
+      "title": "History of the IOC",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc-history",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/history",
+          "title": "History of the IOC",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/history",
+          "retrieved_at": "2026-11-21T11:54:28.660033+00:00",
+          "raw_sha256": "9eb8939153aca212bcbaed092ffa0975afefcba666889661fcbb420b916029b8"
+        }
+      ],
+      "score": 0.4439033269882202,
+      "rank": 2
+    },
+    {
+      "id": "af2f9625095f16216caf201647405a314f12bc4d26e512064e282e37ff501fb7",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 44216,
+      "end": 45724,
+      "text": "in life is not the triumph but the struggle. The essential thing is not to have conquered but to have fought well.[151]\nMonths before each Games, the Olympic flame is lit at the Temple of Hera in Olympia in a ceremony that reflects ancient Greek rituals. A female performer, acting as a priestess joined by ten female performers as Vestal Virgins, ignites a torch by placing it inside a parabolic mirror which focuses the sun's rays; she then lights the torch of the first relay bearer (who also is a Greek athlete), thus initiating the Olympic torch relay that will carry the flame to the host city's Olympic stadium, where it plays an important role in the opening ceremony.[155] Though the flame has been an Olympic symbol since 1928, the torch relay was only introduced at the 1936 Summer Games to promote the Third Reich.[151][156]\nThe Olympic mascot, an animal, a human or an anthropomorphic figure representing the cultural heritage of the host country, was introduced in 1968. It has played an important part of the identity and promotion of the Games since the 1980 Summer Olympics, when the Soviet bear cub Misha reached international stardom. The mascot of the Summer Olympics in London was named Wenlock after the town of Much Wenlock in Shropshire. Much Wenlock still hosts the Wenlock Olympian Games, which were an inspiration to Pierre de Coubertin for the Olympic Games.[157] The mascot for the Paris 2024 Olympic Games is an anthropomorphic Phrygian cap based on the one Marianne wore at the",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.43373769521713257,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "f68278c6a164eb4b27c470d153a9f0bf21188e4a806753c801cc6a06b45bc0c7",
+  "seconds": 0.04339179990347475
+}

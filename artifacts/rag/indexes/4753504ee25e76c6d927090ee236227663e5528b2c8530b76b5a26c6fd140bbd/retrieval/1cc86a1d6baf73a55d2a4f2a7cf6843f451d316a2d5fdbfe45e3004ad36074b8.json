@@ -1,0 +1,45 @@
+{
+  "identity": {
+    "question": "Segundo John Stuart Mill, qual é o princípio que dita a moralidade de uma ação?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8eeae07ed55fc0eb85f879cfff184d931be1d834f01d80433d2b4f757c3fbe95",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 100868,
+      "end": 102310,
+      "text": "the feeling of sympathy so moves me. But helping others in need would not fully exercise my autonomy unless my fundamental reason for doing so is not that I have some feeling or desire, but rather that it would be right or at least permissible to do so. Only when such a purely formal principle supplies the fundamental motive for my action do I act autonomously.\nSo the moral law is a law of autonomy in the sense that “freedom and unconditional practical law reciprocally imply each another” (5:29). Even when my maxims are originally suggested by my feelings and desires, if I act only on morally permissible (or required) maxims because they are morally permissible (or required), then my actions will be autonomous. And the reverse is true as well: for Kant this is the only way to act autonomously.[22]\n6. The highest good and practical postulates\nKant holds that reason unavoidably produces not only consciousness of the moral law but also the idea of a world in which there is both complete virtue and complete happiness, which he calls the highest good. Our duty to promote the highest good, on Kant’s view, is the sum of all moral duties, and we can fulfill this duty only if we believe that the highest good is a possible state of affairs. Furthermore, we can believe that the highest good is possible only if we also believe in the immortality of the soul and the existence of God, according to Kant. On this basis, he claims that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5642229914665222,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d3e27702bf505af7cc09dd9a50a7c2ab19a5784d8f71d86018e89d96c5cc4c4c",
+  "seconds": 0.022319699986837804
+}

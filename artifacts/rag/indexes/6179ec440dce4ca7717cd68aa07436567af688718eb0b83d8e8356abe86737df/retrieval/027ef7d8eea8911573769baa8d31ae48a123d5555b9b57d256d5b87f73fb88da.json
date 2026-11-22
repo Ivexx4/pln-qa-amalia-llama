@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual foi o combustível automóvel mais consumido em Portugal em 2024?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9edbf419db9056b787389da41876d6d6979a5b4b3b082595c70a3cd351b05c2e",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 58670,
+      "end": 62135,
+      "text": "its total passenger car sales; PHEV sales grew approximately ninefold compared to 2021, driven by the adoption of the company's DM-i (Dual Mode intelligent) system across a broad model range.[219] The best-selling PHEV model globally in 2024 was the BYD Song, with approximately 595,000 registrations in China. BYD does not produce conventional non-plug-in hybrids; its entire hybrid lineup requires external charging. The company has begun expanding its PHEV lineup to Europe, Southeast Asia, Japan, and Latin America from 2024 onwards.[220]\nEuropean manufacturers\n[edit]\nEuropean manufacturers have pursued mild hybrid (MHEV) technology more extensively than Japanese or Korean counterparts. 48-volt mild hybrid systems, which use a belt-integrated or crankshaft-mounted starter-generator to recover braking energy and assist the combustion engine during acceleration, have become the primary route for European volume manufacturers to reduce fleet-average CO2 emissions without the cost of a full hybrid drivetrain. According to the European Automobile Manufacturers' Association (ACEA), over 65% of newly launched electrified ICE-based passenger vehicles in Europe in 2024 carried 48-volt mild hybrid systems.[221]\nStellantis, the group formed by the merger of Fiat Chrysler Automobiles and PSA Group, deploys mild hybrid, full hybrid, and plug-in hybrid technologies across its 14 brands. In Europe, Stellantis held a 15% share of the combined HEV, MHEV, and PHEV segment in 2025, maintaining its position as the leading manufacturer in the European hybrid market by volume.[222] Its hybrid vehicle sales in the EU grew 41% in the first five months of 2024 compared to the same period in 2023, with growth led by models including the Citroën C3, Fiat Grande Panda, and Opel Corsa fitted with the company's eDCT advanced hybrid system.[223] In the United States, Stellantis's Jeep brand leads PHEV sales, with the Wrangler 4xe holding the position of America's best-selling PHEV and the Grand Cherokee 4xe ranking second through 2025.[224]\nVolkswagen Group offers 48-volt mild hybrid systems across the Volkswagen, Audi, and SEAT/Cupra brands, as well as PHEVs across Volkswagen, Audi, Porsche, and Škoda. Group-wide PHEV deliveries grew 58% in 2025 to 428,000 units, driven by second-generation PHEV models offering up to 143 km (89 mi) of all-electric range, which saw particularly strong growth in Europe at 72% year on year.[225]\nBMW Group applies PHEVs extensively across both the BMW and MINI brands, offering models with all-electric ranges exceeding 100 km on the WLTP cycle, and emphasises PHEVs as a core component of its \"technology-open\" strategy alongside battery electric vehicles.[226] BMW Group PHEV deliveries grew 27.6% year on year in the first nine months of 2025 to 146,850 units, representing 8.2% of total Group sales; combined with battery electric vehicles, electrified vehicles accounted for 26.2% of Group volume in that period.[227][228]\nVolvo Cars applies 48-volt mild hybrid (MHEV) technology across its range of petrol-engined models, badged as \"B\" variants, alongside plug-in hybrids badged as \"Recharge\".[229]\nMercedes-Benz Group applies mild hybrid technology via an integrated starter-generator across its petrol and diesel engines from the C-Class upward, and offers PHEVs across the C-Class, E-Class, S-Class, GLC, and GLE model lines.[221]\nTechnology\n[edit]\nThe varieties of hybrid electric designs can be differentiated by",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.508959174156189,
+      "rank": 1
+    },
+    {
+      "id": "a02817a6e9e90319aa0f469f75e2e309159e13f892450a189be5d38728f360f5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 49087,
+      "end": 52612,
+      "text": "among major automotive markets globally by the mid-2020s. Hybrid vehicles, predominantly full hybrids from Hyundai and Kia, began registering meaningful annual sales volumes from around 2014 after the Ministry of Land, Infrastructure and Transport (MOLIT) introduced purchase subsidies and tax incentives under successive eco-friendly vehicle master plans, including the 4th Master Plan for Eco-Friendly Cars, which designated hybrids as a transitional technology toward full electrification.[179]\nBy 2022, hybrid registrations reached 274,282 units, a 29.6% year-on-year increase, surpassing diesel vehicle sales for the first time and representing the largest powertrain category among \"green vehicles\" in the country.[180] By 2023, approximately 1.5 million hybrid vehicles were registered in South Korea in total, representing 5.94% of the country's entire registered vehicle fleet.[181]\nThe hybrid share of new domestic vehicle sales climbed consistently from 10.4% in 2021 to 13.2% in 2022, 19.5% in 2023, and 26.5% in 2024. Volume also nearly tripled over the same period, from 149,489 hybrid vehicles in 2021 to 415,921 in 2024.[182][183]\nAustralia\n[edit]\nAustralia has seen rapid growth in hybrid and plug-in hybrid adoption since the early 2020s. Toyota cumulative hybrid sales in the country reached 500,000 units by January 2025, with nearly half of all Toyota vehicles sold in Australia in 2025 being hybrids.[184] A total of 199,133 hybrid electric vehicles were sold in Australia in 2025, up 15.3% year on year, making hybrids the most popular lower-emissions powertrain type in the country. Plug-in hybrid sales more than doubled over the same period, rising 130.9% to 53,484 units, driven by new entrants including BYD.[185] The top-selling hybrid model in Australia in 2024 was the Toyota RAV4 Hybrid with 55,902 units, followed by the Toyota Corolla Hybrid (19,460) and Toyota Camry Hybrid (14,475).[186]\nSoutheast Asia\n[edit]\nThailand\n[edit]\nThailand is both the largest hybrid vehicle market in Southeast Asia and a major regional production hub for hybrid and electrified vehicles. Conventional hybrid (HEV) adoption in Thailand grew steadily from the early 2010s. From 2020 to August 2024, approximately 700,000 electrified vehicles were registered in Thailand in total, with HEVs representing the largest category, ahead of battery electric and plug-in hybrid vehicles.[187] In Q3 2024, HEV sales grew 60% year on year to 103,686 units, while PHEV registrations declined 23% to 7,303 units.[188] By the first quarter of 2026, HEV registrations had grown to 47,505 units for the quarter, a 29.8% year-on-year increase achieved without material government subsidy support.[189] Toyota holds the dominant position in Thailand's hybrid market.[190]\nThailand's Board of Investment (BOI) supports local hybrid production through its Category 3.8 promotional scheme for HEV and PHEV manufacturing, offering exemption from import duties on machinery and a 50% corporate income tax exemption.[191] However, the government's EV 3.0 subsidy programme has introduced competitive pressure that eroded the market share of Japanese HEV producers.[192][193]\nLatin America\n[edit]\nBrazil\n[edit]\nBrazil is the largest automotive market in Latin America and the only major market to have developed mass-production flex-fuel hybrids, arising from the country's long-established sugarcane ethanol fuel infrastructure. Toyota launched the Corolla hybrid with a 1.8-litre flex-fuel Atkinson cycle engine at its Sorocaba plant",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.49318480491638184,
+      "rank": 2
+    },
+    {
+      "id": "d70060c90cbe0bf1b14e200144314db9ffa9f57173aeed077622a50690d9c089",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 120989,
+      "end": 124760,
+      "text": "2026-05-14.\n- ↑ \"Toyota drives past three million hybrid EV sales in Europe\". Autocar Professional. 2020-07-22. Retrieved 2020-07-23.\n- ↑ \"New car registrations: +1.4% in November 2025 year-to-date\". European Automobile Manufacturers' Association. 2025-12-23. Retrieved 2026-05-14.\n- ↑ Jamesroberts (2026-02-18). \"What was Europe's best-selling new EV in 2025?\". Autovista24. Retrieved 2026-05-14.\n- ↑ \"European Market Monitor Cars and Vans: January-December 2025\". International Council on Clean Transportation. 2026-01-29. Retrieved 2026-05-14.\n- ↑ \"European Market Monitor Cars and Vans: January-December 2025\". International Council on Clean Transportation. 2026-01-29. Retrieved 2026-05-14.\n- ↑ \"Toyota Motor Europe posts all-time record sales of 1,229,000 vehicles in 2025\" (Press release). Toyota Motor Europe. 2026-01-14. Retrieved 2026-05-14.\n- ↑ \"European Market Monitor Cars and Vans: January-December 2025\". International Council on Clean Transportation. 2026-01-29. Retrieved 2026-05-14.\n- ↑ Jamesroberts (2025-08-19). \"Europe's best-selling EVs in 2025 so far\". Autovista24. Retrieved 2026-05-14.\n- ↑ \"Cars and vans\". European Commission, Climate Action. Retrieved 2026-05-14.\n- ↑ \"Global and China Hybrid Electric Vehicle Research Report 2023-2024\". PR Newswire / ResearchInChina. 2024-03-15. Retrieved 2026-05-14.\n- ↑ \"Trends in electric car markets\". International Energy Agency. 2025. Retrieved 2026-05-14.\n- ↑ \"Electric car sales in 2025: China consolidates its position as the leading market\". Fraunhofer ISI. 2026-02-12. Retrieved 2026-05-14.\n- ↑ Geggus, Tom (2025-02-24). \"What were the best-selling EVs in China during 2024?\". Autovista24. Retrieved 2026-05-14.\n- ↑ Jamesroberts (2025-08-18). \"The best-selling BEVs and PHEVs worldwide\". Autovista24. Retrieved 2026-05-14.\n- ↑ \"Global and China Hybrid Electric Vehicle Research Report 2023-2024\". BusinessWire / ResearchAndMarkets. 2024-03-15. Retrieved 2026-05-14.\n- 1 2 3 \"China HEV expansion accelerates as Geely enters mass production\". Car News China. 2026-04-28. Retrieved 2026-05-14.\n- ↑ \"Why extended-range EV sales are surging in China's auto market\". Interesting Engineering. 2025-04-13. Retrieved 2026-05-14.\n- ↑ \"Li Auto among EREVs hit by sales slump amid longer-range, faster-charging electric cars\". Car News China. 2025-11-10. Retrieved 2026-05-14.\n- ↑ \"South Korea Hybrid Cars Market to Grow at a CAGR of 14.40% During 2026-2035\". Expert Market Research. Retrieved 2026-05-14.\n- ↑ \"South Korea EV Market: Policies, Players and Growth Story\". Bolt.Earth. 2026-01-22. Retrieved 2026-05-14.\n- ↑ \"South Korea Hybrid Cars Market to Grow at a CAGR of 14.40% During 2026-2035\". Expert Market Research. Retrieved 2026-05-14.\n- ↑ \"Hybrids Top 30% of South Korea Auto Sales for First Time in 2024\". Aju Press. 2026-02-08. Retrieved 2026-05-14.\n- ↑ Strategy&. \"Electric Vehicle Sales Review Q4-2025\". Strategy& / PwC. Retrieved 2026-05-14.\n- ↑ \"Toyota Australia: Half a Million Hybrids and Counting\". Toyota Australia. 2025-01-06. Retrieved 2026-05-14.\n- ↑ \"Australia's new vehicle market remains resilient\". Federal Chamber of Automotive Industries. 2026-01-05. Retrieved 2026-05-14.\n- ↑ \"Australia's best-selling cars, utes and SUVs for 2024\". RACV. 2025-01-14. Retrieved 2026-05-14.\n- ↑ \"Thailand: A Global Hub for Electric Vehicle Production\" (PDF). Thailand Board of Investment. Retrieved 2026-05-14.\n- ↑ \"Thailand's EV Industry, Part 1: Manufacturing Shifts and Policy Implementation\". CleanTechnica. 2025-09-15. Retrieved 2026-05-14.\n- ↑ \"Thailand EV Market Q1 2026 (Data Analysis)\". Proliance. Retrieved 2026-05-14.\n- ↑ \"Car Giants Urge Thailand to Back Hybrid Path to Electric Vehicles\". The Nation Thailand. 2025-05-15. Retrieved 2026-05-14.\n- ↑ \"Thailand Unveils New Incentives for",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4895132780075073,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "c9cbcfbf92930d322518647e45adc3792adfb208245f9b1a3f9e97be6504fd68",
+  "seconds": 0.07217980001587421
+}

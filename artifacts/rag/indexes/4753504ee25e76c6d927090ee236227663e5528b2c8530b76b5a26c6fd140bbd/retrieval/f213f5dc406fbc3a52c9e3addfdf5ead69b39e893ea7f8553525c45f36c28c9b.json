@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o país cuja moeda apresenta a menor valorização face ao dólar americano?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "29ea804d5d40bade254709e8372460224cc4ebe6202f1fadb8065658eb8fe261",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27291,
+      "end": 28896,
+      "text": "II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest level (89.7%) in Rio Grande do Sul, and the lowest (66.7%) in Santa Catarina.[1] Agriculture—much of which, such as rice production, is carried out by small farmers—has high levels of productivity.[1] There are also some important industries.[1]\nLocations\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland, as well as various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China, and the United States.[1] The national territory extends 4,395 kilometers (2,731 mi) from north to south (5°16'20\" N to 33°44'32\" S latitude), and 4,319 kilometers (2,684 mi) from east to west (34°47'30\" W to 73°59'32\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4643479585647583,
+      "rank": 1
+    },
+    {
+      "id": "3412cca48afc8ca7a1d1dec3f13fb0ab36929ae8fca9412d1406437fdff6b289",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 2602,
+      "end": 4267,
+      "text": "73°58'59\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has the 10th largest Exclusive Economic Zone of 3,830,955 km2 (1,479,140 mi2).\nBrazil's 49 major ecosystems include the Amazon Basin, Pantanal, Cerrado, Caatinga, Atlantic Forest, and Pampas, each contributing uniquely to the country's rich biodiversity and environmental diversity. In Brazil forest cover is around 59% of the total",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.44718801975250244,
+      "rank": 2
+    },
+    {
+      "id": "71bdc9ae04fdfb3ad485b5f8b2a131a5a7eb9d104289c03e9613ac1afd501d0f",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 24656,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest, also known as the rain forest, home to some of the planet's richest biological diversity.[1] The North has served as a source of forest products ranging from \"backlands drugs\" (such as sarsaparilla, cocoa, cinnamon, and turtle butter) in the colonial period to rubber and Brazil nuts in more recent times.[1] In the mid-twentieth century, non-forest products from mining, farming, and livestock-raising became more important, and in the 1980s the lumber industry boomed.[1] In 1990, 6.6% of the region's territory was considered altered by anthropic (man-made) action, with state levels varying from 0.9% in Amapá to 14.0% in Rondônia.[1]\nIn 1996 the North had 11.1 million inhabitants, only 7% of the national total.[1] However, its share of Brazil's total had grown rapidly in the 1970s and early 1980s as",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4426642656326294,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "34156ed1affd798fcc481f4fee627486a9f59590d1ede36e5137183b0f1ae3b1",
+  "seconds": 0.07971600000746548
+}

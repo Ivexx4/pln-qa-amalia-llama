@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem eram os Primordiais?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "36071f94695d2448a1d6b60ed7fcc35d3f79fae3ad923a4c140f9056b4acea93",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 6493,
+      "end": 7322,
+      "text": "\"Old Robin of Portingale\", an English Child ballad. Portingal and variants were also used in Scots[18] and survive in the Cornish name for the country, Portyngal.\nEarly history\n[edit]\nThe early history of Portugal is shared with the rest of the Iberian Peninsula located in southwestern Europe. The name of Portugal derives from the joined Romano-Celtic name Portus Cale. The region was settled by Pre-Celts and Celts, giving origin to peoples like the Gallaeci, Lusitanians,[21] Celtici and Cynetes (also known as Conii).[22] Some coastal areas were visited by Phoenicians-Carthaginians and Ancient Greeks. It was incorporated in the Roman Republic dominions as Lusitania and part of Gallaecia, after 45 BC until 298 AD.\nPrehistory\n[edit]\nThe region of present-day Portugal was inhabited by humans since circa 400,000 years ago,",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d65f06797402ed2e9b173ec9bf0f1abdbb5f93464236f6261eb167609499acd3",
+  "seconds": 0.027893699938431382
+}

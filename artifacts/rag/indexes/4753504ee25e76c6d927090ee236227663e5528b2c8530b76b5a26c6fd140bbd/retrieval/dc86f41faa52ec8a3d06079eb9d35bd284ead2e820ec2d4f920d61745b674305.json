@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é a maior cidade da região Nordeste do Brasil?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "066cb806918fb9e890f6fc3e379fe02af7bc74f9c3f69dd9f0599c937d8edd97",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 24472,
+      "end": 26060,
+      "text": "in Rondônia.[1]\nIn 1996 the North had 11.1 million inhabitants, only 7% of the national total.[1] However, its share of Brazil's total had grown rapidly in the 1970s and early 1980s as a result of interregional migration, as well as high rates of natural increase.[1] The largest population concentrations are in eastern Pará State and in Rondônia.[1] The major cities are Belém and Santarém in Pará, and Manaus in Amazonas.[1] Living standards are below the national average.[1] The highest per capita income, US$2,888, in the region in 1994, was in Amazonas, while the lowest, US$901, was in Tocantins.[1]\nSoutheast\n[edit]\nThe Southeast consists of the four states of Espírito Santo, Minas Gerais, Rio de Janeiro, and São Paulo.[1] Its total area of 927,286 square kilometers (358,027 sq mi) corresponds to 10.9% of the national territory.[1] The region has the largest share of the country's population, 63 million in 1991, or 39% of the national total, primarily as a result of internal migration since the mid-19th century until the 1980s.[1] In addition to a dense urban network, it contains the megacities of São Paulo and Rio de Janeiro, which in 1991 had 18.7 million and 11.7 million inhabitants in their metropolitan areas, respectively.[1] The region combines the highest living standards in Brazil with pockets of urban poverty.[1] In 1994 São Paulo boasted an average income of US$4,666, while Minas Gerais reported only US$2,833.[1]\nOriginally, the principal biome in the Southeast was the Atlantic Forest, but by 1990 less than 10% of the original forest cover remained as",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5812682509422302,
+      "rank": 1
+    },
+    {
+      "id": "cbd0258a367ba374b9e5d4587443ff94fec2a2cec5b5103735799f0e228cc450",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 21609,
+      "end": 23223,
+      "text": "forests along the rivers and streams and some larger areas of forest, most of which have been cleared for farming and livestock.[1] In the north, the cerrado blends into tropical forest.[1] It also includes the Pantanal wetlands in the west, known for their wildlife, especially aquatic birds and caimans.[1] In the early 1980s, 33.6% of the region had been altered by anthropic activities, with a low of 9.3% in Mato Grosso and a high of 72.9% in Goiás (not including Tocantins).[1] In 1996 the Center-West region had 10.2 million inhabitants, or 6% of Brazil's total population.[1] The average density is low, with concentrations in and around the cities of Brasília, Goiânia, Campo Grande, and Cuiabá.[1] Living standards are below the national average.[1] In 1994 they were highest in the Federal District, with per capita income of US$7,089 (the highest in the nation), and lowest in Mato Grosso, with US$2,268.[1]\nNortheast\n[edit]\nThe nine states that make up the Northeast are Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, and Sergipe.[1] The Fernando de Noronha archipelago (formerly the federal territory of Fernando de Noronha, now part of Pernambuco state) is also included in the Northeast.[1]\nThe Northeast, with 1,561,178 square kilometers (602,774 sq mi), covers 18.3% of the national terrest concentration of rural population, and its living standards are the lowest in Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5563790202140808,
+      "rank": 2
+    },
+    {
+      "id": "5c6c5502c221eb727949fe55b868017af4867ba271ea1bd8003c862cdefe6261",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 18583,
+      "end": 20316,
+      "text": "dry season, the timing of which varies according to location north or south of the equator.[1]\nHigh and relatively regular levels of precipitation in the Amazon contrast sharply with the dryness of the semiarid Northeast, where rainfall is scarce and there are severe droughts in cycles averaging seven years.[1] The Northeast is the driest part of the country.[1] The region also constitutes the hottest part of Brazil, where during the dry season between May and November, temperatures of more than 38 °C (100 °F) have been recorded.[1] However, the sertão, a region of semidesert vegetation used primarily for low-density ranching, turns green when there is rain.[1] Most of the Center-West has 1,500 to 2,000 millimetres (59.1 to 78.7 in) of rain per year, with a pronounced dry season in the middle of the year, while the South and most of the year without a distinct dry season.[1]\nGeographic regions\n[edit]\nBrazil's 26 states and the Federal District (Distrito Federal) are divided conventionally into five regions: North (Norte), Northeast (Nordeste), Southeast (Sudeste), South (Sul), and Center-West (Centro-Oeste).[1] In 2015 there were 5,570 municipalities (municípios),[citation needed] which have municipal governments.[1] Many municipalities, which are comparable to United States counties, are in turn divided into districts (distritos), which do not have political or administrative autonomy.[1] In 2015 there were 10,424 districts.[citation needed] All municipal and district seats, regardless of size, are considered officially to be urban.[1] For purely statistical purposes, the municipalities were grouped in 1990 into 558 micro-regions, which in turn constituted 137 meso-regions.[1] This grouping modified the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5231325626373291,
+      "rank": 3
+    },
+    {
+      "id": "5b874a494f87a32c9c37226e541fdb7db248f5a03e9c574a0eef1c7450ed5132",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 25861,
+      "end": 27499,
+      "text": "of US$4,666, while Minas Gerais reported only US$2,833.[1]\nOriginally, the principal biome in the Southeast was the Atlantic Forest, but by 1990 less than 10% of the original forest cover remained as a result of clearing for farming, ranching, and charcoal making.[1] Anthropic activity had altered 79.7% of the region, ranging from 75% in Minas Gerais to 91.1% in Espírito Santo.[1] The region has most of Brazil's industrial production.[1] The state of São Paulo alone accounts for half of the country's industries.[1] Agriculture, also very strong, has diversified and now uses modern technology.[1]\nSouth\n[edit]\nThe three states in the temperate South: Paraná, Rio Grande do Sul, and Santa Catarina—cover 577,214 square kilometers (222,864 sq mi), or 6.8% of the national territory.[1] The population of the South in 1991 was 23.1 million, or 14% of the country's total.[1] The region is almost as densely settled as the Southeast, but the population is more concentrated along the coast.[1] The major cities are Curitiba and Porto Alegre.[1] The inhabitants of the South enjoy relatively high living standards.[1] Because of its industry and agriculture, Paraná had the highest average income in 1994, US$3,674, while Santa Catarina, a land of small farmers and small industries, had slightly less, US$3,405.[1]\nIn addition to the Atlantic Forest and Araucaria moist forests, much of which were cleared in the post-World War II period, the southernmost portion of Brazil contains the Uruguayan savanna, which extends into Argentina and Uruguay.[1] In 1982, 83.5% of the region had been altered by anthropic activity, with the highest",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5071184635162354,
+      "rank": 4
+    },
+    {
+      "id": "71bdc9ae04fdfb3ad485b5f8b2a131a5a7eb9d104289c03e9613ac1afd501d0f",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 24656,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest, also known as the rain forest, home to some of the planet's richest biological diversity.[1] The North has served as a source of forest products ranging from \"backlands drugs\" (such as sarsaparilla, cocoa, cinnamon, and turtle butter) in the colonial period to rubber and Brazil nuts in more recent times.[1] In the mid-twentieth century, non-forest products from mining, farming, and livestock-raising became more important, and in the 1980s the lumber industry boomed.[1] In 1990, 6.6% of the region's territory was considered altered by anthropic (man-made) action, with state levels varying from 0.9% in Amapá to 14.0% in Rondônia.[1]\nIn 1996 the North had 11.1 million inhabitants, only 7% of the national total.[1] However, its share of Brazil's total had grown rapidly in the 1970s and early 1980s as",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.49977368116378784,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "29e0a024591b0d732a60b5b437962cf6c06ac485faae3724a7f467a90caa100c",
+  "seconds": 0.019233099999837577
+}

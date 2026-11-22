@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8188f753e9b7638d57e30207efb1de0770702698dc2281231bed3c93155b081a",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 107397,
+      "end": 108184,
+      "text": "to participate in the Merengada, a day-long scene of eating and fighting with sticky, sweet meringue while adults have a meringue battle at midnight at the historic Plaça de les Cols.\nOn Friday citizens are called to a parade for the arrival of King Carnival called l'Arrivo that changes every year. It includes a raucous procession of floats and dancers lampooning current events or public figures and a bitingly satiric sermon (el sermo) delivered by the King himself. On Saturday, the King's procession and his concubines scandalize the town with their sexual behavior; the mysterious Moixo Foguer (Little-Bird-Bonfire) is shown accompanied by the Xerraire (jabberer), who try to convince the crowd about the wonders that this mighty bird carries in a box (which ends up being in fact",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4653881788253784,
+      "rank": 1
+    },
+    {
+      "id": "1c5309fc3825c00769aa79efe8802f017f40827aacaa53d0035a9f071f5dcfb6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91075,
+      "end": 91903,
+      "text": "in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually in the latter half of the decade, with titles like Toy Story 3, The Avengers, and Frozen. Disney's success culminated in the acquisition of 21st Century Fox by Disney.\nMajor film studios tried to emulate Disney's Marvel Cinematic Universe's success with their own franchises. Warner Bros. created franchises like DC Extended Universe. Disney produced live-action or photorealistic remakes of its classic animated films, such",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.43725156784057617,
+      "rank": 2
+    },
+    {
+      "id": "11cb96aefc1f76dcce761487abb0f633218f46c38022f787e9ea6eb633229a70",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 33790,
+      "end": 34615,
+      "text": "San Pedro de Macorís. It exhibits the \"Guloyas\" parade of costumed groups dancing in the streets. Revelers flee from the \"Diablos Cojuelos\" who try to hit them with \"Vejigas\".[89]\nThe timing of the festivals has grown apart from its original religious synchronization with the period of Lent. With National Independence Day on 27 February and the birthday of Juan Pablo Duarte, its founding father, on 26 January, the Carnival celebrations fill February regardless of the Lenten calendar.[90]\nEcuador\n[edit]\nIn Ecuador, the celebrations began before the arrival of Catholicism. The Huarangas Indians (from the Chimbos nation) used to celebrate the second moon of the year with a festival at which they threw flour, flowers, and perfumed water. This Indigenous tradition merged with the Catholic celebration of Carnival.[91]\nA",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.43115460872650146,
+      "rank": 3
+    },
+    {
+      "id": "9fcb5ccd680939361e03a68f225a41f76c947b9541df87f55c6155156491627a",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 46748,
+      "end": 47614,
+      "text": "is passed from couple to couple as each strikes the tree three times. When the unsha finally falls, the crowd rushes to grab the prizes.[citation needed]\nThe person who successfully brings down the unsha becomes the following year's governor.[119]\nCrime\n[edit]\nWhile generally peaceful, there have been issues with people using Carnival as a pretext for crime, particularly robbery or vandalism, especially in certain areas of Lima.[120]\nTrinidad and Tobago\n[edit]\nIn Trinidad and Tobago, Carnival lasts months and culminates in large celebrations on the three days before Ash Wednesday with Dimanche Gras, J'ouvert, and Mas (masquerade). Tobago's celebration culminates on Monday and Tuesday on a much smaller scale, however Tobago hosted its inaugural standalone carnival on October 28–30, 2022[121] Carnival combines costumes, dance, music, competitions, rum, and",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4306983947753906,
+      "rank": 4
+    },
+    {
+      "id": "38875fd68655e05ebc5e811cd86ae4b2aead35ae6ebf3a4a9017517361d1048f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 25377,
+      "end": 26222,
+      "text": "fights often occur during the festivities – some locals treat this festival as an opportunity to exact revenge on their enemies. Vandalism is common and \"businesses constantly have to prepare in covering or repainting their advertisements during Carnival season because of the mischief performed.\"[70] The tradition continues despite critics who advocate the termination of these festivities.[69]\nBolivia\n[edit]\nLa Diablada Carnival takes place in Oruro in central Bolivia. It is celebrated in honor of the miners' patron saint, Vírgen de Socavon (the Virgin of the Tunnels).[71] Over 50 parade groups dance, sing, and play music over a five kilometre-long course. Participants dress up as demons, devils, angels, Incas, and Spanish conquistadors. Dances include caporales and tinkus. The parade runs from morning until late at night, 18 hours a",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.42896783351898193,
+      "rank": 5
+    },
+    {
+      "id": "4baf78ba4b7b47565a706106e8b28368f7514f1d80fb1ba31e6c851d0da47282",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 2559,
+      "end": 3451,
+      "text": "images that were shown or indicated one after the other. Predecessors to film that had already used light and shadows to create art before the advent of modern film technology include shadowgraphy, shadow puppetry, camera obscura, and the magic lantern.\nAround 1790, old traditions of charlatans and entertainers using camera obscura or magic lantern to project images of demons or ghosts were further developed into a type of multimedia show known as phantasmagoria.[1][2] These popular shows entertained audiences using mechanical slides, rear projection, mobile projectors, superimposition, dissolves, live actors, smoke (on which projections may have been cast), odors, sounds and even electric shocks.[3][4] While the earliest magic lantern shows were often designed to frighten viewers, advances by projectionists allowed for creative and even educational storytelling that could appeal",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.42566418647766113,
+      "rank": 6
+    },
+    {
+      "id": "b29522f2dafb5e630a181112922cf06d001daf27daa9ce6d3de079bdf5fcd26c",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91904,
+      "end": 92677,
+      "text": "as Aladdin, and The Lion King. Film series based on young adult novels became popular, shifting from fantasy to dystopian sci-fi. Notable series included The Hunger Games.\nThe Tale of Princess Kaguya, Summer 1993, Leave No Trace and Minding the Gap achieved 100% ratings on Rotten Tomatoes. Other acclaimed films included Mad Max: Fury Road, The Social Network, and Get Out. Films like Portrait of a Lady on Fire, The Tree of Life, Moonlight, and Parasite were frequently listed in critics' polls for the best films of the 2010s. In 2010, the first woman to win the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4254816770553589,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "87132847255d10a60d41d1225abb4990ea57237c7d85ac239d26e19f94fb549f",
+  "seconds": 0.12142440001480281
+}

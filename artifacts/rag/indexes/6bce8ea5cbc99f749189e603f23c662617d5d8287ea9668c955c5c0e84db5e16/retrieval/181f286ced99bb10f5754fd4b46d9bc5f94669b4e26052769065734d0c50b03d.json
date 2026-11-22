@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Em que ano foi fundada a Universidade de Coimbra?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ab3da0a14db7d6c807095ac375c793792c05aebb680701c7eb4a82541e1e84f0",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 409,
+      "end": 1203,
+      "text": "the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy,",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.6435203552246094,
+      "rank": 1
+    },
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.6001747846603394,
+      "rank": 2
+    },
+    {
+      "id": "716f03705a98a38cb5b393e6432df352b1b8322b427051c883e9b1a6a86ccdfb",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 2821,
+      "end": 3643,
+      "text": "outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended by the students as an act of protest (decided on May 8, 1969).[3] This was known as the luto académico (Portuguese for academic mourning). However, between 1945 and 1974, there were three generations of militants of the radical right at the University of Coimbra and other universities, guided by a revolutionary nationalism partly influenced by the political sub-culture of European neofascism. The core of these radical students' struggle lay in an uncompromising defence of the Portuguese Empire in the days of the authoritarian regime.[4]\nThe restarting of the celebrations took place in 1980, in the middle",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5745112895965576,
+      "rank": 3
+    },
+    {
+      "id": "525e80fffc05fcb8cde36255c00dff2e79c427bf9c1c481b23ff4b27f2f419d5",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 3220,
+      "end": 4052,
+      "text": "generations of militants of the radical right at the University of Coimbra and other universities, guided by a revolutionary nationalism partly influenced by the political sub-culture of European neofascism. The core of these radical students' struggle lay in an uncompromising defence of the Portuguese Empire in the days of the authoritarian regime.[4]\nThe restarting of the celebrations took place in 1980, in the middle of an intense political controversy between left-wing students who opposed the celebration, and conservative students, who wanted to resume the practice. Such struggle took some time to heal, but the \"Queima das Fitas\" is now only contested by a small fringe of the more radical left-wing student movements.\nNowadays, the beer industry has become an important sponsor of Coimbra's Queima das Fitas, which has",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5664863586425781,
+      "rank": 4
+    },
+    {
+      "id": "7df959825cf503bb6761b54d2b8861833463a13790b5ad9e7ae8c9e9a3125b7f",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 0,
+      "end": 801,
+      "text": "With a diverse programme of activities, stunning landscapes and the iconic University of Coimbra as a backdrop, this vibrant city is a welcoming destination for all ages and interests, whatever the season.\nIn March and April, Coimbra blooms with the arrival of spring. The historic gardens, such as the Jardim Botânico, or Jardins da Quinta das Lágrimas, become perfect settings for peaceful walks, while the Mondego River invites you to enjoy outdoor activities. It is also during this season that the city experiences one of its most emblematic moments: the Queima das Fitas, in May. This student event, full of tradition and energy, celebrates Coimbra's connection to its University, filling the streets with joy, concerts and parades that reflect the city's young and dynamic soul.\nThe long summer",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.5385714173316956,
+      "rank": 5
+    },
+    {
+      "id": "3b3e0beab64ba6a608c61e97e581ce62e2bcda130bd2d62d615f333d5f28f14a",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 3329,
+      "end": 4009,
+      "text": "how the Festa das Latas e Imposição de Insígnias was born.\nProgramme of the Freshman Welcome, Coimbra, 5 to 9 January 1984, organised by the AAC.\nToday\nThe festival that welcomes you in\nToday the Latada is the festival that welcomes the freshmen of the University of Coimbra. For a week, sports events, cultural happenings and concert nights celebrate the arrival of those who have just joined the Academy.\nIt all culminates in the Latada Parade, with the baptism on the banks of the Mondego and the Insignia Ceremony.\nPoster and programme of the Festa das Latas e Imposição de Insígnias, 10 to 16 November 1993.\nHistory and images: Associação Académica de Coimbra (academica.pt).",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.5373157262802124,
+      "rank": 6
+    },
+    {
+      "id": "ed1551436997f7f75b857808413c1c36dd123c8e7d416acf39f1594204af931a",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 2409,
+      "end": 3219,
+      "text": "hills of the Alta towards the Baixa (downtown Coimbra, near the river) with dozens of elaborately decorated floats, each in the color of their respective faculties, carrying placards with ironic criticisms alluding to certain teachers, the educational system, national events and leaders. The parade is made up of thousands of \"newly liberated\" students set apart by their top hats and walking sticks.\nAfter the outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended by the students as an act of protest (decided on May 8, 1969).[3] This was known as the luto académico (Portuguese for academic mourning). However, between 1945 and 1974, there were three",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.530906617641449,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "a30a1657d1d529589e2d6d6ba19d0d9f50d105c81f274dbd468dee4a02374e79",
+  "seconds": 0.08286079997196794
+}

@@ -1,0 +1,163 @@
+{
+  "identity": {
+    "question": "O que  é valor moral?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f5b958f0688b848063aad79d8a0f20849f92e613ff4e21dd62da858d70ec6556",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 70920,
+      "end": 72440,
+      "text": "object of the theological virtues is God Himself, Who is the last end of all, as surpassing the knowledge of our reason. On the other hand, the object of the intellectual and moral virtues is something comprehensible to human reason. Therefore the theological virtues are specifically distinct from the moral and intellectual virtues.[190]\nThomas Aquinas wrote \"[Greed] is a sin against God, just as all mortal sins, in as much as man condemns things eternal for the sake of temporal things.\"[191]\nFurthermore, in his Treatise on Law, Thomas distinguished four kinds of law: eternal, natural, human, and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5418874621391296,
+      "rank": 1
+    },
+    {
+      "id": "9567a7f7da49ae0c25ea45e06449b67f4505754b700b1a1bb762083ffd550256",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 74934,
+      "end": 76462,
+      "text": "all of our a priori knowledge about the structure of nature.\nKant’s moral philosophy is also based on the idea of autonomy. He holds that there is a single fundamental principle of morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the nature of reason as such, although its manifestation to us as a categorical imperative (as a law of duty) reflects the fact that the human will is not necessarily determined by pure reason but is also influenced by other incentives rooted in our needs and inclinations; and our specific duties deriving from the categorical imperative do reflect human nature and the contingencies of human life. Despite these differences, however, Kant holds that we give the moral law to ourselves, as we also give the general laws of nature to ourselves, though in a different sense. Moreover,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5316926836967468,
+      "rank": 2
+    },
+    {
+      "id": "e599016e979e042b42f8c9760bc2d61b9204681e341f6fd24b88dedc33e5f937",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 104718,
+      "end": 106214,
+      "text": "expresses our unconditionally complete end, as human reason demands in its practical use. A perfectly moral world by itself would not constitute our “whole and complete good […] even in the judgment of an impartial reason,” because it is human nature also to need happiness (5:110, 25). And happiness by itself would not be unconditionally good, because moral virtue is a condition of worthiness to be happy (5:111). So our unconditionally complete end must combine both virtue and happiness. In Kant’s words, “virtue and happiness together constitute possession of the highest good in a person, and happiness distributed in exact proportion to morality (as the worth of a person and his worthiness to be happy) constitutes the highest good of a possible world” (5:110–111). It is this ideal world combining complete virtue with complete happiness that Kant normally has in mind when he discusses the highest good.\nKant says that we have a duty to promote the highest good, taken in this sense (5:125). He does not mean, however, to be identifying some new duty that is not derived from the moral law, in addition to all the particular duties we have that are derived from the moral law.[24] For example, he is not claiming that in addition to my duties to help others in need, not to commit theft, etc., I also have the additional duty to represent the highest good as the final end of all moral conduct, combined with happiness, and to promote that end. Rather, as we have seen, Kant holds that",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5256911516189575,
+      "rank": 3
+    },
+    {
+      "id": "7df6908d5f4b95ed800f8e6ca8324b09bc84fa5080ffcd14d260ec7c4454d3ba",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 23111,
+      "end": 24873,
+      "text": "evaluation of character traits and institutions. It explores what the standards of morality are and how to live a good life.[106] Philosophical ethics addresses such basic questions as \"Are moral obligations relative?\", \"Which has priority: well-being or obligation?\", and \"What gives life meaning?\"[107]\nThe main branches of ethics are metaethics, normative ethics, and applied ethics.[108] Metaethics asks abstract questions about the nature and sources of morality. It analyzes the meaning of ethical concepts, like right action and obligation. It also investigates whether ethical theories can be true in an absolute sense and how to acquire knowledge of them.[109] Normative ethics encompasses general theories of how to distinguish between right and wrong conduct. It helps guide moral decisions by examining what moral obligations and rights people have. Applied ethics studies the consequences of the general theories developed by normative ethics in specific situations, for example, in the workplace or for medical treatments.[110]\nWithin contemporary normative ethics, consequentialism, deontology, and virtue ethics are influential schools of thought.[111] Consequentialists judge actions based on their consequences. One such view is utilitarianism, which argues that actions should increase overall happiness while minimizing suffering. Deontologists judge actions based on whether they follow moral duties, such as abstaining from lying or killing. According to them, what matters is that actions are in tune with those duties and not what consequences they have. Virtue theorists judge actions based on how the moral character of the agent is expressed. According to this view, actions should conform to what an ideally virtuous agent would do by",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5179601907730103,
+      "rank": 4
+    },
+    {
+      "id": "85bdd2236c41ba8abdad3a375d36cfacd4af7acf89d8770329f9ccce843c6466",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 102139,
+      "end": 103541,
+      "text": "believe that the highest good is possible only if we also believe in the immortality of the soul and the existence of God, according to Kant. On this basis, he claims that it is morally necessary to believe in the immortality of the soul and the existence of God, which he calls postulates of pure practical reason. This section briefly outlines Kant’s view of the highest good and his argument for these practical postulates in the Critique of Practical Reason and other works.\n6.1 The highest good\nIn the previous section we saw that, on Kant’s view, the moral law is a purely formal principle that commands us to act only on maxims that have what he calls lawgiving form, which maxims have only if they can be willed as universal laws. Moreover, our fundamental reason for choosing to act on such maxims should be that they have this lawgiving form, rather than that acting on them would achieve some end or goal that would satisfy a desire (5:27). For example, I should help others in need not, at bottom, because doing so would make me feel good, even if it would, but rather because it is right; and it is right (or permissible) to help others in need because this maxim can be willed as a universal law.\nAlthough Kant holds that the morality of an action depends on the form of its maxim rather than its end or goal, he nevertheless claims both that every human action has an end and that we are",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5143579244613647,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "5270628580257abf33c43fde8213c6300596723a803c92b48f0e7c3d95b2fca2",
+  "seconds": 0.01479509996715933
+}

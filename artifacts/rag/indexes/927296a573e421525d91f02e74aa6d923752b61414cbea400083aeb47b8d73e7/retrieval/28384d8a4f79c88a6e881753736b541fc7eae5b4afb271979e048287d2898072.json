@@ -1,0 +1,222 @@
+{
+  "identity": {
+    "question": "O que significa a sigla LFP, nas baterias dos carros elétricos?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "hybrid",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "85c9d0598ed47710495fc34701e727a1a57bd0d23d4a09434c116bc8b76c9d6f",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 12898,
+      "end": 15419,
+      "text": "com 1 Deputado, e da Associação de Defesa dos Interesses de Macau (ADIM) também com 1 Deputado.\nA 2 de junho de 1975, o Presidente Interino da Assembleia Constituinte, Henrique de Barros, declarou aberta a sessão inaugural do primeiro Parlamento português eleito por sufrágio livre e universal.\nO Presidente da República, Francisco Costa Gomes, usou da palavra, referindo a Plataforma Constitucional MFA-Partidos como um \"contributo revolucionário para a nova Constituição\".\nHenrique de Barros, que seria eleito Presidente da Assembleia Constituinte no dia 5 de junho, encerrou a sessão:\n\"As Constituições valem na medida em que não forem efémeras em que servirem de quadro à vida política nacional durante um período de tempo relativamente longo, em que demonstrarem capacidade para suportar o embate, sempre rude, da experiência, da realidade viva.\nEste é o desejo que formulo, o anseio que exprimo, nesta hora primeira, incerta como são todas as horas primeiras: o de que saibamos ser dignos de nós próprios dotando a nossa Pátria com uma Constituição que, na sua essência, consiga resistir à prova do tempo!\"\nA 2 de abril de 1976, a Assembleia Constituinte aprovou a Constituição da República Portuguesa, com os votos contra de apenas um partido político, o CDS.\nO espírito revolucionário da época refletiu-se no texto constitucional, que apontava como objetivos do Estado a transição para o socialismo, o exercício do poder pelas classes trabalhadoras e a apropriação coletiva dos principais meios de produção.\nA Constituição de 1976 consagrou direitos e deveres fundamentais como o princípio da igualdade, a liberdade de imprensa, a liberdade religiosa, direitos laborais, sociais e culturais, instituiu como órgãos de soberania o Presidente da República, o Conselho da Revolução, a Assembleia da República, o Governo e os Tribunais, integrou as autarquias locais e as regiões administrativas na organização política do Estado e instituiu as regiões autónomas dos Açores e da Madeira.\nNa sequência das eleições legislativas, realizadas no dia 25 de abril de 1976, a mesma data em que entrou em vigor a Constituição, a Assembleia da República iniciou os seus trabalhos em 3 de junho de 1976.\nAssinalava-se também o começo de um novo ciclo, que prosseguiria com a eleição do Presidente da República (27 de junho), a formação do I Governo Constitucional (23 de julho) e as eleições autárquicas (12 de dezembro).\nA Constituição seria objeto de sete revisões constitucionais em 1982, 1989, 1992, 1997, 2001, 2004 e 2005.",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 1
+    },
+    {
+      "id": "b8f22e6ec6b7576e036ab4b39ec3db86135294a14a0590c96d54d08916a7f376",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66163,
+      "end": 69260,
+      "text": "and also from the pedal powered generator just like in an internal combustion engine vehicle that uses the engine to charge the battery. It is quite likely that such vehicles are considered hybrids since power to the electric motor is coming from two sources (i.e. pedal power via a generator and battery power).\n- Liquefied petroleum gas\nHyundai introduced in 2009 the Hyundai Elantra LPI Hybrid, which is the first mass production hybrid electric vehicle to run on liquefied petroleum gas (LPG).[75]\nHydrogen\n[edit]\nHydrogen can be used in cars in two ways: a source of combustible heat, or a source of electrons for an electric motor. The burning of hydrogen is not being developed in practical terms; it is the hydrogen fuel-cell electric vehicle (HFEV) which is garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction to the ionized water molecule.\nAn HFEV is an all-electric car featuring an open-source battery in the form of a hydrogen tank and the atmosphere. HFEVs may also comprise closed-cell batteries for the purpose of power storage from regenerative braking, but this does not change the source of the motivation. It implies the HFEV is an electric car with two types of batteries. Since HFEVs are purely electric, and do not contain any type of heat engine, they are not hybrids.\nSolar power\n[edit]\nSome vehicles like mostly cars and occasionally other vehicles combine the solar photovoltaic cell propulsion system with an electric battery that is charged by the solar panel or sometimes like plug-in hybrid vehicles can also be charged from the power grid. These types of vehicles are technically hybrids, although they consist of two types of cells, since both of them use different fuels. The advantage of combining the two systems is that the vehicle can function with the battery if there is no sunlight and also reduces the risk of getting stuck on the road in case of a battery depletion since the solar panels charge the battery simultaneously.\nBio-fuels\n[edit]\nHybrid vehicles might use an internal combustion engine running on biofuels, such as a flexible-fuel engine running on ethanol or engines running on biodiesel. In 2007 Ford produced 20 demonstration Escape Hybrid E85s for real-world testing in fleets in the U.S.[236][237] Also as a demonstration project, Ford delivered in 2008 the first flexible-fuel plug-in hybrid SUV to the U.S. Department of",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.01639344262295082,
+      "rank": 2
+    },
+    {
+      "id": "dacc9791a245619a7b3dc585d8d0a124019923b917b2156ff7bcd83fb99a0f4e",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 3360,
+      "end": 4778,
+      "text": "a elaboração.\nNos Vinhos do Porto brancos, além da doçura, existem igualmente variações na forma de vinificação, que se repercutem no perfil final do vinho. Existem vinhos com aromas florais e frutados mais frescos e outros com um perfil mais tradicional, com aromas de fruta madura e de frutos secos.\nO Vinho do Porto “Branco Leve Seco” corresponde a um Vinho do Porto branco seco ou extra -seco que apresenta um título alcoométrico volúmico adquirido mínimo de 16,5 % vol.\nRosé\nVinho de cor rosada obtido por maceração pouco intensa de uvas tintas e em que se limitam os fenómenos de oxidação durante a elaboração e estágio antes do engarrafamento. São vinhos para serem consumidos jovens e que apresentam normalmente exuberância aromática com notas de cereja, framboesa e morango. Na boca são suaves e agradáveis. Devem ser apreciados frescos ou com gelo, podendo ainda ser servidos em diversos cocktails.\nO Portal iFAMA - Plataforma única de reclamações e denúncias do Mar, Agricultura e Ambiente é um ponto único de entrada, gestão e centralização de reclamações e denúncias, de forma desmaterializada, por um conjunto de entidades administrativas parceiras com competências nas áreas da agricultura, do mar e do ambiente\nUtilizamos cookies para assegurar que lhe fornecemos a melhor experiência na nossa página web. Ao continuar a navegar consideramos que aceita o seu uso. Leia aqui a nossa Politica de Cookies.",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 3
+    },
+    {
+      "id": "f6330afbb843f383c3fec4e54d302c8de6a3989b1ec1dc173de3f016cfcc5cf2",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 3340,
+      "end": 6644,
+      "text": "million units.[1] The Prius nameplate had sold more than 6 million hybrids up to January 2017.[17] Global Lexus hybrid sales achieved the 1 million unit milestone in March 2016.[18] As of January 2017[update], the conventional Prius is the all-time best-selling hybrid car in both Japan and the U.S., with sales of over 1.8 million in Japan and 1.75 million in the U.S.[17][9]\nClassification\n[edit]\nTypes of powertrain\n[edit]\nHybrid electric vehicles can be classified according to the way in which power is supplied to the drivetrain:\n- In parallel hybrids, the ICE and the electric motor are both connected to the mechanical transmission and can simultaneously transmit power to drive the wheels, usually through a conventional transmission. Honda's Integrated Motor Assist (IMA) system as found in the Insight, Civic, Accord, as well as the GM Belted Alternator/Starter (BAS Hybrid) system found in the Chevrolet Malibu hybrids are examples of production parallel hybrids.[19] The internal combustion engine of many parallel hybrids can also act as a generator for supplemental recharging. As of 2013[update], commercialized parallel hybrids use a full size combustion engine with a single, small (<20 kW) electric motor and small battery pack as the electric motor is designed to supplement the main engine, not to be the sole source of motive power from launch. But after 2015 parallel hybrids with over 50 kW are available, enabling electric driving at moderate acceleration. Parallel hybrids are more efficient than comparable non-hybrid vehicles especially during urban stop-and-go conditions where the electric motor is permitted to contribute,[19] and during highway operation.\n- In series hybrids, only the electric motor drives the drivetrain, and a smaller ICE (also called range extender) works as a generator to power the electric motor or to recharge the batteries. They also usually have a larger battery pack than parallel hybrids, making them more expensive. Once the batteries are low, the small combustion engine can generate power at its optimum settings at all times, making them more efficient in extensive city driving.[19]\n- Power-split hybrids have the benefits of a combination of series and parallel characteristics. As a result, they are more efficient overall, because series hybrids tend to be more efficient at lower speeds and parallel tend to be more efficient at high speeds; however, the cost of power-split hybrid is higher than a pure parallel.[19] Examples of power-split (referred to by some as \"series-parallel\") hybrid powertrains include 2007 models of Ford, General Motors, Lexus, Nissan, and Toyota.[19][20]\nIn each of the hybrids above it is common to use regenerative braking to recharge the batteries.\nType of hybridization\n[edit]\n- Full hybrid, sometimes also called a strong hybrid, is a vehicle that can run entirely on its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508 RXH HYbrid4, Ford Escape Hybrid, and Ford Fusion Hybrid are examples of full hybrids, as these cars can be moved forward on battery power alone. A large, high-capacity battery pack is needed",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.016129032258064516,
+      "rank": 4
+    },
+    {
+      "id": "5b35e3267cd5445801ff7e86265a810de722c077abd22c28cf88166a106a08f8",
+      "document": "ff9d649ef64a49f96bd02d0e6adf842e4e661003a6ca2b77e65dbe4baa73265a",
+      "section": 0,
+      "start": 3282,
+      "end": 6540,
+      "text": "o Arcebispo da Baía e Vice-Presidente Manuel Fernandes Tomás. Foi ainda aprovado o Decreto para que a Junta Provisional do Governo Supremo do Reino continuasse no exercício de suas funções, até à nomeação e inauguração da nova Regência.\nA 23 de setembro de 1822, foi aprovada a primeira Constituição portuguesa.\nA Constituição tem um curto proémio, no qual as Cortes afirmam a sua íntima convicção de que as desgraças públicas, que “tanto têm oprimido e ainda oprimem [a Nação Portuguesa], tiveram a sua origem no desprezo dos direitos do cidadão e no esquecimento das leis fundamentais da Monarquia; e havendo outrossim considerado que somente pelo restabelecimento destas leis, ampliadas e reformadas, pode conseguir-se a prosperidade da mesma Nação e precaver-se que ela não torne a cair no abismo, de que a salvou a heroica virtude de seus filhos (…)”.\nNo primeiro texto constitucional português ficaram consagrados os princípios ligados aos ideais liberais da época: representação, separação de poderes, igualdade jurídica e respeito pelos direitos pessoais.\nNa sequência da Revolta da Vilafrancada, em maio de 1823, liderada por D. Miguel, e da nomeação de um novo Governo, D. João VI dissolveu as Cortes e revogou a Constituição.\nA Constituição de 1822 vigorou menos de um ano, entre 23 de setembro de 1822 e 3 de junho de 1823. Na sequência da Revolução de Setembro, em 1836, teria uma curta e quase simbólica segunda vigência, de 10 de setembro de 1836 a 4 de abril de 1838, data do juramento da Constituição de 1838.\nAssembleia Nacional Constituinte | 1911\nApós a Revolução de 5 de Outubro de 1910, foi constituído um Governo Provisório, até à aprovação da nova Constituição. Presidido por Teófilo Braga, procurou de imediato erradicar os símbolos e as organizações monárquicas e reduzir a influência da Igreja Católica na sociedade portuguesa.\nNo dia 28 de maio de 1911, realizaram-se eleições para a Assembleia Nacional Constituinte, que viria a aprovar a primeira Constituição republicana.\nA lei eleitoral determinava que apenas os cidadãos alfabetizados e os chefes de família maiores de 21 anos poderiam votar.\nAproveitando o facto de a lei não especificar que apenas os cidadãos do sexo masculino tinham capacidade eleitoral, Carolina Beatriz Ângelo, médica, republicana, sufragista e chefe de família foi a primeira mulher a votar em Portugal.\nÀ exceção de um Deputado eleito pelo Partido Socialista, todos os parlamentares da Assembleia Nacional Constituinte integravam o Partido Republicano.\nApós a sessão de verificação de poderes, a reunião inaugural do primeiro Parlamento republicano teve lugar no dia 19 de junho de 1911, sob a Presidência de Anselmo Braamcamp Freire, que seria formalmente eleito no dia seguinte.\nNa Sala dos Passos Perdidos encontravam-se os representantes de mais de duzentas câmaras municipais do país, que tinham vindo expressamente a Lisboa para assistir à proclamação da República e para saudar os membros da Assembleia Nacional Constituinte. O Parlamento permitiu o seu ingresso nos dois lados da Câmara.\nDe seguida, foi aprovado o primeiro decreto da Assembleia Constituinte, abolindo a Monarquia e instituindo a República:\n“A Assembleia Nacional Constituinte, confirmando o ato de emancipação realizado pelo",
+      "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-parlamento",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "title": "O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",
+          "language": "pt",
+          "author": "Assembleia da República",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://app.parlamento.pt/comunicar/V1/202203/78/artigos/art6.html",
+          "retrieved_at": "2026-11-21T11:49:54.406340+00:00",
+          "raw_sha256": "3a7006c0c60b0c37f2e12f74c13834802ec38c56f34085d9d406949ee8338665"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 5
+    },
+    {
+      "id": "959f80ce77a85d5798974dbe551a37246059d98af4b136a73b5ad56274e17131",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13232,
+      "end": 16539,
+      "text": "ignition spark and powered the electric lamps. The Phaeton also had the first semi-automatic transmission (no manual clutch). The exhaust system was an integrated structural component of the vehicle. The Armstrong Phaeton's motor was too powerful; the torque damaged the carriage wheels repeatedly.[35]\nIn 1900, while employed at Lohner Coach Factory, Ferdinand Porsche developed the Mixte,[3][36] a 4WD series-hybrid version of \"System Lohner–Porsche\" electric carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of Germany/Belgium introduced a hybrid vehicle with an electric motor/generator, batteries, and a small petrol engine. It used the electric motor to charge its batteries at cruise speed and used both motors to accelerate or climb a hill. The Pieper factory was taken over by Impéria, after Pieper died.[39] The 1915 Dual Power, made by the Woods Motor Vehicle electric car maker, had a four-cylinder ICE and an electric motor. Below 15 mph (24 km/h) the electric motor alone drove the vehicle, drawing power from a battery pack, and above this speed the \"main\" engine cut in to take the car up to its 35 mph (56 km/h) top speed. About 600 were made up to 1918.[40] The Woods hybrid was a commercial failure, proving to be too slow for its price, and too difficult to service. In England, the prototype Lanchester petrol-electric car was made in 1927. It was not a success, but the vehicle is on display in Thinktank, Birmingham Science Museum.[41][42] The United States Army's 1928 Experimental Motorized Force tested a petrol-electric bus in a truck convoy.[citation needed]\nIn 1931, Erich Gaichen invented and drove from Altenburg to Berlin a 1/2 horsepower electric car containing features later incorporated into hybrid cars. Its maximum speed was 25 miles per hour (40 km/h), but it was licensed by the Motor Transport Office, taxed by the German Revenue Department and patented by the German Reichs-Patent Amt. The car battery was re-charged by the motor when the car went downhill. Additional power to charge the battery was provided by a cylinder of compressed air which was re-charged by small air pumps activated by vibrations of the chassis and the brakes and by igniting oxyhydrogen gas. No production beyond the prototype was reported.[citation needed]\nDuring the Second World War, Ferdinand Porsche sought to use his firm's experience in hybrid drivetrain design for powering armoured fighting vehicles for Nazi Germany. A series of designs, starting with the VK 3001 (P), the unsuccessful VK 4501 (P) heavy tank prototype (which became the Elefant tank destroyer) and concluding with the heaviest armoured fighting vehicle ever prototyped, the Panzerkampfwagen Maus of nearly 190 tonnes in weight, were just two examples of a number of planned Wehrmacht \"weapons systems\" (including the highly-\"electrified\" subsystems on the Fw 191 bomber project), crippled in their development by the then-substandard supplies of electrical-grade copper, required for the electric final drives on Porsche's armoured fighting vehicle powertrain designs.[citation needed]\nPredecessors of present technology\n[edit]\nThe regenerative braking system, a",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.015873015873015872,
+      "rank": 6
+    },
+    {
+      "id": "49b6c8b492230f648f16279abac2645cc5ef84198a787efb42226af2a71c6367",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 0,
+      "end": 3359,
+      "text": "O Vinho do Porto é um vinho licoroso, produzido na Região Demarcada do Douro, sob condições peculiares derivadas de fatores naturais e humanos. O seu processo de elaboração, baseado na tradição, inclui a interrupção de fermentação do mosto pela adição de aguardente de origem vitícola, a lotação de vinhos e o envelhecimento.\nO Vinho do Porto distingue-se pelas suas características particulares: um teor alcoólico geralmente compreendido entre 18 %vol. e 22 %vol., uma enorme versatilidade em que se destaca a grande diversidade de cores e de enquadramento ao nível da doçura, assim com uma longa persistência aromática e gustativa na maioria dos vinhos. Existe um conjunto de designações que possibilitam a identificação dos diferentes tipos de Vinho do Porto.\nAs tonalidades dos diferentes tipos de Vinho do Porto tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito velhos.\nEm termos de doçura, o Vinho do Porto pode ser: muito doce, doce, meio-seco, seco ou extra seco. A doçura do vinho constitui uma opção de elaboração, condicionada pelo momento de interrupção da fermentação.\nOs Vinhos do Porto podem ser enquadrados em diversos estilos consoante a forma de elaboração e o tipo de envelhecimento.\nEstilo Ruby\nSão vinhos em que se procura minimizar a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se acentuam. As categorias existentes são: “Tawny”, “Tawny Reserva”, “Tawny com Indicação de Idade” (10 anos, 20 anos, 30 anos, 40 anos, 50 anos), “Very Very Old” e “Data de Colheita”. São vinhos de lotes de vários anos, exceto os Data de Colheita (vinho de um só ano), que normalmente se assemelham a um Tawny com Indicação de Idade com o mesmo tempo de envelhecimento.\nOs Vinhos do Porto enquadrados no \"estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.\nBranco\nO Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.015625,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "8af08923c2849cf42532369dd275a8b2ea27948ece0d024b484595a11c841e2b",
+  "seconds": 0.02042799990158528
+}

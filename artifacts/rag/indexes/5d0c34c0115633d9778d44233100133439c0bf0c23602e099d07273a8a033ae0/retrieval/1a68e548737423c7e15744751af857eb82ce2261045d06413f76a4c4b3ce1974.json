@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c102ceea62f65ba292302c5921009ddd53199fe954c088ee66bcba6db286177e",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 28705,
+      "end": 31550,
+      "text": "atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has the 10th largest Exclusive Economic Zone of 3,830,955 km2 (1,479,140 mi2).\nReferences\n[edit]\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 This article incorporates text from this source, which is in the public domain: Hudson, Rex A., ed. (1998). Brazil : a country study (5th ed.). Washington, D.C.: Federal Research Division, Library of Congress. pp. 90–109. ISBN 0-8444-0854-9. OCLC 37588455.\n- ↑ Terms and Definitions FRA 2025 Forest Resources Assessment, Working Paper 194. Food and Agriculture Organization of the United Nations. 2023.\n- ↑ \"Global Forest Resources Assessment 2020, Brazil\". Food Agriculture Organization of the United Nations.\n- ↑ Murray, N.J.; Phinn, S.R.; DeWitt, M.; Ferrari, R.; Johnston, R.; Lyons, M.B.; Clinton, N.; Thau, D.; Fuller, R.A. (2019). \"The global distribution and trajectory of tidal flats\". Nature. 565 (7738): 222–225. doi:10.1038/s41586-018-0805-8. PMID 30568300. S2CID 56481043.\n- ↑ Edison Lobão; Fernando César de Moreira Mesquita (11 June 1991), Decreto nº 11.902 de 11 de Junho de 1991 (PDF) (in Portuguese), State of Maranhão, retrieved 2016-08-03\n- ↑ This article incorporates text from this source, which is in the public domain: \"Brazil\". The World Factbook (2020 ed.). Central Intelligence Agency. Retrieved 2020-10-29.\n- ↑ \"Ibge statistics\".\n- ↑ dcadmin (2024-07-27). \"MAAP #214: Agriculture in the Amazon: New data reveals key patterns of crops & cattle pasture\". MAAP. Retrieved 2025-01-08.\n- ↑ \"World Development Indicators | DataBank\".",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6482092142105103,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "4d5a2b59585c296540220f4c37c939865a322365b6cc37562e8894339bef77f7",
+  "seconds": 0.009492199984379113
+}

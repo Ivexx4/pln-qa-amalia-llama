@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "36bbe7e8a146682680c9b9dc97352545e8a02d194a03ec19e58e4fc271e3ccaf",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2322,
+      "end": 3161,
+      "text": "the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5828567147254944,
+      "rank": 1
+    },
+    {
+      "id": "1f8d7951e61e68056a8cfc313be59be4820e306e0d454ece7a9895e634486aea",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 87570,
+      "end": 88396,
+      "text": "colonies (apart from Macau), the 560-year-old Portuguese Empire effectively ended. Simultaneously, 15 years of war effort also came to an end; many Portuguese returned from the colonies (the retornados) and came to comprise a sizeable proportion of the population: approximately 580,000 of Portugal's 9.8 million citizens in 1981.[167] This opened new paths for the country's future just as others closed. In 1986, Portugal entered the European Economic Community and left the European Free Trade Association which had been founded by Portugal and its partners in 1960. The country joined the euro in 1999. The Portuguese Empire ended de facto in 1999 when Macau was returned to China, and de jure in 2002 when East Timor became independent.\nSocio-economic evolution\n[edit]\nEconomic development was one of the major objectives",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5410452485084534,
+      "rank": 2
+    },
+    {
+      "id": "f258800cdfe7b72f4ffb6977633a3dc12e00760a225cccc5a756f19e0ce24ffb",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 116956,
+      "end": 117864,
+      "text": "1973 teve lugar, provavelmente, o mais rápido período de crescimento económico da nossa História, traduzido na industrialização, na expansão do turismo, no comércio com a EFTA, no desenvolvimento dos sectores financeiros, investimento estrangeiro e grandes projectos de infra-estruturas. Em consequência, os indicadores de rendimentos e consumo acompanham essa evolução, reforçados ainda pelas remessas de emigrantes.\", SEDES\n- ↑ Durán Muñoz, Rafael (1997). \"A crise económica e as transições para a democracia: Espanha e Portugal em perspectiva comparada\" [The economic crisis and the transitions to democracy: Spain and Portugal under compared perspective] (PDF). Análise Social (in Portuguese). 32 (141): 369–401. Retrieved 27 February 2019.\n- ↑ Malheiro, Jorge (1 December 2002). \"Portugal Seeks Balance of Emigration, Immigration\". Migration Policy Institute. Retrieved 27 February 2002.\n- ↑ \"A Expo foi",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5179256796836853,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1866948b69c912f6502f5ad2b714a965d3735287af14210ac2b74f3012c058c6",
+  "seconds": 0.09821660001762211
+}

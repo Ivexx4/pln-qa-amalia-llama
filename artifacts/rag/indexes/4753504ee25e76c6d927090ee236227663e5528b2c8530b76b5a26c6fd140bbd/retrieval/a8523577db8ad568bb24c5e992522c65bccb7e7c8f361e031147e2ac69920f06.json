@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e42655f87d049446995dc281a28dee2b99e3076b2a12a35e52e0177e24f1c434",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2589,
+      "end": 4258,
+      "text": "the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the world.[6][7]\nInjuries sustained while playing association football are common, with an estimated more than 2 million football-related injuries requiring emergency department visits in the United States between 2005 and 2014,[8] and an average of 6.9 injuries per 1,000 player-participations in games.[9] However, regular neuromuscular training programs, such as FIFA 11+ and NWP,[10] have been found to reduce injury rates, particularly severe injuries, by several tens of percent among both adult[11] and youth players.[12]\nName\nAssociation football is part of a family of football games that emerged from various ball games played worldwide since antiquity. The word \"association\" in this term refers to the Football Association (the FA), founded in London in 1863, which published the first set of rules for the sport that same year.[13] The term was coined to distinguish the type of football played in accordance with the FA rules from other types that were gaining popularity at the time, particularly rugby football.[14]\nThe term soccer comes from Oxford \"-er\" slang, which was prevalent at the University of Oxford in England from about 1875, and is thought to have been borrowed from the slang of Rugby School. Initially spelt assoccer",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5294700264930725,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "906707ea5d7ddfd6bfba922232ae89fb5dad36cbd50edf9c9d11a83e171a1754",
+  "seconds": 0.01860129996202886
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que museu de Madrid se encontra \"As Meninas\", de Diego Velázquez?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6a73e1c865e82258f6b706244f63a1a7d8de08df5b66c9b537526c4bf00ab123",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 162911,
+      "end": 164600,
+      "text": "April 2008. Retrieved on 31 January 2013.\n- ↑ Johnson, Picasso's Demoiselles d'Avignon and the Theater of the Absurd. 102–113\n- ↑ Richardson, J. Picasso's Apocalyptic Whorehouse. 40–47\n- ↑ Release: Tête – Amedeo Modigliani Archived 4 March 2016 at the Wayback Machine. Press Release, Christie's Paris. 26 May 2010. Accessed 20 October 2011.\n- ↑ Matisse may have purchased this piece from Emile Heymenn's shop of non-western artworks in Paris, see PabloPicasso.org.\n- ↑ Miller, Arthur I. (2001). \"Einstein, Picasso: Space, Time, and the Beauty That Causes Havoc\". The New York Times. Retrieved 10 June 2010. Les Demoiselles contains vestiges of Cézanne, El Greco, Gauguin and Ingres, among others, with the addition of conceptual aspects of primitive art properly represented with geometry.\nFurther reading\n[edit]\n- Clement Greenberg, Art and Culture, Beacon Press, 1961\n- Lyrical Abstraction, Exhibition Catalogue, Whitney Museum of American Art, NYC, 1971.\n- O'Connor, Francis V. Jackson Pollock Exhibition Catalogue, (New York, Museum of Modern Art, [1967]) OCLC 165852\n- Pictures of Nothing: Abstract Art since Pollock (A.W. Mellon Lectures in the Fine Arts), Kirk Varnedoe, 2003\n- The Triumph of Modernism: The Art World, 1985–2005, Hilton Kramer, 2006, ISBN 0-15-666370-8\n- Piper, David (1986). The Illustrated Library of Art: History, Appreciation, and Tradition. Portland House. ISBN 978-0-517-62336-7.\nExternal links\n[edit]\n- History of Art: From Paleolithic Age to Contemporary Art Archived 19 November 2020 at the Wayback Machine\n- Kandinsky Kandinsky (translated by Michael T. H. Sadler), Wassily. \"Concerning the Spiritual in Art\". mnstate.edu. Archived from the original on 28",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.45541244745254517,
+      "rank": 1
+    },
+    {
+      "id": "d0e87eba8f76f6c72f997c202ce5fba1559d8132b4d892e23132b1842e6e48b7",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89639,
+      "end": 91108,
+      "text": "The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where it was exhibited for nearly thirty years. Finally in accord with Pablo Picasso's wish to give the painting to the people of Spain as a gift, it was sent to Spain in 1981.\nDuring the Great Depression of the 1930s, through the years of World War II American art was characterized by Social Realism and American Scene Painting in the work of Grant Wood, Edward Hopper, Ben Shahn, Thomas Hart Benton, and several others. Nighthawks (1942) is a painting by Edward Hopper that portrays people sitting in a downtown diner late at night. It is not only Hopper's most famous painting, but one of the most recognizable in American art. It is currently in the collection of the Art Institute of Chicago. The scene was inspired by a diner (since demolished) in Greenwich Village, Hopper's home neighborhood in Manhattan. Hopper began painting it immediately after the attack on Pearl Harbor. After this event there was a large feeling of gloominess over the country, a feeling that is portrayed in the painting. The urban street is empty outside the diner, and inside none of the three patrons is apparently looking or talking to",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.42792022228240967,
+      "rank": 2
+    },
+    {
+      "id": "a85ac6dd0d2622441f46a9185046dfbaada4f3ec41545cb638ce953f0d826966",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 2932,
+      "end": 4555,
+      "text": "old, establishing them as the oldest known paintings in the world.[19][20]\nIn Paleolithic times, the representation of humans in cave paintings was rare. Mostly, animals were painted, not only animals that were used as food but also animals that represented strength like the rhinoceros or large Felidae, as in the Chauvet Cave. Signs like dots were sometimes drawn. Rare human representations include handprints and stencils, and figures depicting human–animal hybrids. The Chauvet Cave in the Ardèche Departments of France contains the most important preserved cave paintings of the Paleolithic era, painted around 31,000 BC.[21] The Altamira cave paintings in Spain were done 14,000 to 12,000 BC and depict bison, as well as other animals.[22] The hall of bulls in Lascaux, Dordogne, France, is one of the best known cave paintings and dates to about 15,000 to 10,000 BC.[23]\nIf there is meaning to the paintings, it remains unknown. The caves were not in an inhabited area, so they may have been used for seasonal rituals. The animals are accompanied by signs which suggest a possible magic use. Arrow-like symbols in Lascaux are sometimes interpreted as being used as calendars or almanacs, but the evidence remains inconclusive.[24] An important work of the Mesolithic era were the marching warriors, a rock painting at Cingle de la Mola, Castellón, Spain dated to about 7000 to 4000 BC. The technique used was probably spitting or blowing the pigments onto the rock. The paintings are quite naturalistic, though stylized. The figures are not three-dimensional, even though they overlap.[citation needed]\nThe earliest",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.42100560665130615,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "d45ba9aacbb14103b03c48a9a7723f50854ed62d16e328fdfe6870519f6cdfe0",
+  "seconds": 0.060913900029845536
+}

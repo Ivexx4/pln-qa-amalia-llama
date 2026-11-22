@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Quantos afluentes tem o Rio Mondego?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "tfidf",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7494e898f7e2558182ac5bc058a336b03f3544866d66dca7ec6daeb48fbf1a6d",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 26223,
+      "end": 27039,
+      "text": "day, for three days before Ash Wednesday. It was declared the 2001 \"Masterpieces of Oral Heritage and Intangible Heritage of Humanity\" by UNESCO.[72] Throughout the country, celebrations are held involving traditional rhythms and water parties. In Santa Cruz de la Sierra, on the east side of the country, tropical weather allows a Brazilian-type Carnival, with Comparsas dancing traditional songs in matching uniforms.[73]\nBrazil\n[edit]\nThe Carnival in Brazil (Portuguese: Carnaval) is a major part of Brazilian culture. The first expression of this festivity took place in Rio de Janeiro in 1641, with the préstitos, very similar to musical processions that were held on public streets when John IV of Portugal was crowned King.\nRio de Janeiro\n[edit]\nThe street carnival of Rio de Janeiro is designated by Guinness",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.07991805541523551,
+      "rank": 1
+    },
+    {
+      "id": "2e81a0e66f97f6cf17798f276fe44f7e0a287942877bbf78cc66278ed41e4f04",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 3706,
+      "end": 4009,
+      "text": "have just joined the Academy.\nIt all culminates in the Latada Parade, with the baptism on the banks of the Mondego and the Insignia Ceremony.\nPoster and programme of the Festa das Latas e Imposição de Insígnias, 10 to 16 November 1993.\nHistory and images: Associação Académica de Coimbra (academica.pt).",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.0672761496293203,
+      "rank": 2
+    },
+    {
+      "id": "38167a4cb27a3e49859345b33b9c4a424a63cde28eab433018c40000a501c0e6",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 17223,
+      "end": 17992,
+      "text": "other extreme, there are frosts south of the Tropic of Capricorn during the winter (June–August), and there is snow in the mountainous areas, such as Paraná, Rio Grande do Sul and Santa Catarina.[1] Temperatures in the cities of Belo Horizonte and Brasília are moderate (usually between 15 and 30 °C or 59 and 86 °F), despite their relatively low latitude, because of their elevation of approximately 1,000 meters (3,281 ft).[1] Rio de Janeiro, Recife, and Salvador on the coast have warm climates, with average temperatures ranging from 23 to 27 °C (73.4 to 80.6 °F), but enjoy constant trade winds.[1] The southern cities of Porto Alegre and Curitiba have a subtropical climate similar to that in parts of the United States and Europe, and temperatures can fall below",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.055074943161434506,
+      "rank": 3
+    },
+    {
+      "id": "2d5257d933e705488306d588e9c8e80bad2d56403863bbcce1083d0f872410f9",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 27865,
+      "end": 28643,
+      "text": "in Rio gather hundreds of thousands of participants. More than 440 blocos operate in Rio. Bandas are samba musical bands, also called \"street carnival bands\", usually formed within a single neighborhood or musical background. The Carnival industry chain amassed in 2012 almost US$1 billion in revenues.[75]\nRecife, Pernambuco\n[edit]\nRecife is marked by the parade of the largest carnival block in the world, the Galo da Madrugada. This parade happens on the first Saturday of Carnival (Zé Pereira's Saturday), passes through downtown Recife, and has as symbol a giant rooster that is positioned on the Duarte Coelho Bridge. In this block, there is a great variety of musical genres, but Frevo is the most common one; it is typical of both Recife and Olinda, and is considered an",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.05149091599037132,
+      "rank": 4
+    },
+    {
+      "id": "aa6fac312868886c4477adb5a40b2eebda6954e763dbad670c5782262470cb85",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 7943,
+      "end": 8790,
+      "text": "side, the largest tributaries are the Branco, Japurá, Jari, and Rio Negro.[1] The above-mentioned tributaries carry more water than the Mississippi (its discharge is less than one-tenth that of the Amazon).[1] The Amazon and some of its tributaries, called \"white\" rivers, bear rich sediments and hydrobiological elements.[1] The black-white and clear rivers—such as the Negro, Tapajós, and Xingu—have clear (greenish) or dark water with few nutrients and little sediment.[1]\nThe major river system in the Northeast is the Rio São Francisco, which flows 1,609 kilometers (1,000 mi) northeast from the south-central region.[1] Its basin covers 7.6% of the national territory.[1] Only 277 kilometers (172 mi) of the lower river are navigable for oceangoing ships.[1] The Paraná system covers 14.5% of the country.[1] The Paraná flows south among the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.0496754187829948,
+      "rank": 5
+    },
+    {
+      "id": "00ce8b76dfab155138c62900e48107fa85af360950c58972b5d52dec4a4add9c",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 27079,
+      "end": 27896,
+      "text": "November 2020.\n- ↑ \"Climate of Angra do Heroísmo, Azores\". weather-atlas.com. Retrieved 8 November 2020.\n- ↑ \"Climate of Funchal, Madeira\". weather-atlas.com. Retrieved 8 November 2020.\n- ↑ \"8 coisas que provavelmente não sabe sobre Portugal. Está mais urbano, tem mais floresta, mas a agricultura perdeu-se\" [8 things you probably don't know about Portugal. It is more urban, has more forest, but agriculture has declined].\n- ↑ \"35.8% da Europa\" [35.8% of Europe].\n- ↑ \"Propriedades das florestas\" [Forest ownership]. Retrieved 16 August 2017.\n- ↑ \"Occupação por arvores (pag 4/10)\" [Tree occupation (page 4/10)] (PDF). Archived from the original (PDF) on 25 November 2011. Retrieved 27 April 2026.\n- ↑ João Domingues da Almeida. \"Algumas novidades para a flora de Portugal continental\" [Some novelties for the flora",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.045260312689287256,
+      "rank": 6
+    },
+    {
+      "id": "7df959825cf503bb6761b54d2b8861833463a13790b5ad9e7ae8c9e9a3125b7f",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 0,
+      "end": 801,
+      "text": "With a diverse programme of activities, stunning landscapes and the iconic University of Coimbra as a backdrop, this vibrant city is a welcoming destination for all ages and interests, whatever the season.\nIn March and April, Coimbra blooms with the arrival of spring. The historic gardens, such as the Jardim Botânico, or Jardins da Quinta das Lágrimas, become perfect settings for peaceful walks, while the Mondego River invites you to enjoy outdoor activities. It is also during this season that the city experiences one of its most emblematic moments: the Queima das Fitas, in May. This student event, full of tradition and energy, celebrates Coimbra's connection to its University, filling the streets with joy, concerts and parades that reflect the city's young and dynamic soul.\nThe long summer",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.04051720381405509,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ae42f52dc8ca8f53c2f692c2f19cfac6037265b78a459cbdbdf2e090cb0398a5",
+  "seconds": 0.005217299913056195
+}

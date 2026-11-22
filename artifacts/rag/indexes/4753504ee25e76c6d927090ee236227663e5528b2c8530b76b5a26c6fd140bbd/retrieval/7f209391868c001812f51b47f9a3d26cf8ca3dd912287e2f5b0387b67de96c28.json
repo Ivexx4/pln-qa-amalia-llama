@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o país com maior taxa de sobrevivência ao cancro?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ac8b76bf9b2d6c1cd30759a0b6c024d6a6d206815f38ad3101b494f0e63f7fb4",
+      "document": "779e30791438fef106b419b40731bee03d34787fa96942c5eef1e15b8533c83d",
+      "section": 0,
+      "start": 0,
+      "end": 1567,
+      "text": "List of countries and dependencies by population (United Nations)\nAppearance\nThis is a list of countries and other inhabited territories of the world by estimated total population. It is based on estimates published by the United Nations in the 2024 revision of World Population Prospects. It presents population estimates from 1950 to the present.[2]\nList\n[edit]\nData are mid-year estimates from the United Nations and are for 2022 and 2023.[2]\nSee also\n[edit]\nWorld\n[edit]\nContinental\n[edit]\nTranscontinental\n[edit]\nSubregional\n[edit]\nOthers\n[edit]\nExplanatory notes\n[edit]\n- ↑ Refers to mainland China only. The UN source document states: \"For statistical purposes, the data for China do not include special administrative regions (SAR) of China (Hong Kong and Macau) and Taiwan.\"\n- ↑ Including Zanzibar.\n- ↑ Refers to Metropolitan France only.\n- ↑ Including the Canary Islands, Ceuta, and Melilla.\n- ↑ Including Crimea, the Donetsk People's Republic, the Luhansk People's Republic, and Sevastopol.\n- ↑ Including Christmas Island, the Cocos (Keeling) Islands, and Norfolk Island.\n- ↑ Listed as China, Taiwan Province of China.\n- ↑ Including Somaliland.\n- ↑ Refers to the European Netherlands only.\n- ↑ Including the Azores and Madeira.\n- ↑ Listed as China, Hong Kong SAR.\n- ↑ Excluding Kosovo.\n- ↑ Including Åland.\n- ↑ Including Svalbard and Jan Mayen.\n- ↑ Including East Jerusalem.\n- ↑ Including Abkhazia and South Ossetia.\n- ↑ Including Transnistria.\n- ↑ Listed as Kosovo (under UNSC res. 1244).\n- ↑ Including Northern Cyprus.\n- ↑ Listed as China, Macao SAR.\n- ↑",
+      "title": "Countries by population: United Nations",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-wiki",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "title": "Countries by population: United Nations",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population_(United_Nations)",
+          "retrieved_at": "2026-11-21T11:50:39.048424+00:00",
+          "raw_sha256": "bed7ac1ff095cd71732d5341a474b66e58c7ea3c6e0dabfc5db832ac0984b8c4"
+        }
+      ],
+      "score": 0.4807814359664917,
+      "rank": 1
+    },
+    {
+      "id": "81f6121a79e3ca1250c6f4af826aaef603021da87a68c60f2f6039570e993bfe",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 93771,
+      "end": 95266,
+      "text": "since the early 2000s (around the accession to Euro) and was hit hard by the effects of the Great Recession: public debt (historically below or in average to that of Europe[168] and Germany[184]) shot up from 68% of GDP in 2007 to 126% in 2012,[185] which was one of the factors that led to a 78-billion-euro IMF/EU-monitored bailout from 2011 to 2014. Economic growth has resumed in the mid-2010s.\nSome indicators can be provided to illustrate the major socio-economic development Portugal endured in the Third Republic. Portuguese GDP per capita was at 54% of the average of Northern and Central European countries in 1975[186] (up from 38% in 1960,[175] owing to the remarkable growth in the 1960s and early 1970s) more or less the same level it was 10 years later (owing to the crisis), from when it rose from 55% in 1985[187] to a virtually unprecedented 70% in 2000.[183][169] In 1970, there were 94 physicians by 100,000 inhabitants, while in 1990 there were 281, and in 2011 there were 405.[188][168] In 1970, infant mortality rate in Portugal was 55.5 per 1,000 live births (in France it was 18.2).[189] Infant mortality rate declined to 10.9 in 1990 and 2.5 in 2010 (by which time, it was one of lowest in the world).[189] In 1970, only 37% of deliveries were held in official health facilities, while by 1985 such number had risen to 96% and by 2000 it was close to 100%.[190][168][172] According to a political analyst, \"almost all health data transport Portugal from the Third World",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4584094285964966,
+      "rank": 2
+    },
+    {
+      "id": "737c7fc687ab8d33bd816dbf70b737600cc35d8e1d46881a04d1106d84358609",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 95077,
+      "end": 96597,
+      "text": "while by 1985 such number had risen to 96% and by 2000 it was close to 100%.[190][168][172] According to a political analyst, \"almost all health data transport Portugal from the Third World to the First in two decades\".[168] In 1970, only 3.8% of teenagers were enrolled in high school; such number rose to 28% in 1990, 59% in 2000 and 71% in 2010.[191] The illiteracy rate was 26% in 1970 (by comparison, in Spain it was 9%s[168]) and declined to 11% in 1990 and 5% in 2010.[192] In housing, major improvements happened: in 1970 only 47% of households had piped water supply and 68% had access to electricity.[168] Historical data shows that in 1991, 86% of households had piped water supply and 98% had access to electricity.[168]\nBy 2021, Portugal had the 4th lowest GDP per capita (PPP) of the eurozone.[193]\nKristin\n[edit]\nIn January 2026, Storm Kristin made landfall as an extremely powerful extratropical cyclone and caused a catastrophic impact. Approximately 205,000 houses in Portugal were damaged by Kristin.[194] Monetary losses due to the cyclone are estimated to be more than €6 billion in Portugal, which is more than 1.6% of the country's GDP.[195] The district of Leiria experienced estimated losses of approximately €5 billion, equivalent to approximately 65% of Leiria's regional GDP.[196][197]\nHistorical population\n[edit]\n| Historical population |  |  |\n|---|---|---|\n| Year | Pop. | ±% p.a. |\n|---|---|---|\n| 1849 | 3,411,454 | — |\n| 1864 | 4,188,419 | +1.38% |\n| 1878 | 4,550,699 | +0.59% |\n| 1890",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.44241034984588623,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "2e850a3cfffcf80a40859a9fb690658cf8dbe3218476eb5b47ceef1767ac4766",
+  "seconds": 0.04812419996596873
+}

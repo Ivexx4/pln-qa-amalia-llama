@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Em Filosofia o que seria Transubstanciação?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e36f08aa9a152eac8993775fc43ef948711a040268984a7ebd6e16fa3805ad7d",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 36716,
+      "end": 39943,
+      "text": "put into them,” then we cannot have a priori knowledge about things whose existence and nature are entirely independent of the human mind, which Kant calls things in themselves (Bxviii). In his words: “[F]rom this deduction of our faculty of cognizing a priori […] there emerges a very strange result […], namely that with this faculty we can never get beyond the boundaries of possible experience, […and] that such cognition reaches appearances only, leaving the thing in itself as something actual for itself but uncognized by us” (Bxix–xx). That is, Kant’s constructivist foundation for scientific knowledge restricts science to the realm of appearances and implies that transcendent metaphysics – i.e., a priori knowledge of things in themselves that transcend possible human experience – is impossible. In the Critique Kant thus rejects the insight into an intelligible world that he defended in the Inaugural Dissertation, and he now claims that rejecting knowledge about things in themselves is necessary for reconciling science with traditional morality and religion. This is because he claims that belief in God, freedom, and immortality have a strictly moral basis, and yet adopting these beliefs on moral grounds would be unjustified if we could know that they were false. “Thus,” Kant says, “I had to deny knowledge in order to make room for faith” (Bxxx). Restricting knowledge to appearances and relegating God and the soul to an unknowable realm of things in themselves guarantees that it is impossible to disprove claims about God and the freedom or immortality of the soul, which moral arguments may therefore justify us in believing. Moreover, the determinism of modern science no longer threatens the freedom required by traditional morality, because science and therefore determinism apply only to appearances, and there is room for freedom in the realm of things in themselves, where the self or soul is located. We cannot know (theoretically) that we are free, because we cannot know anything about things in themselves. But there are especially strong moral grounds for the belief in human freedom, which acts as “the keystone” supporting other morally grounded beliefs (5:3–4). In this way, Kant replaces transcendent metaphysics with a new practical science that he calls the metaphysics of morals. It thus turns out that two kinds of metaphysics are possible: the metaphysics of experience (or nature) and the metaphysics of morals, both of which depend on Kant’s Copernican revolution in philosophy.\n3. Transcendental idealism\nPerhaps the central and most controversial thesis of the Critique of Pure Reason is that human beings experience only appearances, not things in themselves; and that space and time are only subjective forms of human intuition that would not subsist in themselves if one were to abstract from all subjective conditions of human intuition. Kant calls this thesis transcendental idealism.[7] One of his best summaries of it is arguably the following:\nWe have therefore wanted to say that all our intuition is nothing but\nthe representation of appearance; that the things that we intuit are\nnot in themselves what we intuit them to be, nor are their relations\nso constituted in",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4803662896156311,
+      "rank": 1
+    },
+    {
+      "id": "ea2ff4b18c792e0016e9addf9890596cb9cd035618a2e44b0df2bdb7fd3a27ee",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 50760,
+      "end": 54012,
+      "text": "theory. Instead, it interprets transcendental idealism as a fundamentally epistemological theory that distinguishes between two standpoints on the objects of experience: the human standpoint, from which objects are viewed relative to epistemic conditions that are peculiar to human cognitive faculties (namely, the a priori forms of our sensible intuition); and the standpoint of an intuitive intellect, from which the same objects could be known in themselves and independently of any epistemic conditions (Allison 2004). Human beings cannot really take up the latter standpoint but can form only an empty concept of things as they exist in themselves by abstracting from all the content of our experience and leaving only the purely formal thought of an object in general. So transcendental idealism, on this interpretation, is essentially the thesis that we are limited to the human standpoint, and the concept of a thing in itself plays the role of enabling us to chart the boundaries of the human standpoint by stepping beyond them in abstract (but empty) thought.\nOne criticism of this epistemological version of the two-aspects theory is that it avoids the objections to other interpretations by attributing to Kant a more limited project than the text of the Critique warrants. There are passages that support this reading.[12] But there are also many passages in both editions of the Critique in which Kant describes appearances as representations in the mind and in which his distinction between appearances and things in themselves is given not only epistemological but metaphysical significance.[13] It is unclear whether all of these texts admit of a single, consistent interpretation.\n4. The transcendental deduction\nThe transcendental deduction is the central argument of the Critique of Pure Reason and one of the most complex and difficult texts in the history of philosophy. Given its complexity, there are naturally many different ways of interpreting the deduction.[14] This brief overview provides one perspective on some of its main ideas.\nThe transcendental deduction occurs in the part of the Critique called the Analytic of Concepts, which deals with the a priori concepts that, on Kant’s view, our understanding uses to construct experience together with the a priori forms of our sensible intuition (space and time), which he discussed in the Transcendental Aesthetic. Kant calls these a priori concepts “categories,” and he argues elsewhere (in the so-called metaphysical deduction) that they include such concepts as substance and cause. The goal of the transcendental deduction is to show that we have a priori concepts or categories that are objectively valid, or that apply necessarily to all objects in the world that we experience. To show this, Kant argues that the categories are necessary conditions of experience, or that we could not have experience without the categories. In Kant’s words:\n[T]he objective validity of the categories, as a priori concepts,\nrests on the fact that through them alone is experience possible (as\nfar as the form of thinking is concerned). For they then are related\nnecessarily and a priori to objects of experience, since only by means\nof them can any object of experience be thought",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4665893316268921,
+      "rank": 2
+    },
+    {
+      "id": "e68e3d56c2605f6bd5cb69936c22f7e8cf7b01ad53e3139d5001120072b94938",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 39557,
+      "end": 42792,
+      "text": "from all subjective conditions of human intuition. Kant calls this thesis transcendental idealism.[7] One of his best summaries of it is arguably the following:\nWe have therefore wanted to say that all our intuition is nothing but\nthe representation of appearance; that the things that we intuit are\nnot in themselves what we intuit them to be, nor are their relations\nso constituted in themselves as they appear to us; and that if we\nremove our own subject or even only the subjective constitution of the\nsenses in general, then all constitution, all relations of objects in\nspace and time, indeed space and time themselves would disappear, and\nas appearances they cannot exist in themselves, but only in us. What\nmay be the case with objects in themselves and abstracted from all\nthis receptivity of our sensibility remains entirely unknown to us. We\nare acquainted with nothing except our way of perceiving them, which\nis peculiar to us, and which therefore does not necessarily pertain to\nevery being, though to be sure it pertains to every human being. We\nare concerned solely with this. Space and time are its pure forms,\nsensation in general its matter. We can cognize only the former a\npriori, i.e., prior to all actual perception, and they are therefore\ncalled pure intuition; the latter, however, is that in our cognition\nthat is responsible for its being called a posteriori cognition, i.e.,\nempirical intuition. The former adheres to our sensibility absolutely\nnecessarily, whatever sort of sensations we may have; the latter can\nbe very different.\n(A42/B59–60)[8]\nKant introduces transcendental idealism in the part of the Critique called the Transcendental Aesthetic, and scholars generally agree that for Kant transcendental idealism encompasses at least the following claims:\n- In some sense, human beings experience only appearances, not things in themselves.\n- Space and time are not things in themselves, or determinations of things in themselves that would remain if one abstracted from all subjective conditions of human intuition. [Kant labels this conclusion a) at A26/B42 and again at A32–33/B49. It is at least a crucial part of what he means by calling space and time transcendentally ideal (A28/B44, A35–36/B52)].\n- Space and time are nothing other than the subjective forms of human sensible intuition. [Kant labels this conclusion b) at A26/B42 and again at A33/B49–50].\n- Space and time are empirically real, which means that “everything that can come before us externally as an object” is in both space and time, and that our internal intuitions of ourselves are in time (A28/B44, A34–35/B51–51).\nBut scholars disagree widely on how to interpret these claims, and there is no such thing as the standard interpretation of Kant’s transcendental idealism. Two general types of interpretation have been especially influential, however. This section provides an overview of these two interpretations, although it should be emphasized that much important scholarship on transcendental idealism does not fall neatly into either of these two camps.\n3.1 The two-objects interpretation\nThe two-objects reading is the traditional interpretation of Kant’s transcendental idealism. It goes back to the earliest review",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4655134677886963,
+      "rank": 3
+    },
+    {
+      "id": "cbe3f9ba0e6c7a62626f4826909208bc97742350859f577bcfa8aa48f50894f4",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 5775,
+      "end": 9114,
+      "text": "Philosophy of Metaphysics Combined with Geometry, of Which Sample I Contains the Physical Monadology (1756), in hopes of succeeding Knutzen as associate professor of logic and metaphysics, though Kant failed to secure this position. Both the New Elucidation, which was Kant’s first work concerned mainly with metaphysics, and the Physical Monadology further develop the position on the interaction of finite substances that he first outlined in Living Forces. Both works depart from Leibniz-Wolffian views, though not radically. The New Elucidation in particular shows the influence of Christian August Crusius (1715–1775), a German critic of Wolff.[3]\nAs an unsalaried lecturer at the Albertina Kant was paid directly by the students who attended his lectures, so he needed to teach an enormous amount and to attract many students in order to earn a living. Kant held this position from 1755 to 1770, during which period he would lecture an average of twenty hours per week on logic, metaphysics, and ethics, as well as mathematics, physics, and physical geography. In his lectures Kant used textbooks by Wolffian authors such as Alexander Gottlieb Baumgarten (1714–1762) and Georg Friedrich Meier (1718–1777), but he followed them loosely and used them to structure his own reflections, which drew on a wide range of ideas of contemporary interest. These ideas often stemmed from British sentimentalist philosophers such as David Hume (1711–1776) and Francis Hutcheson (1694–1747), some of whose texts were translated into German in the mid-1750s; and from the Swiss philosopher Jean-Jacques Rousseau (1712–1778), who published a flurry of works in the early 1760s. From early in his career Kant was a popular and successful lecturer. He also quickly developed a local reputation as a promising young intellectual and cut a dashing figure in Königsberg society.\nAfter several years of relative quiet, Kant unleashed another burst of publications in 1762–1764, including five philosophical works. The False Subtlety of the Four Syllogistic Figures (1762) rehearses criticisms of Aristotelian logic that were developed by other German philosophers. The Only Possible Argument in Support of a Demonstration of the Existence of God (1762–3) is a major book in which Kant drew on his earlier work in Universal History and New Elucidation to develop an original argument for God’s existence as a condition of the internal possibility of all things, while criticizing other arguments for God’s existence. The book attracted several positive and some negative reviews. In 1762 Kant also submitted an essay entitled Inquiry Concerning the Distinctness of the Principles of Natural Theology and Morality to a prize competition by the Prussian Royal Academy, though Kant’s submission took second prize to Moses Mendelssohn’s winning essay (and was published with it in 1764). Kant’s Prize Essay, as it is known, departs more significantly from Leibniz-Wolffian views than his earlier work and also contains his first extended discussion of moral philosophy in print. The Prize Essay draws on British sources to criticize German rationalism in two respects: first, drawing on Newton, Kant distinguishes between the methods of mathematics and philosophy; and second, drawing on Hutcheson, he claims that “an unanalysable feeling of the good” supplies",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4648429751396179,
+      "rank": 4
+    },
+    {
+      "id": "677ec22761bbcc828d42a7050a242aef38beb6f0feb5ff471e579ec223fa2684",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 45075,
+      "end": 48186,
+      "text": "present. It has neither ontological consistency nor a nature of its own. Healing offers a demonstration of this: diseases disappear without being transported elsewhere, which proves that they were not substances but deficiencies of a substance, the healthy body. In the same way, the vices of the soul vanish when it recovers its natural health.[142]\nFrom this follows the convertibility of Being and Goodness (bonum et ens convertuntur): every being, insofar as it exists, is good; evil can therefore signify only an absence of good, a damaging privation. It is \"neither an existent nor a good\": it is other. What is sought in wrongdoing is not evil itself but the pleasure or power one believes to find there: an apparent good.[143]\nMalum poenae and malum culpae\n[edit]\nThe fundamental distinction of the De malo is that between:\n- evil of punishment (malum poenae): evil that is suffered — physical or psychological pain — which affects the creature from without;\n- evil of fault (malum culpae): evil that is caused — sin — which engages freedom and for which responsibility falls upon the agent alone.\nIt is this second distinction that allows Thomas to exonerate divine responsibility for the production of moral evil. As Jean-Yves Lacoste notes, Thomas holds that God \"judged it better to draw good from evil than to allow no evil to exist\", and that in order to clear God of responsibility for the malum culpae, \"man will be granted the privilege of being the first cause\".[144]\nEvil and the perfection of the universe\n[edit]\nThomas justifies the presence of evil in creation by the necessary diversity of degrees of being that constitutes the perfection of the universe: the latter requires beings capable of deficiency so that every degree of being may be represented. This justification is, however, strictly accidental: evil contributes to the universal order only by reason of the good conjoined to it, not in itself.[145] Without this qualification, a relative positivity of evil would be conceded, which Thomas refuses.\nNature of the Trinity\n[edit]\nThomas argued that God, while perfectly united, also is perfectly described by Three Interrelated Persons. These three persons (Father, Son, and Holy Spirit) are constituted by their relations within the essence of God. Thomas wrote that the term \"Trinity\" \"does not mean the relations themselves of the Persons, but rather the number of persons related to each other; and hence it is that the word in itself does not express regard to another.\"[146] The Father generates the Son (or the Word) by the relation of self-awareness. This eternal generation then produces an eternal Spirit \"who enjoys the divine nature as the Love of God, the Love of the Father for the Word.\"\nThis Trinity exists independently from the world. It transcends the created world, but the Trinity also decided to give grace to human beings. This takes place through the Incarnation of the Word in the person of Jesus Christ and through the indwelling of the Holy Spirit within those who have experienced salvation by God; according to Aidan Nichols.[147]\nPrima causa (first",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4615819454193115,
+      "rank": 5
+    },
+    {
+      "id": "ef18d6223d9626ddce8b0c90c4248c49c40f143162be555dbdb7658ef7a3b3b9",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 3220,
+      "end": 6571,
+      "text": "learning as transmitted by the ancient writers\", and \"the study of the fundamental nature of knowledge, reality, and existence, and the basic limits of human understanding\".[5]\nBefore the modern age, the term philosophy was used in a wide sense. It included most forms of rational inquiry, such as the individual sciences, as its subdisciplines.[6] For instance, natural philosophy was a major branch of philosophy.[7] This branch of philosophy encompassed a wide range of fields, including disciplines like physics, chemistry, and biology.[8] An example of this usage is the 1687 book Philosophiæ Naturalis Principia Mathematica by Isaac Newton. This book referred to natural philosophy in its title, but it is today considered a book of physics.[9]\nThe meaning of philosophy changed toward the end of the modern period when it acquired the narrower meaning common today. In this new sense, the term is mainly associated with disciplines like metaphysics, epistemology, and ethics. Among other topics, it covers the rational study of reality, knowledge, and values. It is distinguished from other disciplines of rational inquiry such as the empirical sciences and mathematics.[10]\nConceptions of philosophy\nGeneral conception\nThe practice of philosophy is characterized by several general features: it is a form of rational inquiry, it aims to be systematic, and it tends to critically reflect on its own methods and presuppositions.[11] It requires thinking attentively, long and carefully, about the provocative, vexing, and enduring problems central to the human condition.[12]\nThe philosophical pursuit of wisdom involves asking general and fundamental questions. It often does not result in straightforward answers but may help a person to better understand the topic, examine their life, dispel confusion, and overcome prejudices and self-deceptive ideas associated with common sense.[13] For example, Socrates stated that \"the unexamined life is not worth living\" to highlight the role of philosophical inquiry in understanding one's own existence.[14][15] According to Bertrand Russell,[16]\nthe man who has no tincture of philosophy goes through life imprisoned in the prejudices derived from common sense, from the habitual beliefs of his age or his nation, and from convictions which have grown up in his mind without the cooperation or consent of his deliberate reason.\nAcademic definitions\nAttempts to provide more precise definitions of philosophy are controversial[17] and are studied in metaphilosophy.[18] Some approaches argue that there is a set of essential features shared by all parts of philosophy. Others see only weaker family resemblances or contend that it is merely an empty blanket term.[19] Precise definitions are often only accepted by theorists belonging to a certain philosophical movement and are revisionist according to Søren Overgaard et al. in that many presumed parts of philosophy would not deserve the title \"philosophy\" if they were true.[20]\nSome definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole or as the attempt to answer the big questions.[21] Such an approach is pursued by Immanuel Kant, who holds that the task of philosophy is united by four questions: \"What can I",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4612550139427185,
+      "rank": 6
+    },
+    {
+      "id": "6a78a7ee52f6c61d27182112868d1a026360617c33cb2eb73d600b87985b0d19",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 22978,
+      "end": 26286,
+      "text": "of one’s reason in all matters” (8:36).\nThe problem is that to some it seemed unclear whether progress would in fact ensue if reason enjoyed full sovereignty over traditional authorities; or whether unaided reasoning would instead lead straight to materialism, fatalism, atheism, skepticism (Bxxxiv), or even libertinism and authoritarianism (8:146). The Enlightenment commitment to the sovereignty of reason was tied to the expectation that it would not lead to any of these consequences but instead would support certain key beliefs that tradition had always sanctioned. Crucially, these included belief in God, the soul, freedom, and the compatibility of science with morality and religion. Although a few intellectuals rejected some or all of these beliefs, the general spirit of the Enlightenment was not so radical, especially in German-speaking parts of Europe. The Enlightenment was about replacing traditional authorities with the authority of individual human reason, but it was not about overturning traditional moral and religious beliefs.\nYet the original inspiration for the Enlightenment was the new physics, which was mechanistic. If nature is entirely governed by mechanistic, causal laws, then it may seem that there is no room for freedom, a soul, or anything but matter in motion. This threatened the traditional view that morality requires freedom. We must be free in order to choose what is right over what is wrong, because otherwise we cannot be held responsible. It also threatened the traditional religious belief in a soul that can survive death or be resurrected in an afterlife. So modern science, the pride of the Enlightenment, the source of its optimism about the powers of human reason, threatened to undermine traditional moral and religious beliefs that free rational thought was expected to support. This was the main intellectual crisis of the Enlightenment.\nThe Critique of Pure Reason is Kant’s response to this crisis. Its main topic is metaphysics because, for Kant, metaphysics is the domain of reason – it is “the inventory of all we possess through pure reason, ordered systematically” (Axx) – and the authority of reason was in question. Kant’s main goal is to show that a critique of reason by reason itself, unaided and unrestrained by traditional authorities, establishes a secure and consistent basis for both Newtonian science and traditional morality and religion. In other words, free rational inquiry adequately supports all of these essential human interests and shows them to be mutually consistent. So reason deserves the sovereignty attributed to it by the Enlightenment.\n2.2 Kant’s Copernican revolution in philosophy\nTo see how Kant attempts to achieve this goal in the Critique, it helps to reflect on his grounds for rejecting the Platonism of the Inaugural Dissertation. The Inaugural Dissertation also tries to reconcile Newtonian science with traditional morality and religion in a way, but its strategy is different from that of the Critique. According to the Inaugural Dissertation, Newtonian science is true of the sensible world, to which sensibility gives us access; and the understanding grasps principles of divine and moral perfection in a distinct intelligible world, which are paradigms for measuring everything in the sensible world.",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.45903825759887695,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "add9dc35fe4ef66bbb12f3b33bf744c347aa5d0004fce4ac52345aa334d3c06b",
+  "seconds": 0.058522399980574846
+}

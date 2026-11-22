@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano foi fundada a Universidade de Coimbra?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "51b7f2be8b99f4d8b180080863a49f97b5b25717dbb8ebc17cf243cbd3668945",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 9186,
+      "end": 10076,
+      "text": "- ↑ Moniz, Gonçalo Canto (2008). \"The Portuguese \"May 68\": Politics, Education and Architecture\". European Journal of American Studies. 3 (2). doi:10.4000/ejas.7253. hdl:10316/101290. Retrieved 2016-11-17.\n- ↑ Portal Região Centro (Portuguese) Archived April 5, 2005, at the Wayback Machine\n- ↑ A direita radical na Universidade de Coimbra (1945-1974) Archived March 3, 2009, at the Wayback Machine, MARCHI, Riccardo. A direita radical na Universidade de Coimbra (1945-1974). Anál. Social, jul. 2008, no.188, p.551-576. ISSN 0003-2573.\n- ↑ \"Alameda da Universidade cheia em benção das fitas em Lisboa\". SIC Notícias (in Portuguese). 2023-05-20. Retrieved 2023-05-26.\n- ↑ \"Semana Académica de Lisboa - Lisboa | Guia para visitar em 2023 - oGuia\". www.guiadacidade.pt (in Portuguese). Retrieved 2023-05-26.\n- ↑ \"Cortejo académico em Lisboa\" (in European Portuguese). Retrieved 2023-05-26.\n- ↑",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.029206349206349208,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "d6cbc54c4d713ebeaddb037f611d83d4182c82ff781f22fda0a796520c6331fc",
+  "seconds": 0.07810499996412545
+}

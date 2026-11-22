@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual a importância da Associação Académica de Coimbra para a vida estudantil?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "hybrid",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "833f4c720d25d2c14228aeb8ac0f24c4142b2961aff779ec9cc0a94574bfa512",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 1632,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy, Economics, Psychology and Education Sciences and Sports Sciences and Physical Education. During this period, a series of concerts and performances are held, turning Coimbra in a lively and vibrant city. It also includes a parade of the university students, sport activities, gala ball, and many other public events and traditions, such as the historical nighttime student fado serenade (Serenata Monumental) which happens in the",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.03200204813108039,
+      "rank": 1
+    },
+    {
+      "id": "83f96ed18dbe1f7c9701bbc5b4214553baadbba14547b28384c309c23dc629d8",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 9857,
+      "end": 11208,
+      "text": "\"Semana Académica de Lisboa - Lisboa | Guia para visitar em 2023 - oGuia\". www.guiadacidade.pt (in Portuguese). Retrieved 2023-05-26.\n- ↑ \"Cortejo académico em Lisboa\" (in European Portuguese). Retrieved 2023-05-26.\n- ↑ \"Primeira edição da Queima das Fitas de Lisboa começa quarta-feira em Carcavelos\". www.dn.pt (in European Portuguese). 2019-05-14. Retrieved 2023-05-26.\n- ↑ \"Assassinos de Marlon usavam coletes à prova de bala\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Morte de Marlon em festa académica no Porto sem culpados\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Mãe de Marlon Correia assinala dez anos da morte do filho: \"Mais um ano sem respostas\"\". www.jn.pt. Retrieved 2023-05-26.\nExternal links\n[edit]\n- (in Portuguese) About Queima das Fitas, from Associação Académica de Coimbra's webpage.\n- Universidade de Coimbra\n- (in Portuguese) Associação Académica de Coimbra\n- (in Portuguese) Coimbra's Municipality\n- (in Portuguese) Rádio Universidade de Coimbra (radio channel)\n- (in Portuguese) Queima das Fitas history\n- (in Portuguese) FAP - Federação Académica do Porto\n- (in Portuguese) Queima das Fitas do Porto - FAP\n- (in Portuguese) Informação sobre todas as semanas académicas de Portugal\n- (in English) Pictures and opinions about Queima das Fitas (Coimbra) - travelblog.org",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.031544957774465976,
+      "rank": 2
+    },
+    {
+      "id": "6f7d8623ae33ecf74e6076d03c6557334c6709326e0a9d298d12e3a658642bcf",
+      "document": "1dbfcc1a5b4fe2048125f0af34d905165fb1b64872ab831dab89033f91adfc7c",
+      "section": 0,
+      "start": 2554,
+      "end": 4009,
+      "text": "the bridge that, “to last longer, besides iron and cement, was named Salazar”.\n1969\nThe silence and the return\nBecause of the politics of the time, the Insignia Ceremony parade took on the satirical shape already present in the Queima das Fitas parades. Always under the watchful eye of the PIDE, freshmen became the “placard bearers” for jokes and references aimed at the regime. These Latadas lasted until 1969, when they were interrupted by the Academic Mourning.\nIn 1981 the Students' Union organised the “Freshman Welcome Week”. It ran without any special event and met a mixed reception: many students, still familiar with the format of earlier decades, sharply criticised the new model and, carried by the revival of the Praxe, called for the old festivities. That is how the Festa das Latas e Imposição de Insígnias was born.\nProgramme of the Freshman Welcome, Coimbra, 5 to 9 January 1984, organised by the AAC.\nToday\nThe festival that welcomes you in\nToday the Latada is the festival that welcomes the freshmen of the University of Coimbra. For a week, sports events, cultural happenings and concert nights celebrate the arrival of those who have just joined the Academy.\nIt all culminates in the Latada Parade, with the baptism on the banks of the Mondego and the Insignia Ceremony.\nPoster and programme of the Festa das Latas e Imposição de Insígnias, 10 to 16 November 1993.\nHistory and images: Associação Académica de Coimbra (academica.pt).",
+      "title": "Festa das Latas: About the festival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-latas-history",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://festadaslatas.pt/en/sobre",
+          "title": "Festa das Latas: About the festival",
+          "language": "en",
+          "author": "Festa das Latas",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://festadaslatas.pt/en/sobre",
+          "retrieved_at": "2026-11-21T11:54:52.782698+00:00",
+          "raw_sha256": "9626895d4519f99bc1b7d9a0267a3edc92647fe171f36338f0c60691878fd698"
+        }
+      ],
+      "score": 0.030776515151515152,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1b7e4ac1136e7eeeebb4dbfa28bb37ba7c648753c48e1c96d374dd9c503e9619",
+  "seconds": 0.022931199986487627
+}

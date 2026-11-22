@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quem foi responsável pela construção do Palácio da Pena em Sintra?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "bd5b8248cb39c9aadb85016ed726d28840a6124084423ce37f9e7b3d53f8b32c",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 34988,
+      "end": 35827,
+      "text": "sela and O Leal Conselheiro both by King Edward of Portugal[77][78][79] and the Portuguese translations of Cicero's De Oficiis and Seneca's De Beneficiis by the well traveled Prince Peter of Coimbra, as well as his magnum opus Tratado da Vertuosa Benfeytoria.[80] In an effort of solidification and centralization of royal power the monarchs of this dynasty also ordered the compilation, organization and publication of the first three compilations of laws in Portugal: the Ordenações d'el Rei D. Duarte,[81] which was never enforced; the Ordenações Afonsinas, whose application and enforcement was not uniform across the realm; and the Ordenações Manuelinas, which took advantage of the printing press to reach every corner of the kingdom. The Avis Dynasty also sponsored works of architecture like the Mosteiro da Batalha (literally, the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.36635637283325195,
+      "rank": 1
+    },
+    {
+      "id": "36bbe7e8a146682680c9b9dc97352545e8a02d194a03ec19e58e4fc271e3ccaf",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2322,
+      "end": 3161,
+      "text": "the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.35977858304977417,
+      "rank": 2
+    },
+    {
+      "id": "5d50f36ca47a5f89dbfc46f9d64858ccf5b4782e9bc65e9e9eb2939c5f336f01",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 72324,
+      "end": 73137,
+      "text": "as a unique opportunity to achieve a number of goals: putting an end to the twin threats of a Spanish invasion of Portugal and of foreign occupation of the African colonies and, at the internal level, creating a national consensus around the regime and even around the party.[131] These domestic objectives were not met, since participation in the conflict was not the subject of a national consensus and since it did not therefore serve to mobilise the population. Quite the opposite occurred: existing lines of political and ideological fracture were deepened by Portugal's intervention in the First World War.[132] The lack of consensus around Portugal's intervention in turn made possible the appearance of two dictatorships, led by General Pimenta de Castro (January–May 1915) and Sidónio Pais (December 1917",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.3572680950164795,
+      "rank": 3
+    },
+    {
+      "id": "a4cb681a8ffbf42eaee4a323266017f3520e9a8a19a5530352205a4262c70de5",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 74017,
+      "end": 74830,
+      "text": "function to the leader. The state carved out an economically interventionist role for itself while, at the same time, repressing working-class movements and leftist republicans. Sidónio Pais also attempted to restore public order and to overcome some of the rifts of the recent past, making the republic more acceptable to monarchists and Catholics.\nPolitical instability\n[edit]\nThe vacuum of power created by Sidónio Pais's murder[140] on 14 December 1918 led the country to a brief civil war. The monarchy's restoration was proclaimed in the north of Portugal (known as the Monarchy of the North) on 19 January 1919, and four days later a monarchist insurrection broke out in Lisbon. A republican coalition government, led by José Relvas, coordinated the struggle against the monarchists by loyal army units and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.3509775400161743,
+      "rank": 4
+    },
+    {
+      "id": "e4c6773f81982c6de5854384ebfe7a55b5f2973b960b7c3dc0a671895e0f7314",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 13366,
+      "end": 14174,
+      "text": "The Romans intensely exploited the Aljustrel (Vipasca) and Santo Domingo mines in the Iberian Pyrite Belt which extends to Seville.[39]\nWhile the south of what is now Portugal was relatively easily occupied by the Romans, the conquest of the north was achieved only with difficulty due to resistance from Serra da Estrela by Celts and Lusitanians led by Viriatus, who managed to resist Roman expansion for years.[38] Viriatus, a shepherd from Serra da Estrela who was expert in guerrilla tactics, waged relentless war against the Romans, defeating several successive Roman generals, until he was assassinated in 140 BC by traitors bought by the Romans. Viriatus has long been hailed as the first truly heroic figure in proto-Portuguese history. Nonetheless, he was responsible for raids into the more settled",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.3503481149673462,
+      "rank": 5
+    },
+    {
+      "id": "ddcbb2a2d7bdf3d5ed2c9a6ec37cfcf8b083079c8bcc449980ec9da0902d15c9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 35828,
+      "end": 36639,
+      "text": "Monastery of the Battle) and led to the creation of the manueline style of architecture in the 16th century.\nNaval exploration and Portuguese Empire (15th–16th centuries)\n[edit]\nDuring the 15th and 16th centuries, Portugal became a leading European power that ranked with England, France and Spain in terms of economic, political and cultural influence. Though not dominant in European affairs, Portugal did have an extensive colonial trading empire throughout the world backed by a powerful thalassocracy. Portugal was a pioneer in, and major beneficiary of, the Atlantic slave trade, leading to nearly four centuries of Slavery in Portugal.\nThe beginnings of the Portuguese Empire can be traced to 25 July 1415, when the Portuguese Armada set sail for the rich Islamic trading center of Ceuta in North Africa.",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.34956109523773193,
+      "rank": 6
+    },
+    {
+      "id": "07e83289c4b7c7b0ddea5fa2bca1bf9c730a8a819f620dca40ab5b57fbc4b7cf",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2957,
+      "end": 3748,
+      "text": "which evolved into real tennis, and became notable as the first person to construct indoor tennis courts in the modern style. Louis was unhappy with playing tennis outdoors and accordingly had indoor, enclosed courts made in Paris \"around the end of the 13th century\".[12] In due course this design spread across royal palaces all over Europe.[12] In June 1316 at Vincennes, Val-de-Marne, and following a particularly exhausting game, Louis drank a large quantity of cooled wine and subsequently died of either pneumonia or pleurisy, although there was also suspicion of poisoning.[13] Because of the contemporary accounts of his death, Louis X is history's first tennis player known by name.[13] Another of the early enthusiasts of the game was King Charles V of France, who had a court set",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.3491264581680298,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "4ca122538c656e3de7344a922cdf315c2a4dbc3e2b9366d655bc4039c14bd570",
+  "seconds": 0.08740929991472512
+}

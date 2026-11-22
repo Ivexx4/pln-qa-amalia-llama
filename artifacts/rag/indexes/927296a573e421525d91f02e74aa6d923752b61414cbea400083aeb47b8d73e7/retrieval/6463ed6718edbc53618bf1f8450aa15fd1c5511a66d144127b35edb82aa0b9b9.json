@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano foi fundada a Universidade de Coimbra?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b9c05dd16ec39bd28611f03b71c86e34753bb7fb796785a59426ac14bbd763a4",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 3219,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating the end of graduation courses, symbolized by the ritual burning of the ribbons representing each faculty of the University of Coimbra (UC), it takes place at the second semester (starts on the first Friday of May at 00:00), being among the biggest student festivities in Europe. It lasts for eight days, one for each of UC's faculties: Humanities, Law, Medicine, Sciences and Technology, Pharmacy, Economics, Psychology and Education Sciences and Sports Sciences and Physical Education. During this period, a series of concerts and performances are held, turning Coimbra in a lively and vibrant city. It also includes a parade of the university students, sport activities, gala ball, and many other public events and traditions, such as the historical nighttime student fado serenade (Serenata Monumental) which happens in the stairs of the Old Cathedral of Coimbra for a crowd of thousands of students, tourists and other spectators.\nThe Ribbon Burning festivities are the big yearly celebration for the students and townspeople as well. The festivities run for a full week in May, beginning with the traditional nighttime fado serenade in the square of the Old Cathedral of Coimbra. The square is packed with students in their black capes and according to the ritual, studies are forgotten for a week of joy and all-night revelry. The high point of the festivities is the Cortejo, a parade beginning in Alta (upper Coimbra, the university historic centre and home to the Rector's Office and the famous University tower) with the graduating students burning their grelo. The parade progresses down the hills of the Alta towards the Baixa (downtown Coimbra, near the river) with dozens of elaborately decorated floats, each in the color of their respective faculties, carrying placards with ironic criticisms alluding to certain teachers, the educational system, national events and leaders. The parade is made up of thousands of \"newly liberated\" students set apart by their top hats and walking sticks.\nAfter the outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended by the students as an act of protest (decided on May 8, 1969).[3] This was known as the luto académico (Portuguese for academic mourning). However, between 1945 and 1974, there were three",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.609021008014679,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "a62bdf86b6bffb312899c405b2af196b0d5482774813740cf11e1c1df4792153",
+  "seconds": 0.07769230008125305
+}

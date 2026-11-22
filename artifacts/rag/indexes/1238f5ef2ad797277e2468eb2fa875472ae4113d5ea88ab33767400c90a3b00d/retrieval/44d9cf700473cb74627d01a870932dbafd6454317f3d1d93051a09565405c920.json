@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual o nome do primeiro campeão do Australian Open em singulares?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "09f037ea9f7bc006a399c3d0fa5357654c68bf3c05ac3b9aa56f4c7d7aa8bf7a",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 60008,
+      "end": 60794,
+      "text": "of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5622605681419373,
+      "rank": 1
+    },
+    {
+      "id": "95c7e96de0899cf347f43d3a623c7fc998ee5ff99a8fbe2712a5c7c7c676fa97",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 56250,
+      "end": 56995,
+      "text": "five singles titles at Grand Slam tournaments (active players in bold):\nGreatest male players\nA frequent topic of discussion among tennis fans and commentators is who was the greatest male singles player of all time. By a large margin, an Associated Press poll in 1950 named Bill Tilden as the greatest player of the first half of the 20th century.[121] From 1920 to 1930, Tilden won singles titles at Wimbledon three times and the US Championships seven times. In 1938, however, Donald Budge became the first person to win all four major singles titles during the same calendar year, the Grand Slam, and won six consecutive major titles in 1937 and 1938. Tilden called Budge \"the finest player 365 days a year that ever lived.\"[122] In his 1979",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5395075678825378,
+      "rank": 2
+    },
+    {
+      "id": "88bcdff50df96063a04d54580fa682c1ad4d4c95c40d63cbaeb8924dc7c1a707",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 59284,
+      "end": 60007,
+      "text": "also held the record for most weeks at No. 1 with 286 until it was broken a decade later by Federer and Djokovic after that. Andre Agassi was the first player to complete the Career Grand Slam on all modern three surfaces (hard, grass, and clay courts) as previous winners of Grand Slam tournaments played in an era of grass and clay only (Rod Laver and Ken Rosewall also won major Pro tournaments on the three surfaces). Agassi was also the first player to win all four Grand Slam titles along with the year-end championships and the Olympics which is known as the Career Super Slam; an accomplishment only achieved by one other player, Novak Djokovic. Both Sampras and Agassi are regarded to be among the greatest players",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.49807775020599365,
+      "rank": 3
+    },
+    {
+      "id": "7de9927f5e4e5d0ee569305ce7ce4f5d02bdc4984c2ccb3f0e365a83259d7eb6",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 52896,
+      "end": 53717,
+      "text": "very few professional male players to be top ranked in both singles and doubles at the same time,[113][114][115] and Yevgeny Kafelnikov is the most recent male player to win multiple Grand Slams in both singles and doubles during the same period of his career.\nIn terms of public attention and earnings (see below), singles champions have far surpassed their doubles counterparts. The Open Era, particularly the men's side, has seen many top-ranked singles players that only sparingly compete in doubles, while having \"doubles specialists\" who are typically being eliminated early in the singles draw but do well in the doubles portion of a tournament. Notable doubles pairings include The Woodies (Todd Woodbridge and Mark Woodforde) and the Bryan brothers (identical twin brothers Robert Charles \"Bob\" Bryan and Michael",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4880945682525635,
+      "rank": 4
+    },
+    {
+      "id": "d6cfd053a6d74af9036eea6c6d3f4ac61de0bba5cb59d4e6e68ecc6d135c42ae",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 47375,
+      "end": 48059,
+      "text": "111 times | Melbourne | Hard | January–February | A$76,500,000 (2023) |\n| French Open | 1891* | 93 times | Paris | Clay | May–June | €49,600,000 (2023) |\n| Wimbledon | 1877 | 136 times | London | Grass | June–July | £44,700,000 (2023) |\n| US Open | 1881 | 143 times | New York City | Hard | August–September | US$65,000,000 (2023) |\n- The French Open became an international tournament in 1925.\nMen's tournament structure\nATP 1000\nThe ATP Masters 1000 is a group of nine tournaments that form the second-highest echelon in men's tennis. Each event is held annually, and a win at one of these events is worth 1000 ranking points. When the ATP, led by Hamilton Jordan, began running the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.47972315549850464,
+      "rank": 5
+    },
+    {
+      "id": "f3757e4b98823cfee9271983b0572de80a8ea11c1f72eb61b92d675957de86e7",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 6834,
+      "end": 7592,
+      "text": "on how to standardise the rules.[26]\nIn the United States in 1874, Mary Ewing Outerbridge, a young socialite, returned from Bermuda with a sphairistikè set. She became fascinated by the game of tennis after watching British army officers play.[28] She laid out a tennis court at the Staten Island Cricket Club at Camp Washington, Tompkinsville, Staten Island, New York. The first American National championship was played there in September 1880. An Englishman named O.E. Woodhouse won the singles title, and a silver cup worth $100, by defeating Canadian I. F. Hellmuth.[29] There was also a doubles match which was won by a local pair. There were different rules at each club. The ball in Boston was larger than the one normally used in New York.\nOn 21 May",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4761999249458313,
+      "rank": 6
+    },
+    {
+      "id": "554026629813d467f34f62302d807c490112789cfb9fcef0689d86fdcb081665",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 58502,
+      "end": 59283,
+      "text": "contemporaries as among the greatest ever, having a calm court demeanor and unrivalled physical conditioning, winning six French Opens and five straight Wimbledon titles, retiring at age 26 when he was still in his prime. McEnroe attained the No. 1 ranking in both singles and doubles, finishing his career with 77 singles and 78 doubles titles; this remains the highest men's combined total of the Open Era.[130]\nThe Agassi–Sampras rivalry showcased the two best players in the 1990s.[131] Sampras had a precise and powerful serve while Agassi was considered to be one of the best service returners in the history of the game.[132][133][134] By the early 2000s, Pete Sampras had won a then-record of 14 Grand Slam titles which was by far the most among his contemporaries. Sampras",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.46783506870269775,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "aade6eb8a4fe1e6706d7bf28b696439315208e3f9c5bc19cb15e6c34f272b767",
+  "seconds": 0.11359409999568015
+}

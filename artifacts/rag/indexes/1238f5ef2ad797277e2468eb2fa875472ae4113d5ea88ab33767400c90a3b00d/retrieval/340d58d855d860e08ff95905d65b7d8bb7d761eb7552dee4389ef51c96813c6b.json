@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o lema dos Jogos Olímpicos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b43f067bf7b04be86135083dede1cd4dd77b88ee4ec43c0d2cddf05cf1535259",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 752,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6731901168823242,
+      "rank": 1
+    },
+    {
+      "id": "e6f4b29659fa8f83de60fd6739a8de895ef0c936af58a2c98e53d58687ae1b2b",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 3197,
+      "end": 4014,
+      "text": "the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6275832653045654,
+      "rank": 2
+    },
+    {
+      "id": "cc9441ce41224eb2fe3679682408f8618f2ddea42ae5f933b72626a8cad12ec6",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 43259,
+      "end": 44030,
+      "text": "and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.6068573594093323,
+      "rank": 3
+    },
+    {
+      "id": "9ed0e4ccc286c049ad9471c0234b9e53aac8882e5f012304e5af59d9a109d3da",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 753,
+      "end": 1555,
+      "text": "featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC)",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5923130512237549,
+      "rank": 4
+    },
+    {
+      "id": "3299624a87cb41ef1da35fadf01bcc5dab8bc302d2d2430cbc828935916a97fb",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42441,
+      "end": 43258,
+      "text": "incurs none of the cost, yet controls all the rights and profits from the Olympic symbols. The IOC also takes a percentage of all sponsorship and broadcast income.[125]: 194 Host cities continue to compete ardently for the right to host the Games, even though there is no certainty that they will earn back their investments.[125]: 194–195 Research has shown that trade is around 30 percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5902869701385498,
+      "rank": 5
+    },
+    {
+      "id": "2f1afa3ff01c982b6e7c1eb0e8c40f5026bbf8ed8efa5dad9207f0678692303c",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 109137,
+      "end": 109932,
+      "text": "souhaité que ce drapeau les conduise 'souvent à la victoire, à la lutte toujours'. Il a dit qu'il leur donnait pour devise ces trois mots qui sont le fondement et la raison d'être des sports athlétiques: citius, altius, fortius, 'plus vite, plus haut, plus fort'.\", cited in Hoffmane, Simone La carrière du père Didon, Dominicain. 1840–1900, Doctoral thesis, Université de Paris IV – Sorbonne, 1985, p. 926; cf. Michaela Lochmann, Les fondements pédagogiques de la devise olympique \"citius, altius, fortius\"\n- ↑ \"The Olympic flame and the torch relay\" (PDF). Olympic Museum. International Olympic Committee. 2007. p. 6. Archived from the original (PDF) on 25 March 2009. Retrieved 4 February 2009.\n- ↑ \"IOC Investigation\". Real Sports with Bryant Gumbel. Season 22. Episode 7. 26 July 2016. HBO.",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5871211290359497,
+      "rank": 6
+    },
+    {
+      "id": "896ad31d3948dfc775dfb1928ed5107303fe1edbf93657db243ebca09e3d31ea",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 48017,
+      "end": 48830,
+      "text": "Games takes place on a Sunday and after all sporting events have concluded. Flag-bearers from each participating country enter the stadium, followed by the athletes who enter together, without any national distinction.[163] Three national flags are hoisted while the corresponding national anthems are played: the flag of the current host country; the flag of Greece, to honour the birthplace of the Olympic Games; and the flag of the country hosting the next Summer or Winter Olympic Games.[163] The president of the organising committee and the IOC president make their closing speeches, the Games are officially closed, and the Olympic flame is extinguished.[164] In what is known as the Antwerp Ceremony, the current mayor of the city that organised the Games transfers a special Olympic flag to the president",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5776167511940002,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "dcd4f4c208cbc34128dc9e13b9e6a743a91e6ad5450a50c36f471416dde84a91",
+  "seconds": 0.1277635000878945
+}

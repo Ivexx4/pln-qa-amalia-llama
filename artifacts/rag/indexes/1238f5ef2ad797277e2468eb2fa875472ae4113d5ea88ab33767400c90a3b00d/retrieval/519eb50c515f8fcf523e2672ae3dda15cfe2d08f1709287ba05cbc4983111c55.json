@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual foi o treinador que liderou a seleção portuguesa ao quarto lugar no Mundial de 2006?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ebbc998fbbe0bf463faf74e2d33e466f6fdb3887fb4c24abba7571c2f26a0197",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2153,
+      "end": 3013,
+      "text": "a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.42349183559417725,
+      "rank": 1
+    },
+    {
+      "id": "72f4d7360627a2e130c0e302a9f6337533c3a98fd97ce290a9c9249ac9e274f2",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 66027,
+      "end": 66845,
+      "text": "their national anthems. Additionally, the audience was prohibited from waving Russian and Belarusian flags.[222] The ban was lifted in July 2026, allowing Russian athletes to compete at the 2028 Summer Olympics.[223] The ban on Belarusian athletes was previously lifted in May.\nUse of performance-enhancing drugs\nIn the early 20th century, many Olympic athletes began using drugs to improve their athletic abilities. For example, in 1904, Thomas Hicks, a gold medallist in the marathon, was given strychnine by his coach (at the time, taking different substances was allowed, as there was no data regarding the effect of these substances on a body of an athlete).[224] The only Olympic death linked to performance enhancing occurred at the 1960 Summer Olympics in Rome. A Danish cyclist, Knud Enemark Jensen, fell from",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4226365089416504,
+      "rank": 2
+    },
+    {
+      "id": "4cb5fa1a38a90a0a3c64cb33f0284fe54756dd32086b2d8bea0aff312e1761f6",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 49442,
+      "end": 50179,
+      "text": "↑ All outfield players must wear shorts, while goalkeepers are permitted to wear tracksuit bottoms.\n- ↑ For example, the English Premier League fined and levied an eight-match suspension on Luis Suárez for racially abusing Patrice Evra.\n- ↑ The number of competing teams has varied over the history of the competition.\nReferences\n- ↑ \"In a globalised world, the football World Cup is a force for good\". The Conversation. 10 July 2014. Archived from the original on 8 August 2014. Retrieved 11 July 2014.\n- ↑ \"MLS as a Sports Product—The Prominence of the World's Game in the U.S. - Working Paper – Faculty & Research\". Harvard Business School. Archived from the original on 29 January 2023. Retrieved 29 January 2023.\n- 1 2 \"The birth of",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4123591184616089,
+      "rank": 3
+    },
+    {
+      "id": "36bbe7e8a146682680c9b9dc97352545e8a02d194a03ec19e58e4fc271e3ccaf",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2322,
+      "end": 3161,
+      "text": "the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3]",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.41180527210235596,
+      "rank": 4
+    },
+    {
+      "id": "6f3094ce8d478915b82fb918ca37dc2e5dacbcd4492755783c402e86acc878bd",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 52946,
+      "end": 53699,
+      "text": "the new king; rather, they maintained their allegiance to Philip IV and Spain. The Portuguese Restoration War ended the sixty-year period of the Iberian Union under the House of Habsburg. This was the beginning of the House of Braganza, which reigned in Portugal until 1910.\nKing John IV's eldest son came to reign as Afonso VI, however his physical and mental disabilities left him overpowered by Luís de Vasconcelos e Sousa, 3rd Count of Castelo Melhor. In a palace coup organized by the King's wife, Maria Francisca of Savoy, and his brother, Pedro, Duke of Beja, King Afonso VI was declared mentally incompetent and exiled first to the Azores, and then to the Royal Palace of Sintra, outside Lisbon. After Afonso's death, Pedro came to the throne as",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.40961992740631104,
+      "rank": 5
+    },
+    {
+      "id": "b4d57a6fceab1a87022e18f019341610a5870f9e6125286d8c472658b5faf61d",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40463,
+      "end": 41258,
+      "text": "World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4081118106842041,
+      "rank": 6
+    },
+    {
+      "id": "2f6a92bdc37afc1b2d3ee272b2df9c12c857fca6513936d5ea7a753bc8f62524",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 94140,
+      "end": 94905,
+      "text": "has resumed in the mid-2010s.\nSome indicators can be provided to illustrate the major socio-economic development Portugal endured in the Third Republic. Portuguese GDP per capita was at 54% of the average of Northern and Central European countries in 1975[186] (up from 38% in 1960,[175] owing to the remarkable growth in the 1960s and early 1970s) more or less the same level it was 10 years later (owing to the crisis), from when it rose from 55% in 1985[187] to a virtually unprecedented 70% in 2000.[183][169] In 1970, there were 94 physicians by 100,000 inhabitants, while in 1990 there were 281, and in 2011 there were 405.[188][168] In 1970, infant mortality rate in Portugal was 55.5 per 1,000 live births (in France it was 18.2).[189] Infant mortality rate",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.40795743465423584,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "d7802946c398046e340d90a1c083052413f11bcd1a0f2e27a2b68faf76c9f343",
+  "seconds": 0.1179617999587208
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c916671e341915d7b254ba3abcb4ee0b9bab33097fe8bbce73ee102aac38432e",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7203,
+      "end": 7953,
+      "text": "- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5120306611061096,
+      "rank": 1
+    },
+    {
+      "id": "3acdc306bea21600eff1db1474bba94667e6cda03cb30abe952675958d920ae7",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7762,
+      "end": 8554,
+      "text": "Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela (the highest mountains in mainland Portugal at 1,993 m). A full list of rivers is available in List of rivers of Portugal.\nNo large natural lakes exist in Continental Portugal, and the largest inland water surfaces are dam-originated reservoirs, such as the Alqueva Reservoir, which is the largest artificial lake in Europe, with 83 kilometers in length and 250 square kilometres in area.[15] However, there are several small freshwater lakes in Portugal, the most notable of which are located in Serra da Estrela, Lake Comprida (Lagoa Comprida) and Lake Escura (Lagoa Escura), which were formed from",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.49731481075286865,
+      "rank": 2
+    },
+    {
+      "id": "666655641ed269612824af086c2fdce1a45285fe049de2b42a03ea156f449e9f",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 1679,
+      "end": 2455,
+      "text": "de facto Spanish occupation, remains a de jure part of Portugal, consequently no border is henceforth recognised in this area.[3]\nPhysical\n[edit]\nPortugal is located on the western coast of the Iberian Peninsula and plateau, that divides the inland Mediterranean Sea from the Atlantic Ocean. It is located on the Atlantic coast of this plateau and crossed by several rivers which have their origin in Spain. Most of these rivers flow from east to west disgorging in the Atlantic; from north to south, the primary rivers are the Minho, Douro, Mondego, Tagus and the Guadiana.[4]\nCoastline\n[edit]\nThe Portuguese continental shelf has an area of 28,000 square kilometres (11,000 sq mi), although its width is variable from 150 kilometres (93 mi) in the north to 25 kilometres (16",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.4647625684738159,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "f39f59c57b7cf7e25115cf8675177910edf225b2eb0dc2929eb0281a6437f3af",
+  "seconds": 0.13684650009963661
+}

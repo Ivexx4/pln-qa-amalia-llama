@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual a importância da Associação Académica de Coimbra para a vida estudantil?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "57cb150d4cc5a4db527e0894f8d905c86d1bc2b4be6fc841fc35419472c9956a",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 3220,
+      "end": 6471,
+      "text": "generations of militants of the radical right at the University of Coimbra and other universities, guided by a revolutionary nationalism partly influenced by the political sub-culture of European neofascism. The core of these radical students' struggle lay in an uncompromising defence of the Portuguese Empire in the days of the authoritarian regime.[4]\nThe restarting of the celebrations took place in 1980, in the middle of an intense political controversy between left-wing students who opposed the celebration, and conservative students, who wanted to resume the practice. Such struggle took some time to heal, but the \"Queima das Fitas\" is now only contested by a small fringe of the more radical left-wing student movements.\nNowadays, the beer industry has become an important sponsor of Coimbra's Queima das Fitas, which has given still a wider projection to the festival, quite popular among young people from all around the country and even from Spain. During the festival's week groups of students from other universities, such as Lisbon or Porto, among thousands of other visitors, come to enjoy it. This growth in popularity has involved significant change to the festival, ever more professionalized, moving it a great distance away from its origins at the end of the 19th century. Students of more traditionalist or leftist sensibilities have occasionally decried this as an increased commercialization and commodification of their \"mystique\" and traditions.\nLisbon\n[edit]\nIn Lisbon, higher education students enrolled at colleges and universities of Greater Lisbon area have also organized an Academic Week (Semana Académica) following many traditional events and cultural manifestations of the burning of the ribbons including an open-air Catholic mass for the students,[5] a nighttime student serenade,[6] a student parade through the streets of Lisbon[7] and a music festival which have been always scheduled every year.[8]\nPorto\n[edit]\nPorto's Queima das Fitas traces its origins to the beginning of the 1940s, and is a major event in the first week of May, before the beginning of the study period preceding the school year's last exams. The week comprehends 12 events, starting with the Monumental Serenata on Sunday, reaching its peak with the Cortejo Académico on Tuesday, when students from the universities and other higher education institutions of the city march through the downtown streets till they reach the city hall, where they are greeted (and greet back) by the mayor. During every night of the week a series of concerts takes place on the Queimódromo, next to the city's park; here it is also a tradition for the students in the second last year to erect small tents where alcoholic beverages are sold in order to finance the trip that takes place during the last year of their course.\nDuring the parade through the city, different year students wear and play different parts: the graduates (the last year students) wear a top-hat and a walking-cane, both the colour of their faculty; the sophomores wear the traditional costume with their capes fully crossed; the freshmen (who after being greeted by the mayor become sophomores) wear funny/silly outfits (usually with carnival props related to baby-costumes) the",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.556831955909729,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "605674ba9dec7d022e0c5817258478ae5411e64f47cd603c5217bf44ba725602",
+  "seconds": 0.09262130002025515
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Em que ano foi lançado o FIFA17?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "34c82529d6fb630eb505d2fd0ef9b3934654f7eacd972d35c86ae4d736c6c694",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 99094,
+      "end": 99936,
+      "text": "Fortnite Battle Royale first released in 2017, proved an instrumental driver of cross-platform play. Fortnite had quickly gained popularity in its first few months of release, and Epic had been able to prove the ease with which cross-platform play could be implemented between the Xbox, Windows, and mobile platforms with its backend libraries. Nintendo followed by allowing cross-play on the Switch, and eventually, by 2018, Sony agreed to allow selected games such as Fortnite to have cross-platform play.[223] Since then, numerous games have gained or were released with cross-platform play support across consoles, computers, and mobile devices.[224]\nThe first cloud gaming services emerged in 2009. These services allowed players to play games where the processing power was performed on a computer system at a hosted location, while the",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5535244345664978,
+      "rank": 1
+    },
+    {
+      "id": "c17b620d4f3ee510e85f6e34ba433b352ff0059a160799d250e6351fa309a542",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 119229,
+      "end": 119977,
+      "text": "2017.\n- ↑ \"Google Play Store\". Google Play Store\". Archived from the original on 14 March 2014. Retrieved 11 January 2014.\n- ↑ \"F1 launches Live Timing in dedicated app\". formula1.com. Archived from the original on 10 March 2022. Retrieved 10 March 2022.\n- ↑ \"Formula One unveils new logo\". ESPN. 26 November 2017. Archived from the original on 28 November 2017. Retrieved 27 November 2017.\n- ↑ \"Formula 1 to launch F1 TV, a live Grand Prix subscription service\". formula1.com. 1 March 2018. Archived from the original on 28 February 2018. Retrieved 10 March 2018.\n- ↑ Cleeren, Filip (25 April 2024). \"F1 announces 24/7 streaming channel in the US\". autosport.com. Archived from the original on 25 May 2024. Retrieved 25 April 2024.\n- ↑ Mills, Adam",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5362016558647156,
+      "rank": 2
+    },
+    {
+      "id": "ebbc998fbbe0bf463faf74e2d33e466f6fdb3887fb4c24abba7571c2f26a0197",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2153,
+      "end": 3013,
+      "text": "a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5159731507301331,
+      "rank": 3
+    },
+    {
+      "id": "78e0061ba848b10e04d16699b6a4b273c03c591653028498c8c9e077022ffa76",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 72721,
+      "end": 73376,
+      "text": "on 8 July 2014. Retrieved 18 June 2014.\n- ↑ For example, in the FA Cup prior to the semi-finals.\n- ↑ \"Laws of the Game 2023/24\". Documents | IFAB. IFAB. p. 151. Archived from the original on 18 April 2024. Retrieved 9 April 2025.\n- ↑ \"Laws of the game (Law 15 – The Throw-in)\". FIFA. Archived from the original on 13 September 2007. Retrieved 14 October 2007.\n- ↑ \"Laws of the game (Law 16 – The Goal Kick)\". FIFA. Archived from the original on 13 September 2007. Retrieved 14 October 2007.\n- ↑ \"Laws of the game (Law 17 – The Corner Kick)\". FIFA. Archived from the original on 13 September 2007. Retrieved 14 October 2007.\n- 1 2 \"Laws of the game (Law 13",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5135919451713562,
+      "rank": 4
+    },
+    {
+      "id": "475f2278be8ed1055bd418a78221d216e9864ff0024585b5247836cef15ffc16",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 3014,
+      "end": 3867,
+      "text": "world.[6][7]\nInjuries sustained while playing association football are common, with an estimated more than 2 million football-related injuries requiring emergency department visits in the United States between 2005 and 2014,[8] and an average of 6.9 injuries per 1,000 player-participations in games.[9] However, regular neuromuscular training programs, such as FIFA 11+ and NWP,[10] have been found to reduce injury rates, particularly severe injuries, by several tens of percent among both adult[11] and youth players.[12]\nName\nAssociation football is part of a family of football games that emerged from various ball games played worldwide since antiquity. The word \"association\" in this term refers to the Football Association (the FA), founded in London in 1863, which published the first set of rules for the sport that same year.[13] The term was",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.511928915977478,
+      "rank": 5
+    },
+    {
+      "id": "4e1c44fdb559fbb00937fa33c6e1ba1660b2b0738166091e818b040cfbb8d6c8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 0,
+      "end": 716,
+      "text": "Association football\n| Association football |  |\n|---|---|\n| Highest governing body | FIFA |\n|---|---|\n| Nicknames |  |\n| First played | December 1863, England[3] |\n| Characteristics |  |\n| Contact | Yes |\n| Team members | 11 per side: Goalkeeper Defenders Midfielders Forwards |\n| Mixed-sex | No, separate competitions |\n| Type |  |\n| Equipment | Football (or soccer ball) Football boots Shin guards Kits Gloves (for goalkeepers) |\n| Venue | Football pitch (also known as football field, football ground, soccer field, or soccer pitch) |\n| Glossary | Glossary of association football |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Men's since the 1900 Olympics and women's since the 1996 Olympics |",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5087433457374573,
+      "rank": 6
+    },
+    {
+      "id": "8ace6e017ecb7bf74b6c984af3a79467d9f4ef4d963cdd82c5727ed310b0cc91",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 42941,
+      "end": 43786,
+      "text": "other continents sometimes invited to compete.[175] The FIFA Confederations Cup was contested by the winners of all six continental championships, the current FIFA World Cup champions, and the country which was hosting the next World Cup. This was generally regarded as a warm-up tournament for the upcoming FIFA World Cup and did not carry the same prestige as the World Cup itself.[174] The tournament was discontinued following the 2017 edition, with its calendar slot replaced by an expanded FIFA Club World Cup.[176] The Finalissima was revived in 2022, and is contested between the Copa América and European Championship winners.[177] The UEFA Nations League and the CONCACAF Nations League were introduced in the late 2010s to replace international friendlies during the two-year cycle between major tournaments.[178]\nThe most prestigious",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5034075975418091,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6ab9e3aa08fe68f374516023fc6b7c0ed034d878c23590ad7bc7d5eb0d8911da",
+  "seconds": 0.10134589998051524
+}

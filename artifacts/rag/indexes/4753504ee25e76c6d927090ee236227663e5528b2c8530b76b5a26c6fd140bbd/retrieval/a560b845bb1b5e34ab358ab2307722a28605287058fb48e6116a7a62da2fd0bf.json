@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual país europeu lidera em consumo de cerveja per capita?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6575f91595f44b0038cadb3eaeb960c51e6be0d85e7a7e36445deaa3acbf4879",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 11480,
+      "end": 12639,
+      "text": "Wines produced in Vinho Verde region with a distinctive method.\n- Vinho: Wine\nExport\n[edit]\nWine has been one of the most noted Portuguese exports. The country is the seventh largest exporter of the product worldwide, by value.[citation needed]\n| Top ten wine exporting countries in 2005 |  |  |\n|---|---|---|\n| Rank | Country | 1000 tonnes |\n|---|---|---|\n| 1 | Italy | 1,552.10 |\n| 2 | France | 1,367.86 |\n| 3 | Spain | 1,364.75 |\n| 4 | Australia | 695.51 |\n| 5 | Portugal | 534.47 |\n| 6 | Chile | 422.42 |\n| 7 | South Africa | 349.28 |\n| 8 | United States | 345.92 |\n| 9 | Germany | 284.50 |\n| 10 | Moldova | 254.18 |\n| World |  | 7,929.85 |\n| 2005 Export market shares |  |  |\n|---|---|---|\n| Rank | Country | Market share (% of value in US$) |\n|---|---|---|\n| 1 | France | 34.01% |\n| 2 | Italy | 18.03% |\n| 3 | Australia | 10.24% |\n| 4 | Spain | 9.18% |\n| 5 | Chile | 4.13% |\n| 6 | Germany | 3.25% |\n| 7 | Portugal | 3.17% |\n| 8 | United States | 3.00% |\n| 9 | South Africa | 2.90% |\n| 10 | New Zealand | 1.61% |\nSee also\n[edit]\nReferences\n[edit]\n- 1 2 \"O vinho na antiguidade clássica - Alguns apontamentos sobre Lousada\" (PDF) (in Portuguese). Oppidum.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.47700202465057373,
+      "rank": 1
+    },
+    {
+      "id": "cb655d2898cf414ab3049be1b92589edd490df9c82aeb7b3ee78e57496219532",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 44216,
+      "end": 45869,
+      "text": "France (+24.2%), Germany (+8.7%), and Italy (+7.9%).[162] Plug-in hybrids (PHEVs) averaged a 9% share of new EU registrations in 2025, up 2 percentage points from 2024, with the full-year European PHEV total reaching 1,283,160 units, a 34.2% year-on-year increase and the technology's strongest annual growth rate in four years.[163]\nMild hybrid electric vehicles (MHEVs) were most prevalent in Italy, where they accounted for 31% of new registrations in 2025, and Poland (26%), reflecting those markets' preference for lower-cost electrification. Full hybrid (HEV) shares were highest in France and Poland at 22% each.[164] In France, MHEVs gained 37% in registrations in 2025 versus 2024, as stronger incentives for full plug-in vehicles expired. PHEV shares grew most sharply in the Netherlands and Spain, both adding 5 percentage points of market share in 2025, while Belgium saw a 6-point decline in PHEV share as buyers shifted toward battery electric vehicles.[165]\nThe best-selling non-plug-in hybrid models in Europe in 2025 were dominated by Toyota. The Yaris Cross Hybrid led with 200,471 units, making it the best-selling car in the European B-segment SUV category overall, followed by the Yaris Hybrid with 166,535 units and the Corolla Hybrid range with 128,544 units.[166] Of the 3,408,907 hybrid electric vehicles registered in the EU in the first eleven months of 2025, Toyota and Lexus models accounted for approximately 74% of the total by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4696304202079773,
+      "rank": 2
+    },
+    {
+      "id": "40b1b4b0c1b52786ea7f84b47800ed32fc364cd877aa5344efe58ccb4dd809a8",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 59105,
+      "end": 60834,
+      "text": "begun expanding its PHEV lineup to Europe, Southeast Asia, Japan, and Latin America from 2024 onwards.[220]\nEuropean manufacturers\n[edit]\nEuropean manufacturers have pursued mild hybrid (MHEV) technology more extensively than Japanese or Korean counterparts. 48-volt mild hybrid systems, which use a belt-integrated or crankshaft-mounted starter-generator to recover braking energy and assist the combustion engine during acceleration, have become the primary route for European volume manufacturers to reduce fleet-average CO2 emissions without the cost of a full hybrid drivetrain. According to the European Automobile Manufacturers' Association (ACEA), over 65% of newly launched electrified ICE-based passenger vehicles in Europe in 2024 carried 48-volt mild hybrid systems.[221]\nStellantis, the group formed by the merger of Fiat Chrysler Automobiles and PSA Group, deploys mild hybrid, full hybrid, and plug-in hybrid technologies across its 14 brands. In Europe, Stellantis held a 15% share of the combined HEV, MHEV, and PHEV segment in 2025, maintaining its position as the leading manufacturer in the European hybrid market by volume.[222] Its hybrid vehicle sales in the EU grew 41% in the first five months of 2024 compared to the same period in 2023, with growth led by models including the Citroën C3, Fiat Grande Panda, and Opel Corsa fitted with the company's eDCT advanced hybrid system.[223] In the United States, Stellantis's Jeep brand leads PHEV sales, with the Wrangler 4xe holding the position of America's best-selling PHEV and the Grand Cherokee 4xe ranking second through 2025.[224]\nVolkswagen Group offers 48-volt mild hybrid systems across the Volkswagen, Audi, and SEAT/Cupra brands, as well as PHEVs",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4667591452598572,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "f7deb15a59927c3bf3858b2bdfd29b1043240683dc047a54a78b41a537756d9a",
+  "seconds": 0.07691379997413605
+}

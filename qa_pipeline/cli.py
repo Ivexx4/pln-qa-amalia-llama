@@ -18,7 +18,7 @@ VALIDATION_STAGES = ["validate-judge", "judge-agreement"]
 
 
 def build_parser() -> argparse.ArgumentParser:
-    ap = argparse.ArgumentParser(description="PLN Meta 2: avaliação de resposta a perguntas com LLMs.")
+    ap = argparse.ArgumentParser(description="PLN Meta 3: avaliação de resposta a perguntas com LLMs.")
     ap.add_argument("stage", choices=STAGES + VALIDATION_STAGES + ["all"])
     ap.add_argument("--models", nargs="+", default=config.DEFAULT_MODELS)
     ap.add_argument("--judge-model", default=config.DEFAULT_JUDGE)

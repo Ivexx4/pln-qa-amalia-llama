@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem eram os Primordiais?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "86873bf530c3f38a961b33b22dbacb4f629736980faf37fb3289448e96f6dd3f",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 5589,
+      "end": 9117,
+      "text": "Visigoths as Portucale.[citation needed] The name Portucale changed into Portugale during the 7th and 8th centuries. By the 9th century, Portugale was used extensively to refer to the region between the rivers Douro and Minho, the Minho flowing along what would become the northern Portugal–Spain border. By the 11th and 12th centuries, Portugale, Portugallia, Portvgallo or Portvgalliae was already referred to as Portugal.[citation needed]\nThe 14th-century Middle French name for the country, Portingal, which added an intrusive /n/ sound through the process of excrescence, spread to Middle English.[18] Middle English variant spellings included Portingall, Portingale,[note 1] Portyngale and Portingaill.[18][20] The spelling Portyngale is found in Chaucer's Epilogue to the Nun's Priest's Tale. These variants survive in the Torrent of Portyngale, a Middle English romance composed around 1400, and \"Old Robin of Portingale\", an English Child ballad. Portingal and variants were also used in Scots[18] and survive in the Cornish name for the country, Portyngal.\nEarly history\n[edit]\nThe early history of Portugal is shared with the rest of the Iberian Peninsula located in southwestern Europe. The name of Portugal derives from the joined Romano-Celtic name Portus Cale. The region was settled by Pre-Celts and Celts, giving origin to peoples like the Gallaeci, Lusitanians,[21] Celtici and Cynetes (also known as Conii).[22] Some coastal areas were visited by Phoenicians-Carthaginians and Ancient Greeks. It was incorporated in the Roman Republic dominions as Lusitania and part of Gallaecia, after 45 BC until 298 AD.\nPrehistory\n[edit]\nThe region of present-day Portugal was inhabited by humans since circa 400,000 years ago, when Homo heidelbergensis entered the area. The oldest human fossil found in Portugal is the 400,000-year-old Aroeira 3 H. Heidelbergensis skull discovered in the Cave of Aroeira in 2014.[23] Later Neanderthals roamed the northern Iberian peninsula and a tooth has been found at Nova da Columbeira cave in Estremadura.[24] Homo sapiens sapiens arrived in Portugal around 35,000 years ago, spreading and roaming the border-less region of the northern Iberian peninsula.[24][25] These were subsistence societies and although they did not establish prosperous settlements, they did form organized societies. Neolithic Portugal experimented with domestication of herding animals, the raising of some cereal crops and fluvial or marine fishing.[24]\nPre-Celtic tribes inhabited Portugal leaving a cultural footprint. The Cynetes developed a written language, leaving many stelae, which are mainly found in the south of Portugal. Early in the first millennium BC, waves of Celts invaded Portugal from Central Europe and inter-married with the local populations, forming different tribes.[26] Another theory suggests that Celts inhabited western Iberia / Portugal well before any large Celtic migrations from Central Europe.[27] A number of linguists expert in ancient Celtic have presented compelling evidence that the Tartessian language, once spoken in parts of SW Spain and SW Portugal, is at least proto-Celtic in structure.[28]\nThe Celtic presence in Portugal is traceable, in broad outline, through archaeological and linguistic evidence. They dominated much of northern and central Portugal; but in the south, they were unable to establish their stronghold, which retained its non-Indo-European character until the Roman conquest.[29] In southern Portugal, some small, semi-permanent commercial",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.44952070713043213,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "563a3b6897f1325de6604d8452a2ddf0ee345d96e6f00e3279f9400c49272d5f",
+  "seconds": 0.015442000003531575
+}

@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Que madeira é mais usada nas barricas para envelhecer vinho português?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "73c8959caaee01b11b18d45c390d7b1758b3bacf6cf07dac46cab539df53d8bf",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 10765,
+      "end": 11479,
+      "text": "same name as the wine.[citation needed]\nSome Portuguese wine terms\n[edit]\n- Adega: Winery\n- Branco: White\n- Casta: Grape variety\n- Colheita: Vintage year\n- Doce: Sweet\n- Espumante: Sparkling wine\n- Garrafeira: A reserva red wine aged at least two years in a barrel and one year in a bottle; a white wine aged at least six months in a barrel and six months in a bottle.\n- Maduro: Mature (in opposition to verde). Mature wines are Portuguese wines produced in all regions except the ones produced in Vinho Verde region; due to this, the term \"maduro\" rarely appears on bottles.\n- Quinta: Vineyard\n- Reserva: Superior quality wine of a single vintage\n- Seco: Dry\n- Tinto: Red\n- Verde: Green (in opposition to maduro).",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5580694675445557,
+      "rank": 1
+    },
+    {
+      "id": "4447818c7a9afb5da1004ae424d40669171cd84ac9de46aa435431348778423b",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 4282,
+      "end": 5307,
+      "text": "Malvasia\n- Carcavelos - Red varieties Castelão and Preto Martinho; White varieties Galego Dourado, Ratinho, Arinto.\n- Setúbal - Red varieties Moscatel Roxo; white varieties Moscatel de Setúbal.\n- Alentejo - Red varieties Alfrocheiro, Aragonez, Periquita1, Tinta Caiada, Trincadeira, Alicante Bouschet, Moreto; White varieties Antão Vaz, Arinto, Fernão Pires, Rabo de Ovelha, Roupeiro\n- Algarve - Red varieties Negra Mole, Trincadeira, Alicante Bouschet, Aragonez, Periquita; White varieties Arinto, Roupeiro, Manteúdo, Moscatel Graúdo, Perrum, Rabo de Ovelha.\n- Madeira - Red varieties Bastardo, Tinta, Malvasia Cândida Roxa, Verdelho Tinto e Tinta Negra; white varieties Sercial, Malvasia Fina (Boal), Malvasia Cândida, Folgasão (Terrantez), Verdelho.\n- Tejo - Red varieties Baga, Camarate, Castelão, Trincadeira, Tinta-Miúda, Preto-Martinho, Aragonez, Touriga-Franca, Touriga-Nacional, Alfrocheiro, Caladoc, Esgana-Cão-Tinto, Jaen, Petit Verdot, Tinta-Barroca, Tinta-Caiada, Tinto-Cão, Merlot, Cabernet-Sauvignon, Bastardo,",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5287421941757202,
+      "rank": 2
+    },
+    {
+      "id": "b3da70257b6beb08058f39353ba8794972ec39afda24bc28dbdfdc182f9c37bd",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 2586,
+      "end": 3359,
+      "text": "acentuam. As categorias existentes são: “Tawny”, “Tawny Reserva”, “Tawny com Indicação de Idade” (10 anos, 20 anos, 30 anos, 40 anos, 50 anos), “Very Very Old” e “Data de Colheita”. São vinhos de lotes de vários anos, exceto os Data de Colheita (vinho de um só ano), que normalmente se assemelham a um Tawny com Indicação de Idade com o mesmo tempo de envelhecimento.\nOs Vinhos do Porto enquadrados no \"estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.\nBranco\nO Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.5243979692459106,
+      "rank": 3
+    },
+    {
+      "id": "1a8979fdff672de741d5c723bf8cb912bfd78bdb3ee475b85fc03209489ba858",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 23273,
+      "end": 24038,
+      "text": "time of the day. In Portuguese homes, coffee machines or coffee pots are a staple utility. Using mainly robusta beans, Portuguese coffee is made very strong, and the usual order is a bica (mainly in the Lisbon area), a very bitter shot of espresso. According to urban legend, this is an acronym for beba isto com açúcar, which translates to 'drink this with sugar'.[61]\nAlcoholic beverages\n[edit]\nWines and beers\n[edit]\nWine (red, white and \"green\") is the traditional Portuguese drink, the rosé variety being popular in non-Portuguese markets and not particularly common in Portugal itself. Vinho verde, termed \"green\" wine, is a specific kind of wine which can be red, white or rosé, and is only produced in the northwestern (Minho province) and does not refer to",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.519843339920044,
+      "rank": 4
+    },
+    {
+      "id": "3eac705da8d2a819576643a573911e9165f51b90c84c3a0acf290928fedc5909",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 24039,
+      "end": 24819,
+      "text": "the colour of the drink, but to the fact that this wine needs to be drunk \"young\". A \"green wine\" should be consumed as a new wine while a \"maduro\" wine usually can be consumed after a period of ageing. Green wines are usually slightly sparkling.\nTraditionally grown on the schist slopes of the River Douro and immediate tributaries, Port wine is a fortified wine of distinct flavour produced in Douro, which is normally served with desserts.\nAlvarinho white wines from Minho are also highly sought after.[62]\nVinho da Madeira, is a regional wine produced in Madeira, similar to sherry. From the distillation of grape wastes from wine production, this is then turned into a variety of brandies (called aguardente, literally \"burning water\"), which are very strong-tasting. Typical",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5197510123252869,
+      "rank": 5
+    },
+    {
+      "id": "c985703109fc37aea6dd10e228620a16823e603dc3dcf64da2d4e171789b930f",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 3313,
+      "end": 4281,
+      "text": "Azal, Batoca, Loureiro, Trajadura; red varieties Amaral, Borraçal, Alvarelhão, Espadeiro, Padeiro, Pedral, Rabo de Anho, Vinhão.\n- Porto/Douro - Red varieties Touriga Nacional, Tinta Amarela, Tinta Roriz, Bastardo, Castelão, Cornifesto, Donzelinho Tinto, Malvasia Preta, Marufo, Rufete, Tinta Barroca, Tinta Francisca, Tinto Cão, Touriga Franca; white varieties Arinto, Cercial, Donzelinho branco, Folgazão, Gouveio, Malvasia Fina, Moscatel Galego branco, Rabigato, Samarrinho, Semillon, Sercial, Roupeiro, Verdelho, Viosinho, Vital.\n- Dão - Red varieties Touriga Nacional, Alfrocheiro, Tinta Roriz, Jaen; White varieties Encruzado, Bical, Cercial, Malvasia Fina, Verdelho.\n- Bairrada - Red varieties Baga, Alfrocheiro, Camarate, Castelão, Jaen, Touriga Nacional, Tinta Roriz; white varieties Maria Gomes, Arinto, Bical, Cercial, Rabo de Ovelha, Verdelho.\n- Bucelas - White varieties Arinto, Sercial e Rabo de Ovelha.\n- Colares - Red varieties Ramisco; White varieties",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5195366740226746,
+      "rank": 6
+    },
+    {
+      "id": "a52b939bd1ea76bfd40214e72e73ff8a36981a776cdd76ef446bd1356d2ac0d8",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 8487,
+      "end": 9242,
+      "text": "is produced in the Região Demarcada da Bairrada. The name \"Bairrada\" comes from the Portuguese word \"barro\" meaning \"clay\", due to the clayey soils of the region. Although the region was classified in 1979, it is an ancient vineyard region. The vines grow exposed to the sun, favouring the further maturity of the grapes. The Baga casta is intensely used in the wines of the region. The Bairrada region produces table, white and red wines. Yet, it is notable for its sparkling natural wine.[citation needed]\n- Alentejo wine is produced from grapes planted in vast vineyards extending over rolling plains under the sun which shines on the grapes and ripens them for the production. Some producers of this region still do wine in great potteries as in Roman",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5185245275497437,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f7dcbc090731ea1b2e137495a2f8de7cbf265f60823c79cc4687a971feb76632",
+  "seconds": 0.12370210001245141
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c866188eea95d20f36ce51655b93c9788998b2ef81ea2eff32c420408b431ec8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 1267,
+      "end": 2797,
+      "text": "million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5194523930549622,
+      "rank": 1
+    },
+    {
+      "id": "2484389f62a912b553030c64a0813dbc7e31cee9bc699f837ad07d569c3dd069",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 25415,
+      "end": 27065,
+      "text": "appears to increase the host country's exports, as the host or candidate country sends a signal about trade openness when bidding to host the Games.[88] Research suggests that hosting the Summer Olympics has a positive effect on the philanthropic contributions of corporations headquartered in the host city, which seems to benefit the local nonprofit sector. This effect begins in the years leading up to the Games and might persist for several years afterwards, though it is not permanent.[89]\nThe Games have had significant negative effects on host communities; for example, the Centre on Housing Rights and Evictions reports that the Olympics displaced more than two million people over two decades,[when?] often disproportionately affecting disadvantaged groups.[90] The 2014 Winter Olympics in Sochi were the most expensive Olympic Games in history, costing in excess of US$50 billion. According to a report by the European Bank for Reconstruction and Development released at the time of the Games, the cost would not boost Russia's national economy but could attract business to Sochi and the southern Krasnodar region of Russia as a result of improved services. By December 2014, eight months after the Games, The Guardian stated that Sochi \"now feels like a ghost town\", citing the spread-out nature of the stadiums and arenas and the still-unfinished infrastructure.[91] At least four cities withdrew their bids for the 2022 Winter Olympics, citing the high costs or lack of local support,[92] resulting in only a two-city race between Almaty, Kazakhstan, and Beijing, China (which hosted the 2008 Summer Olympics). The Guardian stated that",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5120287537574768,
+      "rank": 2
+    },
+    {
+      "id": "d8759efbc039f90207ab21ce0adcf305e657686ef7cfa7f2827dcfe04ba40112",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 18355,
+      "end": 19829,
+      "text": "confederations. The World Cup has been held every four years since;[94] by 2019, it had expanded to 24 national teams, and 1.12 billion viewers watched the competition.[95] Four years later, FIFA targeted the 32-team 2023 Women's World Cup at an audience of 2 billion,[96] while more than 1.5 million tickets were sold, setting a Women's World Cup record.[97][98] Women's football has been an Olympic event since 1996.[99]\nNorth America is the dominant region in women's football, with the United States winning the most FIFA Women's World Cups[100] and Olympic tournaments. Europe and Asia come second and third in terms of international success,[101][102] and the women's game has been improving in South America.[103]\nGameplay\nAssociation football is played in accordance with a set of rules known as the Laws of the Game. The game is played using a spherical ball of 68–70 cm (27–28 in) circumference,[104] known as the football (or soccer ball). Two teams of eleven players each compete to get the ball into the other team's goal (between the posts and under the bar), thereby scoring a goal. There are situations where a goal can be disallowed, such as an offside call or a foul in the build-up to the goal. The team that has scored more goals at the end of the game is the winner; if both teams have scored an equal number of goals then the game is a draw. Each team is led by a captain who has only one official responsibility as mandated by the Laws of the Game: to",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5072657465934753,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "acfb8d9c388b992b69f679200c9804238c630f2c7a994a3a25bccdb9b8731399",
+  "seconds": 0.08096249995287508
+}

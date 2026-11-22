@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Quem roubou o fogo para dá-lo à humanidade?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "93da87d62137db16a596d3245891f071cc574a5a9b4fd76356f3b67cc7d4bdec",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 0,
+      "end": 1557,
+      "text": "Greek mythology\n| Mythology |\n|---|\nGreek mythology is the body of myths originally told by the ancient Greeks, and a genre of ancient Greek folklore, today absorbed alongside Roman mythology into the broader designation of classical mythology. These stories concern the origin and nature of the world, the lives of deities, and heroes and the significance of the ancient Greeks' cult and ritual practices. Modern scholars study the myths to shed light on the religious and political institutions of ancient Greece, and to better understand the nature of mythmaking itself.[1]\nThe Greek myths were initially propagated in an oral-poetic tradition most likely by Minoan and Mycenaean singers starting in the 18th century BC;[2] eventually the myths of the heroes of the Trojan War and its aftermath became part of the oral tradition of Homer's epic poems, the Iliad and the Odyssey. Two poems by Homer's near contemporary Hesiod, the Theogony and the Works and Days, contain accounts of the genesis of the world, the succession of divine rulers, the succession of human ages, the origin of human woes, and the origin of sacrificial practices. Myths are also preserved in the Homeric Hymns, in fragments of epic poems of the Epic Cycle, in lyric poems, in the works of the tragedians and comedians of the fifth century BC, in writings of scholars and poets of the Hellenistic Age, and in texts from the time of the Roman Empire by writers such as Plutarch and Pausanias.\nAside from this narrative deposit in ancient Greek literature, pictorial representations",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.47891485691070557,
+      "rank": 1
+    },
+    {
+      "id": "e6bad19f452c453059d077685850737c9ade8b8e7336bca0d04a67acb10ec22f",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 19905,
+      "end": 21454,
+      "text": "to devote their own cults to minor gods. Many cities also honored the more well-known gods with unusual local rites and associated strange myths with them that were unknown elsewhere. During the heroic age, the cult of heroes (or demigods) supplemented that of the gods.\nAge of gods and mortals\nBridging the age when gods lived alone and the age when divine interference in human affairs was limited was a transitional age in which gods and mortals moved together. These were the early days of the world when the groups mingled more freely than they did later. Most of these tales were later told by Ovid's Metamorphoses and they are often divided into two thematic groups: tales of love and tales of punishment.[8]: 38\nTales of love often involve incest, or the seduction or rape of a mortal woman by a male god, resulting in heroic offspring. The stories generally suggest that relationships between gods and mortals are something to avoid; even consenting relationships rarely have happy endings.[8]: 39 In a few cases, a female divinity mates with a mortal man, as in the Homeric Hymn to Aphrodite, where the goddess lies with Anchises to produce Aeneas.[32]\nThe second type (tales of punishment) involves the appropriation or invention of some important cultural artifact, as when Prometheus steals fire from the gods, when Tantalus steals nectar and ambrosia from Zeus' table and gives it to his subjects—revealing to them the secrets of the gods, when Prometheus or Lycaon invents sacrifice, when Demeter teaches agriculture and the Mysteries",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4713503122329712,
+      "rank": 2
+    },
+    {
+      "id": "30f70f664051b50d7ea5ae3adf94d748168a3dd51797ee0e96dab66a1b18cae1",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 11518,
+      "end": 13086,
+      "text": "of Cronos, the subsequent races to the creation of Zeus. The presence of evil was explained by the myth of Pandora, when all of the best of human capabilities, save hope, had been spilled out of her overturned jar.[20] In Metamorphoses, Ovid follows Hesiod's concept of the four ages.[21]\nOrigins of the world and the gods\n\"Myths of origin\" or \"creation myths\" represent an attempt to explain the beginnings of the universe in human language.[9]: 10 The most widely accepted version at the time, although a philosophical account of the beginning of things, is reported by Hesiod, in his Theogony. He begins with Chaos, a yawning nothingness. Next comes Gaia (Earth), \"the ever-sure foundation of all\", and then Tartarus, \"in the depth of the wide-pathed Earth\", and Eros (Love), \"fairest among the deathless gods\".[22] Without male assistance, Gaia gave birth to Uranus (the Sky) who then fertilized her. From that union were born first the Titans—six males: Coeus, Crius, Cronus, Hyperion, Iapetus, and Oceanus; and six females: Mnemosyne, Phoebe, Rhea, Theia, Themis, and Tethys. After Cronus was born, Gaia and Uranus decreed no more Titans were to be born. They were followed by the one-eyed Cyclopes and the Hecatoncheires or Hundred-Handed Ones, who were both thrown into Tartarus by Uranus. This made Gaia furious. Cronus (\"the wily, youngest and most terrible of Gaia's children\")[22] was convinced by Gaia to castrate his father. He did this and became the ruler of the Titans with his sister-wife, Rhea, as his consort, and the other Titans became his court.",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.4633316993713379,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4c469d6acc957f1074d25b2d239426b5ca9806155afec96dffc0bcc3f134b466",
+  "seconds": 0.07285029999911785
+}

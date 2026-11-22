@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "93c600ac756dfb22a1dc9aecffead64b10e1c62ae660409f4144d7ec4b26063c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 0,
+      "end": 3312,
+      "text": "Portuguese wine\nPortuguese wine was mostly introduced by the Romans and other ancient Mediterranean peoples who traded with local coastal populations, mainly in the South. In pre-Roman Gallaecia-Lusitania times, the native peoples only drank beer and were unfamiliar with wine production. Portugal started to export its wines to Rome during the Roman Empire. Modern exports developed with trade to England after the Methuen Treaty in 1703. From this commerce a wide variety of wines started to be grown in Portugal. In 1758, one of the first wine-producing regions of the world, the Região Demarcada do Douro was created under the orientation of Marquis of Pombal, in the Douro Valley. Portugal has two wine-producing regions protected by UNESCO as World Heritage: the Douro Valley Wine Region (Douro Vinhateiro) and Pico Island Wine Region (Ilha do Pico Vinhateira). Portugal has a big variety of local kinds, producing a very wide variety of different wines with distinctive personality.[citation needed]\nHistory\n[edit]\nIn southern Iberian Peninsula, some archaeological finds attest that the consumption of wine occurred around the 7th to the 6th century B.C. and production started in the 5th to the 4th century B.C.[1] Romans did much to expand and promote viticulture in their settlements in the province of Lusitania, most especially Portuguese Estremadura and the south of Portugal. In Northern Portugal, and according to the current knowledge, wine-making started with Roman rule. Strabo notices that the indigenous peoples in Northern Portugal mostly consumed zhytos (a form of beer) and wine was rarely produced or consumed; the wine, of low production, was immediately consumed in family banquets, all orderly sited and consuming by age and status, proving that wine was a fascination to them.[1] Wines were then produced across the territory for both local consumption as well as export to Rome.[2][3]\nDuring the Reconquista in the 12th and 13th centuries, with the populating (povoamento) of the conquered territories, areas due to religion the Arabs reduced wine production. During this period, some new varieties were added to the ancient ones, from Burgundy came the French varieties. And during the period of discoveries, Henry the Navigator brought to the newly discovered island of Madeira the Moscatel and Malvasia from the Greek Island of Crete. In the Reign of King Carlos, the Região Demarcada do Vinho Verde and the Região Demarcada do Dão among Colares, Carcavelos, Setúbal, and Madeira were created. In 1979, Bairrada was added and in 1980 the Algarve region (Lagoa, Lagos, Portimão, and Tavira) was finally demarcated. In 1998, the Alentejo region was demarked by the gathering several smaller demarked regions created in 1995.[citation needed]\nGrapes\n[edit]\nPortugal has a large array of native varietals, producing an abundant variety of different wines. The wide array of Portuguese grape varietals contributes as significantly as the soil and climate to wine differentiation, producing distinctive wines from the Northern regions to Madeira Islands, and from Algarve to the Azores. In Portugal only some grape varietals or castas are authorized or endorsed in the Demarcated regions, such as:[citation needed]\n- Vinhos Verdes - White varieties Alvarinho, Arinto (Pedernã), Avesso,",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.6011425256729126,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "4fc33743aeb102d30f36201781337b858bc48257207fe129819af2e05ad6d4c8",
+  "seconds": 0.05788680003024638
+}

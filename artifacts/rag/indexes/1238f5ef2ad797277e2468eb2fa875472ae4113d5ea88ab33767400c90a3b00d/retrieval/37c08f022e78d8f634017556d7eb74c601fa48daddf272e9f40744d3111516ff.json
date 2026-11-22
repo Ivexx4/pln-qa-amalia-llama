@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é o conceito de \"pós-modernidade\" na filosofia?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "cfc0f25e7a4cfe6a4a20e101c1c0349f1adc428a66a08331385923af97773954",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 108362,
+      "end": 109293,
+      "text": "on 26 December 2021. Retrieved 6 November 2023.\n- Shiraev, Eric (2010). A History of Psychology: A Global Perspective: A Global Perspective. SAGE. ISBN 978-1-4129-7383-0. Retrieved 19 July 2023.\n- Kane, Robert (2013). \"7.1 Incompatibilism\". In Sider, Theodore; Hawthorne, John; Zimmerman, Dean W. (eds.). Contemporary Debates in Metaphysics. John Wiley & Sons. ISBN 978-1-118-71232-0. Retrieved 10 November 2023.\n- Silverman, Hugh J.; Welton, Donn (1988). Postmodernism and Continental Philosophy. State University of New York Press. ISBN 978-0-88706-521-7. Retrieved 15 November 2023.\n- Simpson, John A. (2002). \"Philosophy\". Oxford English Dictionary: Version 3.0: Upgrade Version. Oxford University Press. ISBN 978-0-19-521889-3.\n- Singer, Marcus G. (1974). \"The Many Methods of Sidgwick's Ethics\". Monist. 58 (3): 420–448. doi:10.5840/monist197458326.\n- Singh, Rana P. B. (2014). \"3. Rethinking Development in India\". In Simon,",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.537421464920044,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "f1bc5928688a730947511f9450999493470c33ece629d85d4255eaadaebba644",
+  "seconds": 0.01614530000369996
+}

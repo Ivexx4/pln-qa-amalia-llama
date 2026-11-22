@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "A que tipo de motor pertence o motor Wankel?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "hybrid",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ffdb7e42658f0bcec8e88683b0580c305d572b1fc810311e7a622c2b20a66c23",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 13029,
+      "end": 14622,
+      "text": "a dynamo flywheel connected to an onboard battery. The dynamo and regenerative braking were used to charge the battery. Its electric starter was used 16 years before Cadillac's. The dynamo also provided ignition spark and powered the electric lamps. The Phaeton also had the first semi-automatic transmission (no manual clutch). The exhaust system was an integrated structural component of the vehicle. The Armstrong Phaeton's motor was too powerful; the torque damaged the carriage wheels repeatedly.[35]\nIn 1900, while employed at Lohner Coach Factory, Ferdinand Porsche developed the Mixte,[3][36] a 4WD series-hybrid version of \"System Lohner–Porsche\" electric carriage that previously appeared at the 1900 Paris World Fair.[3][37] George Fischer sold hybrid buses to England in 1901; Knight Neftal produced a racing hybrid in 1902.[38]\nIn 1905, Henri Pieper of Germany/Belgium introduced a hybrid vehicle with an electric motor/generator, batteries, and a small petrol engine. It used the electric motor to charge its batteries at cruise speed and used both motors to accelerate or climb a hill. The Pieper factory was taken over by Impéria, after Pieper died.[39] The 1915 Dual Power, made by the Woods Motor Vehicle electric car maker, had a four-cylinder ICE and an electric motor. Below 15 mph (24 km/h) the electric motor alone drove the vehicle, drawing power from a battery pack, and above this speed the \"main\" engine cut in to take the car up to its 35 mph (56 km/h) top speed. About 600 were made up to 1918.[40] The Woods hybrid was a commercial failure, proving to be too slow",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.031544957774465976,
+      "rank": 1
+    },
+    {
+      "id": "97e32eae9c02e47ad8e9f8df8f615802715ad6143ac77fe3a1e1700c81cc4491",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 5802,
+      "end": 7440,
+      "text": "than a pure parallel.[19] Examples of power-split (referred to by some as \"series-parallel\") hybrid powertrains include 2007 models of Ford, General Motors, Lexus, Nissan, and Toyota.[19][20]\nIn each of the hybrids above it is common to use regenerative braking to recharge the batteries.\nType of hybridization\n[edit]\n- Full hybrid, sometimes also called a strong hybrid, is a vehicle that can run entirely on its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508 RXH HYbrid4, Ford Escape Hybrid, and Ford Fusion Hybrid are examples of full hybrids, as these cars can be moved forward on battery power alone. A large, high-capacity battery pack is needed for battery-only operation. These vehicles have a split power path allowing greater flexibility in the drivetrain by interconverting mechanical and electrical power, at some cost in complexity.\n- A mild hybrid is a vehicle that cannot be driven solely on its electric motor, because the electric motor does not have enough power to propel the vehicle on its own.[21][22] Mild hybrids include only some of the features found in hybrid technology, and usually achieve limited fuel consumption savings, up to 15 percent in urban driving and 8 to 10 percent overall cycle.[21][22] A mild hybrid is essentially a conventional vehicle with an oversized starter motor, allowing the engine to be turned off whenever the car is coasting, braking, or stopped, yet restart quickly and cleanly. The motor is",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.029138513513513514,
+      "rank": 2
+    },
+    {
+      "id": "65e2359293a951db763d87b6e130bba86375b9561d33959d7dfc7121de1b7455",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 2932,
+      "end": 4581,
+      "text": "since 2000.[13]\nGlobal sales are led by the Toyota Motor Corporation with more than 15 million Lexus and Toyota hybrids sold as of January 2020[update],[8] followed by Honda Motor Co., Ltd. with cumulative global sales of more than 1.35 million hybrids as of June 2014[update];[14][15][16] As of September 2022[update], worldwide hybrid sales are led by the Toyota Prius liftback, with cumulative sales of 5 million units.[1] The Prius nameplate had sold more than 6 million hybrids up to January 2017.[17] Global Lexus hybrid sales achieved the 1 million unit milestone in March 2016.[18] As of January 2017[update], the conventional Prius is the all-time best-selling hybrid car in both Japan and the U.S., with sales of over 1.8 million in Japan and 1.75 million in the U.S.[17][9]\nClassification\n[edit]\nTypes of powertrain\n[edit]\nHybrid electric vehicles can be classified according to the way in which power is supplied to the drivetrain:\n- In parallel hybrids, the ICE and the electric motor are both connected to the mechanical transmission and can simultaneously transmit power to drive the wheels, usually through a conventional transmission. Honda's Integrated Motor Assist (IMA) system as found in the Insight, Civic, Accord, as well as the GM Belted Alternator/Starter (BAS Hybrid) system found in the Chevrolet Malibu hybrids are examples of production parallel hybrids.[19] The internal combustion engine of many parallel hybrids can also act as a generator for supplemental recharging. As of 2013[update], commercialized parallel hybrids use a full size combustion engine with a single, small (<20 kW) electric motor and small battery",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.02761904761904762,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "20e513b72acae45ffe6ad981bd623cda403464d6dd9459c88da652afc743a11b",
+  "seconds": 0.018643699935637414
+}

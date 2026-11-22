@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual chef português conquistou duas estrelas Michelin no restaurante Alma, em Lisboa?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "21dc0f94e838290da66423aaf5a85333ca5177bbef85cc4503ba11bded343002",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 1682,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg, used in meat, fish or multiple savoury dishes from continental Portugal, the Azores and Madeira islands. Cinnamon, vanilla, lemon zest, orange zest, aniseed, clove and allspice are used in many traditional desserts and some savoury dishes.\nGarlic and onions are widely used, as are herbs; bay leaf, parsley, oregano, thyme, mint, marjoram, rosemary and coriander are the most prevalent.\nOlive oil is one of the bases of Portuguese cuisine, which is used both for cooking and flavouring meals. This has led to a unique classification of olive oils in Portugal, depending on their acidity: 1.5 degrees is only for cooking with (virgin olive oil); anything lower than 1 degree is good for dousing over fish, potatoes and vegetables (extra virgin). 0.7, 0.5 or even 0.3 degrees are for",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.46639442443847656,
+      "rank": 1
+    },
+    {
+      "id": "07daae02b9d1976753818bdca00428963aead2997d4db261fe323a624a68626a",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 28062,
+      "end": 29742,
+      "text": "incorporate figs, almonds and honey, namely the Algarve marzipan colourful sweets,[73] or the almond tuiles, known as telhas d’amêndoa.\nMost towns have a local specialty, usually egg or cream-based pastry. Some examples are leite-creme (a dessert consisting of an egg custard-base topped with a layer of hard caramel, a variant of creme brûlée) and pudim flã.\nOther very popular pastries found in most cafés, bakeries and pastry shops across the country are the Bola de Berlim, the Bolo de arroz, and the Tentúgal pastries.[74]\nDoce de gila (made from chilacayote squash), wafer paper, and candied egg threads called fios de ovos or angel hair.[75]\n- Pão-de-Ló\n- Rabanadas and filhós, typical Christmas dessert\n- Leite-creme (Portuguese Crème brûlée)\n- Arroz Doce (Rice pudding)\n- Bola de Berlim (a type of Berliner)\n- Salame de Chocolate (Chocolate salami)\nInfluences on world cuisine\n[edit]\nPortugal's maritime explorers and traders after the Age of Discovery influenced the cuisines in both directions. Portuguese influences reside in the Chinese territory of Macau (Macanese cuisine) and territories which were part of the Portuguese India, such as Goa or Kerala, where vindalho (a spicy curry), shows the pairing of vinegar, chilli pepper and garlic.\nThe Persian orange, grown widely in southern Europe since the 11th century, was bitter. Sweet oranges were brought from India to Europe in the 15th century by Portuguese traders.[citation needed] Some Southeast Indo-European languages name the orange after Portugal, which was formerly its main source of imports.\nExamples are Albanian portokall, Bulgarian portokal [портокал], Greek portokali [πορτοκάλι], Persian porteghal",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4135759472846985,
+      "rank": 2
+    },
+    {
+      "id": "294acb8035e615142fd19f64ecbc7ad1ada1bfc0d8e91c9c13463b12a6457c98",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 4301,
+      "end": 5846,
+      "text": "lunch and dinner usually including a soup. A common Portuguese soup is caldo verde, which consists of a base of cooked, then pureed, potato, onion and garlic, to which shredded collard greens are then added. Slices of chouriço (a smoked or spicy Portuguese sausage) are often added as well, but may be omitted, thereby making the soup fully vegan.\nAmong fish recipes, salted cod (bacalhau) dishes are pervasive. The most popular desserts are caramel custard, known as pudim de ovos or flã de caramelo, chocolate mousse known as mousse de chocolate,[12] crème brûlée known as leite-creme,[13] rice pudding known as arroz doce[14] decorated with cinnamon, and apple tart known as tarte de maçã. A wide variety of cheeses are made from sheep, goat or cow's milk, and can also contain a mixture of different kinds of milk. The most famous are queijo da serra from the region of Serra da Estrela, queijo São Jorge from the island of São Jorge, and requeijão.[15] A popular pastry is the pastel de nata, a small custard tart often sprinkled with cinnamon.\nFish and seafood\n[edit]\nPortugal is a seafaring nation with a well-developed fishing industry and this is reflected in the amount of fish and seafood eaten. The country has Europe's highest fish consumption per capita, and is among the top four in the world for this indicator.[16][17] Fish is served grilled, boiled (including poached and simmered), fried or deep-fried, stewed known as caldeirada (often in clay pot cooking), roasted, or even steamed.\nForemost amongst these is bacalhau (cod),",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4055171012878418,
+      "rank": 3
+    },
+    {
+      "id": "df7b941183e7e070d789d9e01f5009f0882a26c7303610da36b84c8cb7e0732b",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 31063,
+      "end": 32713,
+      "text": "by the Portuguese Infanta Catarina De Bragança, who brought her liking for tea, already popular among the aristocracy of Portugal due to the country's established direct trade line to China. Infanta Catarina married King Charles II of England after the restoration of the monarchy in England, Scotland, and Ireland and her very large dowry included not only vast sums of money, treasures and spices, but also the port of Tangier near the Strait of Gibraltar and the port of Bom Bahia (Good Bay)/Bombay in Portuguese India and, in addition, trade rights in all the Portuguese colonies were granted.[79] Catherine's dowry constituted then the largest dowry ever received by a monarch.[80] Queen Catherine also introduced marmalade to the English and made the habit of eating with a fork a part of the court's table etiquette.[81]\nAll over the world, Portuguese emigrants influenced the cuisines of their new \"homelands\", such as Hawaii and parts of New England. Pão doce (Portuguese sweet bread), malassadas, sopa de feijão (bean soup), and Portuguese sausages (such as linguiça and chouriço) are eaten regularly in the Hawaiian islands. Similarly, the papo-seco is a Portuguese bread roll with an open texture, which has become a staple of cafés in Jersey, where there is a substantial Portuguese community. In Australia and Canada, variants of \"Portuguese-style\" chicken, became extremely popular in the 2000s-2020s.[82][83][84] Offerings include conventional chicken dishes and a variety of chicken and beef burgers. In some cases, such as Portuguese chicken sandwiches, the dishes offered bear only a loose connection to Portuguese cuisine, usually",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.40501195192337036,
+      "rank": 4
+    },
+    {
+      "id": "bfaa762c41ef4b378ab8ad2ca41bdc27f0304e8e075816a5fc06e2b8fb20aab0",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 35292,
+      "end": 36860,
+      "text": "n.º15, Três Lagoas, 2018, pp. 221–236\". Revista Trilhas da História – via www.academia.edu.\n- ↑ MacVeigh, Jeremy (26 August 2008). International Cuisine. Cengage Learning. ISBN 978-1111799700 – via Google Books.\n- ↑ \"Portugal's Past Can Be Seen In Its Cuisine\". 7 July 2017. Archived from the original on 5 November 2017.\n- ↑ \"Why Portuguese Influence Is the Next Food Trend in Europe | host\". host.fieramilano.it.\n- ↑ Verbete \"broa\" no dicionario Priberam (in Portuguese).\n- ↑ Vigo, Faro de (21 April 2014). \"Broa\". Faro de Vigo (in Spanish). Retrieved 13 July 2020.\n- ↑ \"Pão e Produtos de Panificação\". Produtos Tradicionais Portugueses.\n- ↑ \"20 pratos da culinária portuguesa de fazer crescer água na boca | momondo Explorador\". 6 December 2018.\n- ↑ \"Cociña Galega Tradicional\". O Concello de Lalín. 23 July 2020. Archived from the original on 29 January 2018. Retrieved 24 July 2020.\n- 1 2 Barroca, Mário Jorge (2017). No tempo de D. Afonso Henriques: reflexões sobre o primeiro século português. CITCEM - Centro de Investigação Transdisciplinar Cultura, Espaço e Memória. ISBN 978-989-8351-75-3 – via Sigarra.\n- ↑ Les origines de la mousse au chocolat\n- ↑ As 17 melhores sobremesas de Portugal\n- ↑ Rice in Portugal\n- ↑ Queijos portugueses. Infopédia [Online]. Porto: Porto Editora, 2003-2013.\n- ↑ (in Portuguese) PESSOA, M.F.; MENDES, B.; OLIVEIRA, J.S. CULTURAS MARINHAS EM PORTUGAL Archived 29 October 2008 at the Wayback Machine, \"O consumo médio anual em produtos do mar pela população portuguesa, estima-se em cerca de 58,5 kg/ por habitante sendo, por isso,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.3967200517654419,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "6883d86340d0fb7f5592e31e743448d48d3ed8445682f0fdab00dcf0204d8053",
+  "seconds": 0.014920699992217124
+}

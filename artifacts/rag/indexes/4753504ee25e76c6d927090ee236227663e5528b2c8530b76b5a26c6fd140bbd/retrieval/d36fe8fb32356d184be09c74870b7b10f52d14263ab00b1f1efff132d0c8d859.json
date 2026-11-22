@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é o atleta que mais vezes subiu ao pódio sem nunca ganhar uma medalha de ouro olímpica?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "01fe15e8d3e4db5726a1c0376b944df02d0fb7d6df248c4acc96ba0187506175",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 54316,
+      "end": 56013,
+      "text": "Olympics doubles tennis tournament necessitates that both members of a doubles pairing be from the same country, hence several top professional pairs such as Jamie Murray and Bruno Soares cannot compete in the Olympics. Top-ranked singles players that are usually rivals on the professional circuit, such as Boris Becker and Michael Stich, and Roger Federer and Stan Wawrinka have formed a rare doubles partnership for the Olympics. Unlike professional tennis tournaments (see below) where singles players receive much more prize money than doubles players, an Olympic medal for both singles and doubles has similar prestige. The Olympics is more of a priority for doubles champions while singles champions often skip the tournament.[116][117] While the ATP has voted for Olympic results to count towards player ranking points, WTA players voted against it.[118]\nFor the 2000 Olympics, Lisa Raymond was passed over for Team USA in favour of Serena Williams by captain Billie Jean King, even though Raymond was the top-ranked doubles player in the world at the time, and Raymond unsuccessfully challenged the selection.[118]\nPrize money\nIn professional tennis tournaments such as Wimbledon, the singles competition receives the most prize money and coverage, followed by doubles, and then mixed doubles usually receive the lowest monetary awards.[119] For instance in the US Open as of 2018, the men's and women's singles prize money (US$40,912,000) accounts for 80.9 percent of total player base compensation, while men's and women's doubles (US$6,140,840), men's and women's singles qualifying (US$3,008,000), and mixed doubles (US$505,000) account for 12.1 percent, 5.9 percent, and 1.0 percent,",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.46823906898498535,
+      "rank": 1
+    },
+    {
+      "id": "2b37c7fbcf49460c3a42ebecd29b5d896f423bab62954077442fba4f28a598f9",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 52896,
+      "end": 54521,
+      "text": "very few professional male players to be top ranked in both singles and doubles at the same time,[113][114][115] and Yevgeny Kafelnikov is the most recent male player to win multiple Grand Slams in both singles and doubles during the same period of his career.\nIn terms of public attention and earnings (see below), singles champions have far surpassed their doubles counterparts. The Open Era, particularly the men's side, has seen many top-ranked singles players that only sparingly compete in doubles, while having \"doubles specialists\" who are typically being eliminated early in the singles draw but do well in the doubles portion of a tournament. Notable doubles pairings include The Woodies (Todd Woodbridge and Mark Woodforde) and the Bryan brothers (identical twin brothers Robert Charles \"Bob\" Bryan and Michael Carl \"Mike\" Bryan). Woodbridge has disliked the term \"doubles 'specialists'\", saying that he and Woodforde \"set a singles schedule and doubles fitted in around that\", although later in Woodbridge's career he focused exclusively on doubles as his singles ranking fell too low that it was no longer financially viable to recover at that age. Woodbridge noted that while top singles players earn enough that they do not need to nor want to play doubles, he suggested that lower-ranked singles players outside the Top Ten should play doubles to earn more playing time and money.[116][117]\nOlympics\nThe Olympics doubles tennis tournament necessitates that both members of a doubles pairing be from the same country, hence several top professional pairs such as Jamie Murray and Bruno Soares cannot compete in",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.45408403873443604,
+      "rank": 2
+    },
+    {
+      "id": "caff82f38847cd03ce9a218f5e338a22ec8dc007d1d665fa35c351a87fdbc9ff",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 59815,
+      "end": 61406,
+      "text": "the Olympics which is known as the Career Super Slam; an accomplishment only achieved by one other player, Novak Djokovic. Both Sampras and Agassi are regarded to be among the greatest players of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his career.[139]\nGreatest female players\nAs with the men there are frequent discussions about who is the greatest female singles player of all time with Steffi Graf, Martina Navratilova and Serena Williams being the three players most often nominated.\nIn March 2012 the Tennis Channel published a combined list of the 100 greatest men and women tennis players of all time.[140] It ranked Steffi Graf as the greatest female player (in 3rd place overall), followed by Martina Navratilova (4th place) and Margaret Court (8th place). The rankings were determined by an international panel.\nSportswriter John Wertheim of",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.44912195205688477,
+      "rank": 3
+    },
+    {
+      "id": "34cd04f0f0ba9ab57947f632a5e614e20757e0f4a7ad2a1fe63e962a3272dfc6",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 65611,
+      "end": 67283,
+      "text": "their country or any associated organisation, and those actively supporting the 2022 Russian invasion of Ukraine would be barred from competing. This decision aimed to allow athletes to compete and enhance their stature. While 32 athletes accepted the invitation, 28 qualified athletes declined. Competing under a neutral flag and uniform, these athletes had a neutral song played if they won any medals, instead of their national anthems. Additionally, the audience was prohibited from waving Russian and Belarusian flags.[222] The ban was lifted in July 2026, allowing Russian athletes to compete at the 2028 Summer Olympics.[223] The ban on Belarusian athletes was previously lifted in May.\nUse of performance-enhancing drugs\nIn the early 20th century, many Olympic athletes began using drugs to improve their athletic abilities. For example, in 1904, Thomas Hicks, a gold medallist in the marathon, was given strychnine by his coach (at the time, taking different substances was allowed, as there was no data regarding the effect of these substances on a body of an athlete).[224] The only Olympic death linked to performance enhancing occurred at the 1960 Summer Olympics in Rome. A Danish cyclist, Knud Enemark Jensen, fell from his bicycle and later died. A coroner's inquiry found that he was under the influence of amphetamines.[225] By the mid-1960s, sports federations started to ban the use of performance-enhancing drugs; in 1967, the IOC followed suit.[226]\nAccording to British journalist Andrew Jennings, a KGB colonel stated that the agency's officers had posed as anti-doping authorities from the International Olympic Committed to undermine doping tests",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4331287741661072,
+      "rank": 4
+    },
+    {
+      "id": "94c661b3545f049a6d154a0d8242f8e5e977ac45244f923aaa7672de1b56475f",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 62746,
+      "end": 64376,
+      "text": "stage.[218][188]\nIndividual athletes have also used the Olympic stage to promote their own political agenda. At the 1968 Summer Olympics in Mexico City, two American track and field athletes, Tommie Smith and John Carlos, who finished first and third in the 200 metres, performed the Black Power salute on the victory stand. The second-place finisher, Peter Norman of Australia, wore an Olympic Project for Human Rights badge in support of Smith and Carlos. In response to the protest, IOC president Avery Brundage ordered Smith and Carlos suspended from the US team and banned from the Olympic Village. When the US Olympic Committee refused, Brundage threatened to ban the entire US track team. This threat led to the expulsion of the two athletes from the Games.[219] In another notable incident in the gymnastics competition, while standing on the medal podium after the balance beam event final, in which Natalia Kuchinskaya of the Soviet Union had controversially taken the gold, Czechoslovak gymnast Věra Čáslavská quietly turned her head down and away during the playing of the Soviet national anthem. The action was Čáslavská's silent protest against the recent Soviet invasion of Czechoslovakia. Her protest was repeated when she accepted her medal for her floor exercise routine when the judges changed the preliminary scores of the Soviet Larisa Petrik to allow her to tie with Čáslavská for the gold. While Čáslavská's countrymen supported her actions and her outspoken opposition to communism (she had publicly signed and supported Ludvik Vaculik's \"Two Thousand Words\" manifesto), the new regime responded by banning",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4323683977127075,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "2e5c6b51f95567372c991c86cedd48a9b3c0e0e36d4a9b4330107f5ecc3a6fb2",
+  "seconds": 0.015190200065262616
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantos jogadores são selecionados no draft da NBA num único dia?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ce67bde940ef40f859ee0a19f34cc368d3499fc05fc47073118705c99561df0f",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 2198,
+      "end": 3042,
+      "text": "or to hold the ball with both hands then resume dribbling.[6]\nThe five players on each side fall into five playing positions. The tallest player is typically the center, the second-tallest and strongest is the power forward. The small forward is a shorter, but very agile player. Lastly, the shortest players or the best ball handlers are the shooting guard and the point guard. These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.5798401236534119,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "c300ade0ed160eafeb217b05242d49330b69c9307e7cb7a8b26bd0a19ca6f2e4",
+  "seconds": 3.0926452999701723
+}

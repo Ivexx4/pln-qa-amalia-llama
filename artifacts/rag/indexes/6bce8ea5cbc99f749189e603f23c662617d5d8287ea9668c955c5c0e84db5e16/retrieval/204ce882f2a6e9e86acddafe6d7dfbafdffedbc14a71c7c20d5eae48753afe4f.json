@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que país se encontra o Festival de Jazz de Montreux?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "35630f497776817cc1d2d32e46ce68a65c26afb568f9d6c4369f1708cfc4e770",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 51037,
+      "end": 51862,
+      "text": "Phellows streetcar parade on Twelfth Night and ending with the closing of Bourbon Street at midnight on Fat Tuesday.[137] It is often called \"the greatest free party on earth\".[138] Many other Louisiana cities such as Lake Charles, Baton Rouge, Shreveport, Lafayette, Mamou, Houma, and Thibodaux, most of which were under French control at one time or another, also hold Carnival celebrations.[139] On the prairie country northwest of Lafayette, Louisiana, the Cajuns celebrate the traditional Courir de Mardi Gras, which has its roots in celebrations from rural Medieval France.[140]\nIn Puerto Rico, the most popular festivals are the Carnaval de Loíza and Carnaval de Ponce. The Carnaval de Ponce (officially \"Carnaval Ponceño\") is celebrated annually in Ponce. The celebration lasts one week and ends on the day before Ash",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.45514100790023804,
+      "rank": 1
+    },
+    {
+      "id": "0ae03f32d155ad38cbbda262b82d7fcf4a21468c205ad7e6723028a297dbf4d4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 72505,
+      "end": 73341,
+      "text": "also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.44418323040008545,
+      "rank": 2
+    },
+    {
+      "id": "7ef8f6a46d776e952fd2a2fba203e719541125f6c34a3ae45626d6da5c7159bd",
+      "document": "1ae1992320817da4fad0584a1c7dd8a626fd125558bbd9373a2ad29abfb73f84",
+      "section": 0,
+      "start": 1181,
+      "end": 1832,
+      "text": "are most welcome! Please send them to Jennifer Moran.\n(Developed in May 2024; updated in October 2024)\n- Argentina\n- Australia\n- Austria\n- Belgium\n- Bolivia\n- Brazil\n- Canada\n- Chile\n- China\n- Colombia\n- Costa Rica\n- Croatia\n- Czech Republic\n- Ecuador\n- Egypt\n- El Salvador\n- Finland\n- France\n- Germany\n- Ghana\n- Guatemala\n- India\n- Indonesia\n- Iran\n- Ireland\n- Israel\n- Italy\n- Kenya\n- Republic of Korea\n- Lithuania\n- Mexico\n- The Netherlands\n- Nigeria\n- Norway\n- Peru\n- Philippines\n- Poland\n- Portugal\n- Romania\n- Samoa\n- Slovakia\n- South Africa\n- Spain\n- Sweden\n- Switzerland\n- Taiwan\n- Thailand\n- Ukraine\n- United States\n- Vatican City\n- Venezuela",
+      "title": "Open Access in Theology: List of Resources",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-bc-openaccess",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://libguides.bc.edu/OA_theological_resources",
+          "title": "Open Access in Theology: List of Resources",
+          "language": "en",
+          "author": "Boston College Libraries",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://libguides.bc.edu/OA_theological_resources",
+          "retrieved_at": "2026-11-21T11:54:26.909664+00:00",
+          "raw_sha256": "cd3e037ae5e0bdb6477cead39aa72ba96566fb70e3787bbeccb044a6fa565800"
+        }
+      ],
+      "score": 0.4438159465789795,
+      "rank": 3
+    },
+    {
+      "id": "d28c6e412a7ffe1f9300ff842076039c800efbe2a099943ea4e8b869e9b9d00f",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 72029,
+      "end": 72944,
+      "text": "in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.44129008054733276,
+      "rank": 4
+    },
+    {
+      "id": "d9e4752c57b0709eb2b16bf9cd0c595eedae78983485be6050377996948fb045",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 50544,
+      "end": 51450,
+      "text": "which have celebrated for many years with street parades and masquerade balls. Other major American cities with celebrations include Washington, D.C.;[128] St. Louis, Missouri;[129] San Francisco[130] and San Diego,[131] California; Galveston, Texas;[132] and Pensacola,[133] Tampa,[134]Orlando,[135] and Miami[136] in Florida.\nThe most widely known, elaborate, and popular U.S. events are in New Orleans, where krewes organize parades, balls, and other activities starting with Phunny Phorty Phellows streetcar parade on Twelfth Night and ending with the closing of Bourbon Street at midnight on Fat Tuesday.[137] It is often called \"the greatest free party on earth\".[138] Many other Louisiana cities such as Lake Charles, Baton Rouge, Shreveport, Lafayette, Mamou, Houma, and Thibodaux, most of which were under French control at one time or another, also hold Carnival celebrations.[139] On the prairie",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.430505633354187,
+      "rank": 5
+    },
+    {
+      "id": "9a51887230904b468f57b89d48b1ec2244fe33f79cc379626b4c7f02c244c66b",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 19191,
+      "end": 19949,
+      "text": "1, the grand opening is held in the city center near the clock tower. The second day is parade day. On Day 3, the closing ceremony is held, and a lottery winner is announced.[57][58]\nZimbabwe\n[edit]\nThe Harare Carnival is held late in May. Events include fashion and music shows. The climax is a street party featuring costumes and music.[59]\nAmericas\n[edit]\nAntigua\n[edit]\nThe Antiguan Carnival is held from the end of July to the first Tuesday in August. The most important day is that of the j'ouvert (or juvé), in which brass and steelpan bands perform. Barbuda's Carnival, held in June, is known as \"Caribana\". The Antiguan and Barbudan Carnivals replaced the Old Time Christmas Festival in 1957, with hopes of inspiring tourism.[60]\nArgentina\n[edit]\nIn",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4291878342628479,
+      "rank": 6
+    },
+    {
+      "id": "c53661cbe6b283fc56d39aeafb67f8b6376eaf6f96d9259a0103f6b5a72ed582",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 50114,
+      "end": 51036,
+      "text": "Beach and Manzanilla Beach, where huge beach parties take place on Ash Wednesday.[citation needed]\nUnited States\n[edit]\nCarnival celebrations, usually referred to as Mardi Gras (\"Fat Tuesday\" in French), were first celebrated in the Gulf Coast area, but now occur in many states.[127] Customs originated in the onetime French colonial capitals of Mobile (now in Alabama), New Orleans (Louisiana), and Biloxi (Mississippi), all of which have celebrated for many years with street parades and masquerade balls. Other major American cities with celebrations include Washington, D.C.;[128] St. Louis, Missouri;[129] San Francisco[130] and San Diego,[131] California; Galveston, Texas;[132] and Pensacola,[133] Tampa,[134]Orlando,[135] and Miami[136] in Florida.\nThe most widely known, elaborate, and popular U.S. events are in New Orleans, where krewes organize parades, balls, and other activities starting with Phunny Phorty",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.425443172454834,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "5f7df90128f0163e17b5ca2acfb791f40766ab89b13250aee7f9f0d9535a8e6d",
+  "seconds": 0.07587260007858276
+}

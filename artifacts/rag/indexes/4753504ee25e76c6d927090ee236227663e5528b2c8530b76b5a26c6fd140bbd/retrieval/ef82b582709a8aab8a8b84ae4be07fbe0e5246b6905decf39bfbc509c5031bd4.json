@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "73d8c7a27ed717bc5b1bb7b1c3abef477dba9dbdc03843a164c4faa5414e74c8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 88002,
+      "end": 89574,
+      "text": "the European Economic Community and left the European Free Trade Association which had been founded by Portugal and its partners in 1960. The country joined the euro in 1999. The Portuguese Empire ended de facto in 1999 when Macau was returned to China, and de jure in 2002 when East Timor became independent.\nSocio-economic evolution\n[edit]\nEconomic development was one of the major objectives of the Carnation Revolution and it was widely perceived that the new democracy would have the same unfortunate fate of the previous democratic regimes in Portugal (Constitutional Monarchy and First Republic) if, like them, it failed to provide economic development and decent standards of living to its citizens.[168] Relative to Western Europe, Portugal remained stagnant (and thus poor and underdeveloped) for most of the Estado Novo regime (particularly in the first 30 years), but the modernization of the economy and development of the country still started in the last years of the regime, with a period of strong growth from 1961 to 1973. However, the gap between Portugal and most of Western Europe was still abysmal by the mid-1970s.[169] this was partly demonstrated by the diffusion of various consumer goods in households, which was lower in the late Seventies than in most Western European countries. In 1977, for example, only 37.3% of households had a car, 19% a washing machine, 37% a TV, 33% a still camera, and 45% a transistor radio.[170]\nOverall, the Third Republic gave continuity to the growth started in the 1960s and was marked by a major socio-economic",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5527980923652649,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "df9bb3f01f43c418a54ac2f6532730343d34f0cfa51d27c2142df95bbc88c754",
+  "seconds": 0.022409999975934625
+}

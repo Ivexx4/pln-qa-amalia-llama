@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Na mecânica automóvel, o que significa a sigla DPF?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "3c61cc01472a5a0a1869c0b1c3e72bf04a9cc901d01d882f6c35f0c23b1f1642",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 60613,
+      "end": 64010,
+      "text": "position of America's best-selling PHEV and the Grand Cherokee 4xe ranking second through 2025.[224]\nVolkswagen Group offers 48-volt mild hybrid systems across the Volkswagen, Audi, and SEAT/Cupra brands, as well as PHEVs across Volkswagen, Audi, Porsche, and Škoda. Group-wide PHEV deliveries grew 58% in 2025 to 428,000 units, driven by second-generation PHEV models offering up to 143 km (89 mi) of all-electric range, which saw particularly strong growth in Europe at 72% year on year.[225]\nBMW Group applies PHEVs extensively across both the BMW and MINI brands, offering models with all-electric ranges exceeding 100 km on the WLTP cycle, and emphasises PHEVs as a core component of its \"technology-open\" strategy alongside battery electric vehicles.[226] BMW Group PHEV deliveries grew 27.6% year on year in the first nine months of 2025 to 146,850 units, representing 8.2% of total Group sales; combined with battery electric vehicles, electrified vehicles accounted for 26.2% of Group volume in that period.[227][228]\nVolvo Cars applies 48-volt mild hybrid (MHEV) technology across its range of petrol-engined models, badged as \"B\" variants, alongside plug-in hybrids badged as \"Recharge\".[229]\nMercedes-Benz Group applies mild hybrid technology via an integrated starter-generator across its petrol and diesel engines from the C-Class upward, and offers PHEVs across the C-Class, E-Class, S-Class, GLC, and GLE model lines.[221]\nTechnology\n[edit]\nThe varieties of hybrid electric designs can be differentiated by the structure of the hybrid vehicle drivetrain, the fuel type, and the mode of operation.\nIn 2007, several automobile manufacturers announced that future vehicles will use aspects of hybrid electric technology to reduce fuel consumption without the use of the hybrid drivetrain. Regenerative braking can be used to recapture energy and stored to power electrical accessories, such as air conditioning. Shutting down the engine at idle can also be used to reduce fuel consumption and reduce emissions without the addition of a hybrid drivetrain. In both cases, some of the advantages of hybrid electric technology are gained while additional cost and weight may be limited to the addition of larger batteries and starter motors. There is no standard terminology for such vehicles, although they may be termed mild hybrids.\nEngines and fuel sources\n[edit]\nPetrol\n[edit]\nPetrol engines are used in most hybrid electric designs and will likely remain dominant for the foreseeable future.[citation needed] While petroleum-derived petrol is the primary fuel, it is possible to mix in varying levels of ethanol created from renewable energy sources. Like most modern ICE powered vehicles, HEVs can typically use up to about 15% bioethanol. Manufacturers may move to flexible fuel engines, which would increase allowable ratios, but no plans are in place at present.\nDiesel\n[edit]\nThe most prominent example of a full hybrid diesel system is the HYbrid4 by PSA Peugeot-Citroën. It was discontinued in 2016, following the decline in diesel popularity following the VW Dieselgate scandal. Diesel-electric HEVs use a diesel engine for power generation. Diesels have advantages when delivering constant power for long periods of time, suffering less wear while operating at higher efficiency. [citation needed] The diesel engine's high torque, combined with hybrid technology, may offer",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.46794235706329346,
+      "rank": 1
+    },
+    {
+      "id": "8aeb1a4b12e0a467f47051f5332fc2077f81f3573110870610615bfe64e3c0b9",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 5575,
+      "end": 8849,
+      "text": "mid-engined cars. Jack Brabham, the world champion in 1959, 1960, and 1966, soon proved the mid-engine's superiority over all other engine positions. By 1961, all teams had switched to mid-engined cars. The Ferguson P99, a four-wheel drive design, was the last front-engined Formula One car to enter a world championship race. It entered the 1961 British Grand Prix, the only front-engined car to compete that year.[14]\nIn 1962, Lotus introduced a car with an aluminium-sheet monocoque chassis instead of the traditional space-frame design. This proved to be the greatest technological breakthrough since the introduction of mid-engined cars.[15]\nIn 1968, sponsorship was introduced to the sport. Team Gunston became the first team to run cigarette sponsorship on its Brabham cars, which privately entered in the orange, brown, and gold colours of Gunston cigarettes in the 1968 South African Grand Prix on 1 January 1968.[16] Five months later, Lotus, initially using British racing green, became the first works team to follow this example when it entered its cars painted in the red, gold, and white colours of Imperial Tobacco's Gold Leaf livery at the 1968 Spanish Grand Prix.[17]\nAerodynamic downforce slowly gained importance in car design with the appearance of aerofoils during the 1968 season. The wings were introduced by Lotus's owner, Colin Chapman, who installed modest front wings and a rear spoiler on his Lotus 49B at the 1968 Monaco Grand Prix. In the late 1970s, Lotus introduced ground-effect aerodynamics, previously used on Jim Hall's Chaparral 2J in 1970, that provided enormous downforce and greatly increased cornering speeds. The aerodynamic forces pressing the cars to the track were up to five times the car's weight. As a result, extremely stiff springs were needed to maintain a constant ride height, leaving the suspension virtually solid. This meant that the drivers depended entirely on the tyres for any small amount of cushioning of the car and driver from irregularities in the road surface.[18]\nBig business\nBeginning in the 1970s, Bernie Ecclestone rearranged the management of Formula One's commercial rights; he is widely credited with transforming the series into the multi-billion dollar business it now is.[19][20] When Ecclestone bought the Brabham team in 1971, he gained a seat on the Formula One Constructors' Association (FOCA), and in 1978 he became its president.[21] Previously, the circuit owners controlled the income of the teams and negotiated with each individually; Ecclestone persuaded the teams to \"hunt as a pack\" through FOCA.[20] He offered Formula One to circuit owners as a package they could take or leave. In return for the package, almost all that was required was to surrender trackside advertising.[19]\nThe formation of the Fédération Internationale du Sport Automobile (FISA) in 1979 set off the FISA–FOCA war, during which FISA and its president, Jean-Marie Balestre, argued repeatedly with FOCA over television revenues and technical regulations.[22] The Guardian said that Ecclestone and Max Mosley \"used [FOCA] to wage a guerrilla war with a very long-term aim in view\". FOCA threatened to establish a rival series and boycotted a Grand Prix, and FISA withdrew its sanction from races.[19] The result",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.46113312244415283,
+      "rank": 2
+    },
+    {
+      "id": "a656ef257ed19334361f27431e8ef857be4dbe5e0251521b464f2d09e2886cc5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 0,
+      "end": 3339,
+      "text": "Hybrid electric vehicle\nA hybrid electric vehicle (HEV) is a type of hybrid vehicle that couples a conventional internal combustion engine (ICE) with one or more electric engines into a combined propulsion system. The presence of the electric powertrain, which has inherently better energy conversion efficiency, is intended to achieve either better fuel economy or better acceleration performance than a conventional vehicle. There is a variety of HEV types and the degree to which each functions as an electric vehicle (EV) also varies. The most common form of HEV is hybrid electric passenger cars, although hybrid electric trucks (pickups, tow trucks[2] and tractors), buses, motorboats,[3] and aircraft also exist.\nModern HEVs use energy recovery technologies such as motor–generator units and regenerative braking to recycle the vehicle's kinetic energy to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to drive the car directly, it can be geared to run at maximum efficiency, further improving fuel economy.\nFerdinand Porsche developed the Lohner–Porsche in 1901.[3] But hybrid electric vehicles did not become widely available until the release of the Toyota Prius in Japan in 1997, followed by the Honda Insight in 1999.[5] Initially, hybrid seemed unnecessary due to the low cost of petrol. Worldwide increases in the price of petroleum caused many automakers to release hybrids in the late 2000s; they are now perceived as a core segment of the automotive market of the future.[6][7][better source needed]\nAs of April 2020[update], over 17 million hybrid electric vehicles have been sold worldwide since their inception in 1997.[8][9] Japan has the world's largest hybrid electric vehicle fleet with 7.5 million hybrids registered as of March 2018[update].[10] Japan also has the world's highest hybrid market penetration with hybrids representing 19.0% of all passenger cars on the road as of March 2018[update], both figures excluding kei cars.[10][11] As of December 2020[update], the U.S. ranked second with cumulative sales of 5.8 million units since 1999,[12] and, as of July 2020[update], Europe listed third with 3.0 million cars delivered since 2000.[13]\nGlobal sales are led by the Toyota Motor Corporation with more than 15 million Lexus and Toyota hybrids sold as of January 2020[update],[8] followed by Honda Motor Co., Ltd. with cumulative global sales of more than 1.35 million hybrids as of June 2014[update];[14][15][16] As of September 2022[update], worldwide hybrid sales are led by the Toyota Prius liftback, with cumulative sales of 5",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4594377875328064,
+      "rank": 3
+    },
+    {
+      "id": "d00c4f74ac8b762d2712862d8965963de2eb40ee318a6c8c0c9d566a5ea97501",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 31170,
+      "end": 34527,
+      "text": "in Japan in December 2015. The 2016 model year Prius Eco surpassed the 2000 first generation Honda Insight as the all-time EPA-rated most fuel efficient petrol-powered car available in the U.S. without plug-in capability.[107][108][109]\nThe Range Rover Hybrid diesel-powered electric hybrid was unveiled at the 2013 Frankfurt Motor Show, with retail deliveries in Europe commencing early 2014.[110] Ford Motor Company, the world's second largest manufacturer of hybrids after Toyota Motor Corporation, reached the milestone of 400,000 hybrid electric vehicles produced in November 2014.[111] After 18 years since the introduction of hybrid cars, Japan became in 2014 the first country to reach sales of over 1 million hybrid cars in a single year, and also the Japanese market surpassed the United States as the world's largest hybrid market.[112][113]\n2018–2024\n[edit]\nHonda introduced the e:HEV branding for its hybrid technology in October 2019, consolidating the previously named i-MMD two-motor series-parallel hybrid system under a single identity. The rebrand was said to reflect Honda's commitment to full hybrids as its primary electrification strategy for non-plug-in markets.[114]\nIn 2019, Toyota launched the Corolla flex-fuel hybrid at its Sorocaba plant in Brazil. It is the world's first production hybrid vehicle capable of running on 100% sugarcane ethanol, combining its fifth-generation hybrid system with an engine compatible with Brazil's widespread ethanol fuel infrastructure.[115]\nBetween 2019 and 2022, Hyundai Motor Group expanded the availability of hybrid and plug-in hybrid powertrains to several core models across its Hyundai and Kia brands. The Santa Fe Hybrid was introduced for the 2021 model year and the Tucson Hybrid for 2022, both for the first time in those nameplates. The Elantra Hybrid also arrived for the 2021 model year. On the Kia side, the Sorento Hybrid and Sorento PHEV launched for 2021, alongside the K5 Hybrid. PHEV variants of the Santa Fe and Tucson followed for the 2022 model year.[116] Combined Hyundai Motor Group hybrid and PHEV sales grew from approximately 200,000 units in 2018 to over 1.38 million units in 2024.[117]\nBYD launched its fourth-generation DM (Dual Mode) plug-in hybrid platform in January 2021, splitting it into the efficiency-focused DM-i and the performance-focused DM-p architectures. The DM-i system, centred on a 1.5-litre Atkinson cycle engine with a brake thermal efficiency of 43%, at the time the highest of any production petrol engine, was designed to price PHEV models comparably to conventional petrol vehicles in the Chinese market, triggering a mass-market shift toward plug-in hybrids in China.[118]\nToyota unveiled the fifth-generation Prius at the 2022 Los Angeles Auto Show, going on sale in the United States in January 2023. The fifth-generation Prius raised system output by over 60% to 196 horsepower (199 PS; 146 kW) on all-wheel-drive models while achieving an EPA-rated fuel economy of up to 57 miles per US gallon (4.1 L/100 km; 68 mpg‑imp) combined in front-wheel-drive specification, which is the highest combined rating ever achieved by a non-plug-in Prius. The model won the 2024 North American Car of the Year and 2024 World Car Design of the Year, marking a significant repositioning of the nameplate toward performance alongside efficiency.[119]",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4589651823043823,
+      "rank": 4
+    },
+    {
+      "id": "38a0453fcc6d25c2fdf32cf198acf4a7e80ae84ad81e07466adb12e2a5b0cba1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 8699,
+      "end": 12041,
+      "text": "Chevrolet Malibu Hybrid and the 2013–2014 Chevrolet Malibu Eco.[22]\nPlug-in hybrids (PHEVs)\n[edit]\nA plug-in hybrid electric vehicle (PHEV), also known as a plug-in hybrid, is a hybrid electric vehicle with rechargeable batteries that can be restored to full charge by connecting a plug to an external electric power source. A PHEV shares the characteristics of both a conventional hybrid electric vehicle, having an electric motor and an internal combustion engine; and of an all-electric vehicle, also having a plug to connect to the electrical grid. PHEVs have a much larger all-electric range as compared to conventional petrol-electric hybrids, and also eliminate the \"range anxiety\" associated with all-electric vehicles, because the combustion engine works as a backup when the batteries are depleted.[21][23][24]\nFlex-fuel hybrid\n[edit]\nIn December 2018, Toyota do Brasil announced the development of the world's first commercial hybrid electric car with flex-fuel engine capable of running with electricity and ethanol fuel or petrol. The flexible fuel hybrid technology was developed in partnership with several Brazilian federal universities, and a prototype was tested for six months using a Toyota Prius as development mule.[25] Toyota announced plans to start series production of a flex hybrid electric car for the Brazilian market in the second half of 2019.[25][26]\nThe twelfth generation of the Corolla line-up was launched in Brazil in September 2019, which included an Altis trim with the first version of a flex-fuel hybrid powered by a 1.8-litre Atkinson engine.[27] By February 2020, sales of the Corolla Altis flex-fuel hybrid represented almost 25% of all Corolla sales in the country.[28]\nEnergy Management Systems\n[edit]\nTo take advantage of the emission reduction potential of hybrid electric vehicles (HEVs), appropriate design of their energy management systems (EMSs) to control the power flow between the engine and the battery is essential.[29]\nIn a conventional (non-hybrid) vehicle, there is no need for an energy management strategy: the driver decides the instant power delivery using the brake and accelerator pedals and, in manual transmission vehicles, decides which gear is engaged at any time. In a hybrid vehicle, on the other hand, there is an additional decision that must be taken due to its ability to recover energy during braking or driving downhill: how much power is delivered by each of the energy sources on board the vehicle. The recovered energy can be stored in the battery and deployed at a later time to assist the prime mover to provide tractive power. This is why all hybrid vehicles include an energy management controller, interposed between the driver and the component controllers. As mentioned, the aim of the energy management system is to determine the optimal power split between the on-board energy sources. The decision regarding what to consider optimal depends on the specific application: in most cases, the strategies tend to minimize the fuel consumption, but optimization objectives could also include the minimization of pollutant emissions, maximization of battery life or—in general—a compromise among all the above goals.[30]\nHistory\n[edit]\nEarly days\n[edit]\nWilliam H. Patton filed a patent application for a petrol-electric hybrid rail-car propulsion system in",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4564690589904785,
+      "rank": 5
+    },
+    {
+      "id": "d4aea252542fa3a1e84d3c504e8e6c7001e7872b68b08df9091dcaec33d1fd1e",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 17331,
+      "end": 20405,
+      "text": "the 1970 Federal Clean Car Incentive Program, but the program was stopped by the United States Environmental Protection Agency (EPA) in 1976 while Eric Stork, the head of the EPA's vehicle emissions control program at the time, was accused of a prejudicial coverup.[47]\nIn 1979 the Fiat 131 Ibrido was presented in Detroit,[48][49] a marching prototype made by the CRF (Fiat Research Center). The engine compartment was composed by the 903cc borrowed from the Fiat 127, set to output 33 hp only and coupled to a 20 kW electric motor. The scheme proposed by Fiat is defined as \"parallel hybrid\": the petrol engine is connected to the differential with a 1:1 direct gear ratio, without gearbox, instead of the clutch there was an 8-inch torque converter followed by the transmission shaft on which the rotor of the electric motor is keyed, the latter powered by a 12-batteries pack.\nThe regenerative brake concept was further developed in the early 1980s by David Arthurs, an electrical engineer, using off-the shelf components, military surplus, and an Opel GT.[50] The voltage controller to link the batteries, motor (a jet-engine starter motor), and DC generator was Arthurs'. The vehicle exhibited 75 miles per US gallon (3.1 L/100 km; 90 mpg‑imp) fuel efficiency, and plans for it were marketed by Mother Earth News.[51]\nIn 1982, Fritz Karl Preikschat invented an electric propulsion and braking system for cars based on regenerative braking.[52] While clearly not the only patent relating to the hybrid electric vehicle, the patent was important based on 120+ subsequent patents directly citing it.[52] The patent was issued in the U.S. and the system was not prototyped or commercialized.\nIn 1988, Alfa Romeo built three prototypes of the Alfa 33 Hybrid,[53] equipped with the tried and tested Alfasud boxer engine (1,500cc, 95 HP) combined with a three-phase asynchronous electric motor (16 HP, 6.1 kgm of torque) supplied by Ansaldo of Genoa. The design was realistic and already mass production-oriented, with minimal modifications to the standard body and a weight increase of only 150 kg (110 for the batteries, 20 for the electric engine and 10 for power electronics). The Alfa Romeo 33 Ibrida was able to travel up to 60 km/h in full electric mode, with a 5 km range, very good performance for the time.\nIn 1989, Audi produced its first iteration of the Audi Duo (the Audi C3 100 Avant Duo) experimental vehicle, a plug-in parallel hybrid based on the Audi 100 Avant quattro. This car had a 9.4 kilowatts (12.8 PS; 12.6 bhp) Siemens electric motor which drove the rear roadwheels. A trunk-mounted nickel–cadmium battery supplied energy to the motor that drove the rear wheels. The vehicle's front road wheels were powered by a 2.3-litre five-cylinder petrol engine with an output of 100 kilowatts (136 PS; 134 bhp). The intent was to produce a vehicle which could operate on the engine in the country, and electric mode in the city. Mode of operation could be selected by the driver. Just ten vehicles are believed to have been made; one drawback was that due to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.455100953578949,
+      "rank": 6
+    },
+    {
+      "id": "3771d1e424e7071675bfabe5ce27152ce8520b47f4466984b8f012931c7ba6dd",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 11193,
+      "end": 14449,
+      "text": "era from 1998 onwards resulted in cars with smaller rear tyres, a narrower track overall, and the introduction of grooved tyres to reduce mechanical grip. According to the FIA, the objective behind this decision was to reduce cornering speeds and produce racing similar to rainy conditions by enforcing a smaller contact patch between the tyre and the track.[34]\nNo driver died of injuries sustained on the track at the wheel of a Formula One car for 20 years until the 2014 Japanese Grand Prix, where Jules Bianchi collided with a recovery vehicle after aquaplaning off the circuit, dying on 17 July 2015 from his injuries.[35]\nManufacturers' return\nMichael Schumacher and Ferrari won five consecutive Drivers' Championships and six consecutive Constructors' Championships. Schumacher set many new records, including those for Grand Prix wins, wins in a season, and most Drivers' Championships.[36] Schumacher's championship streak ended on 25 September 2005, when Renault driver Fernando Alonso became Formula One's youngest champion at that time (until Lewis Hamilton in 2008 and followed by Sebastian Vettel in 2010).[37] In 2006, Renault and Alonso won both titles again.[38][39] Schumacher retired at the end of 2006, after 16 years in Formula One, but came out of retirement for the 2010 season, racing for the newly formed Mercedes works team, following the rebrand of Brawn GP.[40]\nDuring this period, FIA frequently changed the championship rules with the intention of improving the on-track action and cutting costs.[41] Team orders, legal since the championship started in 1950, were banned in 2002, after several incidents in which teams openly manipulated race results, generating negative publicity, most famously by Ferrari at the 2002 Austrian Grand Prix.[42] Other changes included the qualifying format, the point-scoring system,[43] the technical regulations,[44] and rules specifying how long engines and tyres must last.[45] A 'tyre war' between suppliers Michelin and Bridgestone saw lap times fall. At the 2005 United States Grand Prix at Indianapolis, seven out of ten teams did not race when their Michelin tyres were deemed unsafe for use, leading to Bridgestone becoming the sole tyre supplier to Formula One for the 2007 season by default.[46] On 20 December 2007, Bridgestone signed a contract that officially made it the exclusive tyre supplier for the next three seasons.[47]\nManufacturers' decline and return of the privateers\nIn 2008 and 2009, Honda, BMW, and Toyota all withdrew from Formula One racing within a year, blaming the economic recession. This resulted in the end of manufacturer dominance of the sport. The Honda F1 team went through a management buyout to become Brawn GP, with Ross Brawn and Nick Fry owning and running the majority of the organisation. Brawn GP laid off hundreds of employees, but won the year's world championships. BMW F1 was bought out by the founder of the team, Peter Sauber. The Lotus F1 Team[a] was another, formerly manufacturer-owned team that reverted to \"privateer\" ownership, together with the buy-out of the Renault team by Genii Capital investors. A link with its previous owners, however, still survived, with its car continuing to be powered by a Renault engine until 2018,",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4499852657318115,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "225acbc2b0b411b1d26afac7ddd044e01eb35a5b9bc56a0192e76abfd424a73b",
+  "seconds": 0.05773370002862066
+}

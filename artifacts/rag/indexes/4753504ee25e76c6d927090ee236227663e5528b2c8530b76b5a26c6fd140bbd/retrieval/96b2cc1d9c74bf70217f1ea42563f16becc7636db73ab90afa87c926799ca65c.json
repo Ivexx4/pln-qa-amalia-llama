@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o principal componente que constitui o sangue?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8b9360a62875c2cec810e7a27fbff33724bf163f52841924c1ce65a345e6f1c1",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 1279,
+      "end": 2543,
+      "text": "| 62.0 |\n|  | Nitrogen | N | 3.2 | 1.1 |\n|  | Calcium | Ca | 1.5 | 0.22 |\n|  | Phosphorus | P | 1.0 | 0.22 |\n|  | Potassium | K | 0.4 | 0.03 |\n|  | Sulfur | S | 0.3 | 0.038 |\n|  | Sodium | Na | 0.2 | 0.037 |\n|  | Chlorine | Cl | 0.2 | 0.024 |\n|  | Magnesium | Mg | 0.1 | 0.015 |\n|  | Trace elements |  | < 0.1 | < 0.3 |\nThe human body is composed of elements including hydrogen, oxygen, carbon, nitrogen, calcium and phosphorus. These elements reside in trillions of cells and non-cellular components of the body.\nThe adult male body is about 60% total body water content of some 42 litres (9.2 imp gal; 11 US gal). This is made up of about 19 litres (4.2 imp gal; 5.0 US gal) of extracellular fluid including about 3.2 litres (0.70 imp gal; 0.85 US gal) of blood plasma and about 8.4 litres (1.8 imp gal; 2.2 US gal) of interstitial fluid, and about 23 litres (5.1 imp gal; 6.1 US gal) of fluid inside cells.[1] The content, acidity and composition of the water inside and outside cells is carefully maintained. The main electrolytes in body water outside cells are sodium and chloride, whereas within cells it is potassium and other phosphates.[2]\nCells\n[edit]\nThe body contains trillions of cells, the fundamental unit of life. At maturity, there are roughly 30",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.5892010927200317,
+      "rank": 1
+    },
+    {
+      "id": "8f101d14ecefa514fcd7ed4e2170c9f7a0e879902d4470def751d36564f0cc20",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 10689,
+      "end": 12351,
+      "text": "as signals from one body system to another regarding an enormous array of conditions, resulting in variety of changes of function.[30]\nImmune system\n[edit]\nThe immune system consists of the white blood cells, the thymus, lymph nodes and lymph channels, which are also part of the lymphatic system. The immune system provides a mechanism for the body to distinguish its own cells and tissues from outside cells and substances and to neutralize or destroy the latter by using specialized proteins such as antibodies, cytokines, and toll-like receptors, among many others.[31]\nIntegumentary system\n[edit]\nThe integumentary system consists of the covering of the body (the skin), including hair and nails as well as other functionally important structures such as the sweat glands and sebaceous glands. The skin provides containment, structure, and protection for other organs, and serves as a major sensory interface with the outside world.[32][33]\nLymphatic system\n[edit]\nThe lymphatic system extracts, transports and metabolizes lymph, the fluid found in between cells. The lymphatic system is similar to the circulatory system in terms of both its structure and its most basic function, to carry a body fluid.[34]\nMusculoskeletal system\n[edit]\nThe musculoskeletal system consists of the human skeleton (which includes bones, ligaments, tendons, joints and cartilage) and attached muscles. It gives the body basic structure and the ability for movement. In addition to their structural role, the larger bones in the body contain bone marrow, the site of production of blood cells. Also, all bones are major storage sites for calcium and phosphate. This system can",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.5601202249526978,
+      "rank": 2
+    },
+    {
+      "id": "f46a58d36cd024f946425d095e8707b5319ef3d96e6cca3aa938efdcd5536be6",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 2342,
+      "end": 3847,
+      "text": "are sodium and chloride, whereas within cells it is potassium and other phosphates.[2]\nCells\n[edit]\nThe body contains trillions of cells, the fundamental unit of life. At maturity, there are roughly 30 trillion cells, and 38 trillion bacteria in the body,[3][4] an estimate arrived at by totaling the cell numbers of all the organs of the body and cell types. The skin of the body is also host to billions of commensal organisms as well as immune cells.[5] Not all parts of the body are made from cells. Cells sit in an extracellular matrix that consists of proteins such as collagen, surrounded by extracellular fluids.\nEach of the cells of the human body experiences, on average, tens of thousands of DNA damages per day.[6] These damages can block genome replication or genome transcription, and if they are not repaired or are repaired incorrectly, they may lead to mutations, or other genome alterations that threaten cell viability.[6]\nGenome\n[edit]\nCells in the body function because of DNA. DNA sits within the nucleus of a cell. Here, parts of DNA are copied and sent to the body of the cell via RNA.[7] The RNA is then used to create proteins, which form the basis for cells, their activity, and their products. Proteins dictate cell function and gene expression, a cell is able to self-regulate by the amount of proteins produced.[8] However, not all cells have DNA; some cells such as mature red blood cells lose their nucleus as they mature.\nTissues\n[edit]\nThe body consists of many different",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.554864764213562,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "72c56b828619707f4b75feea2682eab032abddf0863c479d08d5fb66c0e7a99a",
+  "seconds": 0.055719499941915274
+}

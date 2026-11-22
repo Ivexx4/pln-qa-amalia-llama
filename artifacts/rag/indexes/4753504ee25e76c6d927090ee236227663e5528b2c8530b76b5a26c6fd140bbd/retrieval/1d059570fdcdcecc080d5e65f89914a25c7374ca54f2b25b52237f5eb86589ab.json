@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Por que nome é conhecida a metáfora escrita por Platão onde é narrada a vida de um prisioneiro criado numa caverna?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "75aad7cc33bf52e227d76c1940876d21ccbfc77e2ee7abba3d0c46c87cc5969a",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 12911,
+      "end": 14428,
+      "text": "was convinced by Gaia to castrate his father. He did this and became the ruler of the Titans with his sister-wife, Rhea, as his consort, and the other Titans became his court.\nA motif of father-against-son conflict was repeated when Cronus was confronted by his son, Zeus. Because Cronus had betrayed his father, he feared that his offspring would do the same, and so each time Rhea gave birth, he snatched up the child and ate it. Rhea hated this and tricked him by hiding Zeus and wrapping a stone in a baby's blanket, which Cronus ate. When Zeus was full-grown, he fed Cronus a drugged drink which caused him to vomit, throwing up Rhea's other children, including Poseidon, Hades, Hestia, Demeter, and Hera, and the stone, which had been sitting in Cronus's stomach all this time. Zeus then challenged Cronus to war for the kingship of the gods. At last, with the help of the Cyclopes (whom Zeus freed from Tartarus), Zeus and his siblings were victorious, while Cronus and the Titans were hurled down to imprisonment in Tartarus.[23]\nZeus was plagued by the same concern, and after a prophecy that the offspring of his first wife, Metis, would give birth to a god \"greater than he\", Zeus swallowed her.[24]: 98 She was already pregnant with Athena, however, and she burst forth from his head—fully-grown and dressed for war.[24]: 108\nThe earliest Greek thought about poetry considered the theogonies to be the prototypical poetic genre—the prototypical mythos—and imputed almost magical powers to it. Orpheus, the",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.45501279830932617,
+      "rank": 1
+    },
+    {
+      "id": "30f70f664051b50d7ea5ae3adf94d748168a3dd51797ee0e96dab66a1b18cae1",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 11518,
+      "end": 13086,
+      "text": "of Cronos, the subsequent races to the creation of Zeus. The presence of evil was explained by the myth of Pandora, when all of the best of human capabilities, save hope, had been spilled out of her overturned jar.[20] In Metamorphoses, Ovid follows Hesiod's concept of the four ages.[21]\nOrigins of the world and the gods\n\"Myths of origin\" or \"creation myths\" represent an attempt to explain the beginnings of the universe in human language.[9]: 10 The most widely accepted version at the time, although a philosophical account of the beginning of things, is reported by Hesiod, in his Theogony. He begins with Chaos, a yawning nothingness. Next comes Gaia (Earth), \"the ever-sure foundation of all\", and then Tartarus, \"in the depth of the wide-pathed Earth\", and Eros (Love), \"fairest among the deathless gods\".[22] Without male assistance, Gaia gave birth to Uranus (the Sky) who then fertilized her. From that union were born first the Titans—six males: Coeus, Crius, Cronus, Hyperion, Iapetus, and Oceanus; and six females: Mnemosyne, Phoebe, Rhea, Theia, Themis, and Tethys. After Cronus was born, Gaia and Uranus decreed no more Titans were to be born. They were followed by the one-eyed Cyclopes and the Hecatoncheires or Hundred-Handed Ones, who were both thrown into Tartarus by Uranus. This made Gaia furious. Cronus (\"the wily, youngest and most terrible of Gaia's children\")[22] was convinced by Gaia to castrate his father. He did this and became the ruler of the Titans with his sister-wife, Rhea, as his consort, and the other Titans became his court.",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.44176530838012695,
+      "rank": 2
+    },
+    {
+      "id": "b0bba9a66a045525e195ad7b1a7cdd2644b4114ac162b780ca116fd572b2004a",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 14198,
+      "end": 15820,
+      "text": "his head—fully-grown and dressed for war.[24]: 108\nThe earliest Greek thought about poetry considered the theogonies to be the prototypical poetic genre—the prototypical mythos—and imputed almost magical powers to it. Orpheus, the archetypal poet, also was the archetypal singer of theogonies, which he uses to calm seas and storms in Apollonius' Argonautica, and to move the stony hearts of the underworld gods in his descent to Hades. When Hermes invents the lyre in the Homeric Hymn to Hermes, the first thing he does is sing about the birth of the gods.[25] Hesiod's Theogony is not only the fullest surviving account of the gods but also the fullest surviving account of the archaic poet's function, with its long preliminary invocation to the Muses. Theogony also was the subject of many lost poems, including those attributed to Orpheus, Musaeus, Epimenides, Abaris, and other legendary seers, which were used in private ritual purifications and mystery-rites. There are indications that Plato was familiar with some version of the Orphic theogony.[26]: 147 A silence would have been expected about religious rites and beliefs, however, and that nature of the culture would not have been reported by members of the society while the beliefs were held. After they ceased to become religious beliefs, few would have known the rites and rituals. Allusions often existed, however, to aspects that were quite public.\nImages existed on pottery and religious artwork that were interpreted and more likely, misinterpreted in many diverse myths and tales. A few fragments of these works survive in quotations by Neoplatonist",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.43056726455688477,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "668fdea2f51a941aaacc404d4f5532f7e14df4447d05278376f09e5d047ce7ec",
+  "seconds": 0.04829900001641363
+}

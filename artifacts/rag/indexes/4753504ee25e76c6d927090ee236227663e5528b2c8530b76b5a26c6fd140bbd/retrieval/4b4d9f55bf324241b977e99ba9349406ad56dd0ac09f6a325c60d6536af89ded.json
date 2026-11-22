@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que navegador ficou conhecido pela exploração do Oceano Índico e das rotas africanas?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5da6d5cb96f32f96c946a5130b6411825a069d124fcb60dc34da81d11d0790bc",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 38423,
+      "end": 40014,
+      "text": "Morocco. The trip marked the beginning of the Portuguese exploration of Africa. Before this event, very little was known in Europe about what lay beyond the cape. At the end of the 13th century and the beginning of the 14th, those who tried to venture there became lost, which gave birth to legends of sea monsters. Some setbacks occurred: in 1436 the Canaries were officially recognized as Castilian by the pope – earlier they had been recognized as Portuguese; in 1438, the Portuguese were defeated in a military expedition to Tangier.\nThese setbacks did not deter the Portuguese from pursuing their exploratory efforts. In 1448, on the small island of Arguim off the coast of Mauritania, an important castle was built to function as a feitoria, or trading post, for commerce with inland Africa. Some years before, the first African gold was brought to Portugal that circumvented the Arab caravans that crossed the Sahara. Some time later, the caravels explored the Gulf of Guinea, which led to the discovery of several uninhabited islands: Cape Verde, São Tomé, Príncipe and Annobón.[86]\nOn 13 November 1460, Prince Henry the Navigator died.[87] He had been the leading patron of maritime exploration by Portugal and immediately following his death, exploration lapsed. Henry's patronage had shown that profits could be made from the trade that followed the discovery of new lands. Accordingly, when exploration commenced again, private merchants led the way in attempting to stretch trade routes further down the African coast.[87]\nIn the 1470s, Portuguese trading ships reached the Gold",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.511100709438324,
+      "rank": 1
+    },
+    {
+      "id": "491cabf114307586041ac0f25aa74f65b0fec1a88b28bad5ced7b4b385971c4e",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 37032,
+      "end": 38603,
+      "text": "the Maghreb (North Africa) since 1411.[83] This civil war prevented a re-capture of Ceuta from the Portuguese, when the king of Granada Muhammed IX, the Left-Handed, laid siege to Ceuta and attempted to coordinate forces in Morocco and attract aid and assistance for the effort from Tunis.[84] The Muslim attempt to retake Ceuta was ultimately unsuccessful and Ceuta remained the first part of the new Portuguese Empire.[84] Further steps were taken that soon expanded the Portuguese Empire much further.\nIn 1418, two of Prince Henry the Navigator's captains, João Gonçalves Zarco and Tristão Vaz Teixeira, were driven by a storm to an island that they called Porto Santo (\"Holy Port\") in gratitude for their rescue from the shipwreck. In 1419, João Gonçalves Zarco disembarked on the Island of Madeira. Uninhabited Madeira was colonized by the Portuguese in 1420.[84]\nBetween 1427 and 1431, most of the Azores were discovered and these uninhabited islands were colonized by the Portuguese in 1445. Portuguese expeditions may have attempted to colonize the Canary Islands as early as 1336, but the Crown of Castile objected to any Portuguese claim to them. Castile began its own conquest of the Canaries in 1402. Castile expelled the last Portuguese from the Canary islands in 1459, and they eventually became part of the Spanish Empire.[85]\nIn 1434, Gil Eanes passed Cape Bojador, south of Morocco. The trip marked the beginning of the Portuguese exploration of Africa. Before this event, very little was known in Europe about what lay beyond the cape. At the end of the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5094479918479919,
+      "rank": 2
+    },
+    {
+      "id": "b0a2544dcf18af1672b29de110ada7c1338d1694997aeb04ebe718f15da49081",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 39797,
+      "end": 41369,
+      "text": "new lands. Accordingly, when exploration commenced again, private merchants led the way in attempting to stretch trade routes further down the African coast.[87]\nIn the 1470s, Portuguese trading ships reached the Gold Coast.[87] In 1471, the Portuguese captured Tangier, after years of attempts. Eleven years later, the fortress of São Jorge da Mina in the town of Elmina on the Gold Coast in the Gulf of Guinea was built. Christopher Columbus set sail aboard the fleet of ships taking materials and building crews to Elmina in December 1481. In 1483, Diogo Cão reached and explored the Congo River.\nDiscovery of the sea route to India and the Treaty of Tordesillas\n[edit]\nIn 1484, Portugal officially rejected Columbus' idea of reaching India from the west, because it was seen as unfeasible. Some historians have claimed that the Portuguese had already performed fairly accurate calculations concerning the size of the world and therefore knew that sailing west to reach the Indies would require a far longer journey than navigating to the east. However, this continues to be debated. Thus began a long-lasting dispute that eventually resulted in the signing of the Treaty of Tordesillas with Castile in 1494. The treaty divided the (largely undiscovered) New World equally between the Portuguese and the Castilians, along a north–south meridian line 370 leagues (1770 km/1100 miles) west of the Cape Verde islands, with all lands to the east belonging to Portugal and all lands to the west to Castile.\nWith the expedition beyond the Cape of Good Hope by Bartolomeu Dias",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4723440408706665,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "16981cb330e133ea869559ae3a7612447759346932a09b55cd2ac419f9812149",
+  "seconds": 0.06646060000639409
+}

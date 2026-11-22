@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual foi o combustível automóvel mais consumido em Portugal em 2024?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d81ffb9e1da44a69d6a358dc141943e3dac86b82ae88ab44b407080db28bada1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 34121,
+      "end": 35712,
+      "text": "achieving an EPA-rated fuel economy of up to 57 miles per US gallon (4.1 L/100 km; 68 mpg‑imp) combined in front-wheel-drive specification, which is the highest combined rating ever achieved by a non-plug-in Prius. The model won the 2024 North American Car of the Year and 2024 World Car Design of the Year, marking a significant repositioning of the nameplate toward performance alongside efficiency.[119]\nLi Auto passed one million cumulative deliveries of its extended-range electric vehicles (EREVs) in China by mid-2023.[120]\n2024–2026\n[edit]\nBYD launched its fifth-generation DM 5.0 plug-in hybrid system in May 2024, featuring an engine thermal efficiency of 46.06%, claimed as the highest of any production petrol engine globally at the time, combined fuel and electric range of up to 2,100 km (1,300 mi) on a single fill and charge, and fuel consumption as low as 2.9 litres per 100 kilometres (97 mpg‑imp; 81 mpg‑US) at low battery charge. The system first entered production on the Qin L DM-i and Seal 06 DM-i models.[122]\nToyota confirmed in mid-2025 that the sixth-generation RAV4, launching for model year 2026, would be offered exclusively as a hybrid or plug-in hybrid in the U.S. and Canada,[123][124] after it has done so in Australia and Europe.[125] Toyota North America cited the fact that over half of recent RAV4 buyers had already chosen the hybrid variant as the basis for removing the petrol-only option.[126]\nIn October 2025, BYD unveiled the world's first plug-in hybrid engine capable of running on any ratio of petrol and ethanol to accommodate Brazil's ethanol",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5251857042312622,
+      "rank": 1
+    },
+    {
+      "id": "66b0f1b6f5e322768dbef667668f0d8e273ce77d95a3510c55844596ad458a91",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 15919,
+      "end": 17200,
+      "text": "wild fires.[24][23]\nIn 2023 Portugal emitted around 339 million tonnes of greenhouse gases (about 5 tonnes per person), equivalent to around 1% of global total emissions.[25] As a EU member state, Portugal is part of their joint plan to reduce emissions by a minimum of 55% by 2030, compared to the level of emissions in 1990. Portugal has committed to carbon neutrality and net zero by 2050.[26] As of 2023, oil made up 44% of Portugal's total energy supply. However the country phased out coal-fired generation in 2021 and has been developing renewable energies such as hydopower and wind power[27] and investing in public transport and electric vehicles.[28][29]\nUV Index table\n[edit]\nSource:[30]\n| Climate data for Continental Portugal |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |\n| Average ultraviolet index | 2 | 3 | 5 | 6 | 8 | 9 | 9 | 8 | 6 | 4 | 3 | 2 | 5 |\n| Source: weather-atlas[31] |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| Climate data for the Azores |  |  |  |  |  |  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| Month | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5197906494140625,
+      "rank": 2
+    },
+    {
+      "id": "ba698734cc18c913d04df722db3cb2fcb7c74cd8838168bbd98531214e9489d4",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 50215,
+      "end": 51914,
+      "text": "in 2024.[182][183]\nAustralia\n[edit]\nAustralia has seen rapid growth in hybrid and plug-in hybrid adoption since the early 2020s. Toyota cumulative hybrid sales in the country reached 500,000 units by January 2025, with nearly half of all Toyota vehicles sold in Australia in 2025 being hybrids.[184] A total of 199,133 hybrid electric vehicles were sold in Australia in 2025, up 15.3% year on year, making hybrids the most popular lower-emissions powertrain type in the country. Plug-in hybrid sales more than doubled over the same period, rising 130.9% to 53,484 units, driven by new entrants including BYD.[185] The top-selling hybrid model in Australia in 2024 was the Toyota RAV4 Hybrid with 55,902 units, followed by the Toyota Corolla Hybrid (19,460) and Toyota Camry Hybrid (14,475).[186]\nSoutheast Asia\n[edit]\nThailand\n[edit]\nThailand is both the largest hybrid vehicle market in Southeast Asia and a major regional production hub for hybrid and electrified vehicles. Conventional hybrid (HEV) adoption in Thailand grew steadily from the early 2010s. From 2020 to August 2024, approximately 700,000 electrified vehicles were registered in Thailand in total, with HEVs representing the largest category, ahead of battery electric and plug-in hybrid vehicles.[187] In Q3 2024, HEV sales grew 60% year on year to 103,686 units, while PHEV registrations declined 23% to 7,303 units.[188] By the first quarter of 2026, HEV registrations had grown to 47,505 units for the quarter, a 29.8% year-on-year increase achieved without material government subsidy support.[189] Toyota holds the dominant position in Thailand's hybrid market.[190]\nThailand's Board of Investment (BOI) supports local hybrid",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5114086270332336,
+      "rank": 3
+    },
+    {
+      "id": "cb655d2898cf414ab3049be1b92589edd490df9c82aeb7b3ee78e57496219532",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 44216,
+      "end": 45869,
+      "text": "France (+24.2%), Germany (+8.7%), and Italy (+7.9%).[162] Plug-in hybrids (PHEVs) averaged a 9% share of new EU registrations in 2025, up 2 percentage points from 2024, with the full-year European PHEV total reaching 1,283,160 units, a 34.2% year-on-year increase and the technology's strongest annual growth rate in four years.[163]\nMild hybrid electric vehicles (MHEVs) were most prevalent in Italy, where they accounted for 31% of new registrations in 2025, and Poland (26%), reflecting those markets' preference for lower-cost electrification. Full hybrid (HEV) shares were highest in France and Poland at 22% each.[164] In France, MHEVs gained 37% in registrations in 2025 versus 2024, as stronger incentives for full plug-in vehicles expired. PHEV shares grew most sharply in the Netherlands and Spain, both adding 5 percentage points of market share in 2025, while Belgium saw a 6-point decline in PHEV share as buyers shifted toward battery electric vehicles.[165]\nThe best-selling non-plug-in hybrid models in Europe in 2025 were dominated by Toyota. The Yaris Cross Hybrid led with 200,471 units, making it the best-selling car in the European B-segment SUV category overall, followed by the Yaris Hybrid with 166,535 units and the Corolla Hybrid range with 128,544 units.[166] Of the 3,408,907 hybrid electric vehicles registered in the EU in the first eleven months of 2025, Toyota and Lexus models accounted for approximately 74% of the total by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5045194625854492,
+      "rank": 4
+    },
+    {
+      "id": "b2aaf673bf738ce96d66bcc3f322d75b0741c01ca1aba7cfe2d8fa56fd0e0b13",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 41332,
+      "end": 43004,
+      "text": "2020 under the Energy Independence and Security Act of 2007, with further increases projected for 2025 made hybrid versions of high-volume trucks and SUVs commercially necessary as a compliance tool for domestic brands, and directly drove Ford's expansion of the F-150 Hybrid and Maverick Hybrid from the early 2020s.[154]\nFrom 2020 the hybrid segment recovered and accelerated as consumers proved more receptive to self-charging hybrids than to battery electric vehicles, which remained constrained by charging infrastructure gaps, higher purchase prices, and range anxiety outside urban areas. Battery electric vehicles held a market share of approximately 7.5 to 10% in 2024 and 2025, while conventional and plug-in hybrids together climbed toward 20% of all new light-vehicle sales. S&P Global Mobility noted in 2025 that hybrids were \"absorbing most of the incremental electrification demand\" in the US, as automakers relied on them to meet emissions standards without forcing battery electric vehicles into segments where consumers remained hesitant.[155] Toyota alone sold a record 883,426 electrified vehicles in the United States in 2024, up 56% year on year, with the RAV4 Hybrid and Camry Hybrid among the leading models.[156] Ford's total US hybrid sales reached 187,426 units in 2024, a 40% increase year on year, led by the F-150 Hybrid with 73,845 units and the Maverick Hybrid with 68,752 units.[157] The expiry of the federal clean vehicle tax credit in September 2025 contributed to a sharp decline in plug-in vehicle sales in the subsequent quarter, though conventional hybrid sales were largely unaffected as they had never depended on the credit.[158]",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.49712109565734863,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "c6e8ff58cefb0b1e11816f9726153b5697079908a77e94d8ec695d6e63332d96",
+  "seconds": 0.02491030003875494
+}

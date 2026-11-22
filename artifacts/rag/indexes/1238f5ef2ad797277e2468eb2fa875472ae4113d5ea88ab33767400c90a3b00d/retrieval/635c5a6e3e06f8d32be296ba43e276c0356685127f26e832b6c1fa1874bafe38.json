@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Que técnica de cozedura envolve a utilização de vapor para cozinhar arroz, garantindo a preservação do aroma e sabor?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9aeb99628fdf1026084cf0d7203bc99870ab06fcfe384be0108b74c456c2fc4a",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 15861,
+      "end": 16711,
+      "text": "Portuguese dishes use chouriço, including cozido à portuguesa and feijoada.[36]\nFarinheira is another Portuguese smoked sausage, which uses wheat flour as base ingredient. This sausage is one of the ingredients of traditional dishes like Cozido à Portuguesa. Borba, Estremoz and Portalegre farinheiras all have a \"PGI\" in the European Union.[37][38]\nPresunto (prosciutto ham) comes in a wide variety in Portugal, the most famous presunto being from the Chaves region. Presunto is usually cut in thin slices or small pieces and consumed as aperitif, tea, or added as ingredient to different dishes.\nSeveral varieties of presunto are protected by European law with protected designations of origin (PDO) or protected geographical indication (PGI), such as Presunto de Barrancos or Presunto Bísaro de Vinhais.[39][40]\nPorco bísaro is a prized native pig",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.44876933097839355,
+      "rank": 1
+    },
+    {
+      "id": "5fe2f54539e33388239b98430620d6ce33baeee542588d4ad0cadc25c073761e",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 8914,
+      "end": 9745,
+      "text": "A Portuguese Renaissance chronicler, Garcia de Resende, describes how an entrée at a royal banquet was composed of a whole roasted ox garnished with a circle of chickens.[citation needed] A common Portuguese dish, mainly eaten in winter, is cozido à portuguesa, which somewhat parallels the French pot-au-feu or the New England boiled dinner. Its composition depends on the cook's imagination and budget. An extensive lavish cozido may include beef, pork, salt pork, several types of charcutaria (such as cured chouriço, morcela e chouriço de sangue, linguiça, farinheira, etc.), pig's feet, cured ham, potatoes, carrots, turnips, cabbage and rice. This would originally have been a favourite food of the affluent farmer, which later reached the tables of the urban bourgeoisie and typical restaurants.\nMeat\n[edit]\nTripas à moda do",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.44252896308898926,
+      "rank": 2
+    },
+    {
+      "id": "01a383ca49fcc39ca6179770a0746ab5eed5ff5fbdeeed7f5b9e240d4e611f94",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 5618,
+      "end": 6403,
+      "text": "indicator.[16][17] Fish is served grilled, boiled (including poached and simmered), fried or deep-fried, stewed known as caldeirada (often in clay pot cooking), roasted, or even steamed.\nForemost amongst these is bacalhau (cod), which is the type of fish most consumed in Portugal. It is said that there are more than 365 ways to cook cod,[18] meaning at least one dish for each day of the year. Cod is almost always used dried and salted, because the Portuguese fishing tradition in the North Atlantic developed before the invention of refrigeration—therefore it needs to be soaked in water or sometimes milk before cooking. The simpler fish dishes are often flavoured with virgin olive oil and white wine vinegar.\nPortugal has been fishing and trading cod since the 15th century, and",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4410743713378906,
+      "rank": 3
+    },
+    {
+      "id": "2f6bd9dfc2b8b768fec0a2f9cf949edad310de883fb874b1f218d56b5a48d66e",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 15033,
+      "end": 15860,
+      "text": "Over time, pork has been added to the alheiras. Alheira-sausage varieties with PGI protection status, include Alheira de Vinhais and Alheira de Barroso-Montalegre.[32][33]\nChouriço or Chouriça (the latter usually denoting a larger or thicker version) is a distinct sausage and not to be confused with chorizo. It is made (at least) with pork, fat, paprika, garlic, and salt (wine and sometimes pepper also being common ingredients in some regions). It is then stuffed into natural casings from pig or lamb and slowly dried over smoke.[34] The many different varieties differ in color, shape, spices and taste. White pepper, piri-piri, cumin and cinnamon are often an addition in Portuguese ex-colonies and islands. Traditional Portuguese cured chouriço varieties are more meaty, often use red wine and not many spices.[35] Many",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4339181184768677,
+      "rank": 4
+    },
+    {
+      "id": "a4fa11eeb0fc1615a4850b93686b57e38b506a30f58292630785ad11456d871b",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 20006,
+      "end": 20812,
+      "text": "tomatoes, onions and peas. There are many starchy dishes, such as feijoada, a rich black bean stew with beef and pork, and açorda, a Portuguese bread soup. Numerous ’’cozido’’ stews are prepared from kale, white beans, red beans, Catarino and Bragançano, fava beans, black eyed beans. Several pumpkins like menina and porqueira[47] varietals, are used in soups and soufflés.[48] One of numerous vegetable and starch rich soups and broths is caurdo or caldo à Lavrador, a soup made of cabbage, red beans, potatoes, prosciutto chunks and wheat flour.[49]\nMany dishes are served with salads often made from tomato, lettuce, shredded carrots and onion, usually seasoned with olive oil and vinegar. Potatoes and rice are also extremely common in Portuguese cuisine. Soups made from a variety of vegetables, root",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.42686378955841064,
+      "rank": 5
+    },
+    {
+      "id": "7e4ed09759ad186eaa9b9b4693e909b2f172743c24346e5e06c12265d8f4ccb6",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 0,
+      "end": 900,
+      "text": "Portuguese cuisine\nPortuguese cuisine (Portuguese: Cozinha portuguesa) consists of the traditions and practices of cooking in Portugal. The oldest known book on Portuguese cuisine, entitled Livro de Cozinha da Infanta D. Maria de Portugal, from the 16th century, describes many popular dishes of meat, fish, poultry and others.[1]\nCulinária Portuguesa, by António-Maria De Oliveira Bello, better known as Olleboma, was published in 1936.[2] Despite being relatively restricted to an Atlantic, Celtic sustenance,[3][4] the Portuguese cuisine also has strong French[2] and Mediterranean[5] influences.\nThe influence of Portugal's spice trade in the East Indies, Africa, and the Americas is also notable, especially in the wide variety of spices used. These spices include piri piri (small, fiery chili peppers), white pepper, black pepper, saffron, paprika, clove, allspice, cumin, cinnamon and nutmeg,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4212435483932495,
+      "rank": 6
+    },
+    {
+      "id": "226a9a6edab4735433453e95fd3bfbfe5ce59d9650414eb9402285c5bc604e78",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 12023,
+      "end": 12752,
+      "text": "to disguise the fishy taste of the meat.[27] The dish was used in the Middle Ages to test Jewish converts' new Christian faith; consisting of pork and shellfish (two non-kosher items), Cristãos-novos were expected to eat the dish in public in order to prove they had renounced the Jewish faith.[28] In Alto Alentejo (North Alentejo), there is a dish made with lungs, blood and liver, of either pork or lamb. This traditional Easter dish is eaten at other times of year as well. A regional, islander dish, alcatra, beef marinated in red wine, garlic and spices like cloves and whole allspice, then roasted in a clay pot, is a tradition of Terceira Island in the Azores.\nThe Portuguese steak, bife, is a slice of fried beef or pork",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4182383418083191,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "4a7d6af59faeb8652f62d4b0565f2bb74c42f93c402d0d81df538391201f0630",
+  "seconds": 0.10613209998700768
+}

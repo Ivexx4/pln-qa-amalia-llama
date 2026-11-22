@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Como se chama o pão tradicional português, muitas vezes decorado com ovos cozidos inteiros, que os padrinhos costumam oferecer na Páscoa?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d7746005ff2a8243b7f4b6a44806584a081446d8789212af9133b83d45300764",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 2951,
+      "end": 4492,
+      "text": "Bread (rye, wheat, barley, oats) was widely consumed and a staple food for most of the populations.[11] Sweet oranges were introduced in Portugal by Portuguese traders in the 15th century. [citation needed] Many of today's foods such as potatoes, tomatoes, chilli, bell peppers, maize, cocoa, vanilla or turkey were unknown in Europe until the post-Columbus arrival in the Americas in 1492.\nMeals\n[edit]\nA Portuguese breakfast often consists of fresh bread, with butter, ham, cheese or jam, accompanied by coffee, milk, tea or hot chocolate. A small espresso coffee (sometimes called a bica after the spout of the coffee machine, or Cimbalino after the Italian coffee machine La Cimbali) is a very popular beverage had during breakfast or after lunch, which is enjoyed at home or at the many cafés in towns and cities throughout Portugal. Sweet pastries are also very popular, as well as breakfast cereal, mixed with milk or yogurt and fruit. The pastel de nata, one of the most salient symbols of the Portuguese cuisine, is a common feature of the Portuguese breakfast. They are frequently eaten with a shot of espresso, both at breakfast or as an afternoon treat.\nLunch, often lasting over an hour, is served between noon and 2 o'clock, typically around 1 o'clock and dinner is generally served around 8 o'clock. There are three main courses, with lunch and dinner usually including a soup. A common Portuguese soup is caldo verde, which consists of a base of cooked, then pureed, potato, onion and garlic, to which shredded collard greens",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5412434935569763,
+      "rank": 1
+    },
+    {
+      "id": "294acb8035e615142fd19f64ecbc7ad1ada1bfc0d8e91c9c13463b12a6457c98",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 4301,
+      "end": 5846,
+      "text": "lunch and dinner usually including a soup. A common Portuguese soup is caldo verde, which consists of a base of cooked, then pureed, potato, onion and garlic, to which shredded collard greens are then added. Slices of chouriço (a smoked or spicy Portuguese sausage) are often added as well, but may be omitted, thereby making the soup fully vegan.\nAmong fish recipes, salted cod (bacalhau) dishes are pervasive. The most popular desserts are caramel custard, known as pudim de ovos or flã de caramelo, chocolate mousse known as mousse de chocolate,[12] crème brûlée known as leite-creme,[13] rice pudding known as arroz doce[14] decorated with cinnamon, and apple tart known as tarte de maçã. A wide variety of cheeses are made from sheep, goat or cow's milk, and can also contain a mixture of different kinds of milk. The most famous are queijo da serra from the region of Serra da Estrela, queijo São Jorge from the island of São Jorge, and requeijão.[15] A popular pastry is the pastel de nata, a small custard tart often sprinkled with cinnamon.\nFish and seafood\n[edit]\nPortugal is a seafaring nation with a well-developed fishing industry and this is reflected in the amount of fish and seafood eaten. The country has Europe's highest fish consumption per capita, and is among the top four in the world for this indicator.[16][17] Fish is served grilled, boiled (including poached and simmered), fried or deep-fried, stewed known as caldeirada (often in clay pot cooking), roasted, or even steamed.\nForemost amongst these is bacalhau (cod),",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5254179835319519,
+      "rank": 2
+    },
+    {
+      "id": "4e384c00f2a4a8061931809c06a22b24b86c7e519b9551cb2463aff57dae5959",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 1501,
+      "end": 3157,
+      "text": "is only for cooking with (virgin olive oil); anything lower than 1 degree is good for dousing over fish, potatoes and vegetables (extra virgin). 0.7, 0.5 or even 0.3 degrees are for those who do not enjoy the taste of olive oil, or who wish to use it in, for example, mayonnaise or a sauce where the taste is meant to be disguised.\nPortuguese dishes are based on the Atlantic diet and include meats (pork, beef, poultry mainly; also game and others), seafood (fish, crustaceans such as lobster, crab, shrimps, prawns, octopus, and molluscs such as scallops, clams and barnacles), numerous vegetable varieties (brassica family), legumes and desserts (cakes being the most numerous). Portuguese often consume rice, potatoes, rapini (known as grelos), and bread with their meals, and there are numerous varieties of traditional fresh breads like broa,[6][7][8] which may also have regional and national variations within the countries under Lusophone or Galician influence.[2][9] In a wider sense, Portuguese and Galician cuisine share many traditions and features.[10]\nMiddle Ages\n[edit]\nDuring the Middle Ages, the Portuguese lived mostly from husbandry. They grew cereals, vegetables, root vegetables, legumes and chestnuts, poultry, cattle, pigs, that they used as sustenance. Fishing and hunting were also common in most regions. During this period, novel methods to conserve fish were introduced, along with plants like vines and olive trees.[11] Bread (rye, wheat, barley, oats) was widely consumed and a staple food for most of the populations.[11] Sweet oranges were introduced in Portugal by Portuguese traders in the 15th century. [citation needed]",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.515155553817749,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "727678477a7325930d3d61b633e637b63f146a2869c048c1ff2d3929d9835dea",
+  "seconds": 0.0694569000042975
+}

@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "question": "Qual é o signo e elemento do Ano Novo Chinês que se iniciará em 2027?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "eb14a82b700e46a9bff26657e3c2c3122bc07b45a8b395e3e77f016c737af73e",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 47136,
+      "end": 48889,
+      "text": "manufacturers including BYD, GAC, Geely, Dongfeng, and GWM had reached thermal efficiencies exceeding 43%, comparable to or exceeding the thermal efficiency of leading Japanese hybrid engines. Average PHEV battery capacity in China grew substantially from around 15 kWh in 2022 to over 30 kWh by 2024.[175]\nConventional (non-plug-in) hybrids remained a minor segment at around 3% of new car sales through 2024, led almost entirely by Japanese brands. However, from 2023 to 2025, several domestic manufacturers began mass-producing non-plug-in hybrid systems intended to compete directly with Toyota's hybrids in the non-NEV market segment. Geely launched its i-HEV system in 2026, which uses a 48.4% thermal efficiency engine with reported fuel consumption of approximately 4 liters per 100 kilometers (25 km/l; 59 mpg‑US) under normal conditions and a Guinness-certified test result of approximately 2.22 liters per 100 kilometers (45 km/l; 106 mpg‑US).[176] Changan and Chery are following similar paths, adopting series-parallel architectures and higher-output electric drive systems.[176] The motivation for this development is in part strategic, as the 2026 policy adjustment reduced purchase tax exemptions for plug-in vehicles. As the financial gap between PHEVs and HEVs narrows, domestic manufacturers see an opportunity to offer a competitive non-plug-in option to buyers in cities where PHEV incentives has been reduced, as well as to buyers in regions with limited charging infrastructure.[176]\nChina also became the dominant market and producer for extended-range electric vehicles (EREVs), where a petrol engine acts solely as an onboard generator with no mechanical connection to the drive wheels. EREV sales in China reached 1.18 million",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.44689875841140747,
+      "rank": 1
+    },
+    {
+      "id": "5b02fbc34db6a7efb48948fdbd795bf815de967a7961e020e3974e53f2525145",
+      "document": "d400b6ff21d9fe5755250d17f54d1a6c1fb6d0be5f2cc1ad292f584c45d95994",
+      "section": 0,
+      "start": 0,
+      "end": 1570,
+      "text": "24 April 2023 - China will soon cede its long-held status as the world’s most populous country. By the end of this month, India’s population is expected to reach 1,425,775,850 people, matching and then surpassing the population of mainland China. This forecast is based on the latest United Nations estimates and projections of the global population.\nChina’s population reached its peak size of 1.426 billion in 2022 and has started to fall. Projections indicate that the size of the Chinese population could drop below 1 billion before the end of the century. By contrast, India’s population is expected to continue growing for several decades.\nFertility is a key driver of population trends\nIn 1971, China and India had nearly identical levels of total fertility, with just under six births per woman over a lifetime. Fertility in China fell sharply to fewer than three births per woman by the end of the 1970s. For India, it took three and a half decades to experience the same fertility reduction that occurred in China over a seven-year period during the 1970s.\nIn 2022, China had one of the world’s lowest fertility rates (1.2 births per woman). India’s current fertility rate (2.0 births per woman) is just below the “replacement” threshold of 2.1, the level required for population stabilization in the long run in the absence of migration.\nDuring the second half of the 20th century, both countries made concerted efforts to curb rapid population growth through policies that targeted fertility levels. These policies, together with investments in human capital",
+      "title": "India to overtake China as most populous country",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "paises-onu",
+          "themes": [
+            "Países"
+          ],
+          "url": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "title": "India to overtake China as most populous country",
+          "language": "en",
+          "author": "United Nations DESA",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.un.org/en/desa/india-overtake-china-world-most-populous-country-april-2023-united-nations-projects",
+          "retrieved_at": "2026-11-21T11:50:50.547695+00:00",
+          "raw_sha256": "8fa6a7b30c8f33448b124055a696acc3a82a7f6e2d768923fb50c6b8614ba760"
+        }
+      ],
+      "score": 0.4426113963127136,
+      "rank": 2
+    },
+    {
+      "id": "f968bc07fbe6e9f4ad56f69a1614db0b156f5dc364857f815da2da718ebee86e",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 45672,
+      "end": 47367,
+      "text": "by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal U.[168]\nThe growth of the European hybrid market has been driven substantially by European Union fleet-average CO2 emissions regulations, which impose mandatory targets on each manufacturer with financial penalties for non-compliance under Regulation (EU) 2019/631. From January 2025, new passenger cars registered in the EU must emit on average 15% less CO2 than the targets applicable in 2021, equating to a fleet-wide ceiling of 93.6 g CO2/km under the WLTP cycle; from 2030 the target tightens to 55% below 2021 levels (49.5 g CO2/km).[169]\nChina\n[edit]\nChina is the world's largest plug-in vehicle market and the fastest-growing hybrid market by volume. The country's hybrid landscape is dominated by plug-in hybrids and extended-range electric vehicles (EREVs). In 2025, approximately five million PHEVs and EREVs were registered in China.[170][171][172] BYD is the world's largest plug-in hybrid manufacturer, with 2.48 million PHEV sales in China alone in 2024. The best-selling PHEV in China in 2024 was the BYD Song, with approximately 595,000 registrations, followed by the BYD Qin Plus with 341,000 units.[173] China accounted for 70.7% of all global PHEV deliveries in the first half of 2025.[174]\nBy 2023, dedicated hybrid engines produced by domestic manufacturers including BYD, GAC, Geely, Dongfeng, and GWM had reached thermal efficiencies exceeding 43%, comparable to or exceeding the thermal efficiency of leading Japanese hybrid engines. Average PHEV battery capacity in China",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4351470470428467,
+      "rank": 3
+    },
+    {
+      "id": "7cd2670ecafa8ca02f01fea3825865c295149aa52ecf2367bb13075f5b0ec58f",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 48681,
+      "end": 50428,
+      "text": "and producer for extended-range electric vehicles (EREVs), where a petrol engine acts solely as an onboard generator with no mechanical connection to the drive wheels. EREV sales in China reached 1.18 million units in 2024, a 63% annual increase.[177][178]\nSouth Korea\n[edit]\nSouth Korea's hybrid vehicle market grew from a negligible base in the early 2010s to one of the highest hybrid penetration rates among major automotive markets globally by the mid-2020s. Hybrid vehicles, predominantly full hybrids from Hyundai and Kia, began registering meaningful annual sales volumes from around 2014 after the Ministry of Land, Infrastructure and Transport (MOLIT) introduced purchase subsidies and tax incentives under successive eco-friendly vehicle master plans, including the 4th Master Plan for Eco-Friendly Cars, which designated hybrids as a transitional technology toward full electrification.[179]\nBy 2022, hybrid registrations reached 274,282 units, a 29.6% year-on-year increase, surpassing diesel vehicle sales for the first time and representing the largest powertrain category among \"green vehicles\" in the country.[180] By 2023, approximately 1.5 million hybrid vehicles were registered in South Korea in total, representing 5.94% of the country's entire registered vehicle fleet.[181]\nThe hybrid share of new domestic vehicle sales climbed consistently from 10.4% in 2021 to 13.2% in 2022, 19.5% in 2023, and 26.5% in 2024. Volume also nearly tripled over the same period, from 149,489 hybrid vehicles in 2021 to 415,921 in 2024.[182][183]\nAustralia\n[edit]\nAustralia has seen rapid growth in hybrid and plug-in hybrid adoption since the early 2020s. Toyota cumulative hybrid sales in the country reached 500,000 units by January 2025,",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4313499927520752,
+      "rank": 4
+    },
+    {
+      "id": "d81ffb9e1da44a69d6a358dc141943e3dac86b82ae88ab44b407080db28bada1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 34121,
+      "end": 35712,
+      "text": "achieving an EPA-rated fuel economy of up to 57 miles per US gallon (4.1 L/100 km; 68 mpg‑imp) combined in front-wheel-drive specification, which is the highest combined rating ever achieved by a non-plug-in Prius. The model won the 2024 North American Car of the Year and 2024 World Car Design of the Year, marking a significant repositioning of the nameplate toward performance alongside efficiency.[119]\nLi Auto passed one million cumulative deliveries of its extended-range electric vehicles (EREVs) in China by mid-2023.[120]\n2024–2026\n[edit]\nBYD launched its fifth-generation DM 5.0 plug-in hybrid system in May 2024, featuring an engine thermal efficiency of 46.06%, claimed as the highest of any production petrol engine globally at the time, combined fuel and electric range of up to 2,100 km (1,300 mi) on a single fill and charge, and fuel consumption as low as 2.9 litres per 100 kilometres (97 mpg‑imp; 81 mpg‑US) at low battery charge. The system first entered production on the Qin L DM-i and Seal 06 DM-i models.[122]\nToyota confirmed in mid-2025 that the sixth-generation RAV4, launching for model year 2026, would be offered exclusively as a hybrid or plug-in hybrid in the U.S. and Canada,[123][124] after it has done so in Australia and Europe.[125] Toyota North America cited the fact that over half of recent RAV4 buyers had already chosen the hybrid variant as the basis for removing the petrol-only option.[126]\nIn October 2025, BYD unveiled the world's first plug-in hybrid engine capable of running on any ratio of petrol and ethanol to accommodate Brazil's ethanol",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4248237609863281,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "3c7946b68d1f619e3cafa81383cb535686d4c4adf18121d8593d16daba75dcda",
+  "seconds": 0.013856399920769036
+}

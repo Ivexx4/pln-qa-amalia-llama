@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem é considerado o primeiro chefe de cozinha modernista do movimento cozinheiro francês?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a8fc3fe82eef2bf23c4db20a3d7908e0ea8371dfb31a83c0b2b1e4b29426165b",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 63586,
+      "end": 65299,
+      "text": "- Winslow Homer 1899\n- Paul Cézanne 1906\n20th-century modern and contemporary\n[edit]\nPioneers of the 20th century\n[edit]\nPainters such as Van Gogh, Cézanne, Gauguin, and Seurat was essential for the development of modern art. At the beginning of the 20th century Henri Matisse and several other young artists including the pre-cubist Georges Braque, André Derain, Raoul Dufy and Maurice de Vlaminck revolutionized the Paris art world with \"wild\", multi-colored, expressive, landscapes and figure paintings that the critics called Fauvism. Henri Matisse's second version of The Dance signifies a key point in his career and in the development of modern painting.[63] It reflects Matisse's incipient fascination with primitive art: the intense warm colors against the cool blue-green background and the rhythmical succession of dancing nudes convey the feelings of emotional liberation and hedonism. Pablo Picasso made his first cubist paintings based on Cézanne's idea that all depiction of nature can be reduced to three solids: cube, sphere and cone. With the painting Les Demoiselles d'Avignon 1907, Picasso dramatically created a new and radical picture depicting a raw and primitive brothel scene with five prostitutes, violently painted women, reminiscent of African tribal masks and his own new Cubist inventions. analytic Cubism was jointly developed by Pablo Picasso and Georges Braque, exemplified by Violin and Candlestick, Paris, from about 1908 through 1912. Analytic cubism, the first clear manifestation of cubism, was followed by synthetic cubism, practised by Braque, Picasso, Fernand Léger, Juan Gris, Albert Gleizes, Marcel Duchamp and countless other artists into the 1920s. Synthetic cubism is",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4987846612930298,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "2e9189dc5b3f2458ac5624ce96c3e18c510e6bf4742db9f690c9a236f18fd243",
+  "seconds": 0.022520099999383092
+}

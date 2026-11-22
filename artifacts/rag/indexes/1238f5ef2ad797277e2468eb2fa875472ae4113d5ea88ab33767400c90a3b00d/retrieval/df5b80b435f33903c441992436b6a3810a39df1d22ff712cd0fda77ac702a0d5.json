@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Que filósofo argumentou que a realidade é uma construção mental, sem existência independente?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4413bd5af1369ed8ec25cdcb61db96a88e798bae06dae422670c8667c091a37b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 46041,
+      "end": 46809,
+      "text": "that problem is surmounted, it has seemed to many that Kant’s theory, interpreted in this way, implies a radical form of skepticism that traps each of us within the contents of our own mind and cuts us off from reality. Some versions of this objection proceed from premises that Kant rejects. One version maintains that things in themselves are real while appearances are not, and hence that on Kant’s view we cannot have experience or knowledge of reality. But Kant denies that appearances are unreal: they are just as real as things in themselves but are in a different metaphysical class. Another version claims that truth always involves a correspondence between mental representations and things in themselves, from which it would follow that on Kant’s view it is",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.513538122177124,
+      "rank": 1
+    },
+    {
+      "id": "b6c9e45a084b6278b2a8ebd6a5c20501516e654f547ba0a8ab0e85a122e59ed9",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 0,
+      "end": 842,
+      "text": "Immanuel Kant\nImmanuel Kant (1724–1804) is the central figure in modern philosophy. He synthesized early modern rationalism and empiricism, set the terms for much of nineteenth and twentieth century philosophy, and continues to exercise a significant influence today in metaphysics, epistemology, ethics, political philosophy, aesthetics, and other fields. The fundamental idea of Kant’s “critical philosophy” – especially in his three Critiques: the Critique of Pure Reason (1781, 1787), the Critique of Practical Reason (1788), and the Critique of the Power of Judgment (1790) – is human autonomy. He argues that the human understanding is the source of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore,",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.492495059967041,
+      "rank": 2
+    },
+    {
+      "id": "dcfa2a76e40b52dafbe889584d61907c449fb8c456c3c0482b3e1844ecffdae1",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 51613,
+      "end": 52406,
+      "text": "that we are limited to the human standpoint, and the concept of a thing in itself plays the role of enabling us to chart the boundaries of the human standpoint by stepping beyond them in abstract (but empty) thought.\nOne criticism of this epistemological version of the two-aspects theory is that it avoids the objections to other interpretations by attributing to Kant a more limited project than the text of the Critique warrants. There are passages that support this reading.[12] But there are also many passages in both editions of the Critique in which Kant describes appearances as representations in the mind and in which his distinction between appearances and things in themselves is given not only epistemological but metaphysical significance.[13] It is unclear whether all of these",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.48349571228027344,
+      "rank": 3
+    },
+    {
+      "id": "aadda78bcb244c4ef4356d6dfc622e3f44cdba5c9abcd5dd76fa633d96b3a783",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 38132,
+      "end": 38869,
+      "text": "revealed essence of God is to exist, or in the words of Thomas, \"I am the pure Act of Being\". This has been described as the key to understanding Thomism. Thomism has been described (as a philosophical movement), as either the emptiest or the fullest of philosophies.[125]\nCreation\n[edit]\nAs a Catholic, Thomas believed that God was the \"maker of heaven and earth, of all that is visible and invisible.\" But he thought that this fact can be proved by natural reason; indeed, in showing that it is necessary that any existent being has been created by God, he uses only philosophical arguments, based on his metaphysics of participation.[126] He also maintains that God creates ex nihilo, from nothing, that is he does not make use of any",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.47778505086898804,
+      "rank": 4
+    },
+    {
+      "id": "ca2aa8478b70d8c9c93b0a8278f08492b5bcc97188f36b4297270b6e8c79ea99",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1620,
+      "end": 2431,
+      "text": "Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.47522634267807007,
+      "rank": 5
+    },
+    {
+      "id": "effbe67e5c3b3a19b13618032caf21cf0b660c51c209d9c70c8b08f573089829",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 54853,
+      "end": 55652,
+      "text": "to contrast his view of self-consciousness with two alternative views that he rejects. Each of these views, both Kant’s and those he rejects, can be seen as offering competing answers the question: what is the source of our sense of an ongoing and invariable self that persists throughout all the changes in our experience?\nThe first answer to this question that Kant rejects is that self-consciousness arises from some particular content being present in each of one’s representations. This material conception of self-consciousness, as we may call it, is suggested by Locke’s account of personal identity. According to Locke, “it being the same consciousness that makes a Man be himself to himself, personal Identity depends on that only, whether it be annexed only to one individual Substance, or",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.47434282302856445,
+      "rank": 6
+    },
+    {
+      "id": "89ac644259d79f6385c304b609ba692169c192233b01f7633322c6a62cb75a66",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 46810,
+      "end": 47587,
+      "text": "impossible for us to have true beliefs about the world. But just as Kant denies that things in themselves are the only (or privileged) reality, he also denies that correspondence with things in themselves is the only kind of truth. Empirical judgments are true just in case they correspond with their empirical objects in accordance with the a priori principles that structure all possible human experience. But the fact that Kant can appeal in this way to an objective criterion of empirical truth that is internal to our experience has not been enough to convince some critics that Kant is innocent of an unacceptable form of skepticism, mainly because of his insistence on our irreparable ignorance about things in themselves.\nThird and finally, Kant’s denial that things in",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.47303348779678345,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "db5f57af389c0bbf3171267cdfcef3da349f91245a89c21e5542a1fdc6b7773a",
+  "seconds": 0.1274998999433592
+}

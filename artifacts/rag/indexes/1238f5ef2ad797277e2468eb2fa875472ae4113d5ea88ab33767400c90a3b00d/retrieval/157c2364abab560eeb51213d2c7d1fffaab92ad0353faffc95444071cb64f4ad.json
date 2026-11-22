@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e545b9e4059245ca7dedd8c98739de4eef3e0566d5a1e9d4af1431282211fbd6",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 18560,
+      "end": 19349,
+      "text": "the 32-team 2023 Women's World Cup at an audience of 2 billion,[96] while more than 1.5 million tickets were sold, setting a Women's World Cup record.[97][98] Women's football has been an Olympic event since 1996.[99]\nNorth America is the dominant region in women's football, with the United States winning the most FIFA Women's World Cups[100] and Olympic tournaments. Europe and Asia come second and third in terms of international success,[101][102] and the women's game has been improving in South America.[103]\nGameplay\nAssociation football is played in accordance with a set of rules known as the Laws of the Game. The game is played using a spherical ball of 68–70 cm (27–28 in) circumference,[104] known as the football (or soccer ball). Two teams of eleven players each compete to",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4685201644897461,
+      "rank": 1
+    },
+    {
+      "id": "b29522f2dafb5e630a181112922cf06d001daf27daa9ce6d3de079bdf5fcd26c",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91904,
+      "end": 92677,
+      "text": "as Aladdin, and The Lion King. Film series based on young adult novels became popular, shifting from fantasy to dystopian sci-fi. Notable series included The Hunger Games.\nThe Tale of Princess Kaguya, Summer 1993, Leave No Trace and Minding the Gap achieved 100% ratings on Rotten Tomatoes. Other acclaimed films included Mad Max: Fury Road, The Social Network, and Get Out. Films like Portrait of a Lady on Fire, The Tree of Life, Moonlight, and Parasite were frequently listed in critics' polls for the best films of the 2010s. In 2010, the first woman to win the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4433504343032837,
+      "rank": 2
+    },
+    {
+      "id": "b4d57a6fceab1a87022e18f019341610a5870f9e6125286d8c472658b5faf61d",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40463,
+      "end": 41258,
+      "text": "World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.424818754196167,
+      "rank": 3
+    },
+    {
+      "id": "f2d3b61a2ce450a87218fa919ed2a49a3f226cdd3ad7de7d5e48ba1ff4e1fd84",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 116137,
+      "end": 116924,
+      "text": "(4 November 2015). \"Susie Wolff retires from motorsport, saying F1 seat 'didn't look achievable'\". Top Gear. Retrieved 23 August 2025.\n- ↑ \"F1 Academy: Formula 1 announces F1 Academy, a new all-female driver series for 2023\". Formula 1®. Retrieved 23 August 2025.\n- ↑ \"F1 Academy: All 10 F1 teams to have drivers and liveries for 2024 season in all-female single-seater series\". Sky Sports. Retrieved 23 August 2025.\n- ↑ \"Marta Garcia wins inaugural F1 Academy title\". formula1.com. Retrieved 23 August 2025.\n- ↑ Coleman, Madeline (25 June 2025). \"F1 Academy's Netflix debut opens doors, but struggles to tell the series' full story\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"F1 ACADEMY announces Tommy Hilfiger as Official Partner\". formula1.com. Retrieved 23 August 2025.\n- ↑",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4189058542251587,
+      "rank": 4
+    },
+    {
+      "id": "90e228005c501100796da5287fed3eba1cdae7672b32d6ceaf8756b4889452c2",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 61970,
+      "end": 62733,
+      "text": "Claire Williams became the only other woman to ever manage a Formula One team when she assumed the role of Deputy Team Principal for Williams Racing in 2013.[343]\nAs of 2025[update], Hannah Schmitz holds the role of principal strategy engineer at Red Bull Racing. She has been with the team since 2009 and has played a strong role in its victories in 2021, 2022, and 2023.[344] Beginning in 2025, Laura Müller has served as the race engineer for Esteban Ocon at Haas, making her the first woman to serve as a race engineer on a full-time basis.[345][346]\nMedia coverage\nFormula One is broadcast live or tape delayed in almost every country and territory, and attracts one of the largest global television audiences.[347] The cumulative television audience for the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4155269265174866,
+      "rank": 5
+    },
+    {
+      "id": "1c5309fc3825c00769aa79efe8802f017f40827aacaa53d0035a9f071f5dcfb6",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91075,
+      "end": 91903,
+      "text": "in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually in the latter half of the decade, with titles like Toy Story 3, The Avengers, and Frozen. Disney's success culminated in the acquisition of 21st Century Fox by Disney.\nMajor film studios tried to emulate Disney's Marvel Cinematic Universe's success with their own franchises. Warner Bros. created franchises like DC Extended Universe. Disney produced live-action or photorealistic remakes of its classic animated films, such",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4069870710372925,
+      "rank": 6
+    },
+    {
+      "id": "ceefaafe80b4c3592995794934efd78607d56451bb674edeb559d7a394a3cb98",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 75653,
+      "end": 76426,
+      "text": "The ultimate soccer showcase, explained\". USA Today. Archived from the original on 2 September 2023. Retrieved 1 September 2023.\n- ↑ \"Qatar 2022 to be watched by 5bn people, says Gianni Infantino\". SportsPro. 25 May 2022. Archived from the original on 14 November 2022. Retrieved 27 October 2024.\n- ↑ Goldblatt, David (29 December 2022). \"Pelé set the standards by which footballing greatness is judged\". The Guardian. Archived from the original on 5 October 2023. Retrieved 18 September 2023.\n- ↑ McNulty, Phil (19 July 2026). \"Spain beat Argentina after extra time to win World Cup\". BBC Sport. BBC. Retrieved 22 July 2026.[dead link]\n- ↑ Lewis, Russell (23 July 2023). \"The Women's World Cup expanded to 32 teams this year. Has the quality suffered?\". NPR. Archived from",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4054552912712097,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "d9c396c1f439d493184541edbef56aecd46128ba25249f0c51cbec30cfe6e4c4",
+  "seconds": 0.09264369995798916
+}

@@ -1,0 +1,7 @@
+,,generation_seconds,generation_seconds,generation_seconds,retrieval_seconds,retrieval_seconds,retrieval_seconds,context_chars,context_chars,context_chars,eval_count,eval_count,eval_count,prompt_eval_count,prompt_eval_count,prompt_eval_count,used_chunks,used_chunks,used_chunks,inference_cached,inference_cached,inference_cached,retrieval_prefetch_seconds,retrieval_prefetch_seconds,retrieval_prefetch_seconds
+,,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count
+Modelo,Run,,,,,,,,,,,,,,,,,,,,,,,,
+llama3.1:8b,B0,67.21657239971682,0.7386436527441409,91,0.0,0.0,91,0.0,0.0,91,2304.0,25.318681318681318,91,6922.0,76.06593406593407,91,0.0,0.0,91,0,0.0,91,0.0,0.0,91
+llama3.1:8b,C-cdf88667ac110bf7817f,147.17266340006609,1.6172820153853416,91,0.21254940039943904,0.002335707696697132,91,545499.0,5994.494505494506,91,1547.0,17.0,91,147302.0,1618.7032967032967,91,637.0,7.0,91,0,0.0,91,16.262523700715974,0.1787090516562195,91
+teex/amalia:q4_K_M,B0,114.84674569987692,1.262052150548098,91,0.0,0.0,91,0.0,0.0,91,1807.0,19.857142857142858,91,5916.0,65.01098901098901,91,0.0,0.0,91,0,0.0,91,0.0,0.0,91
+teex/amalia:q4_K_M,C-3525eb4db1ebf4853890,378.4585395992035,4.158885050540698,91,0.6358516006730497,0.00698738022717637,91,1092000.0,12000.0,91,1939.0,21.307692307692307,91,300964.0,3307.296703296703,91,369.0,4.054945054945055,91,0,0.0,91,31.143501099781133,0.3422362758217707,91

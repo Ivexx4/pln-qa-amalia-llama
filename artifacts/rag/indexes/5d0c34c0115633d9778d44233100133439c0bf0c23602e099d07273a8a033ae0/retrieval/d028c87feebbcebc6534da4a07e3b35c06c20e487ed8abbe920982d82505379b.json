@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o primeiro console de videojogos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "dc77b0e81f6e533b45e61720c29fb08a1bd7261865eb3af3e57a511d8d457242",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 0,
+      "end": 3269,
+      "text": "History of video games\n| Part of a series on the |\n| History of video games |\n|---|\nThe history of video games began in the 1950s and 1960s as computer scientists began designing simple games and simulations on minicomputers and mainframes. Spacewar! was developed by Massachusetts Institute of Technology (MIT) student hobbyists in 1962 as one of the first such games on a video display. The first consumer video game hardware was released in the early 1970s. The first home video game console was the Magnavox Odyssey, and the first arcade video games were Computer Space and Pong. After its home console conversions, numerous companies sprang up to capture Pong's success in both the arcade and the home by cloning the game, causing a series of boom and bust cycles due to oversaturation and lack of innovation.\nBy the mid-1970s, low-cost programmable microprocessors replaced the discrete transistor–transistor logic circuitry of early hardware, and the first ROM cartridge-based home consoles arrived, including the Atari Video Computer System (VCS). Coupled with rapid growth in the golden age of arcade video games, including Space Invaders and Pac-Man, the home console market also flourished. The 1983 video game crash in the United States was characterized by a flood of too many games, often of poor or cloned qualities, and the sector saw competition from inexpensive personal computers and new types of games being developed for them. The crash prompted Japan's video game industry to take leadership of the market, which had only suffered minor impacts from the crash. Nintendo released its Nintendo Entertainment System in the United States in 1985, helping to rebound the failing video games sector. The latter part of the 1980s and early 1990s included video games driven by improvements and standardization in personal computers and the console war competition between Nintendo and Sega as they fought for market share in the United States. The first major handheld video game consoles appeared in the 1990s, led by Nintendo's Game Boy platform.\nIn the early 1990s, advancements in microprocessor technology gave rise to real-time 3D polygonal graphic rendering in game consoles, as well as in PCs by way of graphics cards. Optical media via CD-ROMs began to be incorporated into personal computers and consoles, including Sony's fledgling PlayStation console line, pushing Sega out of the console hardware market while diminishing Nintendo's role. By the late 1990s, the Internet also gained widespread consumer use, and video games began incorporating online elements. Microsoft entered the console hardware market in the early 2000s with its Xbox line, fearing that Sony's PlayStation, positioned as a game console and entertainment device, would displace personal computers. While Sony and Microsoft continued to develop hardware for comparable top-end console features, Nintendo opted to focus on innovative gameplay. Nintendo developed the Wii with motion-sensing controls, which helped to draw in non-traditional players and helped to resecure Nintendo's position in the industry; Nintendo followed this same model in the release of the Nintendo Switch.\nFrom the 2000s and into the 2010s, the industry has seen a shift of demographics as mobile",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6643838286399841,
+      "rank": 1
+    },
+    {
+      "id": "c3cf040140758bc467785cc7e94be00aec98b1f760a3889d5f17539a7c9524b0",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 11762,
+      "end": 14987,
+      "text": "with top-down dungeon crawls like The Dungeon (1975) and The Game of Dungeons (1975), more commonly referred to today by their filenames, pedit5 and dnd, PLATO RPGs soon transitioned to a first-person perspective with games like Moria (1975), Oubliette (1977), and Avatar (1979), which often allowed multiple players to join forces to battle monsters and complete quests together. Like Adventure, these games ultimately inspired some of the earliest personal computer games.\nThe first arcade video games and home consoles\nThe modern video game industry grew out of the concurrent development of the first arcade video game and the first home video game console in the early 1970s in the United States.\nThe arcade video game industry grew out of the pre-existing arcade game industry, which was previously dominated by electro-mechanical games (EM games). Following the arrival of Sega's EM game Periscope (1966), the arcade industry was experiencing a \"technological renaissance\" driven by \"audio-visual\" EM novelty games, establishing the arcades as a healthy environment for the introduction of commercial video games in the early 1970s.[22] In the late 1960s, a college student Nolan Bushnell had a part-time job at an arcade where he became familiar with EM games, watching customers play and helping to maintain the machinery while learning how it worked and developing his understanding of how the game business operates.[23]\nIn 1966, while working at Sanders Associates, Ralph Baer came up with an idea for an entertainment device that could be hooked up to a television monitor. Presenting this to his superiors at Sanders and getting their approval, he, along with William Harrison and William Rusch, refined Baer's concept into the \"Brown Box\" prototype of a home video game console that could play a simple table tennis game. The three patented the technology, and Sanders, not in the commercialization business, sold licenses to the patents to Magnavox to commercialize. With Baer's help, Magnavox developed the Magnavox Odyssey, the first commercial home console, in 1972.\nConcurrently, Nolan Bushnell and Ted Dabney had the idea of making a coin-operated system to run Spacewar! By 1971, the two had developed Computer Space with Nutting Associates, the first arcade video game.[24] Bushnell and Dabney struck out on their own and formed Atari. Bushnell, inspired by the table tennis game on the Odyssey, hired Allan Alcorn to develop an arcade version of the game, this time using discrete transistor–transistor logic (TTL) electronic circuitry. Atari's Pong was released in late 1972 and is considered the first successful arcade video game. It ignited the growth of the arcade game industry in the United States from both established coin-operated game manufacturers like Williams, Chicago Coin, and the Midway subsidiary of Bally Manufacturing, and new startups such as Ramtek and Allied Leisure. Many of these were Pong clones using ball-and-paddle controls, and led to saturation of the market in 1974, forcing arcade game makers to try to innovate new games in 1975. Many of the newer companies created in the wake of Pong failed to innovate on their own and shut down, and by the end of 1975, the arcade",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.652990460395813,
+      "rank": 2
+    },
+    {
+      "id": "63721a38f5cf1341fe5e666e973f30392319b283c3a0cd88ef78558a257d6175",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 74244,
+      "end": 77458,
+      "text": "with the Dreamcast in 1998, notably the first console with a built-in Internet connection for online play. However, Sega's reputation had been tarnished from the Saturn, and with Sony having recently announced its upcoming PlayStation 2, Sega left the hardware console market after the Dreamcast, though remained in the arcade game development as well as developing games for consoles. The Dreamcast's library has some groundbreaking games, notably the Shenmue series which are regarded as a major step forward for 3D open-world gameplay[153] and has introduced the quick time event mechanic in its modern form.[154]\nSony released the PlayStation 2 (PS2) in 2000, the first console to support the new DVD format and with capabilities of playing back DVD movie disks and CD audio disks, as well as playing PlayStation games in a backward compatible mode alongside PS2 games. Nintendo followed the Nintendo 64 with the GameCube in 2001, its first console to use optical discs, though specially formatted for the system. However, a new player entered the console picture at this point, Microsoft with its first Xbox console, also released in 2001. Microsoft had feared that Sony's PS2 would become a central point of electronic entertainment in the living room and squeeze out the PC in the home, and after having recently developing the DirectX set of libraries to standardize game hardware interfaces for Windows-based computers, used this same approach to create the Xbox.[155]\nThe PS2 remained the leading platform for the first part of the decade, and remains the best-selling home console of all time with over 160 million units sold. This was in part due to a number of critical games released on the system, including Grand Theft Auto III, Metal Gear Solid 2: Sons of Liberty, and Final Fantasy X.[156] The Xbox was able to gain second-place to the PS2 sales, but at a significant lost to Microsoft. However, to Microsoft, the loss was acceptable, as it proved to them they could compete in the console space. The Xbox also introduced Microsoft's flagship title, Halo: Combat Evolved, which relied on the Xbox's built-in Ethernet functionality to support online gameplay.[157]\nBy the mid-2000s, only Sony, Nintendo, and Microsoft were considered major players in the console hardware space. All three introduced their next generation of hardware between 2005 and 2006, starting with Microsoft's Xbox 360 in 2005 and Sony's PlayStation 3 (PS3) in 2006, followed by Nintendo's Wii later that year. The Xbox 360 and PS3 showed a convergence with personal computer hardware: both consoles shipped with support for high-definition graphics, higher-density optical media like Blu-rays, internal hard drives for storage of games, and had built-in Internet connectivity. Microsoft and Sony also had developed online digital services, Xbox Live and PlayStation Network that helped players connect to friends online, matchmake for online games, and purchase new games and content from online stores. In contrast, the Wii was designed as part of a new blue ocean strategy by Nintendo after poor sales of the GameCube. Instead of trying to compete feature for feature with Microsoft and Sony, Nintendo designed the Wii to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.622914731502533,
+      "rank": 3
+    },
+    {
+      "id": "7a3685a1f4ff0e996fa4fc6d9105898594c43eead3ccf128d2312f18909a3f13",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 2852,
+      "end": 6230,
+      "text": "for comparable top-end console features, Nintendo opted to focus on innovative gameplay. Nintendo developed the Wii with motion-sensing controls, which helped to draw in non-traditional players and helped to resecure Nintendo's position in the industry; Nintendo followed this same model in the release of the Nintendo Switch.\nFrom the 2000s and into the 2010s, the industry has seen a shift of demographics as mobile gaming on smartphones and tablets displaced handheld consoles, and casual gaming became an increasingly larger sector of the market, as well as a growth in the number of players from China and other areas not traditionally tied to the industry. To take advantage of these shifts, traditional revenue models were supplanted with ongoing revenue stream models such as free-to-play, freemium, and subscription-based games. As triple-A video game production became more costly and risk-averse, opportunities for more experimental and innovative independent game development grew over the 2000s and 2010s, aided by the popularity of mobile and casual gaming and the ease of digital distribution. Hardware and software technology continues to drive improvement in video games, with support for high-definition video at high framerates and for virtual and augmented reality-based games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain in 1950, a tic-tac-toe machine intended for exhibition rather than personal use.[4] The following year, the Ferranti company demonstrated Nimrod, a computer programmed specifically to play the game of Nim.[7] In 1952, Christopher Strachey created a Checkers game for the Ferranti Mark 1 computer,[4] inspiring Arthur Samuel to develop one of the first checkers-playing artificial intelligence programs on IBM hardware.[8] Military and research simulations, like CARMONETTE (Combined Arms Computer Model), which modeled ground combat scenarios, were also developed,[9] though most of these games were dismantled or forgotten once their immediate purpose was completed.[10]\nBy the early 1950s, interactive visual games started to emerge. By the summer of 1952 the program 'Bouncing Ball', which ran on MIT's Whirlwind I computer, had been converted from a simple demonstration on the computer's CRT display into a game, by the addition of a hole in the 'floor' through which the eponymous ball might be made to pass.[11] Also in 1952 Sandy Douglas created OXO on the EDSAC, allowing players to play tic-tac-toe on a CRT screen.[12] Around the same time, Strachey and Stanley Gill experimented with visual games, while the Whirlwind I computer at MIT featured",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6193650960922241,
+      "rank": 4
+    },
+    {
+      "id": "2ddd614eaf83d56708b65e790539e6575878584b060ac6f8cdca50095f923688",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 20413,
+      "end": 23649,
+      "text": "and Q*bert (1982).[31] Games like Pac-Man, Donkey Kong and Q*bert also introduced the concept of narratives and characters to video games, which led companies to adopt these later as mascots for marketing purposes.[34][35]\nAccording to trade publication Vending Times, revenues generated by coin-operated video games on location in the United States jumped from $308 million in 1978 to $968 million in 1979 to $2.8 billion in 1980. As Pac Man ignited an even larger video game craze and attracted more female players to arcades, revenues jumped again to $4.9 billion in 1981. According to trade publication Play Meter, by July 1982, total coin-op collections peaked at $8.9 billion, of which $7.7 billion came from video games.[36] Dedicated video game arcades grew during the golden age, with the number of arcades (locations with at least ten arcade games) more than doubling between July 1981 and July 1983 from over 10,000 to just over 25,000.[31][36] These figures made arcade games the most popular entertainment medium in the country, far surpassing both pop music (at $4 billion in sales per year) and Hollywood films ($3 billion).[36]\nIntroduction of cartridge-based home consoles\nDevelopment costs of dedicated game hardware for arcade and home consoles based on discrete component circuitry and application-specific integrated circuits (ASICs) with only limited consumer lifespans drove engineers to find alternatives. Microprocessors had dropped far enough in price by 1975 to make these a viable option for developing programmable consoles that could load in game software from a form of swappable media.[37]\nThe Fairchild Channel F by Fairchild Camera and Instrument was released in 1976. It is the first home console to use programmable ROM cartridges - allowing players to swap games - as well as being the first home console to use a microprocessor which reads instructions from the ROM cartridge. Atari and Magnavox followed suit in 1977 and 1978, respectively, with the release of the Atari Video Computer System (VCS, later known as the Atari 2600) and the Magnavox Odyssey 2, both systems also introducing the use of cartridges. As to complete the Atari VCS quickly, Bushnell sold Atari to Warner Communications $28 million, providing the necessary cash infusion to complete the system's design by the end of 1977.[30] The initial market for these new consoles were initially modest as consumers were still wary after the saturation of dedicated home consoles.[38] However, there was still newfound interest in video games, and new players were drawn to the market, such as Mattel Electronics with the Intellivision.[25] In contrast to the dedicated home Pong consoles, programmable cartridge-based consoles had a higher barrier of entry with the costs of research & development and large-scale production, and fewer manufacturers entered the market during this period.[25]\nThis new line of consoles had its breakthrough moment when Atari obtained a license from Taito to create the Atari VCS version of the arcade hit Space Invaders, which was released in 1980. Space Invaders quadrupled sales of the Atari VCS, making it the first \"killer app\" in the video game industry, and the first video game to sell over one",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6119835376739502,
+      "rank": 5
+    },
+    {
+      "id": "ddfbf9eb3c914aef0dc4cd69fa80def7c5dd9e624048a98b34e12f32025ce94d",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 71474,
+      "end": 74662,
+      "text": "the first first-person shooter for a console that introduced staple features for the genre, and The Legend of Zelda: Ocarina of Time, one of the most critically acclaimed games of all time.\nVideo gaming in Latin America\nJapanese video game consoles were released in South American countries such as Colombia and Brazil nearly simultaneously with the United States throughout the 1980s and 1990s, even though local game development was minimal in these regions until the 2000s.[149]\nSega's console sales were in decline in both the United States, Europe and Japan by the end of the 1990s, but due to a licensing agreement with Tectoy in Brazil, as well as the country's strict import taxes, Sega remained a big player in the country. Brazil is one of the world's largest video game markets, and by developing games and game systems locally through Tectoy, Sega managed to dominate the local console market. As of 2015, Tectoy still releases new cheap or portable versions of the Master System and Sega Genesis in the country, while companies such as Sony and Microsoft have difficulty retailing their modern hardware.[150]\n2000s\nThe 2000s (decade) showed innovation on both consoles and PCs, and an increasingly competitive market for portable game systems. The impact of wider availability of the Internet led to new gameplay changes, changes in gaming hardware and the introduction of online services for consoles.\nThe phenomenon of user-created video game modifications (commonly referred to as \"mods\") for games, one trend that began during the Wolfenstein 3D and Doom-era, continued into the start of the 21st century. The most famous example is that of Counter-Strike; released in 1999, it is still one of the most popular online first-person shooters, even though it was created as a mod for Half-Life by two independent programmers. Eventually, game designers realized the potential of mods and custom content in general to enhance the value of their games, and so began to encourage its creation. Some examples of this include Unreal Tournament, which allowed players to import 3dsmax scenes to use as character models, and Maxis' The Sims, for which players could create custom objects.\nIn China, video game consoles were banned in June 2000. This has led to an explosion in the popularity of computer games, especially MMOs. Consoles and the games for them are easily acquired however, as there is a robust grey market importing and distributing them across the country. Another side effect of this law has been increased copyright infringement of video games.[151][152]\nThe changing home console landscape\nSony's dominance of the console market at the start of the 2000s caused a major shift in the market. Sega attempted one more foray into console hardware with the Dreamcast in 1998, notably the first console with a built-in Internet connection for online play. However, Sega's reputation had been tarnished from the Saturn, and with Sony having recently announced its upcoming PlayStation 2, Sega left the hardware console market after the Dreamcast, though remained in the arcade game development as well as developing games for consoles. The Dreamcast's library has some",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6006844639778137,
+      "rank": 6
+    },
+    {
+      "id": "651650a1f7163d0451112f225e3d0d013f2f23235a4a24b989ad3450d2691108",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 68639,
+      "end": 71874,
+      "text": "screen, starting with Meridian 59 in 1996 and popularized by the success of Ultima Online in 1997 and EverQuest and Asheron's Call in 1999. Online connective play also became important in genres like FPS and RTS, allowing players to connect to human opponents over phone and Internet connectivity. Some companies have created clients to help with connectivity, such as Blizzard Entertainment's Battle.net.\nDuring the 1990s, Microsoft introduced its initial versions of the Microsoft Windows operating system for personal computers, a graphical user interface intended to replace MS-DOS. Game developers found it difficult to program for some of the earlier versions of Windows, as the operating system tended to block their programmatic access to input and output devices. Microsoft developed DirectX in 1995, later integrated into Microsoft Windows 95 and future Windows products, as a set of libraries to give game programmers direct access to these functions. This also helped to provide a standard interface to normalize the wide array of graphics and sound cards available for personal computers by this time, further aiding in ongoing game development.[145]\n32- and 64-bit home consoles\nSony's introduction of the first PlayStation in 1994 had hampered both Nintendo and Sega's console war, as well as made it difficult for new companies to enter the market. The PlayStation brought in not only the revolution in CD-ROM media but built-in support for polygonal 3D graphics rendering. Atari attempted to re-enter the market with the 32-bit Atari Jaguar in 1993, but it lacked the game libraries offered by Nintendo, Sega or Sony. The 3DO Company released the 3DO Interactive Multiplayer in 1993, but it also suffered from a higher price compared to other consoles on the market. Sega has placed a great deal of emphasis on the 32-bit Sega Saturn, released in 1994, to follow the Genesis, and though initially fared well in sales with the PlayStation, soon lost ground to the PlayStation's larger range of popular games. Nintendo's next console after the SNES was the Nintendo 64, a 64-bit console with polygonal 3D rendering support. However, Nintendo opted to continue to use the ROM cartridge format, which caused it to lose sales against the PlayStation, and allowing Sony to become the dominant player in the console market by 2000.[146]\nFinal Fantasy VII, as previously described, was an industry landmark title, and introduced the concept of role-playing games to console players. The origin of music video games emerged with the PlayStation game PaRappa the Rapper in 1997, coupled with the success of arcade games like beatmania and Dance Dance Revolution.[147] Resident Evil and Silent Hill formed the basis of the current survival horror genre.[148] Nintendo had its own critical successes with GoldenEye 007 from Rare, the first first-person shooter for a console that introduced staple features for the genre, and The Legend of Zelda: Ocarina of Time, one of the most critically acclaimed games of all time.\nVideo gaming in Latin America\nJapanese video game consoles were released in South American countries such as Colombia and Brazil nearly simultaneously with the United States throughout the 1980s and 1990s, even",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5936750173568726,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "dffd55d86193a09a148719b9e7f6e8eaace11195a08cf747cd810a0e20c4c1e1",
+  "seconds": 0.12357010005507618
+}

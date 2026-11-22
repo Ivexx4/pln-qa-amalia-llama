@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b4d57a6fceab1a87022e18f019341610a5870f9e6125286d8c472658b5faf61d",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40463,
+      "end": 41258,
+      "text": "World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5297940373420715,
+      "rank": 1
+    },
+    {
+      "id": "760d8f7fc8c97e3eb9fef653927a1a27d60155dc9cc02c7f7ef6b29c4cec78d5",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 10118,
+      "end": 10940,
+      "text": "by English teams since 1872. The first official international football match also took place in 1872, between Scotland and England in Glasgow, again at the instigation of Alcock. England is also home to the world's first football league, which was founded in Birmingham in 1888 by Aston Villa director William McGregor.[43] The original format contained 12 clubs from the Midlands and Northern England.[44]\nThe Laws of the Game are determined by the International Football Association Board (IFAB).[45] The board was formed in 1886[46] after a meeting in Manchester of the Football Association, the Scottish Football Association, the Football Association of Wales, and the Irish Football Association. FIFA, the international football body, was formed in Paris in 1904 and declared that they would adhere to the Laws of the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5249279737472534,
+      "rank": 2
+    },
+    {
+      "id": "f61df55a3257963fd528717135cc12cf06e3428b5be8f90505820ea95adc3dec",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 10748,
+      "end": 11540,
+      "text": "the Football Association of Wales, and the Irish Football Association. FIFA, the international football body, was formed in Paris in 1904 and declared that they would adhere to the Laws of the Game of the Football Association.[47] The growing popularity of the international game led to the admittance of FIFA representatives to the IFAB in 1913. The board consists of four representatives from FIFA and one representative from each of the four British associations.[48]\nContemporary era\nFor most of the 20th century, Europe and South America were the dominant regions in association football. The FIFA World Cup, inaugurated in 1930, became the main stage for players of both continents to show their worth and the strength of their national teams.[49] In the second half of the century, the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5185555815696716,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4ae0a4d03b956b00994970d172389d0c1283b13283101ba7a2387180ebeebdde",
+  "seconds": 0.12184059992432594
+}

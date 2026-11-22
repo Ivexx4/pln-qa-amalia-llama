@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2a78a4aa9c540e786c5a16d650db4db79c979bf14c57619df1db01a05d2f19b8",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47199,
+      "end": 48029,
+      "text": "top of a country's league may also be eligible to play in international club competitions in the following season. Most countries supplement the league system with one or more \"cup\" competitions organised on a knock-out basis. These include the domestic cup, which may be open to all eligible teams in a country's league system—both professional and amateur—and is organised by the national federation.[190]\nSome countries' top divisions feature highly-paid star players; in smaller countries, lower divisions, and many women's clubs, players may be part-timers with a second job, or amateurs. The top five European leagues – Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6321690082550049,
+      "rank": 1
+    },
+    {
+      "id": "8e3b28421027d8b1baae55696c11614cb1e49d1b47b1de8ef43a6088a29315aa",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47825,
+      "end": 48666,
+      "text": "Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues had a total wage cost in excess of €600 million.[192] These leagues also generated a combined €17.2 billion in revenue in the 2021–22 season from television contracts, matchday tickets, sponsorships, and other sources.[193] In the 2022–23 season, clubs in Europe's \"big five\" leagues had an aggregate wage cost of €13 billion, with each league spending more than €1.8 billion in wages. In contrast, the combined revenue of these leagues was €19.6 billion.[194]\nVariants and casual play\nVariants of association football have been codified for teams of reduced size, such as five-a-side football; for non-traditional playing environments,",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5901156663894653,
+      "rank": 2
+    },
+    {
+      "id": "ebbc998fbbe0bf463faf74e2d33e466f6fdb3887fb4c24abba7571c2f26a0197",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2153,
+      "end": 3013,
+      "text": "a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5557683110237122,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "25f9a294af9fb6b3906f06565a8ecfad177ed375be1c55ce4c88bbff4773ac98",
+  "seconds": 0.0947196000488475
+}

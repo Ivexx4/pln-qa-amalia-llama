@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é a linguagem principal para desenvolvimento de jogos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6e08533505c64c31947f099f997f7bf28bcf9e6b55f3df31f373114542b57bdd",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 5856,
+      "end": 9292,
+      "text": "computer's CRT display into a game, by the addition of a hole in the 'floor' through which the eponymous ball might be made to pass.[11] Also in 1952 Sandy Douglas created OXO on the EDSAC, allowing players to play tic-tac-toe on a CRT screen.[12] Around the same time, Strachey and Stanley Gill experimented with visual games, while the Whirlwind I computer at MIT featured an early real-time ball simulation.[13] The University of Michigan developed a pool game using MIDSAC, one of EDSAC's successors, in 1954, which continuously updated graphics on screen.[4] In 1958, William Higinbotham created Tennis for Two at Brookhaven National Laboratory, displaying a simplified tennis match on an oscilloscope;[14][15] this is considered one of the first games created specifically for entertainment rather than research.[16]\nIn 1962, Spacewar! was developed for the PDP-1 minicomputer at MIT by Steve Russell and colleagues.[17] It became the first widely shared video game, circulating across universities that had PDP-1 computers.[18] Modifications introduced features like a moving starfield, simulated gravity, and external controllers.[19] Despite the PDP-1's high cost and rarity, Spacewar! inspired others in programming communities to create their own games.[19] During the 1960s, other games also appeared on mainframes, including The Sumerian Game by Mabel Addis[4] and early simulations written in general-purpose languages like BASIC.[20] In 1966, while working at Sanders Associates, Ralph Baer began developing a television-based interactive game system. With a small team, he created the \"Brown Box\" prototype by 1968. It could run multiple games, including forms of table tennis and volleyball, directly on a TV set.[21]\n1970s\nMainframe computer games\nIn the 1960s, a number of computer games were created for mainframe and minicomputer systems, but these failed to achieve wide distribution due to the continuing scarcity of computer resources, a lack of sufficiently trained programmers interested in crafting entertainment products, and the difficulty in transferring programs between computers in different geographic areas. By the end of the 1970s, however, the situation had changed drastically. The BASIC and C high-level programming languages were widely adopted during the decade, which were more accessible than earlier more technical languages such as FORTRAN and COBOL, opening up computer game creation to a larger base of users. With the advent of time-sharing, which allowed the resources of a single mainframe to be parceled out among multiple users connected to the machine by terminals, computer access was no longer limited to a handful of individuals at an institution, creating more opportunities for students to create their own games. Furthermore, the widespread adoption of the PDP-10, released by Digital Equipment Corporation (DEC) in 1966, and the portable UNIX operating system, developed at Bell Labs in 1971 and released generally in 1973, created common programming environments across the country that reduced the difficulty of sharing programs between institutions. Finally, the founding of the first magazines dedicated to computing like Creative Computing (1974), the publication of the earliest program compilation books like 101 BASIC Computer Games (1973), and the spread of wide-area networks such as the ARPANET allowed programs to be shared more easily across great distances. As a",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5532380938529968,
+      "rank": 1
+    },
+    {
+      "id": "3d65fccb81cb7a2f445f8181cbe508b85c3ce587e58bdd1b437615a0480b32c9",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 34514,
+      "end": 37795,
+      "text": "and gaming through their competing advertising campaigns. This was most notable in the United Kingdom where the BBC encouraged computer education and backed the development of the BBC Micro with Acorn.[75] Between the BBC Micro, the ZX Spectrum, and the Commodore 64, a new wave of \"bedroom coders\" emerged in the United Kingdom and started selling their own software for these platforms, alongside those developed by small professional teams.[76][77][78][79] Small publishing and distribution companies such as Acornsoft and Mastertronic were established to help these individuals and teams to create and sell copies of their games. Ubisoft started out as such a distributor in France in the mid-1980s before they branched out into video game development and publishing.[80] In Japan, systems like the MSX and the NEC PC line were popular, and several development houses emerged developing arcade clones and new games for these platforms. These companies included HAL Laboratory, Square, and Enix, which all later became some of the first third-party developers for the Nintendo Famicom after its release in 1983.[28]\nGames from this period include the first Ultima by Richard Garriott and the first Wizardry from Sir-Tech, both fundamental role-playing games on the personal computer. The space trading and combat simulation game Elite by David Braben and Ian Bell introduced a number of new graphics and gameplay features, and is considered one of the first open world and sandbox games.[81] Early installments in a number of long-running franchises such as Castlevania, Metal Gear, Bubble Bobble, Gradius, as well as ports of console games and visual novels appeared on Japanese platforms like the PC88, X68000, and MSX.\nGames dominated home computers' software libraries. A 1984 compendium of reviews of Atari 8-bit software used 198 pages for games compared to 167 for all others.[82] By that year the computer game market took over from the console market following the crash of that year; computers offered equal ability and, since their simple design allowed games to take complete command of the hardware after power-on, they were nearly as simple to start playing with as consoles.[citation needed]\nLater in the 1980s the next wave of personal computers emerged, with the Amiga and Atari ST in 1985. Both computers had more advanced graphics and sound capabilities than the prior generation of computers, and made for key platforms for video game development, particularly in the United Kingdom. The bedroom coders had since formed development teams and started producing games for these systems professionally. These included Bullfrog Productions, founded by Peter Molyneux, with the release of Populous (the first such god game), DMA Design with Lemmings, Psygnosis with Shadow of the Beast, and Team17 with Worms.[83]\nIBM PC compatible\nWhile the second wave of home computer systems flourished in the early 1980s, they remained as closed hardware systems from each other; while programs written in BASIC or other simple languages could be easily copied over, more advanced programs would require porting to meet the hardware requirements of the target system. Separately, IBM released the first of its IBM Personal Computers (IBM PC) in 1981, shipping with the MS-DOS",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5473322868347168,
+      "rank": 2
+    },
+    {
+      "id": "73f8ac575d7742a3ff78740c2d814ce466b1289e3dd47f5954d058d7fe8957f7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 88568,
+      "end": 92269,
+      "text": "mobile devices.[190] However, mobile gaming also displaced the handheld console market: both the Nintendo 3DS and the PlayStation Vita (both 2011 releases) had major drops in sales from their predecessors, the Nintendo DS and PlayStation Portable respectively (both 2004 releases), following the rapid growth of mobile gaming. Sony has since moved away from the handheld arena,[191] but may be showing signs of reentry through the PlayStation Portal.[192]\nSince 2007, the fast growing mobile market in African countries such as Nigeria and Kenya has also resulted in a growth in mobile game development. Local developers have taken advantage of the recent increase in mobile internet connection in countries where broadband is rarely available and console games are costly, though locally developed applications have difficulty competing against millions of western applications available on the Google Play Store[193][194][195]\nThe AAA video game industry and the emergence of indie games\nEntering the 2000s, video game production experienced a sharp increase in development budgets,[196] as studios began treating projects with financial and creative ambitions comparable to Hollywood filmmaking.[197] Titles such as Final Fantasy VII and Shenmue reached estimated budgets of $40–45 million and $47–70 million respectively, excluding marketing,[198] prompting large developers to allocate funds not only for core development, distribution, and marketing but also for in-game cinematography, professional voice acting, licensed properties, and extensive promotional campaigns.[197] This expansion in production scope led to the classification of high-budget releases and their creators as \"AAA\" or \"triple-A,\" a term that emerged by the late 1990s and early 2000s to describe blockbuster-scale games.[199] Technological advancements and these larger budgets enabled the rise of narrative-driven design that integrated storytelling directly into gameplay, eliminating reliance on pre-rendered cutscenes and fostering cinematic presentation within the game engine.[200] The emphasis on narrative mechanics contributed to the decline of the adventure game genre during this period,[201] as exemplified by influential releases such as Half-Life 2, Portal, Batman: Arkham Asylum, BioShock,[200] and the first installments of Call of Duty and Assassin's Creed.[202]\nIndependent game development, which originated with hobbyist and homebrew projects on early home computers in the late 1970s and 1980s and evolved into shareware distribution in the 1990s, faced diminished visibility with the rise of 3D gaming and the dominance of console-based AAA titles that made publishers increasingly averse to experimental or unconventional projects.[203] In the late 2000s and 2010s, indie games gained substantial market presence as developers and audiences sought innovation beyond the standardized formulas of large-budget productions.[203] The Flash game boom of the mid-2000s brought media attention to small teams and individual creators,[168][204] while the concurrent expansion of mobile gaming provided independent studios with access to app store platforms.[168][205] Crowdfunding through services like Kickstarter offered an alternative funding model beginning in the late 2000s, growing rapidly into the mid-2010s,[206] and early access distribution became viable after the success of Minecraft in 2009.[207] Valve's inclusion of indie titles on Steam alongside AAA games and Microsoft's 2004 launch of Xbox Live Arcade facilitated broader digital distribution,[203] with Sony and Nintendo adopting comparable programs in the early 2010s.[208][209] The era produced critically acclaimed and commercially",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.541922390460968,
+      "rank": 3
+    },
+    {
+      "id": "7a3685a1f4ff0e996fa4fc6d9105898594c43eead3ccf128d2312f18909a3f13",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 2852,
+      "end": 6230,
+      "text": "for comparable top-end console features, Nintendo opted to focus on innovative gameplay. Nintendo developed the Wii with motion-sensing controls, which helped to draw in non-traditional players and helped to resecure Nintendo's position in the industry; Nintendo followed this same model in the release of the Nintendo Switch.\nFrom the 2000s and into the 2010s, the industry has seen a shift of demographics as mobile gaming on smartphones and tablets displaced handheld consoles, and casual gaming became an increasingly larger sector of the market, as well as a growth in the number of players from China and other areas not traditionally tied to the industry. To take advantage of these shifts, traditional revenue models were supplanted with ongoing revenue stream models such as free-to-play, freemium, and subscription-based games. As triple-A video game production became more costly and risk-averse, opportunities for more experimental and innovative independent game development grew over the 2000s and 2010s, aided by the popularity of mobile and casual gaming and the ease of digital distribution. Hardware and software technology continues to drive improvement in video games, with support for high-definition video at high framerates and for virtual and augmented reality-based games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain in 1950, a tic-tac-toe machine intended for exhibition rather than personal use.[4] The following year, the Ferranti company demonstrated Nimrod, a computer programmed specifically to play the game of Nim.[7] In 1952, Christopher Strachey created a Checkers game for the Ferranti Mark 1 computer,[4] inspiring Arthur Samuel to develop one of the first checkers-playing artificial intelligence programs on IBM hardware.[8] Military and research simulations, like CARMONETTE (Combined Arms Computer Model), which modeled ground combat scenarios, were also developed,[9] though most of these games were dismantled or forgotten once their immediate purpose was completed.[10]\nBy the early 1950s, interactive visual games started to emerge. By the summer of 1952 the program 'Bouncing Ball', which ran on MIT's Whirlwind I computer, had been converted from a simple demonstration on the computer's CRT display into a game, by the addition of a hole in the 'floor' through which the eponymous ball might be made to pass.[11] Also in 1952 Sandy Douglas created OXO on the EDSAC, allowing players to play tic-tac-toe on a CRT screen.[12] Around the same time, Strachey and Stanley Gill experimented with visual games, while the Whirlwind I computer at MIT featured",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5342199206352234,
+      "rank": 4
+    },
+    {
+      "id": "637d119166470c95a67cf4ad8151a0b33fc57448bd440f4fca6b1bcef4092b7e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 48846,
+      "end": 51916,
+      "text": "developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to heavily rely on marketing the system as a \"16 bit\" system to differentiate it from the 8-bit NES. This ploy led to the use of processor bit size as a key factor in marketing video game consoles over the next decade, a period known as the \"bit wars\".[111]\nSega released its next console, the Mega Drive in Japan in 1988, and rebranded as the Sega Genesis for its North American launch in 1989. Sega wanted to challenge the NES's dominance in the United States with the Genesis, and the initial campaign focused on the 16-bit power of the Genesis over the NES as well as a new line of sports games developed for the console. Failing to make a significant dent in NES' dominance, Sega hired Tom Kalinske to president of Sega of America to run a new campaign. Among Kalinske's changes was a significant price reduction in the console, and the bundling of Sega's newest game Sonic the Hedgehog, featuring Sega's newest mascot of the same name, with the console. Kalinske's changes gave Genesis the edge over the NES by 1991 and led off the start of a console war between Sega and Nintendo. Nintendo's 16-bit console, the Super Nintendo Entertainment System (SNES) struggled on its initial launch in the United States due to the strength of the Genesis. This console war between Sega and Nintendo lasted until 1994 when Sony Computer Entertainment disrupted both companies with the release of the PlayStation.[112]\nAmong other aspects of the console war between Sega and Nintendo, this period brought a revolution in sports video games. While these games had existed since the first arcade and console games, their limited graphics required gameplay to be highly simplified. When Sega of America first introduced the Genesis to the United States, it had gotten naming rights from high-profile people in the various sports, such as Pat Riley Basketball and Joe Montana Football, but the games still lacked any complexity. Electronic Arts, under Trip Hawkins, were keen to make a more realistic football game for the Genesis which had the computation capabilities for this, but did not want to pay the high licensing fees that Sega were asking for developing on the Genesis. They were able to secure naming rights for John Madden and reverse engineer the Genesis as to be able to produce John Madden Football, one of the first major successful sports games.[113] Electronic Arts subsequently focused heavily on sports games, expanding into other sports like basketball, hockey and golf.[94]\nSNK's Neo-Geo was the most costly console by a wide margin when released in 1990. The Neo-Geo used similar hardware as SNK's arcade machines, giving its games a quality better than other",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5283400416374207,
+      "rank": 5
+    },
+    {
+      "id": "2e89d313b7087a5c00e718b0b040b93fbf440936ea7d8ef26fc554e7407550c7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 26024,
+      "end": 29377,
+      "text": "Adventure, and is considered one of the first graphic adventure and action-adventure games,[46][47] and first cartridge fantasy-themed game.[48] Activision's Pitfall!, beside being one of the more successful third-party games, also established the foundation of side-scrolling platform games.[49] Utopia for the Intellivision was the first city-building game and considered one of the first real-time strategy games.[50][51]\nEarly hobbyist computer games\nThe fruit of retail development in early video games appeared mainly in video arcades and home consoles, but at the same time, there was a growing market in home computers. Such home computers were initially a hobbyist activity, with minicomputers such as the Altair 8800 and the IMSAI 8080 released in the early 1970s. Groups like the Homebrew Computer Club in Menlo Park, California envisioned how to create new hardware and software from these minicomputer systems that could eventually reach the home market.[52] Affordable home computers began appearing in the late 1970s with the arrival of the \"1977 Trinity\": the Commodore PET, the Apple II, and the TRS-80.[53] Most shipped with a variety of pre-made games as well as the BASIC programming language, allowing their owners to program simple games.[54]\nHobbyist groups for the new computers soon formed and PC game software followed. Soon many of these games—at first clones of mainframe classics such as Star Trek, and then later ports or clones of popular arcade games such as Space Invaders, Frogger,[55] Pac-Man (see Pac-Man clones)[56] and Donkey Kong[57]—were being distributed through a variety of channels, such as printing the game's source code in books (such as David Ahl's BASIC Computer Games), magazines (Electronic Games and Creative Computing), and newsletters, which allowed users to type in the code for themselves.[58][59][60]\nWhereas hobbyist programming in the United States was seen as a pastime while more players flocked to video game consoles, such \"bedroom coders\" in the United Kingdom and other parts of Europe looked for ways to profit from their work.[61][62] Programmers distributed their works through the physical mailing and selling of floppy disks, cassette tapes, and ROM cartridges.[62] Possibly the first computer game to be sold commercially was Microchess in 1976 by Peter R. Jennings, who also started possibly the first computer game publishing company, Microware.[63] Soon a small cottage industry was formed, with amateur programmers selling disks in plastic bags put on the shelves of local shops or sent through the mail.[62]\nMainframe and minicomputer games were still largely developed by students and others during this period using the more powerful languages afforded on these systems. A team of MIT students, Tim Anderson, Marc Blank, Bruce Daniels, and Dave Lebling, were inspired by Colossal Cave Adventure to create the text adventure game Zork across 1977 and 1979, and later formed Infocom to republish it commercially in 1980.[64] The first graphical adventure games from Sierra On-Line such as Mystery House, using simple graphics alongside text, also emerged around the same time. Rogue, the namesake of the roguelike genre, was developed in 1980 by Glenn Wichman and Michael Toy who wanted a way to randomize the gameplay of Colossal Cave Adventure.[65]\nFirst handheld LED/VFD/LCD",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5216506123542786,
+      "rank": 6
+    },
+    {
+      "id": "33ae9a2363ee3bf5f8389e2c968d2e6962ed1fc355396b6f36749d21d7147105",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 82832,
+      "end": 86127,
+      "text": "developers found ways to use the tool for animations and games, aided by the ease of the development tools for this purpose. The website Newgrounds was created to help people share and promote their Flash works. Though these Flash games lack the complexity of gameplay of games on consoles or computers, they were available for free and sparked creative ideas that would carry forward; for example, Crush the Castle directly inspired the popular mobile game Angry Birds, while the founder of Newgrounds, Tom Fulp, teamed with animator Dan Paladin to create Alien Hominid as a Flash game, which they later built upon into the more complete Castle Crashers under the studio The Behemoth.[168]\nFlash and other in-browser platforms created a new trend in casual games, with limited complexity and designed for shortened or impromptu play sessions.[168] Many were puzzle games, such as Popcap's Bejeweled and PlayFirst's Diner Dash while others were games with a more relaxed pace and open-ended play. Sites like Kongregate and developers like PopCap, Zynga and King emerged as leaders in this area.[168] Casual games also entered into more mainstream computer games with numerous simulation games. The biggest hit was The Sims by Maxis, which went on to become the best selling computer game of all time, surpassing Myst.[169]\nAs social media sites started to grow, the first social network games emerged on social platforms. These games, often based on casual game mechanics, typically rely on users to interact with their friends via the social media site as to gain a form of \"energy\" to continue to play. Happy Farm, released in China in 2008, is considered the first such major social game.[170] Influenced by the Japanese console RPG series Story of Seasons,[171][172][173] Happy Farm attracted 23 million daily active users in China.[174][175] It soon inspired many clones such as Sunshine Farm, Happy Farmer, Happy Fishpond, Happy Pig Farm,[171][176] and Facebook games such as FarmVille, Farm Town, Country Story, Barn Buddy, Sunshine Ranch, Happy Harvest, Jungle Extreme, and Farm Villain.[173][177] Happy Farm served as direct inspiration for FarmVille, which had over 80 million active users worldwide by 2010.[170][178]\nRise of mobile gaming\nSeparately, gaming on mobile devices had limited success until the mid-2000s. Nokia had installed Snake onto its line of mobile phones since the Nokia 6110 in 1997.[179] Similar manufacturers of phones, personal digital assistants and other devices also included built-in games, but these were designed to pass the time and not as engaging. As phone technology improved, a Japanese mobile phone culture grew around 2003 with games ranging from puzzle games and virtual pet games that use camera phone and fingerprint scanner technologies to 3D games with PlayStation-quality graphics. Older arcade-style games became very popular on mobile phones, which were an ideal platform for arcade-style games designed for shorter play sessions. Namco made attempts to introduce mobile games to Europe in 2003.[180] Nokia released its N-Gage, a hybrid phone/handheld game system, in 2003 but had limited success compared to Nintendo's Game Boy Advance.[181]\nAround 2005, the first smartphones were available on the market, which offered data connectivity",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5203869342803955,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b08ea7aa1557f648e2590968b74f22cad0a09a6586b8e59fc4d6fd7f1449b8e8",
+  "seconds": 0.047742599970661104
+}

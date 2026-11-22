@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Qual o animal com maior esperança de vida?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f8ae4e36a54b1220525bd274572ecb18d42a59735d59edad198c978b0af71cf7",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 10474,
+      "end": 11349,
+      "text": "global geomorphic influence of animals on the processes shaping the Earth's surface remains largely understudied, with most studies limited to individual species and well-known exemplars.[57]\nDiversity\nSize\nThe blue whale (Balaenoptera musculus) is the largest animal that has ever lived, weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long.[58][59] The largest extant terrestrial animal is the African bush elephant (Loxodonta africana), weighing up to 12.25 tonnes[58] and measuring up to 10.67 metres (35.0 ft) long.[58] The largest terrestrial animals that ever lived were titanosaur sauropod dinosaurs such as Argentinosaurus, which may have weighed as much as 73 tonnes, and Supersaurus which may have reached 39 metres.[60][61] Several animals are microscopic; some Myxozoa (obligate parasites within the Cnidaria) never grow larger than 20 μm,[62]",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5601798892021179,
+      "rank": 1
+    },
+    {
+      "id": "e1f99b33ebf1ab6846c57d689f150e6816c22074b2acb92dfffffe5bd72223bc",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 30888,
+      "end": 31780,
+      "text": "zodiacs are based on animals.[200][201] In China and Japan, the butterfly has been seen as the personification of a person's soul,[202] and in classical representation the butterfly is also the symbol of the soul.[203][204]\nAnimals have been the subjects of art from the earliest times, both historical, as in ancient Egypt, and prehistoric, as in the cave paintings at Lascaux. Major animal paintings include Albrecht Dürer's 1515 The Rhinoceros, and George Stubbs's c. 1762 horse portrait Whistlejacket.[205] Insects, birds and mammals play roles in literature and film,[206] such as in giant bug movies.[207][208][209]\nAnimals including insects[202] and mammals[210] feature in mythology and religion. The scarab beetle was sacred in ancient Egypt,[211] and the cow is sacred in Hinduism.[212] Among other mammals, deer,[210] horses,[213] lions,[214] bats,[215] bears,[216] and wolves[217]",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5315672159194946,
+      "rank": 2
+    },
+    {
+      "id": "965b95bee49451fb01a0c4cba291942f4f539e9e055499adf5b17fff7f6d8688",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 0,
+      "end": 698,
+      "text": "Hope the blue whale: How the largest animal in the world came to the Natural History Museum\nBy James Ashworth, Josh Davis and Katie Pavid\nEvery visitor coming through our main doors is greeted with the sight of Hope the blue whale diving down towards them. It’s been this way since 2017. But Hope’s tale begins long ago, far beyond these walls.\nDiscover how science and storytelling have revealed more about Hope’s life and how she ended up as the largest of our more than 80 million specimens.\nSome stories are bigger than others – and there’s nothing bigger than a blue whale!\nOn the morning of 25 March 1891, a blue whale migrating up the east coast of Ireland was caught out by the low tide and",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.530346691608429,
+      "rank": 3
+    },
+    {
+      "id": "c2de1919cb3bedadfc3ddff0879f6462c4799d061aaeb9d3b79dde63eea94db0",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 11350,
+      "end": 12182,
+      "text": "and one of the smallest species (Myxobolus szekeli) is no more than 8.5 μm when fully grown.[63]\n- The blue whale is the largest animal that has ever lived; it can be up to 33.6 metres (110 ft) long.\nNumbers and habitats of major phyla\nThe following table lists estimated numbers of described extant species for the major animal phyla,[64] along with their principal habitats (terrestrial, fresh water,[65] and marine),[66] and free-living or parasitic ways of life.[67] Species estimates shown here are based on numbers described scientifically; much larger estimates have been calculated based on various means of prediction, and these can vary wildly. For instance, around 25,000–27,000 species of nematodes have been described, while published estimates of the total number of nematode species include 10,000–20,000; 500,000; 10",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5295196175575256,
+      "rank": 4
+    },
+    {
+      "id": "d3079c83c08870732a1a979b798596d76a87f6136c46252932fa62b9d8e2855a",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 745,
+      "end": 1547,
+      "text": "that they arose from a single common ancestor. Over 1.5 million living animal species have been described, of which around 1.05 million are insects, over 85,000 are molluscs, and around 65,000 are vertebrates. It has been estimated there are as many as 7.77 million animal species on Earth. Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft). They have complex ecologies and interactions with each other and their environments, forming intricate food webs. The scientific study of animals is known as zoology, and the study of animal behaviour is known as ethology.\nThe animal kingdom is divided into five major clades, namely Porifera, Ctenophora, Placozoa, Cnidaria and Bilateria. Most living animal species belong to the clade Bilateria, a highly proliferative clade whose members",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5271061658859253,
+      "rank": 5
+    },
+    {
+      "id": "a368dfb9102be66d453c09b729ab6dc19a157cee17e6aa564623c022c9f6e73f",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 0,
+      "end": 744,
+      "text": "Animal\n| Animals Temporal range: Cryogenian – present,  |  |\n|---|---|\n| Scientific classification |  |\n| Domain: | Eukaryota |\n| Clade: | Podiata |\n| Supergroup: | Amorphea |\n| Clade: | Obazoa |\n| Clade: | Opisthokonta |\n| Clade: | Holozoa |\n| Clade: | Filozoa |\n| Clade: | Choanozoa |\n| Kingdom: | Animalia Linnaeus, 1758 |\n| Major groups |  |\n|  |  |\n| Synonyms |  |\n|  |  |\nAnimals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/[2]). Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development. With few exceptions, animals are able to move. Animals form a clade, meaning",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.5241494178771973,
+      "rank": 6
+    },
+    {
+      "id": "47e61f132a4554397bc3168f8ffa4512550bd4e0ff4e64886b17fdcc36076b7e",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 12421,
+      "end": 13067,
+      "text": "after her and Ned’s fates intertwined, Hope’s story has finally come full circle. Her scientific and social history still reverberate now, providing information that helps us to understand and protect her relatives swimming the world’s oceans today.\nVisit the blue whale\nWalk beneath the largest animal ever to have lived.\nReceive email updates about our news, science, exhibitions, events, products, services and fundraising activities. We may occasionally include third-party content from our corporate partners and other museums. We will not share your personal details with these third parties. You must be over the age of 13. Privacy notice.",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.5221231579780579,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "435a8e08bd5beaab0808cf23b146eb9f2851f90e92d994f0dfa6d8ba74838938",
+  "seconds": 0.10937940003350377
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que motor gráfico é amplamente usado em jogos?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "32c482e79866032797e45dd4a767e0f5cfc5cacaa400e62e5a52ef9d9542912e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 58186,
+      "end": 61456,
+      "text": "had a major shift toward real-time 3D computer graphics across games during the 1990s. There had been a number of arcade games that used simple wireframe vector graphics to simulate 3D, such as Battlezone, Tempest, and Star Wars. A unique challenge in 3D computer graphics is that real-time rendering typically requires floating-point calculations, which until the 1990s, most video game hardware was not well-suited for. Instead, many games simulated 3D effects such as by using parallax rendering of different background layers, scaling of sprites as they moved towards or away from the player's view, or other rendering methods such as the SNES's Mode 7. These tricks to simulate 3D-rendered graphics through 2D systems are generally referred to as 2.5D graphics.\nTrue real-time 3D rendering using polygons were soon popularized by Yu Suzuki's Sega AM2 games Virtua Racing (1992) and Virtua Fighter (1993), both running on the Sega Model 1 arcade system board;[129] some of the Sony Computer Entertainment (SCE) staff involved in the creation of the original PlayStation video game console credit Virtua Fighter as inspiration for the PlayStation's 3D graphics hardware. According to SCE's former producer Ryoji Akagawa and chairman Shigeo Maruyama, the PlayStation was originally being considered as a 2D-focused hardware, and it wasn't until the success of Virtua Fighter in the arcades that they decided to design the PlayStation as a 3D-focused hardware.[130] Texture mapping and texture filtering were soon popularized by 3D racing and fighting games.[131]\nHome video game consoles such as the PlayStation, the Sega Saturn, and Nintendo 64 also became able to produce texture-mapped 3D graphics. Nintendo had already released Star Fox in 1993 which included the Super FX graphics co-processor chip built into the game cartridge to support polygonal rendering for the SNES, and the Nintendo 64 included a graphics coprocessor on the console directly.\nOn personal computers, John Carmack and John Romero of id Software had been experimenting with real-time rendering of 3D games through Hovertank 3D and Catacomb 3-D. These led to the release of Wolfenstein 3D in 1992, considered to be the original first-person shooter as it rendered the game's world fast enough to keep up with the player's movements. However, at this point, Wolfenstein 3D's maps were restricted to a single flat level.[132] Improvements would come with Ultima Underworld from Blue Sky Productions, which included floors of different heights and ramps, which took longer to render but was considered acceptable in the role-playing game, and id's Doom, adding lighting effects among other features, but still with limitations that maps were effectively two-dimensional and with most enemies and objects represented by sprites in-game. id had created one of the first game engines that separated the content from the gameplay and rendering layers, and licensed this engine to other developers, resulting in games such as Heretic and Hexen, while other game developers built their own engines based on the concepts of the Doom engine, such as Duke Nukem 3D and Marathon.[133] In 1996, id's Quake was the first computer game with a true 3D game engine with in-game character and object models, and",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6133785843849182,
+      "rank": 1
+    },
+    {
+      "id": "ebced4975e405a6b496193531ec2dd6b3818ff786bde95688df9af0b6a82a4c3",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 61278,
+      "end": 64574,
+      "text": "the Doom engine, such as Duke Nukem 3D and Marathon.[133] In 1996, id's Quake was the first computer game with a true 3D game engine with in-game character and object models, and as with the Doom engine, id licensed the Quake engine, leading to a further growth in first-person shooters.[132] By 1997, the first consumer dedicated 3D graphics cards were available on the market driven by the demand for first-person shooters, and numerous 3D game engines were created in the years that followed, including Unreal Engine, GoldSrc, and CryEngine, and establishing 3D as the new standard in most computer video games.[132]\nResurgence and decline of arcades\nThe 1991 release of Capcom's Street Fighter II popularized competitive one-on-one fighting games.[134] Its success led to a wave of other popular fighting games, such as Mortal Kombat and The King of Fighters. Sports games such as NBA Jam also briefly became popular in arcades during this period.\nFurther drawing players from arcades were the latest home consoles which were now capable of playing \"arcade-accurate\" games, including the latest 3D games. Increasing numbers of players waited for popular arcade games to be ported to consoles rather than pumping coins into arcade kiosks.[135] This trend increased with the introduction of more realistic peripherals for computer and console game systems such as force feedback aircraft joysticks and racing wheel/pedal kits, which allowed home systems to approach some of the realism and immersion formerly limited to the arcades.[citation needed] To remain relevant, arcade manufacturers such as Sega and Namco continued pushing the boundaries of 3D graphics beyond what was possible in homes. Virtua Fighter 3 for the Sega Model 3, for instance, stood out for having real-time 3D graphics approaching the quality of CGI full motion video (FMV) at the time.[136] Likewise, Namco released the Namco System 23 to rival the Model 3. By 1998, however, Sega's new console, the Dreamcast, could produce 3D graphics on-par with the Sega Naomi arcade machine. After producing the more powerful Hikaru board in 1999 and Naomi 2 in 2000, Sega eventually stopped manufacturing custom arcade system boards, with their subsequent arcade boards being based on either consoles or commercial PC components.\nAs patronage for arcades declined, many were forced to close down by the late 1990s and early 2000s. Classic coin-operated games had largely become the province of dedicated hobbyists and as a tertiary attraction for some businesses, such as movie theaters, batting cages, miniature golf courses, and arcades attached to game stores such as F.Y.E. The gap left by the old corner arcades was partly filled by large amusement centers dedicated to providing clean, safe environments and costly game control systems unavailable to home users. These newer arcade games offer driving or other sports games with specialized cockpits integrated into the arcade machine, rhythm games requiring unique controllers like Guitar Freaks and Dance Dance Revolution, and path-based light gun shooting gallery games like Time Crisis.[31] Arcade establishments expanded out to include other entertainment options, such as food and drink, such as the adult-oriented Dave & Buster's and GameWorks franchises, while Chuck",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.58880615234375,
+      "rank": 2
+    },
+    {
+      "id": "c19bb0970348577ab0f8d5480faf5fc195ed21e80da54c0cac68af2a5131a43c",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 113556,
+      "end": 116742,
+      "text": "the Summer Game Fest.[250]\nImpact of artificial intelligence\nThe artificial intelligence (AI) boom started around the early 2020s. Early applications in video games was the use of AI-aided frame generation to increase the apparent framerate or resolution for game graphics, such as NVidia's Deep Learning Super Sampling and AMD's FidelityFX Super Resolution.[251] The AI boom took off significantly with the development of generative AI tools including large language models and image and video generation. Worldwide technologies rapidly pushed for the creation and adaption of AI, leading to significant growth of data centers to support AI platforms. This led to a global memory shortage, given most of the memory was being bought for AI data centers, which carried over to other computer components including CPUs and GPUs. Coupled the global chip shortage from the COVID pandemic, costs for gaming hardware grew significantly. Among other vendors, Sony, Nintendo, and Microsoft announced price increases on their consoles starting in 2025 to account for the higher cost of components, and Sony and Microsoft have said the shortage will impact the development of the next-generation consoles, either through delays, availabilitiy, or re-evaluating their capabilities.[252][253] The memory shortage also impacted how video games were developed due to the lack of easy access to low cost consoles or consoles. This either was through stepping back from high-fidelity graphics and reducing the system requirements for games to account for existing computers, or assuring their games were of high quality and problem-free to justify their costs for gamers that had purchased new systems.[254]\nDespite having started the decade in a position of making their games available for multiple platforms, Sony and Microsoft shifted away from this in 2026. In the case of Sony, which had made several of its PlayStation Studio games available for Windows users, the company feared that with Microsoft's plan for Project Helix, its next-generation Xbox, to be able to play both Xbox and Windows, it would impact PlayStation console sales, and stated they would not likely release any more first-party, single-player games for Windows, though would evaluate multiplayer games for such releases.[255] For Microsoft, due to weak financials, Asha Sharma was appointed head of the Microsoft Gaming division in February 2026, where she reset the division to focus on improving Xbox sales, and later announced that they would likely not release any of its first-party Xbox Game Studios single-player titles for other consoles, though will evaluate these on a case-by-case basis.[256]\nSee also\nReferences\n- ↑ Wolf 2007, pp. 4–5.\n- ↑ Wolf 2007, p. 5.\n- ↑ Peckham, Matt (November 8, 2008). \"Tennis for Two: The World's First Video Game?\". PC World. Retrieved August 27, 2025.\n- 1 2 3 4 5 Rignall, Jaz (March 23, 2018). \"The Ten Most Important Early Computer and Video Games\". VG247. Retrieved August 27, 2025.\n- ↑ Donovan 2010, p. 16.\n- ↑ Stanton 2015, p. 18.\n- ↑ Donovan 2010, p. 13.\n- ↑ Donovan 2010, p. 14.\n- ↑ Turnitsa, Blais & Tolk 2022, p. 7.\n- ↑ Donovan 2010, p. 17.\n- ↑ Smith, Alexander (2020). They",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5632413029670715,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "6b09a690ec7b6cf5f7ec08c6e794e9a7024897757b14d41bb9a9eb34b8907886",
+  "seconds": 0.0722482999553904
+}

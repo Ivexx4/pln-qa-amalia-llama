@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o objetivo do machine learning em videojogos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "aa0dc63440f511279c6ff60951bfe285069d7ca9316e0e5c822b256d472dc18c",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 4143,
+      "end": 4973,
+      "text": "games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5565739274024963,
+      "rank": 1
+    },
+    {
+      "id": "81464a26a2d925bab9392b8cb6a7da2126d278d88d314299738c9664d1d42ea7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 113774,
+      "end": 114613,
+      "text": "the apparent framerate or resolution for game graphics, such as NVidia's Deep Learning Super Sampling and AMD's FidelityFX Super Resolution.[251] The AI boom took off significantly with the development of generative AI tools including large language models and image and video generation. Worldwide technologies rapidly pushed for the creation and adaption of AI, leading to significant growth of data centers to support AI platforms. This led to a global memory shortage, given most of the memory was being bought for AI data centers, which carried over to other computer components including CPUs and GPUs. Coupled the global chip shortage from the COVID pandemic, costs for gaming hardware grew significantly. Among other vendors, Sony, Nintendo, and Microsoft announced price increases on their consoles starting in 2025 to account for",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5501033663749695,
+      "rank": 2
+    },
+    {
+      "id": "8dd4b62e84f78ba1a833c38dafd75f9f74654b556c22dcacc32da045acede04d",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 98222,
+      "end": 99093,
+      "text": "have no mechanical componentry and are capable of much higher data throughput, which made them popular options for computers designed for video games.\nFurther advancements in online gaming: Cross-platform play and cloud gaming\nUntil the 2010s, online play for most platforms was limited to players on that same platform, though some games such as Final Fantasy XI had experimented with limited models. As new gaming consoles converged in design to personal computers and with common middleware libraries, it became technically feasible to allow for cross-platform play between different platforms, but business objectives by Microsoft, Nintendo, and Sony, looking to maintain control on their online services, initially rejected this, most notably by Sony who had stated they wanted to maintain a family-friendly environment for its online services.[221][222] Epic Games'",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5354821681976318,
+      "rank": 3
+    },
+    {
+      "id": "4e367f8cb2f20557b858780c60cb292fc39592b69a1c15c627a9a374a33c021d",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 12577,
+      "end": 13396,
+      "text": "by electro-mechanical games (EM games). Following the arrival of Sega's EM game Periscope (1966), the arcade industry was experiencing a \"technological renaissance\" driven by \"audio-visual\" EM novelty games, establishing the arcades as a healthy environment for the introduction of commercial video games in the early 1970s.[22] In the late 1960s, a college student Nolan Bushnell had a part-time job at an arcade where he became familiar with EM games, watching customers play and helping to maintain the machinery while learning how it worked and developing his understanding of how the game business operates.[23]\nIn 1966, while working at Sanders Associates, Ralph Baer came up with an idea for an entertainment device that could be hooked up to a television monitor. Presenting this to his superiors at Sanders and",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5261481404304504,
+      "rank": 4
+    },
+    {
+      "id": "ced634d0390fafb199366c9a746bd3ba51c651e740c728a0647d56d499f565cb",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 153037,
+      "end": 153817,
+      "text": "Ross; Browning, Kellen; de la Merced, Michael J. (January 18, 2022). \"Microsoft will buy Activision Blizzard, betting $70 billion on the future of games\". The New York Times. Retrieved February 13, 2022.\n- ↑ Kharif, Olga; Mochizuki, Takashi (November 9, 2020). \"Video Game Prices Are Going Up for the First Time in 15 Years\". Bloomberg. Retrieved March 2, 2023.\n- ↑ \"What's Behind the Video-Game Layoffs? Players Sticking With Old Favorites\". Bloomberg.com. February 16, 2024. Retrieved March 5, 2024.\n- ↑ \"Games industry layoffs surpass 10,000 for 2024 so far\". Eurogamer. May 23, 2024.\n- ↑ Spangler (May 1, 2020). \"Todd\". Variety. Retrieved June 21, 2026.\n- ↑ Evanson, Nick (December 30, 2025). \"Love it or hate it, but frame generation is the one major graphics technology that",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5254132151603699,
+      "rank": 5
+    },
+    {
+      "id": "7e31eabc34f0061ee3c7eb2c7b649232455c0faeff213c6b4c67cd36cb0a3114",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 100731,
+      "end": 101572,
+      "text": "games on newer consoles. Other players in the cloud gaming arena that emerged in this period include NVidia's GeForce Now, Microsoft's xCloud, Google's Stadia, and Amazon Luna.[227]\nNew revenue models for video games\nWith game development budgets for triple-A games growing larger, developers and publishers looked for ways to gain additional revenue for games beyond the first sale of the game. Multiple factors from the prior decade including the growth of the mobile game market and the introduction of in-app purchases, subscription-based games such as MMOs, and the digital distribution market, led to new avenues for recurring revenue by treating games as a service (GaaS).[228]\nLarger expansions and downloadable content had existed prior to the mid-2000s, and players had become accustomed to the subscription-based model for MMOs by",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5233498215675354,
+      "rank": 6
+    },
+    {
+      "id": "5ad617f9fd62c123b28a5b8a1d7f75ddc122830c392c8a2394776e6f391746b2",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 107929,
+      "end": 108732,
+      "text": "as part of the gameplay, as well as Xbox 360 and Xbox One games using the Kinect. Most of the games were more experimental since cameras were fixed and limited what interactions could be made. As handheld consoles including the PSP and the Nintendo DS line, and mobile phones incorporated video camera capabilities, new AR possibilities opened up on portable devices. Initial games were still more experimental and toys without comprehensive gameplay loops. AR-based games took off with the release of Pokémon Go in 2016, which combined AR with location-based games. Players would use their mobile device to guide them to where a virtual Pokémon may be found, which they searched for and attempted to capture using AR atop their device's camera.[234]\n2020s\nRay-tracing and photorealistic graphics\nNVidia",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5208808779716492,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "89cde91ae68d1572bc38404cc3b88e625ddc81b4a886f4c1be05b82e6b79e999",
+  "seconds": 0.09899510000832379
+}

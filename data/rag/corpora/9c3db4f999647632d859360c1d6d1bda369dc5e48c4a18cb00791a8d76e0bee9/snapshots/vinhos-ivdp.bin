@@ -1,0 +1,1513 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="pt-PT" xml:lang="pt-PT">
+<head>
+    <title>Vinhos do Porto - Introdu&#231;&#227;o</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Vinhos do Porto - Introdu&#231;&#227;o" />
+    <meta name="copyright" content="PontoPR">
+    <meta name="language" content="PT">
+    <meta name="robots" content="index,follow" />
+    <meta name="Classification" content="Business">
+    <meta name="author" content="PontoPR">
+    <meta name="owner" content="IVDP">
+    <meta name="url" content="https://www.ivdp.pt">
+    <meta property="og:url" content="/pt/vinhos/vinhos-do-porto/introducao/" />
+    <meta property="og:image" content="" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="/images/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/images/favicon/favicon.ico">
+
+    <!-- FONTES -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,600,700,800,900&amp;display=swap" rel="stylesheet" />
+    
+
+    <link rel="stylesheet" href="/assets/css/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/modal-video.min.css" />
+
+    <link rel="stylesheet" href="/assets/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/css/aos.css" />
+    <link rel="stylesheet" href="/css/rte.css" />
+    <link rel="stylesheet" href="/assets/sweetalert/sweetalert2.min.css" />
+    <!-- Core CSS file -->
+    <link rel="stylesheet" href="/assets/photoSwipe/photoswipe.css">
+    <!-- Skin CSS file (styling of UI - buttons, caption, etc.) -->
+    <link rel="stylesheet" href="/assets/photoSwipe/default-skin/default-skin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="/assets/css/swiper-bundle.min.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="/assets/slick/slick.css" />
+    <link rel="stylesheet" type="text/css" href="/assets/slick/slick-theme.css" />
+
+    <link href="/assets/fancybox/css/jquery.fancybox.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/assets/css/principal.css" />
+    <link rel="stylesheet" href="/assets/css/responsivo.css" />
+    <script src="https://www.google.com/recaptcha/api.js?render=6LcZAdkbAAAAAGOxZg0GP_2ZyXYkMW-FDmsJtS4E"></script>
+
+    
+    <script src="/assets/js/jquery.min.js"></script>
+    <script src="/assets/js/bootstrap.min.js"></script>
+    <script src="/assets/js/jquery.cookie.js"></script>
+
+    
+    <script src="/assets/js/timelinePR.js"></script>
+
+    <script>
+        var onloadCallback = function () {
+            console.log("grecaptcha is ready!");
+        };
+    </script>
+    <script src="https://www.google.com/recaptcha/api.js?render=reCAPTCHA_site_key"></script>
+
+    <!-- Google Analytics: Change UA-XXXXX-X to be your site's ID. Go to http://www.google.com/analytics/ for more information. -->
+    <script>
+    function onSubmit(token) {
+      document.getElementById("demo-form").submit();
+    }
+
+    (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
+            (i[r].q = i[r].q || []).push(arguments)
+        }, i[r].l = 1 * new Date(); a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+    ga('create', 'UA-3377647-13', 'www.ivdp.pt');
+    ga('send', 'pageview');
+
+    </script>
+
+    <!-- Global site tag (gtag.js) - Google Ads: 662119306 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-662119306"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'AW-662119306');</script>
+
+    <!-- Event snippet for Subscrever Newsletter conversion page In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+    <script>
+        function gtag_report_conversion(url) { var callback = function () { if (typeof (url) != 'undefined') { window.location = url; } }; gtag('event', 'conversion', { 'send_to': 'AW-662119306/9leBCPDHucsBEIrH3LsC', 'event_callback': callback }); return false; }
+    </script>
+
+</head>
+<body>
+
+    <!-- Load Facebook SDK for JavaScript -->
+    <!--<div id="fb-root"></div>
+    <script>
+        window.fbAsyncInit = function () {
+            FB.init({
+                xfbml: true,
+                version: 'v7.0'
+            });
+        };
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = 'https://connect.facebook.net/pt_PT/sdk/xfbml.customerchat.js';
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));</script>-->
+    <!-- Your Chat Plugin code -->
+    <!--<div class="fb-customerchat"
+         attribution=setup_tool
+         page_id="105596247713681"
+         theme_color="#FA3C4C"
+         logged_in_greeting="Olá! Em que podemos ajudar?"
+         logged_out_greeting="Olá! Em que podemos ajudar?">
+    </div>-->
+
+        <div class="mobile-navbar hidden-md hidden-lg">
+            <ul class="navbar-nav mr-auto">
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                INSTITUCIONAL
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">O IVDP, IP <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/institucional/o-ivdp/apresentacao/">Apresenta&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/o-ivdp/proposito-missao-visao-valores/">Prop&#243;sito | Miss&#227;o  | Vis&#227;o | Valores</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Estrutura Org&#226;nica <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/institucional/estrutura-organica/conselho-diretivo/">Conselho diretivo</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/estrutura-organica/conselho-interprofissional/">Conselho interprofissional</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/estrutura-organica/conselho-consultivo/">Conselho consultivo</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/estrutura-organica/organograma/">Organograma</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Recursos Humanos <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/avaliacao-de-desempenho/">Avalia&#231;&#227;o de Desempenho</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/balanco-social/">Balan&#231;o Social</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/formacao/">Forma&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/mapa-de-pessoal/">Mapa de Pessoal</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/mapa-de-horario-de-trabalho/">Mapa de Hor&#225;rio de Trabalho</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/regulamento-de-teletrabalho-do-ivdp/">Regulamento de Teletrabalho do IVDP</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/recrutamentos/">Recrutamentos</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/recursos-humanos/listas-nominativas/">Lista Nominativa</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Instrumentos de Gest&#227;o <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/documentos/">Documentos</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/plano-de-atividades/">Plano de Atividades</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/plano-de-prevencao-de-riscos-de-corrupcao-e-infracoes-conexas/">Plano de Preven&#231;&#227;o de Riscos de Corrup&#231;&#227;o e Infra&#231;&#245;es Conexas</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/quadro-de-avaliacao-e-responsabilizacao/">Quadro de Avalia&#231;&#227;o e Responsabiliza&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/relatorios-de-atividades-e-contas/">Relat&#243;rios de Atividades e Contas</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/dever-de-publicidade_-lei-n-&#186;-64-2013_ano-2020_reserva-qualitativa/">Dever de publicidade_ Lei n.&#186; 64/2013_Ano 2020_Reserva qualitativa</a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/designacao-de-encarregados-de-protecao-de-dados/">Designa&#231;&#227;o de encarregados de prote&#231;&#227;o de dados </a></li>
+                                                            <li><a class="nav-link" href="/pt/institucional/instrumentos-de-gestao/plano-de-eficiencia-eco-ap/">Plano de Efici&#234;ncia - ECO AP</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/institucional/reconhecimento/">Reconhecimento</a></li>
+                                            <li><a class="nav-link" href="/pt/institucional/regulamentos/">Regulamentos</a></li>
+                                            <li><a class="nav-link" href="/pt/institucional/contactos-horario-de-atendimento/">Contactos/Hor&#225;rio de Atendimento</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                VINHOS
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/vinhos/os-vinhos/">Os Vinhos</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Vinhos do Porto <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/introducao/">Introdu&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/historia/">Hist&#243;ria</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/marcos-historicos/">Marcos Hist&#243;ricos</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/categorias-especiais/">Categorias Especiais</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/perfil-sensorial/">Perfil Sensorial</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/vinificacao/">Vinifica&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/vintages/">Vintages</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-porto/escolher-e-apreciar/">Escolher e Apreciar</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Vinhos do Douro <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-douro/enologia/">Enologia</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-douro/vinhos/">Vinhos</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinhos/vinhos-do-douro/escolher-e-apreciar/">Escolher e Apreciar</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/vinhos/harmonizacoes/">Harmoniza&#231;&#245;es</a></li>
+                                            <li><a class="nav-link" href="/pt/vinhos/vinho-com-moderacao/">Vinho com Modera&#231;&#227;o</a></li>
+                                            <li><a class="nav-link" href="/pt/vinhos/lexico/">L&#233;xico</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                VINHA
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Regi&#227;o <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/vinha/regiao/limite-da-regiao-demarcada-do-douro/">Limite da Regi&#227;o Demarcada do Douro</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinha/regiao/rdd-mapa-da-regiao/">RDD - Mapa da Regi&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinha/regiao/regiao-caracteristicas/">Regi&#227;o Caracter&#237;sticas</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/vinha/castas/">Castas</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Classifica&#231;&#227;o das Parcelas <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/vinha/classificacao-das-parcelas/introducao/">Introdu&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinha/classificacao-das-parcelas/parcela-de-vinha/">Parcela de vinha</a></li>
+                                                            <li><a class="nav-link" href="/pt/vinha/classificacao-das-parcelas/sistema-de-classificacao/">Sistema de classifica&#231;&#227;o</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/vinha/cultura-da-vinha/">Cultura da Vinha</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                VISITAR
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/visitar/loja-do-vinho-do-porto-porto/">Loja do Vinho do Porto - Porto</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/solar-do-vinho-do-porto-lisboa/">Solar do Vinho do Porto – Lisboa</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/centro-interpretativo-porto-douro/">Centro Interpretativo Porto &amp; Douro</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/caves-do-vinho-do-porto/">Caves do Vinho do Porto</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/museu-do-douro/">Museu do Douro</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/turismo/">Turismo</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/parque-do-coa/">Parque do C&#244;a</a></li>
+                                            <li><a class="nav-link" href="/pt/visitar/visita-virtual/">Visita Virtual</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                AGENTES ECON&#211;MICOS
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/area-reservada/">&#193;rea Reservada</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/manuais-de-certificacao-e-controlo-do-ivdp-i-p/">Manuais de Certifica&#231;&#227;o e Controlo do IVDP, I.P.</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/avisos-agricolas/">Avisos Agr&#237;colas</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/circulares/">Circulares</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/notas-informativas/">Notas Informativas</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/formularios/">Formul&#225;rios</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/tabelas-de-precos/">Tabelas de Pre&#231;os</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/acreditacoes/">Acredita&#231;&#245;es</a></li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/prestacao-de-servicos/">Presta&#231;&#227;o de Servi&#231;os</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Informa&#231;&#227;o Setor - Produ&#231;&#227;o <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/informacao-setor-producao/apmg/">APMG</a></li>
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/informacao-setor-producao/reu-registo-de-entrada-de-uvas/">REU - Registo de entrada de uvas</a></li>
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/informacao-setor-producao/ficha-de-exploracao-tabela-de-instrucoes/">Ficha de Explora&#231;&#227;o – Tabela de Instru&#231;&#245;es</a></li>
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/informacao-setor-producao/classificacoes-das-parcelas-por-freguesia/">Classifica&#231;&#245;es das Parcelas por Freguesia</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Plano de Controlo <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/plano-de-controlo/plano-nacional-de-controlo-plurianual/">Plano Nacional de Controlo Plurianual</a></li>
+                                                            <li><a class="nav-link" href="/pt/agentes-economicos/plano-de-controlo/plano-de-controlo-do-ivdp/">Plano de Controlo do IVDP</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/agentes-economicos/calendario-de-obrigacoes/">Calend&#225;rio de Obriga&#231;&#245;es</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                INFORMA&#199;&#195;O
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/informacao/lista-formadores-cpe/">Lista Formadores CPE</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Estat&#237;stica <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/informacao/estatistica/vendas-totais-de-vinhos-da-rdd/">Vendas Totais de Vinhos da RDD</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/estatistica/vendas-de-vinho-do-porto/">Vendas de Vinho do Porto</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/estatistica/vendas-de-outros-vinhos-da-rdd/">Vendas de Outros Vinhos da RDD</a></li>
+                                                            <li><a class="nav-link" href="https://areareservada.ivdp.pt/estatisticas_novo2.php?codIdioma=0">Estat&#237;stica Geral</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/estatistica/territorio/">Territ&#243;rio</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/informacao/plano-promocao/">Plano Promo&#231;&#227;o</a></li>
+                                            <li><a class="nav-link" href="/pt/informacao/documentacao-juridica/">Documenta&#231;&#227;o Jur&#237;dica</a></li>
+                                            <li><a class="nav-link" href="/pt/informacao/cadernos-de-especificacoes-das-dop-igp/">Cadernos de Especifica&#231;&#245;es das DOP/IGP</a></li>
+                                            <li><a class="nav-link" href="/pt/informacao/galeria-de-fraudes/">Galeria de Fraudes</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Parcerias <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/informacao/parcerias/rede-de-capitais-de-grandes-vinhedos/">Rede de Capitais de Grandes Vinhedos</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/parcerias/declaracao-pela-sustentabilidade-da-regiao-demarcada-do-douro/">Declara&#231;&#227;o pela Sustentabilidade da Regi&#227;o Demarcada do Douro </a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/parcerias/inovtechagro/">InovTechAgro</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/parcerias/centro-nacional-para-as-alteracoes-climaticas-do-setor-agroflorestal-cncacsa/">Centro Nacional para as Altera&#231;&#245;es Clim&#225;ticas do Setor Agroflorestal (CNCACSA)</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Documentos T&#233;cnicos <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/informacao/documentos-tecnicos/fichas-tecnicas-de-ponto-criticos/">Fichas T&#233;cnicas de Ponto Cr&#237;ticos</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/documentos-tecnicos/notas-tecnicas-estatisticas/">Notas T&#233;cnicas Estat&#237;sticas</a></li>
+                                                            <li><a class="nav-link" href="/pt/informacao/documentos-tecnicos/outros-documentos/">Outros documentos</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/informacao/biblioteca/">Biblioteca</a></li>
+                                            <li><a class="nav-link" href="/pt/informacao/instituicoes-e-confrarias/">Institui&#231;&#245;es e Confrarias</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                PROJETOS
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Forma&#231;&#227;o <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/projetos/formacao/academia-douro-porto/">Academia Douro &amp; Porto</a></li>
+                                                            <li><a class="nav-link" href="/pt/projetos/formacao/certified-port-educator/">Certified Port Educator</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link" href="/pt/projetos/master-of-port/">Master Of Port</a></li>
+                                            <li><a class="nav-link" href="/pt/projetos/port-wine-day/">Port Wine Day</a></li>
+                                            <li><a class="nav-link" href="/pt/projetos/premios-douro-sustentavel/">Pr&#233;mios Douro + Sustent&#225;vel</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Projetos Conclu&#237;dos <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/projetos/projetos-concluidos/concerto-das-vindimas/">Concerto das Vindimas</a></li>
+                                                            <li><a class="nav-link" href="/pt/projetos/projetos-concluidos/concurso-internacional-de-fotografia/">Concurso Internacional de Fotografia</a></li>
+                                                            <li><a class="nav-link" href="/pt/projetos/projetos-concluidos/concurso-camelia-vinho-do-porto/">Concurso Cam&#233;lia &quot;Vinho do Porto&quot;</a></li>
+                                                            <li><a class="nav-link" href="/pt/projetos/projetos-concluidos/vinci-vinho-inovacao-e-competitividade-internacional/">VINCI - “Vinho, Inova&#231;&#227;o e Competitividade Internacional”  </a></li>
+                                                </ul>
+                                            </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                COMUNICA&#199;&#195;O
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                        <li><a class="nav-link" href="/pt/comunicacao/noticias/">Not&#237;cias</a></li>
+                                        <li><a class="nav-link" href="/pt/comunicacao/porto-douro-magazine/">Porto &amp; Douro Magazine</a></li>
+                                            <li><a class="nav-link" href="/pt/comunicacao/videos/">V&#237;deos</a></li>
+                                            <li><a class="nav-link" href="/pt/comunicacao/ivdp-proximo/">IVDP + PR&#211;XIMO</a></li>
+                                            <li><a class="nav-link" href="/pt/comunicacao/boletim-informativo/">Boletim Informativo</a></li>
+                                            <li class="dropdown-submenu">
+                                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Guias tem&#225;ticos <i class="fal fa-chevron-down"></i></a>
+                                                <ul class="dropdown-menu">
+
+                                                            <li><a class="nav-link" href="/pt/comunicacao/guias-tematicos/viticultura-e-praticas-culturais/">Viticultura e Pr&#225;ticas Culturais</a></li>
+                                                            <li><a class="nav-link" href="/pt/comunicacao/guias-tematicos/enologia-e-praticas-enologicas/">Enologia e Pr&#225;ticas Enol&#243;gicas</a></li>
+                                                            <li><a class="nav-link" href="/pt/comunicacao/guias-tematicos/embalagem-apresentacao-e-designacao/">Embalagem, Apresenta&#231;&#227;o e Designa&#231;&#227;o</a></li>
+                                                            <li><a class="nav-link" href="/pt/comunicacao/guias-tematicos/comercializacao/">Comercializa&#231;&#227;o</a></li>
+                                                </ul>
+                                            </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Rota Enoturismo
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/rota-enoturismo/rota-dos-vinhos-do-douro-e-do-porto/">Rota dos Vinhos do Douro e do Porto</a></li>
+                                            <li><a class="nav-link" href="/pt/rota-enoturismo/consulta-de-aderentes/">Consulta de aderentes</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                Conhecimento
+                                <i class="fal fa-chevron-down"></i>
+                            </a>
+                            <ul class="dropdown-menu multi-level">
+
+                                            <li><a class="nav-link" href="/pt/conhecimento/portal-do-conhecimento/">Portal do Conhecimento</a></li>
+                            </ul>
+                        </li>
+            </ul>
+            <div style="margin: 10px;">
+                <input class="input-newsletter" type="text" placeholder="Pesquisar" id="search-top-desktop" style="background-color: #F5F5F5; width: 90% !important;">
+                <button class="submit-newsletter" style="float: right; margin-top: -39px; position: unset !important; background-color: #F5F5F5; top: -10px; box-shadow: 0 0 black; right: 0px;">
+                    <i onclick="Search($('#search-top-desktop').val())" class="fas fa-search" style="color: #94070A;"></i>
+                </button>
+            </div>
+            <div class="languages">
+                <label class="select" style="width: 100%; padding: 0px 10px; margin: 10px 0px;">
+
+
+
+                    <select onchange="window.location.href=''+$(this).val()+''" style="text-transform: uppercase;">
+                        <option value="/pt" style="text-transform: uppercase;">pt</option>
+                            <option value="/en" style="text-transform: uppercase;">EN</option>
+                            <option value="/es" style="text-transform: uppercase;">ES</option>
+                            <option value="/fr" style="text-transform: uppercase;">FR</option>
+                    </select>
+                </label>
+            </div>
+                <div style="margin: 0 auto; display: block; text-align: center; margin-top: 15px;">
+                    <a target="_blank" href="https://areareservada.ivdp.pt/operadores/exec.asp" style="background-color: #B24C5A; color: #fff !important; width: 100%; margin: 10px; padding: 5px 20px; border-radius: 100px;">&#193;rea Reservada</a>
+                </div>
+            <div class="social-media" style="padding-top: 21px; display: block; margin: 0 auto; text-align: center;">
+                    <a href="https://www.facebook.com/vinhosdouroeporto" target="_blank"><i class="fab fa-facebook-square ft-icon"></i></a>
+                                    <a href="https://www.instagram.com/vinhosdouroeporto/" target="_blank"><i class="fab fa-instagram ft-icon"></i></a>
+                                                    <a href="https://www.linkedin.com/company/vinhosdouroeporto" target="_blank"><i class="fab fa-linkedin ft-icon"></i></a>
+                                    <a href="https://www.youtube.com/channel/UCDx9Eck1q4YCZRNJJRLTl4g" target="_blank"><i class="fab fa-youtube ft-icon"></i></a>
+            </div>
+            <br /><br />
+        </div>
+
+    <div class="menu-cont">
+        <div class="container-fluid pr-fullnavbar">
+
+
+            <div class="container pr-navbar-mb" style="padding: 0 !important;">
+                <nav class="navbar navbar-expand-lg navbar-light">
+                    <div class="container hidden-xs" style="padding: 0 !important;">
+                        <div class="languages">
+                                <a class="link-linguagem-mb" style="font-weight: bold;" href="/pt">PT</a>
+
+                                <a class="link-linguagem-mb" href="/en">EN</a>
+                        </div>
+                    </div>
+                    <a class="navbar-brand" href="/pt"><img alt="Instituto dos Vinhos do Douro e do Porto. I.P." src="/media/edhpmm0q/logo-ivdp-topo-1.svg" width="320" /></a>
+                    <button class="navbar-toggler pr-button-project-menu button-main-menu-mobil" onclick="ToggleMenu()" type="button" data-toggle="collapse"  aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </nav>
+            </div>
+            <div class="container pr-navbar" style="padding: 8px 0px;">
+                <div class="row">
+                    <div class="col-lg-6 col-2">
+                        <div class="col-lg-5 col-xs-12" style="padding: 0;">
+                            <a href="/pt">
+                                        <img class="logo" src="/media/edhpmm0q/logo-ivdp-topo-1.svg" alt="Instituto dos Vinhos do Douro e do Porto. I.P." style="width: 215px;" />
+                            </a>
+                        </div>
+                        <div class="col-lg-3 col-xs-12 text-center">
+                            <img src="/images/logoRDD.png" style="height: 65px;" />
+                        </div>
+                        <div class="col-lg-4 col-xs-12 text-center" style="padding: 0;">
+                                <div class="social-media" style="padding-top: 21px;">
+                                        <a href="https://www.facebook.com/vinhosdouroeporto" target="_blank"><i class="fab fa-facebook-square ft-icon"></i></a>
+                                                                            <a href="https://www.instagram.com/vinhosdouroeporto/" target="_blank"><i class="fab fa-instagram ft-icon"></i></a>
+                                                                                                                <a href="https://www.linkedin.com/company/vinhosdouroeporto" target="_blank"><i class="fab fa-linkedin ft-icon"></i></a>
+                                                                            <a href="https://www.youtube.com/channel/UCDx9Eck1q4YCZRNJJRLTl4g" target="_blank"><i class="fab fa-youtube ft-icon"></i></a>
+                                </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-2 pull-right" style="padding-top: 13px;">
+                        <div class="row">
+                            
+                            
+                            
+                            <div class="row">
+                                <div class="col-lg-4 col-xs-12 text-right" style="margin-top: -10px;">
+<a target="_blank" href="https://ar.ivdp.pt/" 
+   style="position: relative; background-color: #D4234A; color: #fff !important; display: inline-block; padding: 5px 20px; border-radius: 100px; margin-bottom:10px; white-space: nowrap;">
+   Área Reservada 2.0
+   <span style="position: absolute; top: -8px; right: -8px; background-color: #FFC107; color: #000; font-size: 10px; font-weight: bold; padding: 2px 6px; border-radius: 100px; line-height: 1;">
+       Novo
+   </span>
+</a>
+<a target="_blank" href="https://areareservada.ivdp.pt/operadores/exec.asp" 
+   style="background-color: #6c757d; color: #fff !important; display: inline-block; padding: 5px 20px; border-radius: 100px; white-space: nowrap;">
+    &#193;rea Reservada</a>
+                                </div>
+                                <div class="col-lg-5 col-xs-12" style="padding-top: 10px;">
+                                    <input class="input-newsletter" style="margin-top: -15px; height: 26.8px;" type="email" placeholder="Subscrever Newsletter" id="Email" />
+                                    <button class="submit-newsletter pull-right" style="height: 26.8px; top: -2px; right: 23px; width: 30px;" onclick="SubmitNewsletter()"><i class="fas fa-chevron-right" style="position: absolute; bottom: 7px;"></i></button>
+                                </div>
+                                <div class="col-lg-1 col-xs-12">
+                                    
+                                    <button class="submit-newsletter" style="background-color: unset !important; top: -10px; box-shadow: 0 0 black; left: -10px; border-radius: 25px !important;">
+                                        <i onclick="OpenSearch()" class="fas fa-search" style="color: #94070A;"></i>
+                                    </button>
+                                </div>
+                                <div class="col-lg-1 col-xs-12" style="width: 11%;">
+                                    <div class="languages">
+                                        <label class="select language-select" style="position: unset;">
+
+
+
+                                            <select onchange="window.location.href=''+$(this).val()+''" style="text-transform: uppercase; text-indent: 0px; background-color: unset;">
+                                                <option value="/pt" style="text-transform: uppercase;">pt</option>
+                                                    <option value="/en" style="text-transform: uppercase;">EN</option>
+                                                    <option value="/es" style="text-transform: uppercase;">ES</option>
+                                                    <option value="/fr" style="text-transform: uppercase;">FR</option>
+                                            </select>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="search-box">
+            <div class="search-input-box">
+                <input type="text" placeholder="Pesquisar.." class="search-input" />
+                <i class="fal fa-search" style="color: #B24C5A; font-size: 30px; position: absolute; right: 0px; bottom: 10px; cursor: pointer;" onclick="Search($('.search-input').val());"></i>
+            </div>
+            <i class="fal fa-times" onclick="CloseSearch()" style="color: #fff; position: absolute; right: 35px; top: 20px; font-size: 28px; cursor: pointer;"></i>
+        </div>
+
+        <script>
+            $('.search-input').keypress(function (e) {
+                var key = e.which;
+                if (key == 13)  // the enter key code
+                {
+                    Search($(this).val());
+                }
+            });
+
+            function OpenSearch() {
+                $('.search-box').fadeIn();
+            }
+
+            function CloseSearch() {
+                $('.search-box').fadeOut();
+            }
+        </script>
+
+        <div class="container-fluid pr-fullnavbar pr-subfullnavbar" style="background-color: #DFE4E7;">
+            <div class="container pr-navbar pr-subnavbar" style="padding-top: 0px;">
+                <div class="row">
+                    <div class="col-lg-12 col-10">
+                        <div class="row justify-content-end">
+
+                                <div class="collapse navbar-collapse">
+                                    <ul class="nav navbar-nav">
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Institucional </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">O IVDP, IP <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/o-ivdp/apresentacao/">Apresenta&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/o-ivdp/proposito-missao-visao-valores/">Prop&#243;sito | Miss&#227;o  | Vis&#227;o | Valores</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Estrutura Org&#226;nica <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/estrutura-organica/conselho-diretivo/">Conselho diretivo</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/estrutura-organica/conselho-interprofissional/">Conselho interprofissional</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/estrutura-organica/conselho-consultivo/">Conselho consultivo</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/estrutura-organica/organograma/">Organograma</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Recursos Humanos <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/avaliacao-de-desempenho/">Avalia&#231;&#227;o de Desempenho</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/balanco-social/">Balan&#231;o Social</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/formacao/">Forma&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/mapa-de-pessoal/">Mapa de Pessoal</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/mapa-de-horario-de-trabalho/">Mapa de Hor&#225;rio de Trabalho</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/regulamento-de-teletrabalho-do-ivdp/">Regulamento de Teletrabalho do IVDP</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/recrutamentos/">Recrutamentos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/recursos-humanos/listas-nominativas/">Lista Nominativa</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Instrumentos de Gest&#227;o <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/documentos/">Documentos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/plano-de-atividades/">Plano de Atividades</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/plano-de-prevencao-de-riscos-de-corrupcao-e-infracoes-conexas/">Plano de Preven&#231;&#227;o de Riscos de Corrup&#231;&#227;o e Infra&#231;&#245;es Conexas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/quadro-de-avaliacao-e-responsabilizacao/">Quadro de Avalia&#231;&#227;o e Responsabiliza&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/relatorios-de-atividades-e-contas/">Relat&#243;rios de Atividades e Contas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/dever-de-publicidade_-lei-n-&#186;-64-2013_ano-2020_reserva-qualitativa/">Dever de publicidade_ Lei n.&#186; 64/2013_Ano 2020_Reserva qualitativa</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/designacao-de-encarregados-de-protecao-de-dados/">Designa&#231;&#227;o de encarregados de prote&#231;&#227;o de dados </a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/instrumentos-de-gestao/plano-de-eficiencia-eco-ap/">Plano de Efici&#234;ncia - ECO AP</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/reconhecimento/">Reconhecimento</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/regulamentos/">Regulamentos</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/institucional/contactos-horario-de-atendimento/">Contactos/Hor&#225;rio de Atendimento</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">VINHOS </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/os-vinhos/">Os Vinhos</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Vinhos do Porto <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/introducao/">Introdu&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/historia/">Hist&#243;ria</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/marcos-historicos/">Marcos Hist&#243;ricos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/categorias-especiais/">Categorias Especiais</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/perfil-sensorial/">Perfil Sensorial</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/vinificacao/">Vinifica&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/vintages/">Vintages</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-porto/escolher-e-apreciar/">Escolher e Apreciar</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Vinhos do Douro <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-douro/enologia/">Enologia</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-douro/vinhos/">Vinhos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinhos-do-douro/escolher-e-apreciar/">Escolher e Apreciar</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/harmonizacoes/">Harmoniza&#231;&#245;es</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/vinho-com-moderacao/">Vinho com Modera&#231;&#227;o</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinhos/lexico/">L&#233;xico</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Vinha </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Regi&#227;o <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/regiao/limite-da-regiao-demarcada-do-douro/">Limite da Regi&#227;o Demarcada do Douro</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/regiao/rdd-mapa-da-regiao/">RDD - Mapa da Regi&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/regiao/regiao-caracteristicas/">Regi&#227;o Caracter&#237;sticas</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/castas/">Castas</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Classifica&#231;&#227;o das Parcelas <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/classificacao-das-parcelas/introducao/">Introdu&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/classificacao-das-parcelas/parcela-de-vinha/">Parcela de vinha</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/classificacao-das-parcelas/sistema-de-classificacao/">Sistema de classifica&#231;&#227;o</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/vinha/cultura-da-vinha/">Cultura da Vinha</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Visitar </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/loja-do-vinho-do-porto-porto/">Loja do Vinho do Porto - Porto</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/solar-do-vinho-do-porto-lisboa/">Solar do Vinho do Porto – Lisboa</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/centro-interpretativo-porto-douro/">Centro Interpretativo Porto &amp; Douro</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/caves-do-vinho-do-porto/">Caves do Vinho do Porto</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/museu-do-douro/">Museu do Douro</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/turismo/">Turismo</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/parque-do-coa/">Parque do C&#244;a</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/visitar/visita-virtual/">Visita Virtual</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Agentes Econ&#243;micos  </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="https://areareservada.ivdp.pt/operadores/exec.asp">&#193;rea Reservada</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/manuais-de-certificacao-e-controlo-do-ivdp-i-p/">Manuais de Certifica&#231;&#227;o e Controlo do IVDP, I.P.</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/avisos-agricolas/">Avisos Agr&#237;colas</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/circulares/">Circulares</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/notas-informativas/">Notas Informativas</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/formularios/">Formul&#225;rios</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/tabelas-de-precos/">Tabelas de Pre&#231;os</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/acreditacoes/">Acredita&#231;&#245;es</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/prestacao-de-servicos/">Presta&#231;&#227;o de Servi&#231;os</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Informa&#231;&#227;o Setor - Produ&#231;&#227;o <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/informacao-setor-producao/apmg/">APMG</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/informacao-setor-producao/reu-registo-de-entrada-de-uvas/">REU - Registo de entrada de uvas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/informacao-setor-producao/ficha-de-exploracao-tabela-de-instrucoes/">Ficha de Explora&#231;&#227;o – Tabela de Instru&#231;&#245;es</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/informacao-setor-producao/classificacoes-das-parcelas-por-freguesia/">Classifica&#231;&#245;es das Parcelas por Freguesia</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Plano de Controlo <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/plano-de-controlo/plano-nacional-de-controlo-plurianual/">Plano Nacional de Controlo Plurianual</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/plano-de-controlo/plano-de-controlo-do-ivdp/">Plano de Controlo do IVDP</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/agentes-economicos/calendario-de-obrigacoes/">Calend&#225;rio de Obriga&#231;&#245;es</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Informa&#231;&#227;o </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="https://www.ivdp.pt/pt/bolsa-de-formadores-certificados/ ">Lista Formadores CPE</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Estat&#237;stica <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/estatistica/vendas-totais-de-vinhos-da-rdd/">Vendas Totais de Vinhos da RDD</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/estatistica/vendas-de-vinho-do-porto/">Vendas de Vinho do Porto</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/estatistica/vendas-de-outros-vinhos-da-rdd/">Vendas de Outros Vinhos da RDD</a></li>
+                                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="https://areareservada.ivdp.pt/estatisticas_novo2.php?codIdioma=0">Estat&#237;stica Geral</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/estatistica/territorio/">Territ&#243;rio</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/plano-promocao/">Plano Promo&#231;&#227;o</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/documentacao-juridica/">Documenta&#231;&#227;o Jur&#237;dica</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/cadernos-de-especificacoes-das-dop-igp/">Cadernos de Especifica&#231;&#245;es das DOP/IGP</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/galeria-de-fraudes/">Galeria de Fraudes</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Parcerias <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/parcerias/rede-de-capitais-de-grandes-vinhedos/">Rede de Capitais de Grandes Vinhedos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/parcerias/declaracao-pela-sustentabilidade-da-regiao-demarcada-do-douro/">Declara&#231;&#227;o pela Sustentabilidade da Regi&#227;o Demarcada do Douro </a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/parcerias/inovtechagro/">InovTechAgro</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/parcerias/centro-nacional-para-as-alteracoes-climaticas-do-setor-agroflorestal-cncacsa/">Centro Nacional para as Altera&#231;&#245;es Clim&#225;ticas do Setor Agroflorestal (CNCACSA)</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Documentos T&#233;cnicos <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/documentos-tecnicos/fichas-tecnicas-de-ponto-criticos/">Fichas T&#233;cnicas de Ponto Cr&#237;ticos</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/documentos-tecnicos/notas-tecnicas-estatisticas/">Notas T&#233;cnicas Estat&#237;sticas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/documentos-tecnicos/outros-documentos/">Outros documentos</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="http://biblioteca.ivdp.pt/">Biblioteca</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/informacao/instituicoes-e-confrarias/">Institui&#231;&#245;es e Confrarias</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">PROJETOS </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Forma&#231;&#227;o <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/formacao/academia-douro-porto/">Academia Douro &amp; Porto</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/formacao/certified-port-educator/">Certified Port Educator</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/master-of-port/">Master Of Port</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/port-wine-day/">Port Wine Day</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/premios-douro-sustentavel/">Pr&#233;mios Douro + Sustent&#225;vel</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Projetos Conclu&#237;dos <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/projetos-concluidos/concerto-das-vindimas/">Concerto das Vindimas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/projetos-concluidos/concurso-internacional-de-fotografia/">Concurso Internacional de Fotografia</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/projetos-concluidos/concurso-camelia-vinho-do-porto/">Concurso Cam&#233;lia &quot;Vinho do Porto&quot;</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/projetos/projetos-concluidos/vinci-vinho-inovacao-e-competitividade-internacional/">VINCI - “Vinho, Inova&#231;&#227;o e Competitividade Internacional”  </a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Comunica&#231;&#227;o </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                <li><a class="pr-menu-option"  href="/pt/comunicacao/noticias/">Not&#237;cias</a></li>
+                                                                <li><a class="pr-menu-option"  href="/pt/comunicacao/porto-douro-magazine/">Porto &amp; Douro Magazine</a></li>
+                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="https://www.youtube.com/channel/UCDx9Eck1q4YCZRNJJRLTl4g">V&#237;deos</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/ivdp-proximo/">IVDP + PR&#211;XIMO</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/boletim-informativo/">Boletim Informativo</a></li>
+                                                                    <li class="dropdown-submenu">
+                                                                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Guias tem&#225;ticos <i class="fal fa-chevron-right"></i></a>
+                                                                        <ul class="dropdown-menu">
+
+                                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/guias-tematicos/viticultura-e-praticas-culturais/">Viticultura e Pr&#225;ticas Culturais</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/guias-tematicos/enologia-e-praticas-enologicas/">Enologia e Pr&#225;ticas Enol&#243;gicas</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/guias-tematicos/embalagem-apresentacao-e-designacao/">Embalagem, Apresenta&#231;&#227;o e Designa&#231;&#227;o</a></li>
+                                                                                    <li><a class="pr-menu-option"  href="/pt/comunicacao/guias-tematicos/comercializacao/">Comercializa&#231;&#227;o</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Rota Enoturismo </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option"  href="/pt/rota-enoturismo/rota-dos-vinhos-do-douro-e-do-porto/">Rota dos Vinhos do Douro e do Porto</a></li>
+                                                                    <li><a class="pr-menu-option"  href="/pt/rota-enoturismo/consulta-de-aderentes/">Consulta de aderentes</a></li>
+                                                    </ul>
+                                            </li>
+                                            <li class="">
+                                                    <a href="#" class="dropdown-toggle pr-menu-option" data-toggle="dropdown">Conhecimento </a>
+                                                    <ul class="dropdown-menu multi-level">
+
+                                                                    <li><a class="pr-menu-option" target=&#39;_blank&#39; href="https://digital.ivdp.pt">Portal do Conhecimento</a></li>
+                                                    </ul>
+                                            </li>
+                                    </ul>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="sticky-bar">
+        <a href="/pt/visitar/visita-virtual/" class="press-btn" style="margin-bottom: 155px; background-color: #3D3D3D;">
+            Visita Virtual
+        </a>
+        <a href="#" class="press-btn" style="margin-bottom: 155px; display: none;">
+            Marketplace
+        </a>
+        
+
+            <a href="/pt/newsletters-historico/" class="press-btn" style="background-color: #3D3D3D; margin-right: 25px;">
+                Newsletter
+            </a>
+    </div>
+
+    <a href="https://atendimento.ivdp.pt/" target="_blank"><img data-toggle="modal" data-target="#model-agendamento" class="ivdp-agendamento" src="/media/xxwnm4gh/agendamento.svg" width="80" alt="Agendamento IVDP" /></a>
+    <style>
+        .ivdp-agendamento {
+            position: fixed;
+            right: -15px;
+            bottom: 100px;
+        }
+    </style>
+
+    <div class="search-big-box">
+        <i class="close-search fas fa-close"></i>
+        <div class="search-box">
+            <input type="search" id="search-text" placeholder="Procurar.." />
+            <i class="icone-search fas fa-search" onclick="Search($('#search-text').val())"></i>
+        </div>
+    </div>
+
+    <script>
+
+        function Search(text) {
+            if (text != "") {
+                window.location.href = "/pt/pesquisa?q=" + text + "";
+            }
+        }
+
+        $('#search-text').on('keypress', function (e) {
+            if (e.which == 13) {
+                Search($(this).val());
+            }
+        });
+
+        $('.search-button').click(function () { $('.search-big-box').slideDown("fast"); })
+        $('.close-search').click(function () { $('.search-big-box').slideUp("fast"); })
+    </script>
+
+
+    <script>
+
+        $(window).scroll(function () {
+            if ($(window).scrollTop() > 79) {
+                $('.pr-subfullnavbar').css("position", "fixed");
+                $('.pr-subfullnavbar').css("top", "0");
+            } else {
+                $('.pr-subfullnavbar').css("position", "");
+                $('.pr-subfullnavbar').css("top", "");
+            }
+        });
+
+        $(document).ready(function () {
+            $('#UserMainButton').click(function () {
+                $('.pr-settings').slideToggle();
+            });
+
+            if ($('.wine-categories').length > 0) {
+                $('.wine').first().trigger("click");
+            }
+
+            if ($('.timeline-year-box').length > 0) {
+                $('.timeline-inside-content').detach().appendTo(".timeline-content");
+
+                $('.timeline-year-box').first().find('.timeline-year').trigger('click');
+            }
+
+        });
+
+
+            
+
+    
+
+        $('.SearchCampo').keypress(function (e) {
+            if (e.which == 13) {
+                Search();
+            }
+        });
+
+        //function Search() {
+
+        //    var value = $('.SearchCampo').val();
+
+        //    if (value == "") {
+        //        value = $('.SearchCampo1').val();
+        //    }
+
+        //    window.location.href = "/pt/pesquisa?q=" + value;
+        //}
+
+        function ToggleSearch() {
+            $('.searchBox').fadeToggle();
+        }
+
+        $('.mobile-navbar .nav-link.dropdown-toggle').click(function (e)
+        {
+            if ($(this).parent().hasClass("open")) {
+                $(this).find("i").first().addClass("fa-chevron-down").removeClass("fa-chevron-up");
+            } else {
+                $(this).parent().parent().find('i').addClass("fa-chevron-down").removeClass("fa-chevron-up");
+
+                $(this).find("i").first().addClass("fa-chevron-up").removeClass("fa-chevron-down");
+            }
+
+            $(this).find('.pr-dropdown-menu').first().fadeToggle("fast");
+        });
+
+        $('.mobile-navbar .dropdown-menu a.dropdown-toggle').on('click', function (e)
+        {
+            if (!$(this).next().hasClass('show')) {
+                $(this).parents('.dropdown-menu').first().find('.show').removeClass("show");
+                $(this).parents('.dropdown-menu').first().find("i").first().addClass("fa-chevron-down").removeClass("fa-chevron-up");
+
+                $(this).find("i").first().addClass("fa-chevron-up").removeClass("fa-chevron-down");
+            } else {
+                $(this).find("i").first().addClass("fa-chevron-down").removeClass("fa-chevron-up");
+            }
+
+            var $subMenu = $(this).next(".dropdown-menu");
+            $subMenu.toggleClass('show');
+
+            $(this).parents('li.nav-item.dropdown.show').on('hidden.bs.dropdown', function (e) {
+                $('.dropdown-submenu .show').removeClass("show");
+            });
+
+            return false;
+        });
+
+
+
+    function ToggleMenu() {
+       $('.mobile-navbar').slideToggle();
+    }
+    </script>
+
+    <script>
+
+        $('.pr-menu-option-box').hover(
+            function () {
+                var widthOption = $(this).find('.pr-menu-option').width();
+
+                $(this).find(".pr-menu-option-line").animate({
+                    width: widthOption
+                }, 250);
+            },
+            function () {
+                $(this).find(".pr-menu-option-line").animate({
+                    width: '0%'
+                }, 250);
+            }
+        );
+    </script>
+
+
+    
+
+
+
+        <div class="container-fluid" style="background: url(&#39;/media/pu1bbv4v/garrafeira-vintage.jpg&#39;);  padding: 0 !important; background-size: cover;">
+            <div class=" box-container" data-index="1" style="background-color: rgb(0, 0, 0, 0.2); padding: 30px 0px;">
+                
+
+
+    <div class="umb-grid">
+                <div class="grid-section">
+    <div >
+        <div class="row clearfix">
+            <div class="col-md-12 column">
+                <div >
+                            
+    
+
+    
+        <div class="header1" style=" padding: 15px 0px 25px 0px;">
+    <div class="container">
+        <div class="overlay">
+
+
+            
+
+                <div>
+                    <h1 style="font-size: 2.5rem !important; font-family: 'Barlow', sans-serif; float: left; text-transform: initial;">Introdu&#231;&#227;o</h1>
+                    <h1 style="font-size: 1.5rem !important; font-family: 'Barlow', sans-serif; float: right; text-transform: initial; padding-top: 10px;">Vinhos do Porto</h1>
+                </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .line-header:hover {
+        color: white !important;
+    }
+
+    .link-header {
+        transition: .14s ease-out;
+    }
+
+    .link-header:hover {
+        color: #f7f7f7 !important;
+        text-decoration: none;
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        height: 900px;
+    }
+
+    .header1 {
+        padding: 0;
+        background-size: contain !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+        position: relative;
+        overflow: hidden;
+    }
+
+
+        .header1 .overlay {
+            width: 100%;
+            height: 100%;
+            color: #FFF;
+            font-family: 'Ubuntu', sans-serif;
+            text-transform: uppercase;
+        }
+
+    button {
+        border: none;
+        outline: none;
+        padding: 10px 20px;
+        border-radius: 50px;
+        color: #333;
+        background: #fff;
+        margin-bottom: 50px;
+    }
+
+        button:hover {
+            cursor: pointer;
+        }
+</style>
+
+<!-- Scripts -->
+<script src="/assets/js/bootstrap.min.js"></script>
+<script src="/assets/js/jquery.min.js"></script>
+<script src="/assets/js/jquery.scrolly.min.js"></script>
+<script src="/assets/js/skel.min.js"></script>
+<script src="/assets/js/jquery.cookie.js"></script>
+<script src="/assets/js/util.js"></script>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/aos.js"></script>
+<script src="/assets/js/pace.min.js"></script>
+
+
+<script>
+    $('.header1').parent().parent().css("padding", "0");
+</script>
+    
+
+
+                </div>
+            </div>        </div>
+    </div>
+                </div>
+    </div>
+
+
+
+            </div>
+        </div>
+        <div class="container-fluid" style="background-color: #; padding: 0 !important; background-size: cover;">
+            <div class="container box-container" data-index="2" style=" padding: 30px 0px;">
+                
+
+
+    <div class="umb-grid">
+                <div class="grid-section">
+    <div >
+        <div class="row clearfix">
+            <div class="col-md-12 column">
+                <div >
+                            
+    
+<p>O Vinho do Porto é um vinho licoroso, produzido na Região Demarcada do Douro, sob condições peculiares derivadas de fatores naturais e humanos. O seu<span> </span><strong>processo de elaboração,</strong> baseado na tradição, inclui a <strong>interrupção de fermentação do</strong><span> </span><strong>mosto</strong><span> </span>pela adição de aguardente de origem vitícola, a<span> </span><strong>lotação</strong><span> </span>de vinhos e o<span> </span><strong>envelhecimento</strong>.</p>
+<p>O Vinho do Porto distingue-se pelas suas características particulares: um teor alcoólico geralmente compreendido entre 18 %vol. e 22 %vol., uma enorme versatilidade em que se destaca a grande diversidade de cores e de enquadramento ao nível da doçura, assim com uma longa persistência aromática e gustativa na maioria dos vinhos. Existe um conjunto de designações que possibilitam a identificação dos diferentes tipos de Vinho do Porto.</p>
+<p>As tonalidades dos diferentes tipos de Vinho do Porto tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito velhos.</p>
+<p>Em termos de doçura, o Vinho do Porto pode ser: muito doce, doce, meio-seco, seco ou extra seco. A<span> </span>doçura<span> </span>do vinho constitui uma opção de elaboração, condicionada pelo momento de interrupção da fermentação.</p>
+<p>Os Vinhos do Porto podem ser enquadrados em diversos estilos consoante a forma de elaboração e o tipo de envelhecimento.</p>
+<p> </p>
+
+
+                </div>
+            </div>        </div>
+    </div>
+    <div >
+        <div class="row clearfix">
+            <div class="col-md-12 column">
+                <div >
+                            
+    
+    <img src="/media/kagou3nq/porto_intro.jpg" alt="">
+
+
+                </div>
+            </div>        </div>
+    </div>
+    <div >
+        <div class="row clearfix">
+            <div class="col-md-12 column">
+                <div >
+                            
+    
+<p> </p>
+<p><strong>Estilo Ruby</strong></p>
+<p>São vinhos em que se procura minimizar a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.</p>
+<p><strong><br />Estilo Tawny</strong></p>
+<p>Obtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se acentuam. As categorias existentes são: “Tawny”, “Tawny Reserva”, “Tawny com Indicação de Idade” (10 anos, 20 anos, 30 anos, 40 anos, 50 anos), “Very Very Old” e “Data de Colheita”. São vinhos de lotes de vários anos, exceto os Data de Colheita (vinho de um só ano), que normalmente se assemelham a um Tawny com Indicação de Idade com o mesmo tempo de envelhecimento.</p>
+<p>Os Vinhos do Porto enquadrados no "estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.</p>
+<p><strong><br />Branco</strong></p>
+<p>O Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida a elaboração.</p>
+<p>Nos Vinhos do Porto brancos, além da doçura, existem igualmente variações na forma de vinificação, que se repercutem no perfil final do vinho. Existem vinhos com aromas florais e frutados mais frescos e outros com um perfil mais tradicional, com aromas de fruta madura e de frutos secos.</p>
+<p>O Vinho do Porto “Branco Leve Seco” corresponde a um Vinho do Porto branco seco ou extra -seco que apresenta um título alcoométrico volúmico adquirido mínimo de 16,5 % vol.</p>
+<p><strong><br />Rosé</strong></p>
+<p>Vinho de cor rosada obtido por maceração pouco intensa de uvas tintas e em que se limitam os fenómenos de oxidação durante a elaboração e estágio antes do engarrafamento. São vinhos para serem consumidos jovens e que apresentam normalmente exuberância aromática com notas de cereja, framboesa e morango. Na boca são suaves e agradáveis. Devem ser apreciados frescos ou com gelo, podendo ainda ser servidos em diversos cocktails.</p>
+
+
+                </div>
+            </div>        </div>
+    </div>
+                </div>
+    </div>
+
+
+
+            </div>
+        </div>
+    <script src="/assets/js/jquery.min.js"></script>
+    <script>
+        SetSecundaryPage();
+
+        $(document).ready(function () {
+
+            $('.fa-chevron-down').click(function () {
+                $(this).removeClass("fa-chevron-down");
+                $(this).addClass("fa-chevron-up");
+            });
+
+            $('.dropdown-toggle .fa-chevron-down').click(function () {
+                $(this).removeClass('fa-chevron-down');
+                $(this).addClass("fa-chevron-up");
+                var dropdownMain = $(this).parent().parent();
+                if (dropdownMain.hasClass("open")) {
+                    dropdownMain.removeClass("open");
+                } else {
+                    dropdownMain.addClass("open");
+                }
+            });
+
+            $('.dropdown-toggle .fa-chevron-up').click(function () {
+                $(this).removeClass('fa-chevron-up');
+                $(this).addClass("fa-chevron-down");
+                var dropdownMain = $(this).parent().parent();
+                if (dropdownMain.hasClass("open")) {
+                    dropdownMain.removeClass("open");
+                } else {
+                    dropdownMain.addClass("open");
+                }
+            });
+
+            $('.pr-menu-option').hover(function () {
+                $(this).parent().find('.pr-dropdown-content').fadeIn("fast");
+            });
+            $('.pr-dropdown-content').mouseleave(function () {
+                $(this).fadeOut("fast");
+            });
+        });
+
+        function SetSecundaryPage() {
+            $('.main-logo-row').hide();
+        }
+    </script>
+
+    <style>
+        .pr-navbar-mb .navbar-expand-lg {
+            z-index: 0 !important;
+        }
+
+        @media (max-width: 767px) {
+            .navbar-nav .open .dropdown-menu {
+                position: static;
+                float: none;
+                width: auto;
+                margin-top: 0;
+                background-color: transparent;
+                border: 0;
+                -webkit-box-shadow: none;
+                box-shadow: none;
+            }
+        }
+    </style>
+
+
+
+
+    <div class="container-fluid" style="border-top: 1px solid rgba(0,0,0,.1);">
+
+        <div class="container footer-icons" style="padding: 30px 0px;" data-aos="fade-right" data-aos-duration="1000">
+            <div class="row">
+                <div class="col-xs-12 col-lg-3 col-md-3 footer-element text-center">
+                    <div class="row">
+                        <div class="col-10">
+                            <b><span class="footer-2-title">Sede</span></b><br />
+                            <span>Rua dos Camilos, 90 <br />5050-272 Peso da Régua - Portugal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 col-lg-3 col-md-3 footer-element text-center">
+                    <div class="row">
+                        <div class="col-10">
+                            <b><span class="footer-2-title">Delega&#231;&#227;o</span></b><br />
+                            <span>Rua Ferreira Borges, 27 <br />4050-253 Porto - Portugal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 col-lg-3 col-md-3 footer-element text-center">
+                    <div class="row">
+                        <div class="col-10">
+                            <b><span class="footer-2-title">Telefones</span></b><br />
+                            <span>+351 254320130 <br />+351 222071600</span><br/>
+                            <span>(chamada para a rede fixa nacional)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 col-lg-3 col-md-3 footer-element text-center">
+                    <div class="row">
+                        <div class="col-10">
+                            <b><span class="footer-2-title">Email</span></b><br />
+                            <a href="mailto:ivdp@ivdp.pt">ivdp@ivdp.pt</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-main">
+        <div class="footer-content container-fluid">
+            <div class="container footer-container-1">
+
+                <div class="col-lg-4 col-xs-12 text-center">
+                    <img class="logo" style="margin-top: 16px;" src="/images/IVDProdape.png" alt="Instituto dos Vinhos do Douro e do Porto. I.P." />
+                </div>
+
+                    <div class="col-lg-4 col-xs-12 text-center">
+                        <h1 class="footer-title">Acesso Direto</h1>
+                            <a style="color: #fff;" class="item-footer" href="/pt/institucional/o-ivdp/apresentacao/">IVDP IP</a><br />
+                            <a style="color: #fff;" class="item-footer" href="/pt/institucional/contactos-horario-de-atendimento/">Contactos/Hor&#225;rio de Atendimento</a><br />
+                            <a style="color: #fff;" class="item-footer" href="/pt/acesso-direto/politica-de-tratamento-de-dados/">Pol&#237;tica de Tratamento de Dados</a><br />
+                            <a style="color: #fff;" class="item-footer" href="/pt/acesso-direto/canal-de-denuncias-ivdp/">Canal de den&#250;ncias IVDP</a><br />
+                    </div>
+
+                <div class="col-lg-4 col-xs-12 text-center">
+                    <h1 class="footer-title">ACESSIBILIDADE</h1>
+                    <a href="/declaracao-de-acessibilidade-e-usabilidade" target="_blank" rel="noreferrer" class="accessibility-btn">
+                        <img src="/media/uudj3m2c/acessibilidade.png" alt="Acessibilidade">
+                    </a>
+                        <img src="/media/d31ie31z/wcag1aaa-blue.png" alt="WCA" class="wcag1aaa-btn">
+                    
+                </div>
+
+                
+
+                
+
+                <div class="scroll-up">
+                    <span>Topo</span>
+                    <i class="fal fa-chevron-up"></i>
+                </div>
+            </div>
+
+            <script>
+
+                $(document).ready(function () {
+                    if ($(window).scrollTop() > 0) {
+                        $('.scroll-up').fadeIn(100);
+                    } else {
+                        $('.scroll-up').fadeOut(100);
+                    }
+                });
+
+                $(window).scroll(function () {
+                    if ($(window).scrollTop() > 0) {
+                        $('.scroll-up').fadeIn(100);
+                    } else {
+                        $('.scroll-up').fadeOut(100);
+                    }
+                });
+
+                $('.scroll-up').click(function () {
+                    $("html, body").animate({ scrollTop: 0 }, "slow");
+                    return false;
+                });
+            </script>
+
+        </div>
+        <div class="footer-content container-fluid">
+            <div class="container text-center footer-logos-container">
+                <div class="col-lg-4 col-xs-12 text-left">
+                    <a href="https://www.portugal.gov.pt/pt/gc25/area-de-governo/agricultura-e-mar" target="_blank" rel="noreferrer">
+                        <img src="/media/ydec3cnb/digital_4c_v_am_rgb_fc-1.svg" alt="República Portuguesa Agricultura" class="custom-img" style="object-fit: cover;" /><br />
+                    </a>
+                </div>
+                
+                <div class="col-lg-3 col-xs-12">
+                    <img src="/images/compete_NEG.png" alt="Compete 2020" /><br />
+                </div>
+                <div class="col-lg-3 col-xs-12">
+                    <img src="/images/portugal2020_NEG.png" alt="Portugal 2020" /><br />
+                </div>
+                <div class="col-lg-2 col-xs-12">
+                    <img src="/images/UE_NEG.png" alt="União Europeia" /><br />
+                </div>
+            </div>
+        </div>
+        
+        <style>
+            .centered {
+                text-align: center;
+                margin: -15px 0 20px;
+            }
+        </style>
+    
+        <div class="container" style="padding: 0px 200px;">
+            <div class="row" style="padding: 30px 0px;">
+                <div class="col-lg-9 col-md-9 col-sm-9">
+                    <p style="color: #1f4e79;">O <b>Portal iFAMA - Plataforma única de reclamações e denúncias do Mar, Agricultura e Ambiente</b> é um ponto único de entrada, gestão e centralização de reclamações e denúncias, de forma desmaterializada, por um conjunto de entidades administrativas parceiras com competências nas áreas da agricultura, do mar e do ambiente</p>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-3">
+                    <img src="/media/v5uba2mg/ifama_logotipo_azul_rgb_31-78-121.png" alt="Plataforma única de reclamações e denúncias do Mar, Agricultura e Ambiente" class="img-responsive">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 centered">
+                    <a href="https://ifama.igamaot.gov.pt/Portal/LandingPage" target="_blank" style="color: #1f4e79 !important; text-decoration: underline !important;">ACEDA AQUI</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-content-copyright container">
+            <hr/>
+            <div class="container">
+                <div class="col-lg-4 col-xs-12">
+                    <div class="copyright-content" style="margin-top: 25px !important;">
+                        <span>Instituto dos Vinhos do Douro e do Porto. I.P. <br/>© 2026 &nbsp;|&nbsp; POWERED BY:  </span>
+                        <a href="https://www.pontopr.com/pt/" target="_blank" rel="noreferrer">pontopr</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-xs-12">
+                    <a href="https://www.autenticacao.gov.pt/" target="_blank" rel="noreferrer">
+                        <img src="/media/pnchfbum/fundolinkgov.jpg" alt="Autenticação GOV" /><br />
+                    </a>
+                </div>
+                <div class="col-lg-5 col-xs-12">
+                    <a href="https://covid19estamoson.gov.pt/medidas-excecionais/#agricultura" target="_blank" rel="noreferrer">
+                        <img src="/media/wp5imfzd/fundoon.jpg" alt="Medidas Excecionais Agricultura Governo" /><br />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/assets/js/aos.js"></script>
+    <script src="/assets/sweetalert/sweetalert2.all.min.js"></script>
+    <script src="/scripts/jquery-modal-video.min.js"></script>
+    <script src="/scripts/modal-video.min.js"></script>
+    <script src="/assets/photoSwipe/photoswipe.min.js"></script>
+    <script src="/assets/photoSwipe/photoswipe-ui-default.min.js"></script>
+    <script src="/assets/fancybox/js/jquery.fancybox.min.js"></script>
+    <script type="text/javascript" src="/assets/slick/slick.min.js"></script>
+    <script src="/assets/js/pagination.min.js"></script>
+
+    
+
+    <script src="/scripts/scripts.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+
+
+    <div id="divCookiesAlert" style="display:none; background-color: rgba(80, 79, 79, 0.93); padding:40px;color:#ffffff; z-index:10001; position: fixed;bottom: 0px;width: 100%;">
+        <div class="divAlignCenter">
+            <label style="font-size:16pt; font-family: 'Barlow', sans-serif !important;font-weight:300;"> Termos e condi&#231;&#245;es: privacidade, cookies e liga&#231;&#245;es </label><br />
+            <span style="color: #fff;"><p><span class="WhiteText TextoCorridoWhite">Utilizamos cookies para assegurar que lhe fornecemos a melhor experiência na nossa página web. Ao continuar a navegar consideramos que aceita o seu uso. Leia aqui a nossa </span><span class="TextoCorridoWhite"><a style="color: #fff;" href="/pt/acesso-direto/politica-de-tratamento-de-dados/" title="Política de Tratamento de Dados">Politica de Cookies</a></span><span class="WhiteText TextoCorridoWhite">.</span></p></span>
+        </div>
+        <div class="divAlignCenter" style="margin-top:20px;">
+            <a href="#" onclick="createAlertCookie(); return false;" class="btn btn-round btn-small">Aceitar Termos e Condi&#231;&#245;es</a>
+        </div>
+    </div>
+
+    <script>
+
+    function validateEmail(emailAddress) {
+    var pattern = /^([a-z\d!#$%&'*+\-\/=?^_`{|}~\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]+(\.[a-z\d!#$%&'*+\-\/=?^_`{|}~\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]+)*|"((([ \t]*\r\n)?[ \t]+)?([\x01-\x08\x0b\x0c\x0e-\x1f\x7f\x21\x23-\x5b\x5d-\x7e\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]|\\[\x01-\x09\x0b\x0c\x0d-\x7f\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]))*(([ \t]*\r\n)?[ \t]+)?")@(([a-z\d\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]|[a-z\d\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF][a-z\d\-._~\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]*[a-z\d\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF])\.)+([a-z\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]|[a-z\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF][a-z\d\-._~\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF]*[a-z\u00A0-\uD7FF\uF900-\uFDCF\uFDF0-\uFFEF])\.?$/i;
+    return pattern.test(emailAddress);
+};
+
+    function SubmitNewsletter() {
+        var email = $('#Email').val();
+
+        if (email == "") {
+            Swal.fire(
+                'Erro!',
+                'Preencha o email!',
+                'error'
+            )
+        } else if (!validateEmail(email)) {
+            Swal.fire(
+                'Erro!',
+                'Email inválido!',
+                'error'
+            )
+        } else {
+            $.ajax({
+                url: "/umbraco/Surface/Email/SaveNewsletter",
+                method: "POST",
+                data: { email: email }
+            }).done(function (data) {
+
+                var type = data.split("|")[0];
+                var name = data.split("|")[1];
+                var mensagem = data.split("|")[2];
+
+                Swal.fire(
+                    '' + name + '!',
+                    '' + mensagem + '',
+                    '' + type + ''
+                );
+
+            });
+        }
+
+    }
+    </script>
+</body>
+</html>

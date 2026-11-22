@@ -12,7 +12,7 @@
   "num_ctx": 8192,
   "space": {
     "method": ["dense", "tfidf", "hybrid"],
-    "top_k": [1, 3, 5, 8],
+    "top_k": [1, 3, 5, 7],
     "chunk_words": [128, 256, 512],
     "overlap_words": [0, 32, 64],
     "context_chars": [4000, 8000, 12000]

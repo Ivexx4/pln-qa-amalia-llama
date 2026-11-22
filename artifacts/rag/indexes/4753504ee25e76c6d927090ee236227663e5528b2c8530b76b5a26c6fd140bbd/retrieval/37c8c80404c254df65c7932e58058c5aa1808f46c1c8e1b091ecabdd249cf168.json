@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que tipo de energia se liberta no processo de combustão de um motor convencional?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d4715e38a2f4c193a27820eef6dd98141e3ce4bdf8eb1910854b6f70054c8602",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 77381,
+      "end": 79050,
+      "text": "average fuel price of US$4.10/gallon for regular petrol and US$5.07/gallon for premium petrol (national average as of 2 August 2026[update]). (2) All states except California and Northeastern states.[269] |  |  |  |  |  |  |  |  |\nVehicle types\n[edit]\nMotorcycles\n[edit]\nCompanies such as Zero Motorcycles[271] and Vectrix have market-ready all-electric motorcycles available now, but the pairing of electrical components and an internal combustion engine (ICE) has made packaging cumbersome, especially for niche brands.[272]\nAlso, eCycle Inc produces series diesel-electric motorcycles, with a top speed of 80 mph (130 km/h) and a target retail price of $5500.[273][274]\nPeugeot HYmotion3 compressor,[275][276] a hybrid scooter is a three-wheeler that uses two separate power sources to power the front and back wheels. The back wheel is powered by a single cylinder 125 cc, 20 bhp (15 kW) single cylinder motor while the front wheels are each driven by their own electric motor. When the bike is moving up to 10 km/h only the electric motors are used on a stop-start basis reducing the amount of carbon emissions.[277]\nIn India, Yamaha has a hybrid motorcycle, the Yamaha FZ-S.[278]\nAutomobiles and light trucks\n[edit]\nHigh-performance cars\n[edit]\nAs emissions regulations become tougher for manufacturers to adhere to, a new generation of high-performance cars will be powered by hybrid technology (for example the Porsche GT3 hybrid racing car). Aside from the emissions benefits of a hybrid system, the immediately available torque which is produced from electric motor(s) can lead to performance benefits by addressing the power curve weaknesses of a traditional",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5825450420379639,
+      "rank": 1
+    },
+    {
+      "id": "d1be58d6067fd90295ec459992c5d1c8a89190db03d67776665a39c0742ada48",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 70793,
+      "end": 72428,
+      "text": "conventional vehicles, primarily by using three mechanisms:[246]\n- Reducing wasted energy during idle/low output, generally by turning the ICE off\n- Recapturing waste energy (i.e. regenerative braking)\n- Reducing the size and power of the ICE, and hence inefficiencies from under-utilization, by using the added power from the electric motor to compensate for the loss in peak power output from the smaller ICE.\nAny combination of these three primary hybrid advantages may be used in different vehicles to realize different fuel usage, power, emissions, weight and cost profiles. The ICE in an HEV can be smaller, lighter, and more efficient than the one in a conventional vehicle, because the combustion engine can be sized for slightly above average power demand rather than peak power demand. The drive system in a vehicle is required to operate over a range of speed and power, but an ICE's highest efficiency is in a narrow range of operation, making conventional vehicles inefficient. On the contrary, in most HEV designs, the ICE operates closer to its range of highest efficiency more frequently. The power curve of electric motors is better suited to variable speeds and can provide substantially greater torque at low speeds compared with internal-combustion engines. The greater fuel economy of HEVs has implication for reduced petroleum consumption and vehicle air pollution emissions worldwide[247]\nMany hybrids use the Atkinson cycle, which gives greater efficiency, but less power for the size of engine.\nNoise\n[edit]\nReduced noise emissions resulting from substantial use of the electric motor at idling and low speeds,",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5435218811035156,
+      "rank": 2
+    },
+    {
+      "id": "805be656ee65fde993abb6752bba9fd6191d5e33bc757b67679def6828f0b524",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 49666,
+      "end": 51292,
+      "text": "been made to allow cars to follow each other at much closer distances, by helping to prevent lower downforce in the following car due to \"dirty air\".[91]\nIn 2014, the engines were changed from a 2.4-litre naturally aspirated V8 to turbocharged 1.6-litre V6 power units.[272] These run on unleaded fuel closely resembling publicly available petrol, get a significant amount of their power from electric motors, and include energy recovery technology.[273] The 2006 generation of engines spun up to 20,000 rpm and produced over 580 kW (780 bhp). Following the engine specification freeze, this was reduced to 19,000 rpm with limited development allowed in 2007 and 18,000 rpm in 2009.[274][275]\nA wide variety of technologies, including active suspension, are banned under the current regulations.[276] Despite this, the current generation of cars can reach speeds in excess of 350 km/h (220 mph) at some circuits.[277] The highest straight line speed recorded during a Grand Prix was 372.6 km/h (231.5 mph), set by Juan Pablo Montoya during the 2005 Italian Grand Prix.[278] During qualifying for the 2016 European Grand Prix, Valtteri Bottas set a record top speed of 378 km/h (234.9 mph).[279]\nAs of 2019[update], each team may have no more than two cars available for use at any time.[280] Each driver is limited to four engines during a championship season.[281][282] They are also allowed one new gearbox for every six consecutive races and three power units per season, beyond which they incur grid penalties.[283][284] Following feedback regarding driver energy management challenges during the opening phase of the 2026",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5416962504386902,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "9b90786682081f4673ef526f0f246a10b30831376c7c5594b609aa5479984873",
+  "seconds": 0.05968110007233918
+}

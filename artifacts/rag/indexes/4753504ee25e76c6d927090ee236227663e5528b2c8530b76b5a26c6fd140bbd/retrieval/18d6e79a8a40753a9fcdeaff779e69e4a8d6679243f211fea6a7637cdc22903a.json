@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual é o principal símbolo do St. Patrick's Day?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "34fea655b672bfd918f1f190adb2ed96ee563d39c83e6a0a152231b8760ab410",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42824,
+      "end": 44389,
+      "text": "percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green, and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of 1891.[154]\nCoubertin's Olympic ideals are expressed in the Olympic creed:\nThe most important thing in the Olympic Games is not to win but to take part, just as the most important thing in life is not the triumph but the struggle. The essential thing is not to have conquered but to have fought well.[151]\nMonths before each Games, the Olympic flame is lit at",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4804130792617798,
+      "rank": 1
+    },
+    {
+      "id": "0acd051e3fd854e0c49f9734ab1a4515570fbe100e6a72bb92b5cd4e51bdba34",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 86555,
+      "end": 88303,
+      "text": "begins on the night before Ash Wednesday, when an effigy of winter (usually named Morė) is burnt. A major element symbolizes the defeat of winter in the Northern Hemisphere. It is a staged battle between Lašininis (\"porky\") personifying winter and Kanapinis (\"hempen man\") personifying spring. Devils, witches, goats, the grim reaper, and other joyful and frightening characters appear in costumes during the celebrations.[227]\nEating pancakes is an important part of the celebration. Eating pancakes during Užgavėnės is a traditional practice symbolizing the sun's return and the anticipation of a bountiful harvest, aligning with the festival's theme of bidding farewell to winter and welcoming spring.[227]\nLuxembourg\n[edit]\nIn Luxembourg, the pre-Lenten holiday season is known as Fuesend. Throughout the Grand-Duchy, parades and parties are held.[228]\nPétange is the home of the Grand-Duchy's largest pre-Lenten Karneval celebration. Annually hosting a cavalcade with roughly 1,200 participants and thousand of celebrants, the official name is Karneval Gemeng Péiteng or \"Kagepe\" (the initials in Luxembourgish are pronounced \"Ka\", \"Ge\" and \"Pe\").[citation needed]\nThe town of Remich holds a three-day-long celebration, notable for two special events in addition to its parades. The first is the Stréimännchen, which is the burning of a male effigy from the Remich Bridge that crosses the Moselle River separating the Grand Duchy from Germany. The Stréimännchen symbolizes the burning away of winter. The other special event at the Remich Fuesend celebrations is the Buergbrennen or bonfire that closes the celebration.[229]\nLike Remich, the town of Esch-sur-Alzette holds a three-day celebration. Other major Fuesend parades in Luxembourg are",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46185946464538574,
+      "rank": 2
+    },
+    {
+      "id": "af2f9625095f16216caf201647405a314f12bc4d26e512064e282e37ff501fb7",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 44216,
+      "end": 45724,
+      "text": "in life is not the triumph but the struggle. The essential thing is not to have conquered but to have fought well.[151]\nMonths before each Games, the Olympic flame is lit at the Temple of Hera in Olympia in a ceremony that reflects ancient Greek rituals. A female performer, acting as a priestess joined by ten female performers as Vestal Virgins, ignites a torch by placing it inside a parabolic mirror which focuses the sun's rays; she then lights the torch of the first relay bearer (who also is a Greek athlete), thus initiating the Olympic torch relay that will carry the flame to the host city's Olympic stadium, where it plays an important role in the opening ceremony.[155] Though the flame has been an Olympic symbol since 1928, the torch relay was only introduced at the 1936 Summer Games to promote the Third Reich.[151][156]\nThe Olympic mascot, an animal, a human or an anthropomorphic figure representing the cultural heritage of the host country, was introduced in 1968. It has played an important part of the identity and promotion of the Games since the 1980 Summer Olympics, when the Soviet bear cub Misha reached international stardom. The mascot of the Summer Olympics in London was named Wenlock after the town of Much Wenlock in Shropshire. Much Wenlock still hosts the Wenlock Olympian Games, which were an inspiration to Pierre de Coubertin for the Olympic Games.[157] The mascot for the Paris 2024 Olympic Games is an anthropomorphic Phrygian cap based on the one Marianne wore at the",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.454693078994751,
+      "rank": 3
+    },
+    {
+      "id": "0a73203858819ddb93467149d988ecd1a96a2a586fb23ae0acda9ac2a7309ca5",
+      "document": "87c0a5cbb039bea3bf10bfc62f92dd69fd9d80a132073fc023810448dc84d852",
+      "section": 0,
+      "start": 30051,
+      "end": 31780,
+      "text": "chase down and retrieve animals,[187] and birds of prey to catch birds and mammals,[188] while tethered cormorants have been used to catch fish.[189] Poison dart frogs have been used to poison the tips of blowpipe darts.[190][191] A wide variety of animals are kept as pets, from invertebrates such as tarantulas, octopuses, and praying mantises,[192] reptiles such as snakes and chameleons,[193] and birds including canaries, parakeets, and parrots[194] all finding a place. However, the most kept pet species are mammals, namely dogs, cats, and rabbits.[195][196][197] There is a tension between the role of animals as companions to humans, and their existence as individuals with rights of their own.[198]\nA wide variety of terrestrial and aquatic animals are hunted for sport.[199]\nSymbolic uses\nThe signs of the Western and Chinese zodiacs are based on animals.[200][201] In China and Japan, the butterfly has been seen as the personification of a person's soul,[202] and in classical representation the butterfly is also the symbol of the soul.[203][204]\nAnimals have been the subjects of art from the earliest times, both historical, as in ancient Egypt, and prehistoric, as in the cave paintings at Lascaux. Major animal paintings include Albrecht Dürer's 1515 The Rhinoceros, and George Stubbs's c. 1762 horse portrait Whistlejacket.[205] Insects, birds and mammals play roles in literature and film,[206] such as in giant bug movies.[207][208][209]\nAnimals including insects[202] and mammals[210] feature in mythology and religion. The scarab beetle was sacred in ancient Egypt,[211] and the cow is sacred in Hinduism.[212] Among other mammals, deer,[210] horses,[213] lions,[214] bats,[215] bears,[216] and wolves[217]",
+      "title": "Animal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-wiki",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Animal",
+          "title": "Animal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Animal",
+          "retrieved_at": "2026-11-21T11:47:57.186230+00:00",
+          "raw_sha256": "7de6ccf6dd0a527d494bc8ecbf27f24f66e6a32b7205d205fa5e72a8fb66778d"
+        }
+      ],
+      "score": 0.4486846923828125,
+      "rank": 4
+    },
+    {
+      "id": "8b4d08d84c84ed3b6abdd90127709c88ebe74fb7d29a233db48caf9c4918f7ed",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 41342,
+      "end": 43023,
+      "text": "broad base of television viewers.[125]: 17 Due to the substantial fees paid by NBC for rights to the Olympics, the IOC has allowed the network to influence the event scheduling to maximise U.S. television ratings when possible.[122]: 230 [139][140][141] Notable examples of maximising U.S. television viewership include scheduling the finals of the swimming events only during the mornings of the host cities Beijing (during the 2008 Summer Olympics) and Tokyo (during the 2020 Summer Olympics), which coincide with the evening prime time broadcast slots of the United States.[142][143][144][145][146]\nOlympic marketing\nThe funds from licensing programs support everything that goes into the Games, alongside other revenue streams from ticket sales and broadcasting rights, which represent more than 60 percent.[147][148]\nThe sale of the Olympic brand has been controversial. The argument is that the Games have become indistinguishable from any other commercialised sporting spectacle.[125]: 194 [149] Another criticism is that the Games are funded by host cities and national governments; the IOC incurs none of the cost, yet controls all the rights and profits from the Olympic symbols. The IOC also takes a percentage of all sponsorship and broadcast income.[125]: 194 Host cities continue to compete ardently for the right to host the Games, even though there is no certainty that they will earn back their investments.[125]: 194–195 Research has shown that trade is around 30 percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.4434314966201782,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "bbe0e176bdf82064a1ba80368617fb1c3b9b2543a6cb225b0d23d64ec76ca8c4",
+  "seconds": 0.0144960000179708
+}

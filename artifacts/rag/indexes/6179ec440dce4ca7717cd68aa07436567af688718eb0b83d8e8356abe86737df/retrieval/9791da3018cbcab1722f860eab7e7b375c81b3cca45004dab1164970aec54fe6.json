@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "No setor dos combustíveis automóveis, o que significa a sigla GPL?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "5b55f57bd71faebdcccef62a5e80b0012a9eeb6af1155a6add3f965bd8f6f1b5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 3127,
+      "end": 6453,
+      "text": "cumulative global sales of more than 1.35 million hybrids as of June 2014[update];[14][15][16] As of September 2022[update], worldwide hybrid sales are led by the Toyota Prius liftback, with cumulative sales of 5 million units.[1] The Prius nameplate had sold more than 6 million hybrids up to January 2017.[17] Global Lexus hybrid sales achieved the 1 million unit milestone in March 2016.[18] As of January 2017[update], the conventional Prius is the all-time best-selling hybrid car in both Japan and the U.S., with sales of over 1.8 million in Japan and 1.75 million in the U.S.[17][9]\nClassification\n[edit]\nTypes of powertrain\n[edit]\nHybrid electric vehicles can be classified according to the way in which power is supplied to the drivetrain:\n- In parallel hybrids, the ICE and the electric motor are both connected to the mechanical transmission and can simultaneously transmit power to drive the wheels, usually through a conventional transmission. Honda's Integrated Motor Assist (IMA) system as found in the Insight, Civic, Accord, as well as the GM Belted Alternator/Starter (BAS Hybrid) system found in the Chevrolet Malibu hybrids are examples of production parallel hybrids.[19] The internal combustion engine of many parallel hybrids can also act as a generator for supplemental recharging. As of 2013[update], commercialized parallel hybrids use a full size combustion engine with a single, small (<20 kW) electric motor and small battery pack as the electric motor is designed to supplement the main engine, not to be the sole source of motive power from launch. But after 2015 parallel hybrids with over 50 kW are available, enabling electric driving at moderate acceleration. Parallel hybrids are more efficient than comparable non-hybrid vehicles especially during urban stop-and-go conditions where the electric motor is permitted to contribute,[19] and during highway operation.\n- In series hybrids, only the electric motor drives the drivetrain, and a smaller ICE (also called range extender) works as a generator to power the electric motor or to recharge the batteries. They also usually have a larger battery pack than parallel hybrids, making them more expensive. Once the batteries are low, the small combustion engine can generate power at its optimum settings at all times, making them more efficient in extensive city driving.[19]\n- Power-split hybrids have the benefits of a combination of series and parallel characteristics. As a result, they are more efficient overall, because series hybrids tend to be more efficient at lower speeds and parallel tend to be more efficient at high speeds; however, the cost of power-split hybrid is higher than a pure parallel.[19] Examples of power-split (referred to by some as \"series-parallel\") hybrid powertrains include 2007 models of Ford, General Motors, Lexus, Nissan, and Toyota.[19][20]\nIn each of the hybrids above it is common to use regenerative braking to recharge the batteries.\nType of hybridization\n[edit]\n- Full hybrid, sometimes also called a strong hybrid, is a vehicle that can run entirely on its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4775608777999878,
+      "rank": 1
+    },
+    {
+      "id": "a656ef257ed19334361f27431e8ef857be4dbe5e0251521b464f2d09e2886cc5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 0,
+      "end": 3339,
+      "text": "Hybrid electric vehicle\nA hybrid electric vehicle (HEV) is a type of hybrid vehicle that couples a conventional internal combustion engine (ICE) with one or more electric engines into a combined propulsion system. The presence of the electric powertrain, which has inherently better energy conversion efficiency, is intended to achieve either better fuel economy or better acceleration performance than a conventional vehicle. There is a variety of HEV types and the degree to which each functions as an electric vehicle (EV) also varies. The most common form of HEV is hybrid electric passenger cars, although hybrid electric trucks (pickups, tow trucks[2] and tractors), buses, motorboats,[3] and aircraft also exist.\nModern HEVs use energy recovery technologies such as motor–generator units and regenerative braking to recycle the vehicle's kinetic energy to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to drive the car directly, it can be geared to run at maximum efficiency, further improving fuel economy.\nFerdinand Porsche developed the Lohner–Porsche in 1901.[3] But hybrid electric vehicles did not become widely available until the release of the Toyota Prius in Japan in 1997, followed by the Honda Insight in 1999.[5] Initially, hybrid seemed unnecessary due to the low cost of petrol. Worldwide increases in the price of petroleum caused many automakers to release hybrids in the late 2000s; they are now perceived as a core segment of the automotive market of the future.[6][7][better source needed]\nAs of April 2020[update], over 17 million hybrid electric vehicles have been sold worldwide since their inception in 1997.[8][9] Japan has the world's largest hybrid electric vehicle fleet with 7.5 million hybrids registered as of March 2018[update].[10] Japan also has the world's highest hybrid market penetration with hybrids representing 19.0% of all passenger cars on the road as of March 2018[update], both figures excluding kei cars.[10][11] As of December 2020[update], the U.S. ranked second with cumulative sales of 5.8 million units since 1999,[12] and, as of July 2020[update], Europe listed third with 3.0 million cars delivered since 2000.[13]\nGlobal sales are led by the Toyota Motor Corporation with more than 15 million Lexus and Toyota hybrids sold as of January 2020[update],[8] followed by Honda Motor Co., Ltd. with cumulative global sales of more than 1.35 million hybrids as of June 2014[update];[14][15][16] As of September 2022[update], worldwide hybrid sales are led by the Toyota Prius liftback, with cumulative sales of 5",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.47230374813079834,
+      "rank": 2
+    },
+    {
+      "id": "7aa5e25345f3700d1586bcfecba2018bed790371f4f256499425b363a2fe8ca5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 9311,
+      "end": 12616,
+      "text": "conventional petrol-electric hybrids, and also eliminate the \"range anxiety\" associated with all-electric vehicles, because the combustion engine works as a backup when the batteries are depleted.[21][23][24]\nFlex-fuel hybrid\n[edit]\nIn December 2018, Toyota do Brasil announced the development of the world's first commercial hybrid electric car with flex-fuel engine capable of running with electricity and ethanol fuel or petrol. The flexible fuel hybrid technology was developed in partnership with several Brazilian federal universities, and a prototype was tested for six months using a Toyota Prius as development mule.[25] Toyota announced plans to start series production of a flex hybrid electric car for the Brazilian market in the second half of 2019.[25][26]\nThe twelfth generation of the Corolla line-up was launched in Brazil in September 2019, which included an Altis trim with the first version of a flex-fuel hybrid powered by a 1.8-litre Atkinson engine.[27] By February 2020, sales of the Corolla Altis flex-fuel hybrid represented almost 25% of all Corolla sales in the country.[28]\nEnergy Management Systems\n[edit]\nTo take advantage of the emission reduction potential of hybrid electric vehicles (HEVs), appropriate design of their energy management systems (EMSs) to control the power flow between the engine and the battery is essential.[29]\nIn a conventional (non-hybrid) vehicle, there is no need for an energy management strategy: the driver decides the instant power delivery using the brake and accelerator pedals and, in manual transmission vehicles, decides which gear is engaged at any time. In a hybrid vehicle, on the other hand, there is an additional decision that must be taken due to its ability to recover energy during braking or driving downhill: how much power is delivered by each of the energy sources on board the vehicle. The recovered energy can be stored in the battery and deployed at a later time to assist the prime mover to provide tractive power. This is why all hybrid vehicles include an energy management controller, interposed between the driver and the component controllers. As mentioned, the aim of the energy management system is to determine the optimal power split between the on-board energy sources. The decision regarding what to consider optimal depends on the specific application: in most cases, the strategies tend to minimize the fuel consumption, but optimization objectives could also include the minimization of pollutant emissions, maximization of battery life or—in general—a compromise among all the above goals.[30]\nHistory\n[edit]\nEarly days\n[edit]\nWilliam H. Patton filed a patent application for a petrol-electric hybrid rail-car propulsion system in early 1889, and for a similar hybrid boat propulsion system in mid-1889.[31][32] He went on to test and market the Patton Motor Car, a gas-electric hybrid system used to drive tram cars and small locomotives. A petrol engine drove a generator that served to charge a lead acid battery in parallel with the traction motors. A conventional series-parallel controller was used for the traction motors. A prototype was built in 1889, an experimental tram car was run in Pullman, Illinois, in 1891, and a production locomotive was sold to a street railway company in Cedar Falls,",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.47125983238220215,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "5eae1c892a147411f5ecd2ba2628fe591e264d7779c983b36b4d28c0a42392d0",
+  "seconds": 0.08071360003668815
+}

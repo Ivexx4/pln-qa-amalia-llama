@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "O que é NLP em jogos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "754559118f01dca852f571a1f84e8d1a2c944fe51c4cc82dbc359537532492e6",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 19672,
+      "end": 22788,
+      "text": "equal number of goals then the game is a draw. Each team is led by a captain who has only one official responsibility as mandated by the Laws of the Game: to represent their team in the coin toss before kick-off or penalty kicks.[4]\nThe primary law is that players other than goalkeepers may not deliberately handle the ball with their hands or arms during play, though they must use both their hands during a throw-in restart. Although players usually use their feet to move the ball around, they may use any part of their body (notably, \"heading\" with the forehead)[105] other than their hands or arms.[106] Within normal play, all players are free to play the ball in any direction and move throughout the pitch, though players may not pass to teammates who are in an offside position.[107]\nDuring gameplay, players attempt to create goal-scoring opportunities through individual control of the ball, such as by dribbling, passing the ball to a teammate, and by taking shots at the goal, which is guarded by the opposing goalkeeper. Opposing players may try to regain control of the ball by intercepting a pass or through tackling the opponent in possession of the ball; however, physical contact between opponents is restricted. Football is generally a free-flowing game, with play stopping only when the ball has left the field of play or when play is stopped by the referee for an infringement of the rules. After a stoppage, play recommences with a specified restart.[108]\nAt a professional level, most matches produce only a few goals. For example, the 2022–23 season of the English Premier League produced an average of 2.85 goals per match.[109] The Laws of the Game do not specify any player positions other than goalkeeper,[110] but a number of specialised roles have evolved.[111] Broadly, these include three main categories: strikers, or forwards, whose main task is to score goals; defenders, who specialise in preventing their opponents from scoring; and midfielders, who dispossess the opposition and keep possession of the ball to pass it to the forwards on their team. Players in these positions are referred to as outfield players, to distinguish them from the goalkeeper.[112]\nThese positions are further subdivided according to the area of the field in which the player spends the most time. For example, there are central defenders and left and right midfielders. The ten outfield players may be arranged in any combination. The number of players in each position determines the style of the team's play; more forwards and fewer defenders creates a more aggressive and offensive-minded game, while the reverse creates a slower, more defensive style of play. While players typically spend most of the game in a specific position, there are few restrictions on player movement, and players can switch positions at any time.[113] The layout of a team's players is known as a formation. Defining the team's formation and tactics is usually the prerogative of the team's manager.[114]\nLaws\nThere are seventeen laws in the official Laws of the Game, each containing a collection of stipulations and",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5053595304489136,
+      "rank": 1
+    },
+    {
+      "id": "c3cf040140758bc467785cc7e94be00aec98b1f760a3889d5f17539a7c9524b0",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 11762,
+      "end": 14987,
+      "text": "with top-down dungeon crawls like The Dungeon (1975) and The Game of Dungeons (1975), more commonly referred to today by their filenames, pedit5 and dnd, PLATO RPGs soon transitioned to a first-person perspective with games like Moria (1975), Oubliette (1977), and Avatar (1979), which often allowed multiple players to join forces to battle monsters and complete quests together. Like Adventure, these games ultimately inspired some of the earliest personal computer games.\nThe first arcade video games and home consoles\nThe modern video game industry grew out of the concurrent development of the first arcade video game and the first home video game console in the early 1970s in the United States.\nThe arcade video game industry grew out of the pre-existing arcade game industry, which was previously dominated by electro-mechanical games (EM games). Following the arrival of Sega's EM game Periscope (1966), the arcade industry was experiencing a \"technological renaissance\" driven by \"audio-visual\" EM novelty games, establishing the arcades as a healthy environment for the introduction of commercial video games in the early 1970s.[22] In the late 1960s, a college student Nolan Bushnell had a part-time job at an arcade where he became familiar with EM games, watching customers play and helping to maintain the machinery while learning how it worked and developing his understanding of how the game business operates.[23]\nIn 1966, while working at Sanders Associates, Ralph Baer came up with an idea for an entertainment device that could be hooked up to a television monitor. Presenting this to his superiors at Sanders and getting their approval, he, along with William Harrison and William Rusch, refined Baer's concept into the \"Brown Box\" prototype of a home video game console that could play a simple table tennis game. The three patented the technology, and Sanders, not in the commercialization business, sold licenses to the patents to Magnavox to commercialize. With Baer's help, Magnavox developed the Magnavox Odyssey, the first commercial home console, in 1972.\nConcurrently, Nolan Bushnell and Ted Dabney had the idea of making a coin-operated system to run Spacewar! By 1971, the two had developed Computer Space with Nutting Associates, the first arcade video game.[24] Bushnell and Dabney struck out on their own and formed Atari. Bushnell, inspired by the table tennis game on the Odyssey, hired Allan Alcorn to develop an arcade version of the game, this time using discrete transistor–transistor logic (TTL) electronic circuitry. Atari's Pong was released in late 1972 and is considered the first successful arcade video game. It ignited the growth of the arcade game industry in the United States from both established coin-operated game manufacturers like Williams, Chicago Coin, and the Midway subsidiary of Bally Manufacturing, and new startups such as Ramtek and Allied Leisure. Many of these were Pong clones using ball-and-paddle controls, and led to saturation of the market in 1974, forcing arcade game makers to try to innovate new games in 1975. Many of the newer companies created in the wake of Pong failed to innovate on their own and shut down, and by the end of 1975, the arcade",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.481036901473999,
+      "rank": 2
+    },
+    {
+      "id": "ac861a4fe106d429c0e9ccb92f0f7fc243289e50d81868a94b90a8fa018f3920",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 2577,
+      "end": 5922,
+      "text": "These players implement the coach's game plan by managing the execution of offensive and defensive plays (player positioning). Informally, players may play three-on-three, two-on-two, and one-on-one.\nInvented in 1891 by Canadian-American gym teacher James Naismith in Springfield, Massachusetts, in the United States, basketball has evolved to become one of the world's most popular and widely viewed sports.[11][12] The National Basketball Association (NBA) is the most significant professional basketball league in the world in terms of popularity, salaries, talent, and level of competition[13][14] (drawing most of its talent from American college basketball). Outside North America, the top clubs from national leagues qualify to continental championships such as the EuroLeague and the Basketball Champions League Americas. The FIBA Basketball World Cup and Men's Olympic Basketball Tournament are the major international events of the sport and attract top national teams from around the world. Each continent hosts regional competitions for national teams, like EuroBasket and FIBA AmeriCup.\nThe FIBA Women's Basketball World Cup and women's Olympic basketball tournament feature top national teams from continental championships. The main North American league is the WNBA (NCAA Women's Division I Basketball Championship is also popular), whereas the strongest European clubs participate in the EuroLeague Women.\nHistory\nEarly history\nA game similar to basketball is mentioned in a 1591 book published in Frankfurt am Main that reports on the lifestyles and customs of coastal North American residents, Wahrhafftige Abconterfaytung der Wilden (German; translates as Truthful Depictions of the Savages):[15] \"Among other things, a game of skill is described in which balls must be thrown against a target woven from twigs, mounted high on a pole. There's a small reward for the player if the target is being hit.\"[16]\nCreation\nIn December 1891, James Naismith, a Canadian-American professor of physical education and instructor at the International Young Men's Christian Association Training School (now Springfield College) in Springfield, Massachusetts,[17] was trying to keep his gym class active on a rainy day.[18] He sought a vigorous indoor game to keep his students occupied and at proper levels of fitness during the long New England winters. After rejecting other ideas as either too rough or poorly suited to walled-in gymnasiums, he invented a new game in which players would pass a ball to teammates and try to score points by tossing the ball into a basket mounted on a wall.\nNaismith wrote the basic rules and nailed a peach basket onto an elevated track. Naismith initially set up the peach basket with its bottom intact, which meant that the ball had to be retrieved manually after each \"basket\" or point scored. This quickly proved tedious, so Naismith removed the bottom of the basket to allow the balls to be poked out with a long dowel after each scored basket.[19]\nShortly after, Senda Berenson, instructor of physical culture at the nearby Smith College, went to Naismith to learn more about the game.[20] Fascinated by the new sport and the values it could teach, she started to organize games with her pupils, following adjusted rules.[21] The first official women's interinstitutional game was played barely 11",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.4795963764190674,
+      "rank": 3
+    },
+    {
+      "id": "5cbd5282ac8892931ed952ba4cb7dde0b2e46c147cc957f175a007cb4ca0752e",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 41858,
+      "end": 44857,
+      "text": "it returns the ball into the opponent's court much faster than a standard volley.\nFrom a poor defensive position on the baseline, the lob can be used as either an offensive or defensive weapon, hitting the ball high and deep into the opponent's court to either enable the lobber to get into better defensive position or to win the point outright by hitting it over the opponent's head. If the lob is not hit deeply enough into the other court, however, an opponent near the net may then hit an overhead smash, a hard, serve-like shot, to try to end the point.\nA difficult shot in tennis is the return of an attempted lob over the backhand side of a player. When the contact point is higher than the reach of a two-handed backhand, most players will try to execute a high slice (under the ball or sideways). Fewer players attempt the backhand sky-hook or smash. Rarely, a player will go for a high topspin backhand, while themselves in the air. A successful execution of any of these alternatives requires balance and timing, with less margin of error than the lower contact point backhands, since this shot is a break in the regular pattern of play.\nIf their opponent is deep in their court, a player may suddenly employ an unexpected drop shot, by softly tapping the ball just over the net so that the opponent is unable to run in fast enough to retrieve it. Advanced players will often apply back spin to a drop shot, causing the ball to \"skid\" upon landing and bounce sideways, with less forward momentum toward their opponent, or even backwards towards the net, thus making it even more difficult to return.\nA slice is when the opponent hits the ball from underneath and applies backspin to the ball. This shot can be used as offensive or defensive weapon and is very flexible. This shot is most commonly used on the backhand side however there are also forehand slices which are more scarcely used. Tennis players use this shot to disrupt the opponent's rhythm and add variety to their shot sequences.\nTournaments\nTournaments are often organized by gender and number of players. Common tournament configurations include men's singles, women's singles, and doubles, where two players play on each side of the net. Tournaments may be organized for specific age groups, with upper age limits for youth and lower age limits for senior players. Example of this include the Orange Bowl and Les Petits As junior tournaments. There are also tournaments for players with disabilities, such as wheelchair tennis and deaf tennis.[95] In the four Grand Slam tournaments, the singles draws are limited to 128 players for each gender.\nMost large tournaments seed players, but players may also be matched by their skill level. According to how well a person does in sanctioned play, a player is given a rating that is adjusted periodically to maintain competitive matches. For example, the United States Tennis Association administers the National Tennis Rating Program (NTRP), which rates players between 1.0",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4767821431159973,
+      "rank": 4
+    },
+    {
+      "id": "2d6f56d1a8477097c2b068953d703e0692e8a2cca4df2c794324438400c5959a",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 22396,
+      "end": 25606,
+      "text": "game in a specific position, there are few restrictions on player movement, and players can switch positions at any time.[113] The layout of a team's players is known as a formation. Defining the team's formation and tactics is usually the prerogative of the team's manager.[114]\nLaws\nThere are seventeen laws in the official Laws of the Game, each containing a collection of stipulations and guidelines. The same laws are designed to apply to all levels of football for both sexes, although certain modifications for groups such as juniors, seniors and people with physical disabilities are permitted.[c] The laws are often framed in broad terms, which allow flexibility in their application depending on the nature of the game. The Laws of the Game are published by FIFA, but are maintained by the IFAB.[115] In addition to the seventeen laws, numerous IFAB decisions and other directives contribute to the regulation of association football.[116][117] Within the United States, Major League Soccer used a distinct ruleset during the 1990s,[118] and the NFHS and NCAA still use rulesets that are comparable to, but different from, the IFAB Laws.[119]\nPlayers, equipment, and officials\nEach team consists of a maximum of eleven players (excluding substitutes), one of whom must be the goalkeeper. Competition rules may state a minimum number of players required to constitute a team, which is usually seven. Goalkeepers are the only players allowed to play the ball with their hands or arms, provided they do so within the penalty area in front of their own goal. Though there are a variety of positions in which the outfield (non-goalkeeper) players are strategically placed by a coach, these positions are not defined or required by the Laws.[110]\nThe basic equipment or kit players are required to wear includes a shirt, shorts,[d] socks, footwear and adequate shin guards. Wearing an athletic supporter with protective cup is recommended for male players by medical experts and professionals.[120][121] Headgear is not a required piece of equipment, but players may choose to wear it to protect themselves from head injury.[122] Players are forbidden to wear or use anything that is dangerous to themselves or another player, such as jewellery or watches. The goalkeeper must wear clothing that is easily distinguishable from that worn by the other players and the match officials.[123]\nA number of players may be replaced by substitutes during the course of the game. The maximum number of substitutions permitted in most competitive international and domestic league games is five in 90 minutes,[124] with each team being allowed one more if the game should go into extra-time; the permitted number may vary in other competitions or in friendly matches. Common reasons for a substitution include injury, tiredness, ineffectiveness, a tactical switch, or timewasting at the end of a finely poised game. In standard adult matches, a player who has been substituted may not take further part in a match.[125] IFAB recommends \"that a match should not continue if there are fewer than seven players in either team\". Any decision regarding points awarded for abandoned games is left to the individual football",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4753883481025696,
+      "rank": 5
+    },
+    {
+      "id": "7135988aa2f55474b0319ab3da15a0a0734b7eefa90c28be865e0a5cf917b63c",
+      "document": "7e60e4c299af6e6b075f04a81f91c78c24d3f4d639c4680c8d722afdfa6f1e64",
+      "section": 0,
+      "start": 57212,
+      "end": 60645,
+      "text": "widely as an extracurricular, intramural or amateur sport in schools and colleges. Notable institutions of recreational basketball include:\n- Basketball schools and academies, where students are trained in developing basketball fundamentals, undergo fitness and endurance exercises and learn various basketball skills. Basketball students learn proper ways of passing, ball handling, dribbling, shooting from various distances, rebounding, offensive moves, defense, layups, screens, basketball rules and basketball ethics. Also popular are the basketball camps organized for various occasions, often to get prepared for basketball events, and basketball clinics for improving skills.\n- College and university basketball played in educational institutions of higher learning. This includes National Collegiate Athletic Association (NCAA) intercollegiate basketball.\nDisabled basketball\n- Deaf basketball: One of several deaf sports, deaf basketball relies on signing for communication. The purpose of many deaf sporting events is to serve as a catalyst for the socialization of a low-incidence and geographically dispersed population.[89]\n- Wheelchair basketball: A sport based on basketball but designed for disabled people in wheelchairs. It is considered one of the major disabled sports and is an Olympic event.\nOther forms\n- Biddy basketball played by minors, sometimes in formal tournaments, around the globe.\n- Midnight basketball, an initiative to curb inner-city crime in the United States and elsewhere by engaging youth in urban areas with sports as an alternative to drugs and crime.\n- Rezball, short for reservation ball, is the avid Native American following of basketball, particularly a style of play particular to Native American teams of some areas.\nFantasy basketball\nFantasy basketball was popularized during the 1990s by ESPN Fantasy Sports, NBA.com, and Yahoo! Fantasy Sports. On the model of fantasy baseball and football, players create fictional teams, select professional basketball players to \"play\" on these teams through a mock draft or trades, then calculate points based on the players' real-world performance.\nBasics of fantasy basketball\n- League Setup:\n- Players can join public leagues or create private leagues with friends.\n- Popular platforms include ESPN, Yahoo Sports, Sleeper, and Fantrax.\n- Draft:\n- A draft (snake or auction) is held at the beginning of the season.\n- Participants select NBA players to form their teams.\n- Scoring Formats:\n- Points League: Players earn points based on specific stats (e.g., 2 points per rebound, 1.5 points per assist).\n- Categories League: Teams compete in specific categories (e.g., best in assists, steals).\n- Rotisserie (Roto): Teams rank in each category, and rankings are combined to determine the overall score.\n- Roster Management:\n- Teams set lineups daily or weekly, determining which players' stats will count.\n- Players can trade players, pick up free agents, or drop underperforming players.\n- Playoffs:\n- At the end of the regular NBA season, fantasy leagues often have playoffs to determine the champion.\nSee also\n- Basketball moves\n- Basketball National League\n- Continental Basketball Association\n- Glossary of basketball terms\n- Index of basketball-related articles\n- List of basketball films\n- List of basketball leagues\n- Timeline of women's basketball\n- ULEB, Union des Ligues Européennes de Basket, in English Union of European Leagues",
+      "title": "Basketball",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "basket-wiki",
+          "themes": [
+            "Basquetebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Basketball",
+          "title": "Basketball",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Basketball",
+          "retrieved_at": "2026-11-21T11:48:01.671820+00:00",
+          "raw_sha256": "3806c9e6313457eaf93d9351c94d3a902233a182f28ca1ab1cb01ba2378a46b0"
+        }
+      ],
+      "score": 0.47438478469848633,
+      "rank": 6
+    },
+    {
+      "id": "12189fb8873a65780742002dafdcb7606d5145314901b2f72ad58cb4017d5abe",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 46049,
+      "end": 49246,
+      "text": "Nintendo's control of Famicom games led to a bootleg market of unauthorized games from Asian countries. When the NES launched, Nintendo took the lessons it learned from its own bootleg problems with the Famicom, and from the oversaturation of the U.S. market that led to the 1983 crash, and created the 10NES lockout system for NES games that required a special chip to be present in cartridges to be usable on NES systems. The 10NES helped to curb, though did not eliminate, the bootleg market for NES games. Nintendo of America also created the \"Nintendo Seal of Approval\" to mark games officially licensed by Nintendo and dissuade consumers from purchasing unlicensed third-party games, a symptom of the 1983 crash.[101][74] Within the United States, Nintendo of America set up a special telephone help line to provide players with help with more difficult games and launched Nintendo Power magazine to provide tips and tricks as well as news on upcoming Nintendo games.[102]\nSega's SG-1000 did not fare as well against the Famicom in Japan, but the company continued to refine it, releasing Sega Mark III (also known as the Master System) in 1985. Whereas Nintendo had more success in Japan and the United States, Sega's Mark III sold well in Europe, Oceania, and Brazil.[103][104][105]\nNumerous fundamental video game franchises got their start during the Famicom/NES and Mark III/Master System period, mostly out of Japanese development companies. While Mario had already appeared in Donkey Kong and the Game & Watch and arcade game Mario Bros., Super Mario Bros., debuting in 1985, established Mario as Nintendo's mascot as well as the first of the Super Mario franchise.[28] Sega also introduced its first mascot characters, the Opa-Opa ship from Fantasy Zone in 1986 and later replaced by Alex Kidd via Alex Kidd in Miracle World in 1986, though neither gained the popular recognition that Mario had obtained.[106] Other key Nintendo franchises were born out of the games The Legend of Zelda and Metroid, both released in 1986. The formulative center of turn-based computer role-playing games were launched with Dragon Quest (1986) from Chunsoft and Enix, Final Fantasy (1987) from Square, and Phantasy Star (1987) from Sega. Capcom's Mega Man (1987), and Konami's Castlevania (1986) and Metal Gear (1987) also have ongoing franchises, with Metal Gear also considered to be the first mainstream stealth game.[107]\nWith Nintendo's dominance, Japan became the epicenter of the video game market, as many of the former American manufacturers had exited the market by the end of the 1980s.[108] At the same time, software developers from the home computer side recognized the strength of the consoles, and companies like Epyx, Electronic Arts, and LucasArts began devoting their attention to developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4716927409172058,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c674e5152ec60e58a4c0193118ec05acf04afbf206dc19bc20cbbe22fb5fc85c",
+  "seconds": 0.007729500066488981
+}

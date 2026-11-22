@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Que peixe é tradicionalmente assado na brasa e comido no pão, especialmente durante as festas de verão e os Santos Populares?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e2b10e99eb9030d38f7ca23e62aa9a0a6fe465515f04ca571de327a50a98c3a9",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 35508,
+      "end": 38786,
+      "text": "\"Portugal's Past Can Be Seen In Its Cuisine\". 7 July 2017. Archived from the original on 5 November 2017.\n- ↑ \"Why Portuguese Influence Is the Next Food Trend in Europe | host\". host.fieramilano.it.\n- ↑ Verbete \"broa\" no dicionario Priberam (in Portuguese).\n- ↑ Vigo, Faro de (21 April 2014). \"Broa\". Faro de Vigo (in Spanish). Retrieved 13 July 2020.\n- ↑ \"Pão e Produtos de Panificação\". Produtos Tradicionais Portugueses.\n- ↑ \"20 pratos da culinária portuguesa de fazer crescer água na boca | momondo Explorador\". 6 December 2018.\n- ↑ \"Cociña Galega Tradicional\". O Concello de Lalín. 23 July 2020. Archived from the original on 29 January 2018. Retrieved 24 July 2020.\n- 1 2 Barroca, Mário Jorge (2017). No tempo de D. Afonso Henriques: reflexões sobre o primeiro século português. CITCEM - Centro de Investigação Transdisciplinar Cultura, Espaço e Memória. ISBN 978-989-8351-75-3 – via Sigarra.\n- ↑ Les origines de la mousse au chocolat\n- ↑ As 17 melhores sobremesas de Portugal\n- ↑ Rice in Portugal\n- ↑ Queijos portugueses. Infopédia [Online]. Porto: Porto Editora, 2003-2013.\n- ↑ (in Portuguese) PESSOA, M.F.; MENDES, B.; OLIVEIRA, J.S. CULTURAS MARINHAS EM PORTUGAL Archived 29 October 2008 at the Wayback Machine, \"O consumo médio anual em produtos do mar pela população portuguesa, estima-se em cerca de 58,5 kg/ por habitante sendo, por isso, o maior consumidor em produtos marinhos da Europa e um dos quatro países a nível mundial com uma dieta à base de produtos do mar.\"\n- ↑ \"Fish and seafood consumption per capita\". Our World in Data. Retrieved 22 May 2021.\n- ↑ Irreverence and Recreation of 'Bacalhau', the Portuguese Faithful Friend. Brill. 2015. pp. 13–26. doi:10.1163/9781848884496_003. ISBN 9781848884496.\n- ↑ \"Peixes Cozinha de Portugal Gastronomia Peixes Cozinha de Portugal Peixes Portal de Portugal © Top de Portugal\". www.topdeportugal.com.\n- ↑ \"Uma_Cozinha_Portuguesa_com_certeza_A_Cu.pdf\".\n- ↑ Figueiredo, Lucia. \"Produtos Tradicionais Portugueses\". Produtos Tradicionais Portugueses.\n- ↑ \"CM Penacova\". www.cm-penacova.pt.\n- ↑ \"Pratos Típicos do Centro de Portugal\".\n- ↑ Rosado, António (22 February 2020). \"Festival Gastronómico da Lampreia em Penacova no próximo fim de semana\".\n- ↑ Administrator. \"Mas afinal...o que é a Chanfana?\". www.bikeonelas.com.\n- ↑ \"Vila Nova de Poiares: Capital Universal da Chanfana\".\n- ↑ Silva, Nuno M. (30 March 2019). \"História e origem da Carne de Porco à Alentejana\". clubevinhosportugueses.pt. Retrieved 27 December 2020.\n- ↑ Soderstrom, Mary (2010). Making Waves: The Continuing Portuguese Adventure. Véhicule Press. p. 58. ISBN 9781550652925.\n- ↑ \"Bife a Casa (Portuguese House Steak)\". Kidbite Lunches. 16 October 2012.\n- ↑ \"Gloria's Restaurant Menu\". Gloria's Portuguese Restaurant.\n- ↑ \"Guia Enchidos Portugueses\". 14 September 2017.\n- ↑ Alheira de Barroso-Montalegre in the DOOR Data Base of the European Union.\n- ↑ Alheira de Vinhais in the DOOR Data Base of the European Union.\n- ↑ Santos, Nina (23 July 2017). \"A Guide to Portugal's Different Sausages\". Culture Trip.\n- ↑ \"Montalegre Special \"Chouriça\" (Fumeiro Barroso) - Portugal Nosso - Gastronomia, Vinhos & Artigos Diversos\".\n- ↑ Poelzl, Volker (15 October 2009). CultureShock! Portugal: A Survival Guide to Customs and Etiquette. ISBN 9789814435628.",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.029631255487269532,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "1e7117db1f9473b21a6774499b861700c3170b740d70e1a57d72c2dcb833fd26",
+  "seconds": 0.016750299953855574
+}

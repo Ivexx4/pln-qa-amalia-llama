@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8e3b28421027d8b1baae55696c11614cb1e49d1b47b1de8ef43a6088a29315aa",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47825,
+      "end": 48666,
+      "text": "Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues had a total wage cost in excess of €600 million.[192] These leagues also generated a combined €17.2 billion in revenue in the 2021–22 season from television contracts, matchday tickets, sponsorships, and other sources.[193] In the 2022–23 season, clubs in Europe's \"big five\" leagues had an aggregate wage cost of €13 billion, with each league spending more than €1.8 billion in wages. In contrast, the combined revenue of these leagues was €19.6 billion.[194]\nVariants and casual play\nVariants of association football have been codified for teams of reduced size, such as five-a-side football; for non-traditional playing environments,",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5901156663894653,
+      "rank": 1
+    },
+    {
+      "id": "ebbc998fbbe0bf463faf74e2d33e466f6fdb3887fb4c24abba7571c2f26a0197",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 2153,
+      "end": 3013,
+      "text": "a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5557683110237122,
+      "rank": 2
+    },
+    {
+      "id": "9dc1f675e4d15c482be9efcbbfc1614ee1cc449683ad2265631f199a7bcd1328",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47010,
+      "end": 47824,
+      "text": "system. At the end of a regular season played in a round-robin format, the clubs with the most points compete in play-offs to determine the league champion.[189]\nThe teams finishing at the top of a country's league may also be eligible to play in international club competitions in the following season. Most countries supplement the league system with one or more \"cup\" competitions organised on a knock-out basis. These include the domestic cup, which may be open to all eligible teams in a country's league system—both professional and amateur—and is organised by the national federation.[190]\nSome countries' top divisions feature highly-paid star players; in smaller countries, lower divisions, and many women's clubs, players may be part-timers with a second job, or amateurs. The top five European leagues –",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.547511637210846,
+      "rank": 3
+    },
+    {
+      "id": "b5ee4329f0f40b2761369b7870629ba48c3ca67bfe79c2ad0fd5e013be90923f",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 11929,
+      "end": 12749,
+      "text": "best players from Latin America and elsewhere.[49][51] Meanwhile, football has improved in Africa, Asia, and North America,[51] and nowadays, these regions are at least on equal grounds with South America in club football.[52] When it comes to national teams, countries in the Caribbean and Oceania regions (excluding Australia) have yet to make a mark in international football,[53][54] whilst Europeans and South Americans continue to dominate the men's FIFA World Cup, as no team from any other region has managed to even reach the final.[49][51]\nFootball is played at a professional level all over the world. Millions of people regularly go to football stadiums to follow their favourite teams,[55] whilst billions more watch the game on television or on the internet.[56][57] A very large number of people also play",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5392732620239258,
+      "rank": 4
+    },
+    {
+      "id": "873ee136663b365826a7c6159fbaeded6f87064c077a1d0f05ec0cf3b2aa0883",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 717,
+      "end": 1453,
+      "text": "| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5230004191398621,
+      "rank": 5
+    },
+    {
+      "id": "85e6ca0c517da2b1aca1fda34e6bca2abd5707b07f1154c537d7577ded469139",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 12750,
+      "end": 13546,
+      "text": "football at an amateur level. According to a survey conducted by FIFA published in 2001, over 240 million people from more than 200 countries regularly play football.[58] Football has the highest global television audience in sport.[59]\nIn many parts of the world, football evokes great passions and plays an important role in the life of individual fans, local communities, and even nations. Ryszard Kapuściński says that Europeans who are polite, modest, or humble fall easily into rage when playing or watching football games.[60] The Ivory Coast national football team helped secure a truce to the nation's civil war in 2006,[61] and it helped further reduce tensions between government and rebel forces in 2007 by playing a match in the rebel capital of Bouaké, an occasion that brought both",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5028083920478821,
+      "rank": 6
+    },
+    {
+      "id": "475f2278be8ed1055bd418a78221d216e9864ff0024585b5247836cef15ffc16",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 3014,
+      "end": 3867,
+      "text": "world.[6][7]\nInjuries sustained while playing association football are common, with an estimated more than 2 million football-related injuries requiring emergency department visits in the United States between 2005 and 2014,[8] and an average of 6.9 injuries per 1,000 player-participations in games.[9] However, regular neuromuscular training programs, such as FIFA 11+ and NWP,[10] have been found to reduce injury rates, particularly severe injuries, by several tens of percent among both adult[11] and youth players.[12]\nName\nAssociation football is part of a family of football games that emerged from various ball games played worldwide since antiquity. The word \"association\" in this term refers to the Football Association (the FA), founded in London in 1863, which published the first set of rules for the sport that same year.[13] The term was",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.49976468086242676,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "982f41382018d5248523cddea7f806b8b373b185410d7d7fe338dca1d1582e73",
+  "seconds": 0.0717264999402687
+}

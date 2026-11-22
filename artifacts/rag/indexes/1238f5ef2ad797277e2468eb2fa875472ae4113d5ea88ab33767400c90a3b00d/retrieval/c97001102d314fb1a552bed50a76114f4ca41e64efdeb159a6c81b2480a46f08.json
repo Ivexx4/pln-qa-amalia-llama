@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual equipa venceu o campeonato de construtores de Fórmula 1 em 2022?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "54e0999a42fc31984e696258f7e1071c88a040183de79b548f583c759f03ca8b",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 20075,
+      "end": 20923,
+      "text": "be modified.[88] The start of the 2020 season was delayed by several months,[89] and both it and the 2021 seasons were subject to several postponements, cancellations, and rescheduling of races due to shifting restrictions on international travel. Many races took place behind closed doors and with only essential personnel present in order to adhere to rules regarding social distancing.[90]\nIn 2022, the F1 governing body announced a major rule and car design change intended to promote closer racing through the use of ground effects, new aerodynamics, larger wheels with low-profile tyres, and redesigned nose and wing regulations.[91][92] Red Bull emerged as the dominant force after the rule shakeup. The 2022 and 2023 Constructors' and Drivers' championships were won by Red Bull and Verstappen, with multiple races to spare.[93][94][95][96]",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6020848751068115,
+      "rank": 1
+    },
+    {
+      "id": "315c7292e116b90ccbaaa436fa6ec432433a012edfdd43f09d311e87f189a645",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 18421,
+      "end": 19267,
+      "text": "aerodynamic regulations were introduced, the 2017 and 2018 seasons featured a title battle between Mercedes and Ferrari.[73][74] Mercedes ultimately won the titles with multiple races to spare and continued to dominate until 2020.[75][76][77][78] In 2021, the Honda-powered Red Bull team began to seriously challenge Mercedes, with Verstappen beating Hamilton to the Drivers' Championship after a season-long battle that saw the pair exchange the championship lead multiple times.[79]\nThis era has seen an increase in car manufacturers' presence in the sport. After Honda's return as an engine manufacturer in 2015, Renault came back as a team in 2016, upon buying back the Lotus F1 Team.[80] In 2018, Aston Martin and Alfa Romeo became Red Bull and Sauber's title sponsors, respectively.[81][82] Sauber was rebranded as Alfa Romeo Racing for the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5669530630111694,
+      "rank": 2
+    },
+    {
+      "id": "0945bd192f8e90146d01a43a2446b051e0cb9ea75c049a55e4412698b2624913",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 88315,
+      "end": 89137,
+      "text": "January 2015.\n- ↑ \"2022 Formula One sporting regulations\" (PDF). Federation Internationale de l'Automobile. 15 March 2022. pp. 4–5. Archived (PDF) from the original on 16 March 2022. Retrieved 18 March 2022.\n- ↑ Verlin, Kurt (10 October 2017). \"Quick Guide to Formula One Constructors\". The News Wheel. Archived from the original on 31 December 2020. Retrieved 2 December 2020.\n- ↑ \"1983 Constructor Standings\". formula1.com. Archived from the original on 1 February 2021. Retrieved 2 December 2020.\n- ↑ Maher, Thomas (18 January 2025). \"Cadillac's $450m payment declared 'too low' for F1 2026 entry\". PlanetF1.com. Retrieved 19 August 2025.\n- ↑ Diepraam, Mattijs (21 November 2007). \"Poachers turned gamekeepers: how the FOCA became the new FIA Part 1: Introduction and timeline\". forix.com. Archived from the original on",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5644029974937439,
+      "rank": 3
+    },
+    {
+      "id": "be1b84626eb8b10ceec39a19db4e3102bb0cd4f868abd4fed38f88b5b2ee9644",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 32895,
+      "end": 33720,
+      "text": "A Formula One constructor is the entity credited with designing the chassis and the engine.[141] If both are designed by the same company, that company receives sole credit as the constructor (e.g., Ferrari). If they are designed by different companies, both are credited, with the name of the chassis designer being placed before that of the engine designer (e.g., McLaren-Mercedes). All constructors are scored individually, even if they share a chassis or engine with another constructor.[142] Entering a new team in the Formula One World Championship requires a $450 million up-front payment to the FIA, which is then shared equally among the existing teams.[143]\nSince 1981, Formula One teams have been required to build the chassis in which they compete.[144] This requirement distinguishes Formula One from series such",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5639340877532959,
+      "rank": 4
+    },
+    {
+      "id": "44e6d4bc675fc9500656bf340639bb4de90a0ac7bcb7406b95cd0a652b24dea8",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 55443,
+      "end": 56272,
+      "text": "and race pace, and in 2024, they won the Constructors' Championship. McLaren would go on to secure both championships the following year.[303]\nFuture\nThe expense of Formula One has seen the FIA and the Formula One Commission attempt to create new regulations to lower the costs for a team to compete in the sport.[304][305]\nFollowing their purchase of the commercial rights to the series in 2017,[306][307] Liberty Media announced their vision for the future of Formula One at the 2018 Bahrain Grand Prix. Their proposal identified five key areas, including streamlining the governance of the sport, emphasising cost-effectiveness, maintaining the sport's relevance to road cars, and encouraging new manufacturers to enter the championship whilst enabling them to be competitive.[308] On 19 August 2020, it was announced that all",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5626165270805359,
+      "rank": 5
+    },
+    {
+      "id": "b678ee2cb1750013c9bacd2d6bc5833bc2ab6a9a04a3ef98ca8338d1e2c33d0d",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 17628,
+      "end": 18420,
+      "text": "engines replaced by 1.6-litre turbocharged hybrid power units.[64] This prompted Honda to return to the series in 2015 as the championship's fourth power-unit manufacturer.[65] Mercedes emerged as the dominant force, with Lewis Hamilton winning the championship, closely followed by his main rival and teammate, Nico Rosberg, with the team winning 16 out of the 19 races that season.[66] The team continued this form in the next two seasons, again winning 16 races in 2015[67] before taking a record 19 wins in 2016,[68] with Hamilton claiming the title in the former year[69] and Rosberg winning it in the latter, by five points.[70] The 2016 season also saw a new team, Haas, join the grid,[71] while Max Verstappen became the youngest-ever race winner at age 18 in Spain.[72]\nAfter revised",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.56063312292099,
+      "rank": 6
+    },
+    {
+      "id": "ceea7d3cf8059a520ada5c7524c1af5e35a41d0ce3ea0c9b1a84e3598a0ecb8e",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 19268,
+      "end": 20074,
+      "text": "2019 season.[83] Racing Point part-owner Lawrence Stroll bought a stake in Aston Martin to rebrand the Racing Point team as Aston Martin for the 2021 season.[84] In August 2020, all ten F1 teams signed a new Concorde Agreement committing them to the sport until 2025, including a $145 million budget cap for car development to support equal competition and sustainable development. The budget decreased by $5 million in 2023, and again in 2024.[85][86]\nThe COVID-19 pandemic forced the series to adapt to budgetary and logistical limitations. A significant overhaul of the technical regulations intended to be introduced in the 2021 season was pushed back to 2022,[87] with constructors instead using their 2020 chassis for two seasons, and the introduction of a token system that limited which parts could",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5523859262466431,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "ad14d3cd823108c3c38c0e4776eed18b65a1cd97d08b8e9f7b6985ea55c665e1",
+  "seconds": 0.09964270005002618
+}

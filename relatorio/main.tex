@@ -1,6 +1,5 @@
 % ===============================================================================
 % Relatório de PLN — estrutura comum às várias metas
-% Para compilar outra meta, alterar o valor de \metaSelecionada.
 % ===============================================================================
 
 \documentclass[12pt,a4paper]{article}
@@ -11,32 +10,28 @@
 \usepackage{csquotes}
 \addbibresource{References.bib}
 
-% Alterar este valor para selecionar a meta a compilar.
-\providecommand{\metaSelecionada}{2}
+\providecommand{\metaSelecionada}{3}
+\ifnum\metaSelecionada=3
+\addbibresource{rag.bib}
+\fi
+\input{details}
+% Dados comuns (se já estiverem definidos em details.tex, podes manter lá)
 
-% Dados comuns
-\def\name{Ivo Rosa}
-\def\university{Universidade de Coimbra}
-\def\coursecode{Processamento de Linguagem Natural}
-\def\semnum{1}
-\def\stunum{2024209219}
-
-% Dados e bibliografia específicos da meta
 \ifnum\metaSelecionada=1
-    \def\atitle{Meta 1}
-    \def\subdate{8/10/2026}
+\def\atitle{Meta 1}
+\def\subdate{8/10/2026}
 \else
     \ifnum\metaSelecionada=2
-        \def\atitle{Meta 2 -- Resposta a Perguntas}
-        \def\subdate{5/11/2026}
+    \def\atitle{Meta 2 -- Resposta a Perguntas}
+    \def\subdate{5/11/2026}
     \else
         \ifnum\metaSelecionada=3
-            \def\atitle{Meta 3 -- RAG documental e otimização}
-            \def\subdate{Versão de trabalho}
+        \def\atitle{Meta 3 -- RAG documental e otimização}
+        \def\subdate{11/12/2026}
         \else
             \PackageError{relatorio}
-                {Meta \metaSelecionada\space não configurada}
-                {Escolhe 1, 2 ou 3.}
+            {Meta \metaSelecionada\space não configurada}
+            {Escolhe 1, 2 ou 3.}
         \fi
     \fi
 \fi
@@ -51,43 +46,47 @@
 
 \begin{document}
 
-\ifnum\metaSelecionada=3
-    \begin{center}
-        {\large\bfseries \atitle}\\[0.3em]
-        \name\ (\stunum) --- \university\\
-        \coursecode\ --- \subdate
-    \end{center}
-\else
-\begin{titlepage}
-    \color{Fuchsia}
-    \begin{center}
-        \includegraphics[width=12cm]{FCTUC.png}\\[5em]
-        \Huge{\coursecode\\[.7em] \atitle}\\[6em]
-        \color{black}
-        \textbf{\subdate}\\[6em]
-        \Large{por \name}\\
-        \Large{Número de Estudante: \stunum}\\[3em]
-    \end{center}
-\end{titlepage}
-\thispagestyle{empty}
-\setcounter{page}{1}
+% Capa isolada (não conta para o limite de páginas do corpo)
+    \begin{titlepage}
+        \color{Fuchsia}
+        \begin{center}
+            \includegraphics[width=12cm]{FCTUC.png}\\[4em]
+            \Huge{\coursecode\\[.6em] \atitle}\\[4em]
+            \color{black}
+            \textbf{\subdate}\\[4em]
+            \Large{por \name}\\
+            \Large{Número de Estudante: \stunum}\\[2em]
+            \normalsize{Trabalho individual autorizado pelos docentes}
+        \end{center}
+    \end{titlepage}
+    \thispagestyle{empty}
+    \setcounter{page}{1}
+    \newpage
+    \color{black}
 
-\newpage
-\fi
-\color{black}
-
-\ifnum\metaSelecionada=1
+    \ifnum\metaSelecionada=1
     \input{meta1/main}
-\else
-    \ifnum\metaSelecionada=2
-        \input{meta2/main}
     \else
-        \input{meta3/main}
-        \typeout{META3-BODY-PAGES=\thepage}
-        \clearpage
+        \ifnum\metaSelecionada=2
+        \input{meta2/main}
+        \else
+            \input{meta3/main}
+            \typeout{META3-BODY-PAGES=\thepage}
+            \clearpage
+        \fi
     \fi
-\fi
 
-\begingroup\footnotesize\printbibliography[title={Referências}]\endgroup
+% Referências principais (não contam para o limite de 7 páginas do corpo)
+    \begingroup\footnotesize\printbibliography[title={Referências}]\endgroup
+
+% Apêndices após a bibliografia principal (com rag.bib isolado)
+    \ifnum\metaSelecionada=3
+    \clearpage
+    \appendix
+    \begin{refsection}[rag.bib]
+        \input{meta3/apendices/rag_sources}
+        \begingroup\footnotesize\printbibliography[heading=subbibliography, title={Fontes Documentais do Catálogo RAG}]\endgroup
+    \end{refsection}
+    \fi
 
 \end{document}

@@ -1,0 +1,4948 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en-GB" dir="ltr"  >
+<head>
+    <meta charset="UTF-8" />
+
+    
+    
+
+    
+    
+    
+
+    
+
+        <script type="text/javascript" src="https://try.abtasty.com/03d869a33f572dd77e62594449ebd8cb.js"></script>
+
+        <script type="text/javascript">
+        window.didomiEventListeners = window.didomiEventListeners || [];
+        window.didomiEventListeners.push({
+          event: 'consent.changed',
+          listener: function (context) {
+            const didomiOverlay = document.getElementById('didomi-tate-overlay');
+            if (didomiOverlay) didomiOverlay.remove();
+          }
+        });
+
+        window.didomiOnReady = window.didomiOnReady || [];
+        window.didomiOnReady.push(function (Didomi) {
+            let didomiHost = document.getElementById('didomi-host');
+            let didomiNotice = document.getElementById('didomi-notice');
+            if (didomiNotice) {
+                const didomiOverlay = document.createElement('div');
+                didomiOverlay.setAttribute('id', 'didomi-tate-overlay');
+                didomiHost.prepend(didomiOverlay);
+            }
+        });
+        </script>
+
+        <!-- Didomi Cookies Consent Notice start for tate.org.uk -->
+        <script type="text/javascript">(function(){(function(e,i,o){var n=document.createElement("link");n.rel="preconnect";n.as="script";var t=document.createElement("link");t.rel="dns-prefetch";t.as="script";var r=document.createElement("script");r.id="spcloader";r.type="text/javascript";r["async"]=true;r.charset="utf-8";window.didomiConfig=window.didomiConfig||{};window.didomiConfig.sdkPath=window.didomiConfig.sdkPath||o||"https://sdk.privacy-center.org/";const d=window.didomiConfig.sdkPath;var a=d+e+"/loader.js?target_type=notice&target="+i;if(window.didomiConfig&&window.didomiConfig.user){var c=window.didomiConfig.user;var s=c.country;var f=c.region;if(s){a=a+"&country="+s;if(f){a=a+"&region="+f}}}n.href=d;t.href=d;r.src=a;var m=document.getElementsByTagName("script")[0];m.parentNode.insertBefore(n,m);m.parentNode.insertBefore(t,m);m.parentNode.insertBefore(r,m)})("da530001-e05b-49ef-be2a-5006a8b39f81","tifiyFUC")})();</script>
+        <!-- Didomi Cookies Consent Notice end for tate.org.uk -->
+
+    
+    
+    
+
+    <script>
+        window.dataLayer=window.dataLayer || [];
+    </script>
+
+
+    
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WQPJ9H');</script>
+        <!-- End Google Tag Manager -->
+    
+
+    
+    <meta name="google-site-verification" content="V_Uq73Vz3MKOTkE_pQlYIw_J8WEe0cppBgFWepKV55Y" />
+    
+
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
+    
+    <meta property="og:url" content="https://www.tate.org.uk/art/art-terms/c/cubism" />
+    
+    <meta property="og:site_name" content="Tate" />
+    <meta property="fb:app_id" content="402260676558591" />
+    <meta property="fb:admins" content="100003842463048" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@tate" />
+    <meta name="twitter:creator" content="@tate" />
+    
+    <meta property="og:title" content="Cubism | Tate" />
+    <meta name="twitter:title" content="Cubism | Tate" />
+    
+    
+    <meta property="og:image" content="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_vusBCBn.jpg" />
+    <meta name="twitter:image" content="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-600_vusBCBn.jpg" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="788" />
+    
+    
+    <meta name="description" content="Tate glossary definition for cubism: A revolutionary new approach to representing reality in art invented by artists Pablo Picasso and Georges Braque in which the artists aimed to bring different views of their subjects together in the same picture" />
+    <meta name="twitter:description" content="Tate glossary definition for cubism: A revolutionary new approach to representing reality in art invented by artists Pablo Picasso and Georges Braque in which the artists aimed to bring different views of their subjects together in the same picture" />
+    <meta property="og:description" content="Tate glossary definition for cubism: A revolutionary new approach to representing reality in art invented by artists Pablo Picasso and Georges Braque in which the artists aimed to bring different views of their subjects together in the same picture" />
+    
+    
+        <meta name="author" content="Tate" />
+    
+    <meta property="og:type" content="article" />
+    
+    
+        
+            <meta name="article:author" content="Tate" />
+        
+    
+    
+    
+    
+    
+
+    <title>Cubism | Tate</title>
+
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="/favicon.ico"/>
+    
+    <link rel="canonical" href="https://www.tate.org.uk/art/art-terms/c/cubism" />
+
+    
+    <link type="text/css" rel="stylesheet" href="/static/css/styles.5c8c36ffb131.css" media="all" />
+
+    
+
+
+
+<script>
+    var TateUrls = {
+        
+        'root': 'https://www.tate.org.uk',
+        'shop': 'https://shop.tate.org.uk',
+        'tickets': 'https://shop.tate.org.uk'
+    };
+    var pageProperties = {
+        'theme': 'default',
+        'apiType': 'tatecool_article',
+        'pageType': null,
+        'lang': 'en'
+    };
+    var objectData = {
+        'pageType': 'tatecool_article',
+        'lang': 'en',
+        'section': 'art'
+        ,
+        'content_pageview': {
+            'content_title': 'Cubism',
+            'content_url': 'https://www.tate.org.uk/art/art-terms/c/cubism'
+        },
+        'title': 'Cubism'
+        
+        ,
+        'pageCategory': 'art_term'
+        
+        
+        
+        
+        
+        
+        
+        ,
+        'datePublished': '2017-04-05T14:56:42+01:00'
+        
+        ,
+        'dateUpdated': '2026-03-31T15:54:12.093775+01:00'
+        
+    };
+    
+    
+    
+    
+    dataLayer.push(objectData);
+    
+</script>
+
+
+
+</head>
+<body class=" no-js   type--art_term theme--default" >
+<script>document.body.classList.remove('no-js');document.body.classList.add('js');</script>
+
+    <!-- Google Tag Manager -->
+    <script>
+        dataLayer.push({
+            'fireGtm': true
+        });
+    </script>
+    <noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-WQPJ9H" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager -->
+
+
+
+<script>
+(function(){
+    var cookies;
+
+    function tateReadCookie(name,c,C,i){
+        if(cookies){ return cookies[name]; }
+
+        c = document.cookie.split('; ');
+        cookies = {};
+
+        for(i=c.length-1; i>=0; i--){
+           C = c[i].split('=');
+           cookies[C[0]] = C[1];
+        }
+
+        return cookies[name];
+    }
+
+    function tatePopulateBasket() {
+        var basketItems = parseInt(tateReadCookie('sccBasket'));
+        var nav = document.querySelectorAll("div.header-nav")[0];
+        if(!isNaN(basketItems) && basketItems > 0 && typeof(nav) !== 'undefined') {
+            nav.classList.add('header-nav--has-basket');
+            var basket = document.createElement("div");
+            basket.classList.add('header-nav__item');
+            basket.classList.add('header-nav__basket');
+            basket.id = 'tate-basket';
+            basket.innerHTML = '<a href="https://shop.tate.org.uk/s/tate/basket" title="View Basket" class="btn  btn--type__no-bg btn--size__small btn--style__icon" data-gtm-name="Navigation-basket"><i class="btn__icon icon--shop"></i><span class="btn__badge">' + basketItems  + '</span></a>';
+            nav.insertBefore(basket, nav.firstChild);
+        }
+    }
+    window.tatePopulateBasket = tatePopulateBasket;
+})();
+
+</script>
+
+
+
+
+
+<div id="page">
+
+    
+    
+    
+
+    
+    <header id="header" >
+        <a href="#content" class="skip-to-content__link" title="Skip to main content">Skip navigation</a>
+        <div class="container">
+            <div class="container__inner container__inner--header">
+                
+                    <button id="nav--handle" class="nav--handle nav--handle__hidden" aria-label="Open main navigation" data-gtm-name="Navigation-burger" tabindex="-1">
+                        <i class="btn__icon icon--menu"></i>
+                    </button>                    
+                    
+                    <nav id="nav">
+                        <button id="nav--handle_close" class="nav--handle nav--handle__close" aria-label="Close main navigation" tabindex="-1">
+                            <i class="btn__icon icon--close"></i>
+                        </button>
+                        <button class="btn btn--style__icon-left level-back-trigger" aria-label="Back to menu">
+                            <i class="btn__icon icon--arrow-left"></i>
+                            <span class="btn__text">Back to menu</span>
+                        </button>
+
+                        <div class="block site-menu-block">
+                            
+                            
+
+                            <div class="site-menu--level-1-wrapper">
+                                <h2 class="block__title h-e">Main menu</h2>
+                                
+                                    <ul class="site-menu site-menu--level-1">
+                                        
+                                            <li class="site-menu__item " id="site-menu-item-1">
+                                                <a href="https://www.tate.org.uk/whats-on"
+                                                    class="mobile-level-2-trigger" aria-haspopup="true" aria-expanded="false"
+                                                    data-gtm-name="Navigation-primary"
+                                                    data-gtm-nav="What&#x27;s On">
+                                                    What&#x27;s On
+                                                </a>
+
+                                                
+                                            </li>
+                                        
+                                            <li class="site-menu__item " id="site-menu-item-2">
+                                                <a href="https://www.tate.org.uk/visit"
+                                                    class="mobile-level-2-trigger" aria-haspopup="true" aria-expanded="false"
+                                                    data-gtm-name="Navigation-primary"
+                                                    data-gtm-nav="Visit">
+                                                    Visit
+                                                </a>
+
+                                                
+                                            </li>
+                                        
+                                            <li class="site-menu__item dropdown-trigger" id="site-menu-item-3">
+                                                <a href="#"
+                                                    class="mobile-level-2-trigger" aria-haspopup="true" aria-expanded="false"
+                                                    data-gtm-name="Navigation-primary"
+                                                    data-gtm-nav="Art">
+                                                    Art
+                                                </a>
+
+                                                
+                                                    <div class="site-menu__container--level-2" id="site-menu__dropdown-nav--3" role="menu" aria-label="Art submenu">
+                                                        <div class="container__inner">
+                                                            <div class="grid-container">
+                                                                <div class="grid-item sm-12 md-8 lg-8 xl-8">
+                                                                    <ul>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/art" data-gtm-name="ddn" data-gtm-nav="Discover Art" role="menuitem" tabindex="0">Discover Art</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/art/artists" data-gtm-name="ddn" data-gtm-nav="Artists" role="menuitem" tabindex="0">Artists</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/collection?attributes=img" data-gtm-name="ddn" data-gtm-nav="Artworks" role="menuitem" tabindex="0">Artworks</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/art/stories" data-gtm-name="ddn" data-gtm-nav="Stories" role="menuitem" tabindex="0">Stories</a>
+                                                                            </li>
+                                                                        
+                                                                    </ul>
+                                                                </div>
+                                                                
+                                                                    <div class="grid-item sm-12 md-4 lg-4 xl-4">
+                                                                        
+                                                                            
+                                                                                <a href="https://www.tate.org.uk/art/stories" class="menu-item-card" data-gtm-name="Navigation-card" data-gtm-nav="Stories">
+                                                                            
+                                                                                
+                                                                                    <img src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/original_images/Lead_image_-_Le_Rodeur_Lubaina_Himid_.original_1.jpg" alt="Stories">
+                                                                                
+                                                                                <div class="menu-item-card-content">
+                                                                                    
+                                                                                        <h5 class="TateUI-typography TateUI-typography__variant--h5 TateUI-typography__color--white noGutter">
+                                                                                            Stories
+                                                                                        </h5>
+                                                                                    
+                                                                                    
+                                                                                        <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--white">
+                                                                                            Watch, listen and read
+                                                                                        </p>
+                                                                                    
+                                                                                </div>
+                                                                            
+                                                                                </a>
+                                                                            
+                                                                        
+                                                                    </div>
+                                                                
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                
+                                            </li>
+                                        
+                                            <li class="site-menu__item dropdown-trigger" id="site-menu-item-4">
+                                                <a href="#"
+                                                    class="mobile-level-2-trigger" aria-haspopup="true" aria-expanded="false"
+                                                    data-gtm-name="Navigation-primary"
+                                                    data-gtm-nav="Learn">
+                                                    Learn
+                                                </a>
+
+                                                
+                                                    <div class="site-menu__container--level-2" id="site-menu__dropdown-nav--4" role="menu" aria-label="Learn submenu">
+                                                        <div class="container__inner">
+                                                            <div class="grid-container">
+                                                                <div class="grid-item sm-12 md-8 lg-8 xl-8">
+                                                                    <ul>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/schools" data-gtm-name="ddn" data-gtm-nav="Schools" role="menuitem" tabindex="0">Schools</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/kids" data-gtm-name="ddn" data-gtm-nav="Tate Kids" role="menuitem" tabindex="0">Tate Kids</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/research" data-gtm-name="ddn" data-gtm-nav="Research" role="menuitem" tabindex="0">Research</a>
+                                                                            </li>
+                                                                        
+                                                                            <li class="site-menu__item">
+                                                                                <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;event_type=course&amp;event_type=workshops" data-gtm-name="ddn" data-gtm-nav="Activities and workshops" role="menuitem" tabindex="0">Activities and workshops</a>
+                                                                            </li>
+                                                                        
+                                                                    </ul>
+                                                                </div>
+                                                                
+                                                                    <div class="grid-item sm-12 md-4 lg-4 xl-4">
+                                                                        
+                                                                            
+                                                                                <a href="https://www.tate.org.uk/kids" class="menu-item-card" data-gtm-name="Navigation-card" data-gtm-nav="Tate Kids">
+                                                                            
+                                                                                
+                                                                                    <img src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/original_images/TateDraw-20230127-4864-WEB.original_1.jpg" alt="Tate Kids">
+                                                                                
+                                                                                <div class="menu-item-card-content">
+                                                                                    
+                                                                                        <h5 class="TateUI-typography TateUI-typography__variant--h5 TateUI-typography__color--white noGutter">
+                                                                                            Tate Kids
+                                                                                        </h5>
+                                                                                    
+                                                                                    
+                                                                                        <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--white">
+                                                                                            Games, quizzes and films for kids
+                                                                                        </p>
+                                                                                    
+                                                                                </div>
+                                                                            
+                                                                                </a>
+                                                                            
+                                                                        
+                                                                    </div>
+                                                                
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                
+                                            </li>
+                                        
+                                            <li class="site-menu__item " id="site-menu-item-5">
+                                                <a href="https://shop.tate.org.uk/"
+                                                    
+                                                    data-gtm-name="Navigation-primary"
+                                                    data-gtm-nav="Shop">
+                                                    Shop
+                                                </a>
+
+                                                
+                                            </li>
+                                        
+                                    </ul>
+                                
+                                <div class="site-menu site-menu--btns">  
+                                    <a href="https://shop.tate.org.uk/membership" class="btn btn--type__members btn--type__full-width btn--size__small btn--style__text" aria-label="Become a Member" data-gtm-name="Navigation-primary">
+                                        <span class="btn__text">Become a Member</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            
+                                
+                                    
+                                        <div class="site-menu--level-2-wrapper nav__show-mobile" data-mobile-sub-level="1">
+                                            <ul class="site-menu site-menu--level-2">
+                                                
+                                                
+                                                    <li class="site-menu__item site-menu__item--highlight">
+                                                        <a href="https://www.tate.org.uk/whats-on?source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="View All">
+                                                            View All
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;gallery_group=tate-modern&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Tate Modern">
+                                                            Tate Modern
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;gallery_group=tate-britain&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Tate Britain">
+                                                            Tate Britain
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;gallery_group=tate-st-ives&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Tate St Ives">
+                                                            Tate St Ives
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;gallery_group=tate-liverpool&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Tate Liverpool">
+                                                            Tate Liverpool
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item site-menu__item--separate">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;event_type=display&amp;event_type=exhibition&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Exhibitions And Displays">
+                                                            Exhibitions And Displays
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;event_type=access&amp;event_type=festival&amp;event_type=film&amp;event_type=food_and_drink&amp;event_type=late&amp;event_type=members_hours&amp;event_type=performance&amp;event_type=private_view&amp;event_type=talk&amp;event_type=tour&amp;event_type=workshops&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Events">
+                                                            Events
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=today&amp;source=nav" tabindex="0" data-gtm-name="ddn" data-gtm-nav="On Today">
+                                                            On Today
+                                                        </a>
+
+                                                    </li>
+                                                
+                                            </ul>
+                                        </div>
+                                    
+                                
+                                    
+                                        <div class="site-menu--level-2-wrapper nav__show-mobile" data-mobile-sub-level="2">
+                                            <ul class="site-menu site-menu--level-2">
+                                                
+                                                    
+                                                
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/visit/families-at-tate" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Families">
+                                                            Families
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/visit/accessibility" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Accessibility">
+                                                            Accessibility
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/schools/visit" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Schools">
+                                                            Schools
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/visit/private-tours-at-tate" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Private tours">
+                                                            Private tours
+                                                        </a>
+
+                                                    </li>
+                                                
+                                            </ul>
+                                        </div>
+                                    
+                                
+                                    
+                                        <div class="site-menu--level-2-wrapper nav__show-mobile" data-mobile-sub-level="3">
+                                            <ul class="site-menu site-menu--level-2">
+                                                
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/art" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Discover Art">
+                                                            Discover Art
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/art/artists" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Artists">
+                                                            Artists
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/collection?attributes=img" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Artworks">
+                                                            Artworks
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/art/stories" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Stories">
+                                                            Stories
+                                                        </a>
+
+                                                    </li>
+                                                
+                                            </ul>
+                                        </div>
+                                    
+                                
+                                    
+                                        <div class="site-menu--level-2-wrapper nav__show-mobile" data-mobile-sub-level="4">
+                                            <ul class="site-menu site-menu--level-2">
+                                                
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/schools" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Schools">
+                                                            Schools
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/kids" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Tate Kids">
+                                                            Tate Kids
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/research" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Research">
+                                                            Research
+                                                        </a>
+
+                                                    </li>
+                                                
+                                                    <li class="site-menu__item">
+                                                        <a href="https://www.tate.org.uk/whats-on?date_range=from_now&amp;event_type=course&amp;event_type=workshops" tabindex="0" data-gtm-name="ddn" data-gtm-nav="Activities and workshops">
+                                                            Activities and workshops
+                                                        </a>
+
+                                                    </li>
+                                                
+                                            </ul>
+                                        </div>
+                                    
+                                
+                                    
+                                
+                            
+                            
+                            
+                        </div>
+                        
+                    </nav>
+
+                
+                <div class="header-branding">
+                    <div class="site-logo" itemscope="" itemtype="https://schema.org/Organization">
+                        <a href="/" id="tate-logo" itemprop="url">
+                            <img src="/static/images/tate-logo.21bf83bab79c.svg" alt="Tate home page">
+                        </a>
+                    </div>
+                    
+                    
+                </div>
+                
+                <div class="header-nav">
+
+                    <div class="header-nav__item header-nav__search">
+                        <form action="/search" method="GET" id="search-block-form" role="search" aria-label="What are you looking for?" accept-charset="UTF-8" class="site-search" autocomplete="off" tabindex="-1">
+                            <div class="site-search__inner">
+                                <noscript>
+                                    <div class="input-wrapper">
+                                        
+
+
+    
+
+    <label for="search">What are you looking for?</label>
+
+<input
+    type="text"
+    id="search"
+    name="q"
+    class="form-item__input form-item__input--text"
+    
+    
+    
+    
+    
+    
+/>
+
+
+
+
+                                        <button type="submit" class="btn btn--style__icon" name="Search" data-gtm-name="Navigation-search-search">
+                                            <i class="btn__icon icon--search"></i>
+                                        </button>
+                                    </div>
+                                </noscript>
+                                <div class="site-search__content">
+                                    
+                                        <div class="site-search__popular-content">
+                                            
+
+<div class="popular-searches">
+    <h3 class="popular-searches__title">Try searching for...</h3>
+    <ul class="popular-searches__list">
+        
+            <li class="popular-searches__item">
+                <a class="popular-searches__btn btn__rounded btn__rounded--default" href="/search?q=A Bigger Splash">A Bigger Splash</a>
+            </li>
+        
+            <li class="popular-searches__item">
+                <a class="popular-searches__btn btn__rounded btn__rounded--default" href="/search?q=Mark Rothko">Mark Rothko</a>
+            </li>
+        
+            <li class="popular-searches__item">
+                <a class="popular-searches__btn btn__rounded btn__rounded--default" href="/search?q=Tate Britain Commission 2026">Tate Britain Commission 2026</a>
+            </li>
+        
+            <li class="popular-searches__item">
+                <a class="popular-searches__btn btn__rounded btn__rounded--default" href="/search?q=Tate Membership">Tate Membership</a>
+            </li>
+        
+            <li class="popular-searches__item">
+                <a class="popular-searches__btn btn__rounded btn__rounded--default" href="/search?q=The 90s">The 90s</a>
+            </li>
+        
+    </ul>
+</div>
+
+                                        </div>
+                                    
+                                    
+                                    
+                                        <div class="site-search__promo-content">
+                                            
+
+
+<div class="search-bar-promo">
+    <h3 class="search-bar-promo__title">DON'T MISS</h3>
+    <div class="search-bar-promo__cards">
+        
+            
+    <div class="card card--search-promo">
+        
+
+
+
+
+
+
+
+
+
+<div class="card__inner">
+  
+  <a href="/whats-on/tate-modern/frida-kahlo-the-making-of-an-icon" aria-label="Frida: The Making of an Icon" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+
+    <div class="card-media card-media--image">
+        <div class="card-media__inner responsive-container">
+            
+                
+
+	<div class="">
+		<picture>
+			<source srcset="
+				
+					https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Frida_Kahlo_lead.max-500x500.jpg    386w,
+					
+				
+			"
+			sizes="
+				
+					386px 
+					
+				
+			"
+			type="image/jpeg"
+			>
+			
+			<img alt=""
+				src="/static/images/placeholder/placeholder-4x3.b312143b17e7.gif"
+				loading="lazy">
+		</picture>
+	</div>
+
+	<noscript><img src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Frida_Kahlo_lead.max-500x500.jpg" alt="" /></noscript>
+
+
+            
+        </div>
+    </div>
+    
+    
+
+    <div class="card-content">
+        
+        
+                <div class="card-content__inner">
+
+                    
+                        <div class="card-tags">
+                            
+                                <span>Exhibitions</span>
+                            
+                            
+                            
+                        </div>
+                    
+
+                    <h2 class="card__title">
+                        <span class="card__title--maintitle">Frida: The Making of an Icon</span>
+                    </h2>
+
+                    
+                    
+                </div>
+        
+    
+    
+        <div class="card-icons">
+            <div class="event-info event-info__venue">
+                <div class="event-icon">
+                    <i class="icon--location"></i>
+                </div>
+                <span>Tate Modern</span>
+            </div>
+
+            <div class="event-info event-info__date">
+                <div class="event-icon">
+                    <i class="icon--calendar"></i>
+                </div>
+                <span>Until 3 Jan 2027</span>
+            </div>
+            
+                <div class="event-info event-info__price">
+                    <div class="event-icon">
+                        <i class="icon--ticket"></i>
+                    </div>
+                    <span> FREE FOR MEMBERS</span>
+                </div> 
+            
+        </div>
+    
+    </div>
+    
+
+    
+    
+    </a>
+</div>
+
+    </div>
+
+
+        
+            
+    <div class="card card--search-promo">
+        
+
+
+
+
+
+
+
+
+
+<div class="card__inner">
+  
+  <a href="/whats-on/tate-modern/julio-le-parc" aria-label="Julio Le Parc: Light. Colour. Action." data-gtm-name="card_link_title" data-gtm-destination="">
+    
+
+    <div class="card-media card-media--image">
+        <div class="card-media__inner responsive-container">
+            
+                
+
+	<div class="">
+		<picture>
+			<source srcset="
+				
+					https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_t.max-500x500.jpg    497w,
+					
+				
+			"
+			sizes="
+				
+					497px 
+					
+				
+			"
+			type="image/jpeg"
+			>
+			
+			<img alt=""
+				src="/static/images/placeholder/placeholder-4x3.b312143b17e7.gif"
+				loading="lazy">
+		</picture>
+	</div>
+
+	<noscript><img src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Julio_Le_Parc_Instability_19591991_Lent_by_t.max-500x500.jpg" alt="" /></noscript>
+
+
+            
+        </div>
+    </div>
+    
+    
+
+    <div class="card-content">
+        
+        
+                <div class="card-content__inner">
+
+                    
+                        <div class="card-tags">
+                            
+                                <span>Exhibitions</span>
+                            
+                            
+                            
+                        </div>
+                    
+
+                    <h2 class="card__title">
+                        <span class="card__title--maintitle">Julio Le Parc: Light. Colour. Action.</span>
+                    </h2>
+
+                    
+                    
+                </div>
+        
+    
+    
+        <div class="card-icons">
+            <div class="event-info event-info__venue">
+                <div class="event-icon">
+                    <i class="icon--location"></i>
+                </div>
+                <span>Tate Modern</span>
+            </div>
+
+            <div class="event-info event-info__date">
+                <div class="event-icon">
+                    <i class="icon--calendar"></i>
+                </div>
+                <span>Until 3 May 2027</span>
+            </div>
+            
+                <div class="event-info event-info__price">
+                    <div class="event-icon">
+                        <i class="icon--ticket"></i>
+                    </div>
+                    <span> FREE FOR MEMBERS</span>
+                </div> 
+            
+        </div>
+    
+    </div>
+    
+
+    
+    
+    </a>
+</div>
+
+    </div>
+
+
+        
+    </div>
+</div>
+
+                                        </div>
+                                    
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="header-nav__item header-nav__join">
+                        <a href="https://shop.tate.org.uk/membership" class="btn btn--type__no-bg btn--size__small btn--style__text" data-gtm-name="Navigation-header">
+                            <span class="btn__text">Become a Member</span>
+                        </a>
+                    </div>
+
+
+                </div>
+                
+                
+
+                
+            </div>
+
+        </div>
+    </header>
+    
+
+    
+    
+
+
+
+
+
+    <script>if(typeof(window.tatePopulateBasket)!=='undefined')window.tatePopulateBasket();</script>
+    
+
+    
+
+    <main id="content" itemscope="" itemtype="https://schema.org/WebPage" class="container-16 ">
+        
+    <article class="article article--content-template">
+
+        
+            
+                <div class="container container--primary-content">
+                    <div class="container__inner">
+                        
+
+
+
+
+
+
+
+
+
+<div class="article-header ">
+
+    <p class="article-header__meta">
+        
+            <a href="/art/art-terms" data-gtm-name="header_link_category" data-gtm-destination="landing-page--art-terms"></a>            
+        
+        
+        
+    </p>
+
+
+
+
+    <h1 class="article-header__fulltitle">
+    
+    <span class="article-header__title beta">
+        Cubism
+        
+    </span>
+    
+    </h1>
+
+    
+
+    
+    <div class="article-header__intro">
+        
+        <p data-block-key="2uspf">Cubism was a revolutionary new approach to representing reality invented in around 1907–08 by artists Pablo Picasso and Georges Braque. They brought different views of subjects (usually objects or figures) together in the same picture, resulting in paintings that appear fragmented and abstracted</p>
+        
+    </div>
+    
+
+
+
+
+</div>
+
+
+
+                        
+                    </div>
+                </div>
+            
+        
+
+        
+
+            
+                
+            
+
+            
+
+            
+
+                
+                    
+
+
+
+<div class="w-block-section block-section">
+<div class="article-body
+    container">
+    <div class="article-body__content
+        container__inner">
+        <div class="w-block-image block-image"><div class="article-media 
+            
+            
+            
+            
+            ">
+    
+        
+
+
+
+	
+
+
+    <figure class="article-media__figure">
+
+    
+        <picture><source sizes="auto, (max-width: 479px) 420px, (max-width: 600px) 540px, (max-width: 1023px) 840px, 1440px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_XMMG4ds.format-webp.webp 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_JZMrcpt.format-webp.webp 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_9m2bPqM.format-webp.webp 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_uoLgk9d.format-webp.webp 1169w" type="image/webp"><img alt="" height="551" loading="lazy" sizes="auto, (max-width: 479px) 420px, (max-width: 600px) 540px, (max-width: 1023px) 840px, 1440px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_g4Obyul.format-jpeg.jpg" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_g4Obyul.format-jpeg.jpg 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_1ClypGk.format-jpeg.jpg 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_kCptj2I.format-jpeg.jpg 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_CyU9mWT.format-jpeg.jpg 1169w" width="420"></picture>
+    
+
+    
+        <figcaption class="image__caption">
+            <p class="image__caption__piece">
+        Georges Braque<br><em><a href="https://www.tate.org.uk/art/artworks/braque-woman-with-mandolin-p08228">Woman with Mandolin</a></em>
+         (1945)
+        <br>Tate
+    </p><p class="image__caption__copyright"><a id="master-image-copyright" href="/about-us/policies-and-procedures/website-terms-use">© ADAGP, Paris and DACS, London 2026</a></p>
+        </figcaption>
+    
+
+    </figure>
+
+
+
+
+
+    
+</div>
+</div>
+<div class="w-block-rich_text block-rich_text"><p data-block-key="vbyub">Cubism was one of the most influential styles of the twentieth century. It is generally agreed to have begun around 1907 with <a href="https://www.tate.org.uk/art/artists/pablo-picasso-1767">Picasso</a>’s celebrated painting <i>Demoiselles D’Avignon</i> which included elements of cubist style. The name ‘cubism’ seems to have derived from a comment made by the critic Louis Vauxcelles who, on seeing some of <a href="https://www.tate.org.uk/art/artists/georges-braque-803">Georges Braque</a>’s paintings exhibited in Paris in 1908, described them as reducing everything to ‘geometric outlines, to cubes’.</p><p data-block-key="yvqyq">Cubism opened up almost infinite new possibilities for the treatment of visual reality in art and was the starting point for many later <a href="https://www.tate.org.uk/art/art-terms/a/abstract-art">abstract</a> styles including <a href="https://www.tate.org.uk/art/art-terms/c/constructivism">constructivism</a> and <a href="https://www.tate.org.uk/art/art-terms/n/neo-plasticism">neo-plasticism</a>.</p></div>
+<div class="w-block-rich_text block-rich_text"><p data-block-key="ks966">By breaking objects and figures down into distinct areas – or <a href="https://www.tate.org.uk/art/art-terms/p/plane">planes</a> – the artists aimed to show different viewpoints at the same time and within the same space and so suggest their three dimensional form. In doing so they also emphasized the two-dimensional flatness of the canvas instead of creating the illusion of depth. This marked a revolutionary break with the European tradition of creating the illusion of real space from a fixed viewpoint using devices such as linear <a href="https://www.tate.org.uk/art/art-terms/p/perspective">perspective</a>, which had dominated representation from the <a href="https://www.tate.org.uk/art/art-terms/r/renaissance">Renaissance</a> onwards.</p></div>
+<div class="w-block-rich_text block-rich_text"><h3 data-block-key="hcdqm">What inspired cubist style?</h3><p data-block-key="96fea">Cubism was partly influenced by the late work of artist <a href="https://www.tate.org.uk/art/artists/paul-cezanne-879">Paul Cézanne</a> in which he can be seen to be painting things from slightly different points of view. <a href="https://www.tate.org.uk/art/artists/pablo-picasso-1767">Pablo Picasso</a> was also inspired by African tribal masks which are highly stylised, or non-naturalistic, but nevertheless present a vivid human image. ‘A head’, said Picasso, ‘is a matter of eyes, nose, mouth, which can be distributed in any way you like’.</p></div>
+<div class="w-block-image_gallery block-image_gallery">
+<div class="article-media article-media--2-col">
+    
+    
+
+    
+        <div class="article-media__block">
+        
+
+
+
+	
+
+
+    <figure class="article-media__figure">
+
+    
+        <picture><source sizes="auto, (max-width: 479px) 420px, (max-width: 1200px) 540px, 680px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_cf7WyEL.format-webp.webp 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_JyIMB2u.format-webp.webp 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_ExmCf9g.format-webp.webp 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_SQTSLfd.format-webp.webp 1287w" type="image/webp"><img alt="" height="501" loading="lazy" sizes="auto, (max-width: 479px) 420px, (max-width: 1200px) 540px, 680px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_mamnOoE.format-jpeg.jpg" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_mamnOoE.format-jpeg.jpg 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_gJo91zP.format-jpeg.jpg 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_XLeeIBV.format-jpeg.jpg 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_7711ueM.format-jpeg.jpg 1287w" width="420"></picture>
+    
+
+    
+        <figcaption class="image__caption">
+            <p class="image__caption__piece">
+        Georges Braque<br><em><a href="https://www.tate.org.uk/art/artworks/braque-mandora-t00833">Mandora</a></em>
+         (1909–10)
+        <br>Tate
+    </p><p class="image__caption__copyright"><a id="master-image-copyright" href="/about-us/policies-and-procedures/website-terms-use">© ADAGP, Paris and DACS, London 2026</a></p>
+        </figcaption>
+    
+
+    </figure>
+
+
+
+
+
+        </div>
+    
+        <div class="article-media__block">
+        
+
+
+
+	
+
+
+    <figure class="article-media__figure">
+
+    
+        <picture><source sizes="auto, (max-width: 479px) 420px, (max-width: 1200px) 540px, 680px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_ZOGTdLE.format-webp.webp 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_mtmB0t4.format-webp.webp 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_MHmEEWN.format-webp.webp 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_xRlVyNm.format-webp.webp 1440w" type="image/webp"><img alt="" height="321" loading="lazy" sizes="auto, (max-width: 479px) 420px, (max-width: 1200px) 540px, 680px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_FyHoCL7.format-jpeg.jpg" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_FyHoCL7.format-jpeg.jpg 420w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-540_VN3bxZA.format-jpeg.jpg 540w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-840_sUos30e.format-jpeg.jpg 840w, https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-1440_gRcvin5.format-jpeg.jpg 1440w" width="420"></picture>
+    
+
+    
+        <figcaption class="image__caption">
+            <p class="image__caption__piece">
+        Pablo Picasso<br><em><a href="https://www.tate.org.uk/art/artworks/picasso-bottle-of-vieux-marc-glass-guitar-and-newspaper-t00414">Bottle of Vieux Marc, Glass, Guitar and Newspaper</a></em>
+         (1913)
+        <br>Tate
+    </p><p class="image__caption__copyright"><a id="master-image-copyright" href="/about-us/policies-and-procedures/website-terms-use">© Succession Picasso/DACS 2026</a></p>
+        </figcaption>
+    
+
+    </figure>
+
+
+
+
+
+        </div>
+    
+    
+    
+
+</div>
+
+
+</div>
+<div class="w-block-rich_text block-rich_text"><h3 data-block-key="ppwb4">Types of cubism: Analytical vs. synthetic</h3><p data-block-key="kfcz9">Cubism can be seen to have developed in two distinct phases: the initial and more austere <a href="https://www.tate.org.uk/art/art-terms/a/analytical-cubism">analytical cubism</a>, and a later phase of cubism known as <a href="https://www.tate.org.uk/art/art-terms/s/synthetic-cubism">synthetic cubism</a>.</p></div>
+<div class="w-block-rich_text block-rich_text"><ul><li data-block-key="5bhq7"><a href="https://www.tate.org.uk/art/art-terms/a/analytical-cubism">Analytical cubism</a> ran from 1908–12. Its artworks look more severe and are made up of an interweaving of planes and lines in muted tones of blacks, greys and ochres.</li><li data-block-key="ey07q"><a href="https://www.tate.org.uk/art/art-terms/s/synthetic-cubism">Synthetic cubism</a> is the later phase of cubism, generally considered to date from about 1912 to 1914, and characterised by simpler shapes and brighter colours. Synthetic cubist works also often include collaged real elements such as newspapers. The inclusion of real objects directly in art was the start of one of the most important ideas in modern art.</li></ul></div>
+        
+        <div class="article-footer">
+            <div class="article-footer__citation">
+                <p>Does this text contain inaccurate information or language that you feel we should improve or change? <a href="/art/talking-about-our-collection" data-gtm-name="Readability Link">We would like to hear from you.</a></p>
+            </div>
+
+        </div>
+        
+    </div>
+</div>
+</div>
+<div class="w-block-heading block-heading"><div class="container">
+    <div class="container__inner">
+        <h2 id="related-terms-and-concepts" class="section__title">Related terms and concepts</h2>
+
+
+    </div>
+</div>
+</div>
+<div class="w-block-strip block-strip">
+
+
+
+
+
+
+
+
+<div class="article-strip container " id="related-terms-and-concepts">
+    <div class="article-strip__content container__inner">
+
+        
+            
+            
+        
+
+        
+            <div class="card-group card--carousel">
+                
+                    
+                        <div class="carousel__button-group">
+                            <button class="carousel--left btn btn--style__icon" data-gtm-name="Carousel-left">
+                                <i class="btn__icon icon--arrow-left"></i>
+                                <span class="btn__text">Left</span>
+                            </button>
+                            <button class="carousel--right btn btn--style__icon" data-gtm-name="Carousel-right">
+                                <i class="btn__icon icon--arrow-right"></i>
+                                <span class="btn__text">Right</span>
+                            </button>
+                        </div>
+                    
+                                
+
+                
+                   <div class="card-list cards card-list--type__portrait card-list--type__carousel  card-list--3col">
+                        
+                        
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/art-terms/a/analytical-cubism" aria-label="Analytical cubism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.8904761904761904">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_OjIMQCN.format-webp.webp" type="image/webp"><img alt="" height="374" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_fIthS1l.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Analytical cubism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p data-block-key="j0dm5">The term analytical cubism describes the early phase of cubism, generally considered to run from 1908–12, characterised by a fragmentary …</p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/art-terms/s/synthetic-cubism" aria-label="Synthetic cubism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.2357142857142858">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_foew7Ri.format-webp.webp" type="image/webp"><img alt="" height="519" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_QfI9Vyj.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Synthetic cubism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p>Synthetic cubism is the later phase of cubism, generally considered to run from about 1912 to 1914, characterised by simpler …</p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/art-terms/c/constructivism" aria-label="Constructivism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.6452380952380953">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_58v3rWz.format-webp.webp" type="image/webp"><img alt="" height="271" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_U221ys5.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Constructivism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p data-block-key="ygvl9">Constructivism was a particularly austere branch of abstract art founded by Vladimir Tatlin and Alexander Rodchenko in Russia around 1915</p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/art-terms/o/orphism" aria-label="Orphism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.2380952380952381">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_8FmL9es.format-webp.webp" type="image/webp"><img alt="" height="520" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_MPGu7X8.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Orphism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p data-block-key="96l30">Orphism was an abstract, cubist influenced painting style developed by Robert and Sonia Delaunay around 1912</p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/art-terms/n/neo-plasticism" aria-label="Neo-plasticism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.9952380952380953">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_VPaMwCS.format-webp.webp" type="image/webp"><img alt="" height="418" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_xPjbJ9t.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Neo-plasticism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p>Neo-plasticism is a term adopted by the Dutch pioneer of abstract art, Piet Mondrian, for his own type of abstract …</p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                        
+                   </div>
+                
+
+            </div>
+        
+
+        
+            
+            
+        
+
+    </div>
+
+    <div class="Tate-lightbox__strip TateUI-lightbox container__fullvh" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+        <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-start"></div>
+        <div class="container__inner relative container__inner__block">
+
+            <div class="cards-slider">
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+
+            <div class="absolute top-0 right-0 op-1" tabindex="-1">
+                <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded " role="button" aria-label="Close lightbox"></i>
+            </div>
+
+        </div>
+        <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-end"></div>
+    </div>
+
+</div>
+
+
+</div>
+<div class="w-block-heading block-heading"><div class="container">
+    <div class="container__inner">
+        <h2 id="explore-this-term" class="section__title">Explore this term</h2>
+
+
+    </div>
+</div>
+</div>
+<div class="w-block-strip block-strip">
+
+
+
+
+
+
+
+
+<div class="article-strip container " id="explore-this-term">
+    <div class="article-strip__content container__inner">
+
+        
+            
+            
+        
+
+        
+            <div class="card-group card--carousel">
+                
+                    
+                        <div class="carousel__button-group">
+                            <button class="carousel--left btn btn--style__icon" data-gtm-name="Carousel-left">
+                                <i class="btn__icon icon--arrow-left"></i>
+                                <span class="btn__text">Left</span>
+                            </button>
+                            <button class="carousel--right btn btn--style__icon" data-gtm-name="Carousel-right">
+                                <i class="btn__icon icon--arrow-right"></i>
+                                <span class="btn__text">Right</span>
+                            </button>
+                        </div>
+                    
+                                
+
+                
+                   <div class="card-list cards card-list--type__ card-list--type__carousel  card-list--3col">
+                        
+                        
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_kids_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/kids/types-of-art/cubism" aria-label="Cubism" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.6571428571428571">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/cubism_tk_thumb.width-420.format-webp.webp" type="image/webp"><img alt="Pablo Picasso and some objects from a cafe in the background, illustrated in a style inspired by Cubism" height="276" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/cubism_tk_thumb.width-420.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_kids_article">Cubism</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p data-block-key="icf0u">Watch our short introduction to cubism for kids</p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/tate-etc/issue-28-summer-2013/fun-exotic-and-very-modern" aria-label="Fun, exotic and very modern" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.0047619047619047">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/wallis_02.width-420.format-webp.webp" type="image/webp"><img alt="Patrick Caulfield and friends photographed by Peter Ward in 1961" height="422" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/wallis_02.width-420.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Fun, exotic and very modern</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                                
+                                    <p class="article-header__author">
+                                        Clarrie Wallis
+                                    </p>
+                                
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p data-block-key="2m93t">Patrick Caulfield&#x27;s bold paintings based on the everyday celebrated the arrival of colour, food, fun and a sense of the …</p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatecool_article  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/tate-etc/issue-24-spring-2012/large-legacy-little-spaniard" aria-label="Large legacy of the little Spaniard" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.6785714285714286">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/The_Painter_and_His_Model.width-420.format-webp.webp" type="image/webp"><img alt="" height="285" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/The_Painter_and_His_Model.width-420.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatecool_article">Large legacy of the little Spaniard</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                                
+                                    <p class="article-header__author">
+                                        James Hall
+                                    </p>
+                                
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p data-block-key="phoi5">It is well known that Pablo Picasso initiated many important developments of twentieth-century art, but we know less about his …</p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--tatepaper  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/research/tate-papers/11/technical-study-of-picasso-construction-still-life-1914" aria-label="A Technical Study of Picasso’s Construction Still Life 1914" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.7142857142857143">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/x_radiography_0.width-420.format-webp.webp" type="image/webp"><img alt="X-radiography of Picasso&#x27;s Still Life reveals more than fifty factory-produced nails" height="300" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/x_radiography_0.width-420.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+                                
+                                <div class="card-tags">
+                                    <span class="card__label card__label--type card__label--read">read</span>
+                                </div>
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--tatepaper">A Technical Study of Picasso’s Construction <em>Still Life</em> 1914</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                                
+                                    <p class="article-header__author">
+                                        Jackie Heuman
+                                    </p>
+                                
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p><p data-block-key="38fa6">This paper explores Picasso’s approach to sculptural materials during the cubist years through a close examination of his 1914 construction <i> …</i></p></p>
+			
+		</div>
+	
+
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                        
+                   </div>
+                
+
+            </div>
+        
+
+        
+            
+            
+        
+
+    </div>
+
+    <div class="Tate-lightbox__strip TateUI-lightbox container__fullvh" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+        <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-start"></div>
+        <div class="container__inner relative container__inner__block">
+
+            <div class="cards-slider">
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+
+            <div class="absolute top-0 right-0 op-1" tabindex="-1">
+                <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded " role="button" aria-label="Close lightbox"></i>
+            </div>
+
+        </div>
+        <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-end"></div>
+    </div>
+
+</div>
+
+
+</div>
+<div class="w-block-heading block-heading"><div class="container">
+    <div class="container__inner">
+        <h2 id="selected-artists-in-the-collection" class="section__title">Selected artists in the collection</h2>
+
+
+    </div>
+</div>
+</div>
+<div class="w-block-strip block-strip">
+
+
+
+
+
+
+
+
+<div class="article-strip container " id="selected-artists-in-the-collection">
+    <div class="article-strip__content container__inner">
+
+        
+            
+            
+        
+
+        
+            <div class="card-group card--carousel">
+                
+                    
+                        <div class="carousel__button-group">
+                            <button class="carousel--left btn btn--style__icon" data-gtm-name="Carousel-left">
+                                <i class="btn__icon icon--arrow-left"></i>
+                                <span class="btn__text">Left</span>
+                            </button>
+                            <button class="carousel--right btn btn--style__icon" data-gtm-name="Carousel-right">
+                                <i class="btn__icon icon--arrow-right"></i>
+                                <span class="btn__text">Right</span>
+                            </button>
+                        </div>
+                    
+                                
+
+                
+                   <div class="card-list cards card-list--type__portrait card-list--type__carousel  card-list--3col">
+                        
+                        
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+
+    
+     <div class="card card--artist  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artists/pablo-picasso-1767" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.7642857142857142">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_ZOGTdLE.format-webp.webp" type="image/webp"><img alt="" height="321" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_FyHoCL7.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+	
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+
+			<h2 class="card__title">
+	        
+	        <span class="card__title--maintitle card__title--artist">Pablo Picasso</span>
+	        
+	    </h2>
+
+	    <div class="card__when">
+	        <span class="card__when--date">1881–1973</span>
+	    </div>
+
+	    
+        
+        
+
+    
+
+                        
+                            
+                        
+
+                        
+        
+        
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+
+    
+     <div class="card card--artist  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artists/georges-braque-803" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.7642857142857142">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_LSGvc8P.format-webp.webp" type="image/webp"><img alt="" height="321" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_7NJdp4F.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+	
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+
+			<h2 class="card__title">
+	        
+	        <span class="card__title--maintitle card__title--artist">Georges Braque</span>
+	        
+	    </h2>
+
+	    <div class="card__when">
+	        <span class="card__when--date">1882–1963</span>
+	    </div>
+
+	    
+        
+        
+
+    
+
+                        
+                            
+                        
+
+                        
+        
+        
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+
+    
+     <div class="card card--artist  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artists/juan-gris-1221" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.780952380952381">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_5Cb7uUm.format-webp.webp" type="image/webp"><img alt="" height="328" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_DEsF6N0.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+	
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+
+			<h2 class="card__title">
+	        
+	        <span class="card__title--maintitle card__title--artist">Juan Gris</span>
+	        
+	    </h2>
+
+	    <div class="card__when">
+	        <span class="card__when--date">1887–1927</span>
+	    </div>
+
+	    
+        
+        
+
+    
+
+                        
+                            
+                        
+
+                        
+        
+        
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                        
+                   </div>
+                
+
+            </div>
+        
+
+        
+            
+            
+        
+
+    </div>
+
+    <div class="Tate-lightbox__strip TateUI-lightbox container__fullvh" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+        <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-start"></div>
+        <div class="container__inner relative container__inner__block">
+
+            <div class="cards-slider">
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+
+            <div class="absolute top-0 right-0 op-1" tabindex="-1">
+                <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded " role="button" aria-label="Close lightbox"></i>
+            </div>
+
+        </div>
+        <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-end"></div>
+    </div>
+
+</div>
+
+
+</div>
+<div class="w-block-heading block-heading"><div class="container">
+    <div class="container__inner">
+        <h2 id="selected-artworks-in-the-collection" class="section__title">Selected artworks in the collection</h2>
+
+
+    </div>
+</div>
+</div>
+<div class="w-block-strip block-strip">
+
+
+
+
+
+
+
+
+<div class="article-strip container " id="selected-artworks-in-the-collection">
+    <div class="article-strip__content container__inner">
+
+        
+            
+            
+        
+
+        
+            <div class="card-group card--carousel">
+                
+                    
+                        <div class="carousel__button-group">
+                            <button class="carousel--left btn btn--style__icon" data-gtm-name="Carousel-left">
+                                <i class="btn__icon icon--arrow-left"></i>
+                                <span class="btn__text">Left</span>
+                            </button>
+                            <button class="carousel--right btn btn--style__icon" data-gtm-name="Carousel-right">
+                                <i class="btn__icon icon--arrow-right"></i>
+                                <span class="btn__text">Right</span>
+                            </button>
+                        </div>
+                    
+                                
+
+                
+                   <div class="card-list cards card-list--type__portrait card-list--type__carousel  card-list--4col">
+                        
+                        
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--artwork  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artworks/braque-bottle-and-fishes-t00445" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.8285714285714286">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_ckxJZku.format-webp.webp" type="image/webp"><img alt="" height="348" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_QUqyMg8.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+
+
+                
+    <div class="card-content-wrap">
+            <div class="card-content">
+                <div class="card-content__inner">    
+                                    
+                    <!-- artwork or archive title starts here -->
+                                    
+                        <h4 class="card__title">
+                            <span class=" card__title--artwork">Bottle and Fishes</span>
+                        </h4>
+                        <span class="card__title--artwork-artist">Georges Braque</span>
+                    
+                    
+                    
+                    <div class="card__when">
+                        <span class="card__when--artwork-date">c.1910–12</span>
+                    </div>
+                    
+
+                </div>
+            </div>
+    </div>
+
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+        
+            <div class="card-footer">
+                
+            </div>
+        
+    
+
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--artwork  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artworks/picasso-still-life-t01136" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 0.7880952380952381">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_AlTMmDF.format-webp.webp" type="image/webp"><img alt="" height="331" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_jnfaSX8.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+
+
+                
+    <div class="card-content-wrap">
+            <div class="card-content">
+                <div class="card-content__inner">    
+                                    
+                    <!-- artwork or archive title starts here -->
+                                    
+                        <h4 class="card__title">
+                            <span class=" card__title--artwork">Still Life</span>
+                        </h4>
+                        <span class="card__title--artwork-artist">Pablo Picasso</span>
+                    
+                    
+                    
+                    <div class="card__when">
+                        <span class="card__when--artwork-date">1914</span>
+                    </div>
+                    
+
+                </div>
+            </div>
+    </div>
+
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+        
+            <div class="card-footer">
+                
+            </div>
+        
+    
+
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--artwork  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artworks/gris-bottle-of-rum-and-newspaper-t06808" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.2428571428571429">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_pTbtpRo.format-webp.webp" type="image/webp"><img alt="" height="522" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_S78NaLt.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+
+
+                
+    <div class="card-content-wrap">
+            <div class="card-content">
+                <div class="card-content__inner">    
+                                    
+                    <!-- artwork or archive title starts here -->
+                                    
+                        <h4 class="card__title">
+                            <span class=" card__title--artwork">Bottle of Rum and Newspaper</span>
+                        </h4>
+                        <span class="card__title--artwork-artist">Juan Gris</span>
+                    
+                    
+                    
+                    <div class="card__when">
+                        <span class="card__when--artwork-date">1913–14</span>
+                    </div>
+                    
+
+                </div>
+            </div>
+    </div>
+
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+        
+            <div class="card-footer">
+                
+            </div>
+        
+    
+
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--artwork  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artworks/gleizes-portrait-of-jacques-nayral-t02410" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.4142857142857144">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_H5HkuFy.format-webp.webp" type="image/webp"><img alt="" height="594" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_rd9tlMb.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+
+
+                
+    <div class="card-content-wrap">
+            <div class="card-content">
+                <div class="card-content__inner">    
+                                    
+                    <!-- artwork or archive title starts here -->
+                                    
+                        <h4 class="card__title">
+                            <span class=" card__title--artwork">Portrait of Jacques Nayral</span>
+                        </h4>
+                        <span class="card__title--artwork-artist">Albert Gleizes</span>
+                    
+                    
+                    
+                    <div class="card__when">
+                        <span class="card__when--artwork-date">1911</span>
+                    </div>
+                    
+
+                </div>
+            </div>
+    </div>
+
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+        
+            <div class="card-footer">
+                
+            </div>
+        
+    
+
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--artwork  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/art/artworks/laurens-head-of-a-young-girl-t06807" aria-label="" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.3333333333333333">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_sw32B6j.format-webp.webp" type="image/webp"><img alt="" height="560" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_4Tqcgyv.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+    
+
+
+                
+    <div class="card-content-wrap">
+            <div class="card-content">
+                <div class="card-content__inner">    
+                                    
+                    <!-- artwork or archive title starts here -->
+                                    
+                        <h4 class="card__title">
+                            <span class=" card__title--artwork">Head of a Young Girl</span>
+                        </h4>
+                        <span class="card__title--artwork-artist">Henri Laurens</span>
+                    
+                    
+                    
+                    <div class="card__when">
+                        <span class="card__when--artwork-date">1920</span>
+                    </div>
+                    
+
+                </div>
+            </div>
+    </div>
+
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+        
+            <div class="card-footer">
+                
+            </div>
+        
+    
+
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                        
+                   </div>
+                
+
+            </div>
+        
+
+        
+            
+            
+        
+
+    </div>
+
+    <div class="Tate-lightbox__strip TateUI-lightbox container__fullvh" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+        <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-start"></div>
+        <div class="container__inner relative container__inner__block">
+
+            <div class="cards-slider">
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+
+            <div class="absolute top-0 right-0 op-1" tabindex="-1">
+                <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded " role="button" aria-label="Close lightbox"></i>
+            </div>
+
+        </div>
+        <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-end"></div>
+    </div>
+
+</div>
+
+
+</div>
+<div class="w-block-heading block-heading"><div class="container">
+    <div class="container__inner">
+        <h2 id="cubism-at-tate" class="section__title subheading">Exhibitions and displays</h2>
+<p>Explore cubism at Tate with a selection of past and present displays</p>
+
+    </div>
+</div>
+</div>
+<div class="w-block-strip block-strip">
+
+
+
+
+
+
+
+
+<div class="article-strip container " id="exhibitions-and-displays">
+    <div class="article-strip__content container__inner">
+
+        
+            
+            
+        
+
+        
+            <div class="card-group card--carousel">
+                
+                    
+                        <div class="carousel__button-group">
+                            <button class="carousel--left btn btn--style__icon" data-gtm-name="Carousel-left">
+                                <i class="btn__icon icon--arrow-left"></i>
+                                <span class="btn__text">Left</span>
+                            </button>
+                            <button class="carousel--right btn btn--style__icon" data-gtm-name="Carousel-right">
+                                <i class="btn__icon icon--arrow-right"></i>
+                                <span class="btn__text">Right</span>
+                            </button>
+                        </div>
+                    
+                                
+
+                
+                   <div class="card-list cards card-list--type__portrait card-list--type__carousel  card-list--3col">
+                        
+                        
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--display  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/visit/tate-modern/display/media-networks/modern-times" aria-label="Modern Times" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.3452380952380953">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_HyE9whp.format-webp.webp" type="image/webp"><img alt="" height="565" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_HnK0xFu.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--display">Modern Times</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p data-block-key="ycktj">Feel the excitement and anxiety generated by the modern city</p>
+			
+		</div>
+	
+
+	
+	    
+		<span class="card__label card__label--status">Free</span>
+		
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--display  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="/visit/tate-modern/display/materials-and-objects/collage" aria-label="Collage/Assemblage" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.1571428571428573">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_lYVMv6o.format-webp.webp" type="image/webp"><img alt="" height="486" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/.width-420_vW1VG5M.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+                            
+
+                        
+
+                        
+                            <h2 class="card__title">
+                                
+                                <span class="card__title--maintitle card__title--display">Collage/Assemblage</span>
+                                
+                            </h2>
+                        
+
+                        
+                            
+                        
+
+                        
+	
+		<div class="card__description">
+			
+				
+				<p data-block-key="dpxv4">Combining everyday objects and materials became a new technique for 20th-century artists</p>
+			
+		</div>
+	
+
+	
+	    
+		<span class="card__label card__label--status">Free</span>
+		
+	
+
+	
+	
+
+	
+
+
+
+                        
+                            
+                        
+
+                        </div>
+                        
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+
+
+
+
+
+
+    
+     <div class="card card--event  "  tabindex="-1">
+
+
+
+    
+    
+    
+
+    
+    
+    
+    <a href="https://www.tate.org.uk/whats-on/tate-modern/wifredo-lam" aria-label="Wifredo Lam" data-gtm-name="card_link_title" data-gtm-destination="">
+    
+    
+        <div class="card__inner "
+            
+            
+            >
+
+                
+
+                    <div class="card-media card-media--image">
+                        
+                        
+                                
+                            
+                            <div class="card-media__inner responsive-container" style="--aspect-ratio: 1.1214285714285714">
+                                
+                                    
+                                    
+                                        
+
+
+    
+
+    
+        <picture><source sizes="420px" srcset="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/x62246_doc9D7k.width-420.format-webp.webp" type="image/webp"><img alt="Painting showing an abstracted figure" height="471" loading="eager" sizes="420px" src="https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/x62246_doc9D7k.width-420.format-jpeg.jpg" width="420"></picture>
+    
+
+    
+
+    
+
+
+
+                                    
+                                
+                            
+                            </div>
+
+                        
+
+                    </div>
+
+                
+
+                
+
+                
+                    <div class="card-content">
+
+                        <div class="card-content__inner">
+
+                        
+
+		
+			<div class="card-tags">
+					
+							<span>Exhibitions</span>
+					
+					
+					
+                            <span class="tag-status tag-status_past-event">PAST EVENT</span>
+                    
+			</div>
+    
+
+	
+
+                        
+			<h2 class="card__title">				
+					
+					<span class="card__title--maintitle card__title--event">The EY Exhibition: Wifredo Lam</span>
+					
+			</h2>
+	
+
+                        
+                            
+                        
+
+                        
+			<div class="card__description">
+				
+				<p><p data-block-key="sn5wb">Discover the fascinating career of Wifredo Lam, one of the most iconic Cuban artists of the twentieth-century</p></p>
+	    </div>
+	
+
+                        
+                            
+                        
+
+                        </div>
+                        
+		<div class="card-icons">
+			<div class="event-info event-info__venue">
+					<div class="event-icon">
+							<i class="icon--location"></i>
+					</div>
+					<span>Tate Modern</span>
+			</div>
+
+			<div class="event-info event-info__date">
+					<div class="event-icon">
+							<i class="icon--calendar"></i>
+					</div>
+					<span>14 Sep 2016 – 8 Jan 2017</span>
+			</div>
+			
+				<div class="event-info event-info__price">
+					<div class="event-icon">    
+							<i class="icon--ticket"></i>
+					</div>
+					<span>FREE</span>
+				</div>
+			
+		</div>
+	
+                    </div>
+
+                
+            
+        </div>
+    
+    </a>
+    
+
+    
+        
+    
+
+    
+    
+
+
+    </div>
+
+
+
+
+                                        
+                                    
+                            
+                                    
+                                    
+                                        
+                                            
+                                        
+                                    
+                            
+                        
+                   </div>
+                
+
+            </div>
+        
+
+        
+            
+            
+        
+
+    </div>
+
+    <div class="Tate-lightbox__strip TateUI-lightbox container__fullvh" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+        <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-start"></div>
+        <div class="container__inner relative container__inner__block">
+
+            <div class="cards-slider">
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+            </div>
+
+            <div class="absolute top-0 right-0 op-1" tabindex="-1">
+                <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded " role="button" aria-label="Close lightbox"></i>
+            </div>
+
+        </div>
+        <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+        <div tabindex="0" class="focus-trap-end"></div>
+    </div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+    
+<footer class="container content-footer">
+    
+        
+    
+</footer>
+
+
+
+                
+
+            
+
+            
+
+        
+
+    </article>
+
+
+        
+        
+          
+    </main>
+
+
+    <div id="Tate-lightbox" class="TateUI-lightbox p-1" role="dialog" aria-labelledby="lightbox-title" aria-describedby="lightbox-description" tabindex="-1">
+  <!-- Hidden focusable element at the beginning (to create a Focus Trap) -->
+  <div tabindex="0" class="focus-trap-start"></div>
+
+  <img class="bg-blur" alt="Artwork">
+  
+  <div class="container__inner relative">
+
+    <div class="grid-container">
+
+      
+      <div class="grid-item p-4 sm-12 md-12 lg-12 xl-12">
+        <picture>
+            <source class="TateUI-lightbox__source">
+            <img
+                class="TateUI-lightbox__image"
+                loading="lazy"
+            >
+        </picture>
+        <div class="TateUI-lightbox__caption"></div>
+      </div>
+
+    </div>
+
+    <div class="absolute top-3 right-0 op-1" tabindex="-1">
+      <i tabindex="0" aria-label="Close lightbox" role="button" class="Tate-lightbox__close TateUI-icon icon icon--cross TateUI-icon__size--default no-margin rounded "></i>
+    </div>
+
+  </div>
+
+  <!-- Hidden focusable element at the end (to create a Focus Trap) -->
+  <div tabindex="0" class="focus-trap-end"></div>
+
+</div>
+    <div id="video-lightbox" style="display: none;">
+  <div class="btn video-lightbox__close-btn">Close <i class="icon btn__icon icon--cross" role="button" tabindex="0"></i></div>
+  <div class="article-body video-container">   
+    <div class="container__inner">
+      <iframe src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </div>
+</div>
+    
+
+<div id="global-TateUI-modal" class="TateUI-modal" style="display:none;" aria-modal="true" role="dialog" tabindex="-1">
+    <div class="TateUI-modal__overlay" data-modal-close></div>
+    <div class="TateUI-modal__content">
+        
+        <div class="TateUI-modal__image"></div>
+        <div class="TateUI-modal__container">
+            <h3 class="TateUI-typography TateUI-typography__variant--h3 TateUI-typography__color--primary TateUI-typography__align--center TateUI-modal__title"></h3>
+            <div class="TateUI-modal__body"></div>
+            <div class="TateUI-modal__ctas"></div>
+        </div>
+    </div>
+</div>
+
+
+
+    <footer id="footer" itemscope="" itemtype="https://schema.org/WPFooter">
+        
+        
+
+<div class="container footer__main">
+    <div class="container__inner">
+        
+        
+
+        
+            <nav class="footer__menu" aria-label="Footer menu">
+                <div class="grid-container gap footer__top">
+                    
+                        <div class="grid-item no-transition footer__menu-column sm-12 md-6 lg-4 xl-4">
+                            
+                                <h2 class="TateUI-typography TateUI-typography__variant--h6 TateUI-typography__color--primary noGutter uppercase footer__menu-heading">About</h2>
+                            
+
+                            
+                                <ul class="footer__menu-links">
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us" data-gtm-name="Navigation-footer" data-gtm-nav="About Tate">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">About Tate</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/collection" data-gtm-name="Navigation-footer" data-gtm-nav="About our collection">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">About our collection</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/governance" data-gtm-name="Navigation-footer" data-gtm-nav="Governance">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Governance</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/press" data-gtm-name="Navigation-footer" data-gtm-nav="Press">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Press</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/working-at-tate" data-gtm-name="Navigation-footer" data-gtm-nav="Jobs">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Jobs</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/image-licensing" data-gtm-name="Navigation-footer" data-gtm-nav="Image licensing">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Image licensing</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/policies-and-procedures" data-gtm-name="Navigation-footer" data-gtm-nav="Terms and copyright">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Terms and copyright</p>
+                                            </a>
+                                        </li>
+                                    
+                                </ul>
+                            
+                        </div>
+                    
+                        <div class="grid-item no-transition footer__menu-column sm-12 md-6 lg-4 xl-4">
+                            
+                                <h2 class="TateUI-typography TateUI-typography__variant--h6 TateUI-typography__color--primary noGutter uppercase footer__menu-heading">Join and support</h2>
+                            
+
+                            
+                                <ul class="footer__menu-links">
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://shop.tate.org.uk/login" data-gtm-name="Navigation-footer" data-gtm-nav="My account">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">My account</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://shop.tate.org.uk/membership" data-gtm-name="Navigation-footer" data-gtm-nav="Members">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Members</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/tate-collective" data-gtm-name="Navigation-footer" data-gtm-nav="Tate Collective">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Tate Collective</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/join-support/tate-patrons" data-gtm-name="Navigation-footer" data-gtm-nav="Patrons">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Patrons</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://www.tate.org.uk/about-us/corporate-support" data-gtm-name="Navigation-footer" data-gtm-nav="Corporate">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Corporate</p>
+                                            </a>
+                                        </li>
+                                    
+                                        <li class="footer__menu-link">
+                                            <a href="https://shop.tate.org.uk/donation" data-gtm-name="Navigation-footer" data-gtm-nav="Donate">
+                                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Donate</p>
+                                            </a>
+                                        </li>
+                                    
+                                </ul>
+                            
+                        </div>
+                    
+
+                    <div class="grid-item no-transition footer__newsletter sm-12 md-6 lg-4 xl-4">
+                        <h2 class="TateUI-typography TateUI-typography__variant--h6 TateUI-typography__color--primary noGutter uppercase footer__menu-heading">Stay in touch</h2>
+                        <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--primary footer__newsletter-intro">Exhibitions, events, offers and news from across Tate's galleries – straight to your inbox:</p>
+
+                        <form id="signup-form-footer" class="form__newsletter-signup" action="/subscribe" method="post">
+                            <input type="hidden" name="action_step" value="opt_in">
+                            <input type="hidden" name="source" value="main-website">
+
+                            <div class="form-item form-item--text">
+                                
+                                
+
+
+    
+
+    <label for="email" id="newsletter-label" class="h-e">Enter your email address</label>
+
+<input
+    type="email"
+    id="email"
+    name="email"
+    class="form-item__input form-item__input--text"
+    
+    placeholder="Enter your email address"
+    autocomplete="email"
+    maxlength="80"
+    
+    required="required"
+/>
+
+
+
+
+                                <input type="hidden" id="g-recaptcha-token-footer" name="g-recaptcha-token-footer">
+                            </div>
+                            <div class="form-item form-item--button">
+                                <button type="submit" class="btn btn--type__blue"><p class="TateUI-typography TateUI-typography__variant--button TateUI-typography__color--white noGutter">Sign up</p></button>
+                            </div>
+                            <p class="footer__newsletter-privacy">
+                                <small>We'll look after your data. Read our <a href="/about-us/policies-and-procedures/tate-privacy-policy">privacy policy</a>.
+                                    <br>This site is protected by reCAPTCHA.
+                                </small>
+                            </p>
+                        </form>
+                    </div>
+                    <div class="grid-item no-transition footer__galleries sm-12 md-6 lg-12 xl-12">
+                        <ul class="footer__galleries-links grid-container" style="flex-wrap:nowrap; list-style: none;">
+                            <li class="footer__galleries-link footer__galleries-link--heading">
+                                <h2 class="TateUI-typography TateUI-typography__variant--h6 TateUI-typography__color--primary noGutter uppercase footer__galleries-heading">Our Galleries</h2>
+                            </li>
+                            <li class="footer__galleries-link">
+                                <a href="/visit/tate-modern" data-gtm-name="Navigation-footer" data-gtm-nav="tate-modern">
+                                    <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Tate Modern</p>
+                                </a>
+                            </li>
+                            <li class="footer__galleries-link">
+                                <a href="/visit/tate-britain" data-gtm-name="Navigation-footer" data-gtm-nav="tate-britain">
+                                    <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Tate Britain</p>
+                                </a>
+                            </li>
+                            <li class="footer__galleries-link">
+                                <a href="/tate-liverpool" data-gtm-name="Navigation-footer" data-gtm-nav="tate-liverpool">
+                                    <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Tate Liverpool</p>
+                                </a>
+                            </li>
+                            <li class="footer__galleries-link">
+                                <a href="/visit/tate-st-ives" data-gtm-name="Navigation-footer" data-gtm-nav="tate-st-ives">
+                                    <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Tate St Ives</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+        
+        
+
+        <div class="footer__bottom grid-container gap">
+            <div class="footer__copyright grid-item no-transition sm-12 md-4 lg-4 xl-4">
+                <div class="footer__logo"><img class="tate-logo " src="/static/images/tate-logo.21bf83bab79c.svg" alt="" width="90" height="35"></div>
+                <div class="footer__copyright-text">
+                    
+                    <p class="TateUI-typography TateUI-typography__variant--caption TateUI-typography__color--primary noGutter">© The Board of Trustees of the <br/> Tate Gallery, 2026</p>
+                </div>
+            </div>
+
+            <div class="footer__meta grid-item no-transition sm-12 md-7 lg-7 xl-7">
+                <div class="footer__social-links">
+                    <ul class="list list--links list--inline">
+                        <li class="list__item list__item--social">
+                            <a href="https://www.facebook.com/tategallery" title="Facebook" data-gtm-name="Social-footer">
+                                <span class="TateUI-icon icon icon--facebook-icon TateUI-icon__size--48 TateUI-icon__theme--blue rounded no-margin TateUI-icon--mask" style="--icon-src: url(/static/icons/facebook-icon.5b5a8ad7a32a.svg)" role="img" aria-label="Facebook" ></span>
+                            </a>
+                        </li>
+                        <li class="list__item list__item--social">
+                            <a href="https://www.youtube.com/user/tate" title="Youtube" data-gtm-name="Social-footer">
+                                <span class="TateUI-icon icon icon--youtube-icon TateUI-icon__size--48 TateUI-icon__theme--blue rounded no-margin TateUI-icon--mask" style="--icon-src: url(/static/icons/youtube-icon.394eaea6c47c.svg)" role="img" aria-label="YouTube" ></span>
+                            </a>
+                        </li>
+                        <li class="list__item list__item--social">
+                            <a href="https://www.instagram.com/tate" title="Instagram" data-gtm-name="Social-footer">
+                                <span class="TateUI-icon icon icon--instagram-icon TateUI-icon__size--48 TateUI-icon__theme--blue rounded no-margin TateUI-icon--mask" style="--icon-src: url(/static/icons/instagram-icon.a87883899bc7.svg)" role="img" aria-label="Instagram" ></span>
+                            </a>
+                        </li>
+                        <li class="list__item list__item--social">
+                            <a href="https://tiktok.com/@tate" title="TikTok" data-gtm-name="Social-footer">
+                                <span class="TateUI-icon icon icon--tiktok-icon TateUI-icon__size--48 TateUI-icon__theme--blue rounded no-margin TateUI-icon--mask" style="--icon-src: url(/static/icons/tiktok-icon.e1a47cdb3d4d.svg)" role="img" aria-label="TikTok" ></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <span class="footer__meta-separator" aria-hidden="true">|</span>
+
+                <div class="footer__site-links">
+                    <ul class="list list--links list--inline">
+                        <li class="list__item">
+                            <a href="/visit/accessibility" data-gtm-name="Navigation-footer">
+                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Accessibility</p>
+                            </a>
+                        </li>
+                        <li class="list__item">
+                            <a href="/about-us/policies-and-procedures/tate-privacy-policy" data-gtm-name="Navigation-footer">
+                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Privacy</p>
+                            </a>
+                        </li>
+                        <li class="list__item">
+                            <a href="/about-us/policies-and-procedures/website-terms-use/cookie-policy" data-gtm-name="Navigation-footer">
+                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Cookies</p>
+                            </a>
+                        </li>
+                        <li class="list__item">
+                            <a href="/about-us/contact-us" data-gtm-name="Navigation-footer">
+                                <p class="TateUI-typography TateUI-typography__variant--p1 TateUI-typography__color--light-theme noGutter underline">Contact</p>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+    </footer>
+</div> <!-- end div.container -->
+
+
+<script src="/static/js/runtime.71857c2c0a93.js"></script>
+<script src="/static/js/vendors.ca70294dc4a5.js"></script>
+<script src="/static/js/TateUI.6cdb75acf458.js"></script>
+
+
+
+ <script>
+    /*
+    For each form button to be protected, add object to 'recaptchaForms' containing:
+    "formId" - ['id' of form],
+    "actionLabel" - [sensible identifer]
+    "tokenInputId"- ['id' and 'name' of recaptcha input]
+    */
+    const grecOnloadCallback = function() {
+      grecaptcha.enterprise.ready(function() {
+
+        const recaptchaForms = [    {   "formId":"signup-form-main",
+                                        "actionLabel":"signup_main",
+                                        "tokenInputId":"g-recaptcha-token-main"
+                                    },
+                                    {   "formId":"signup-form-footer",
+                                        "actionLabel":"signup_footer",
+                                        "tokenInputId":"g-recaptcha-token-footer"
+                                    },
+                                    {   "formId":"submission-form-artwork-kids",
+                                        "actionLabel":"submit_artwork_kids",
+                                        "tokenInputId":"g-recaptcha-token-artwork-kids"
+                                    },
+                                    {   "formId":"submission-form-teachers",
+                                        "actionLabel":"signup_teacher",
+                                        "tokenInputId":"g-recaptcha-token-teachers"
+                                    },
+                                    {   "formId":"submission-form-contact",
+                                        "actionLabel":"submit_contact",
+                                        "tokenInputId":"g-recaptcha-token-contact"
+                                    }
+                                ]
+        recaptchaForms.forEach(function(form) {
+            if(document.getElementById(form.formId)){
+                document.getElementById(form.formId).addEventListener("submit", function(event) {
+                    event.preventDefault();
+                    grecaptcha.enterprise.execute('6LfjOZotAAAAAIC2ESTKral1uU-Eg0F8JFAegDl7', {action: form.actionLabel}).then(function(token) {
+                        const submitButton = event.submitter
+                        if (submitButton && submitButton.name) {
+                            const input = document.createElement('input');
+                            input.name = submitButton.name;
+                            input.value = submitButton.value;
+                            input.setAttribute("hidden", true)
+                            document.getElementById(form.formId).append(input);
+                        }
+                        document.getElementById(form.tokenInputId).value = token;
+                        document.getElementById(form.formId).submit();
+                    });
+                }, false);
+            }
+        });
+
+      });
+    };
+    window.grecOnloadCallback = grecOnloadCallback
+</script>
+<script src='https://www.google.com/recaptcha/enterprise.js?onload=grecOnloadCallback&render=6LfjOZotAAAAAIC2ESTKral1uU-Eg0F8JFAegDl7' async defer></script>
+
+
+
+
+
+
+
+    
+
+
+
+
+
+</body>
+</html>

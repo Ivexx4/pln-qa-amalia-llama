@@ -1,0 +1,15 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta1\verificacao-meta1.blg'
+[420] biber-MSWIN64:342> INFO - === 
+[571] Biber.pm:421> INFO - Reading 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta1\verificacao-meta1.bcf'
+[714] Biber.pm:1002> INFO - Found 3 citekeys in bib section 0
+[729] Biber.pm:4487> INFO - Processing section 0
+[755] Biber.pm:4678> INFO - Looking for bibtex file 'References.bib' for section 0
+[883] bibtex.pm:1713> INFO - LaTeX decoding ...
+[936] bibtex.pm:1519> INFO - Found BibTeX data source 'References.bib'
+[1135] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1136] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1136] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
+[1136] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-PT'
+[1197] bbl.pm:676> INFO - Writing 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta1\verificacao-meta1.bbl' with encoding 'UTF-8'
+[1199] bbl.pm:779> INFO - Output to C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta1\verificacao-meta1.bbl

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "193bec81eb23c02b5a9b03b0a70ec4bb89a2faba0901149978b940d176166147",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 38701,
+      "end": 42077,
+      "text": "are affiliated both with FIFA and with their respective continental confederations.[159] Other national associations may be members of continental confederations but otherwise not participate in FIFA competitions.[160]\nWhile FIFA is responsible for organising international competitions and enforcing most international regulations, the Laws of the Game are set by the IFAB, where each of the four UK associations holds one vote and FIFA collectively holds four votes.[48]\nInternational competitions\nInternational competitions in association football principally consist of two varieties: competitions involving representative national teams or those involving clubs based in multiple nations and national leagues. International football, without qualification, most often refers to the former.[161] In the case of international club competition, it is the country of origin of the clubs involved, not the nationalities of their players, that renders the competition international in nature.[162]\nThe major international competition in football and the most prestigious is the World Cup, organised by FIFA. This competition has taken place every four years since 1930, with the exception of the 1942 and 1946 tournaments, which were cancelled because of World War II. As of 2022, over 200 national teams compete in qualifying tournaments within the scope of continental confederations for a place in the finals.[163] The finals tournament involved 32 national teams (expanded to 48 teams for the 2026 tournament) competing over a four-week period.[164][f] The World Cup is the world's most widely viewed and most followed sporting event, with the 2022 tournament estimated to be watched by 5 billion people, more than 60% of the global population.[165] The 1958 World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA and the International Olympic Committee (IOC) had disagreed over the status of amateur players.[170][171] Before the inception of the World Cup, the Olympics (especially during the 1920s) were the most prestigious international event. Originally, the tournament was for amateurs only.[47] As professionalism spread around the world, the gap in quality between the World Cup and the Olympics widened. The countries that benefited most were the Soviet Bloc countries of Eastern Europe, where top athletes were state-sponsored while retaining their status as amateurs. Between 1948 and 1980, 23 out of 27 Olympic medals were won by Eastern Europe, with only Sweden (gold in 1948 and bronze in 1952), Denmark (bronze in 1948 and silver in 1960) and Japan (bronze in 1968) breaking their dominance. For the 1984 Los Angeles",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.028629032258064516,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "2c9be3a8f77bf49aec03e1bdeaba7e1af3d59ee608bc3ad621baba0f079dc247",
+  "seconds": 0.014554199995473027
+}

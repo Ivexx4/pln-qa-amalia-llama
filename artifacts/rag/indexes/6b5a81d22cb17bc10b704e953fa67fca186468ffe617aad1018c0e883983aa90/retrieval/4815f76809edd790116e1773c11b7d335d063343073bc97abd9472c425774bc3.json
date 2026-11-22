@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?",
+    "index": "6b5a81d22cb17bc10b704e953fa67fca186468ffe617aad1018c0e883983aa90",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "79a2874d2b77704af28f74c0021e9bfddae739420a96230c7aa00d3944121f08",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 75653,
+      "end": 77193,
+      "text": "The ultimate soccer showcase, explained\". USA Today. Archived from the original on 2 September 2023. Retrieved 1 September 2023.\n- ↑ \"Qatar 2022 to be watched by 5bn people, says Gianni Infantino\". SportsPro. 25 May 2022. Archived from the original on 14 November 2022. Retrieved 27 October 2024.\n- ↑ Goldblatt, David (29 December 2022). \"Pelé set the standards by which footballing greatness is judged\". The Guardian. Archived from the original on 5 October 2023. Retrieved 18 September 2023.\n- ↑ McNulty, Phil (19 July 2026). \"Spain beat Argentina after extra time to win World Cup\". BBC Sport. BBC. Retrieved 22 July 2026.[dead link]\n- ↑ Lewis, Russell (23 July 2023). \"The Women's World Cup expanded to 32 teams this year. Has the quality suffered?\". NPR. Archived from the original on 31 August 2023. Retrieved 31 August 2023.\n- ↑ Peterson, Anne M. (20 August 2023). \"From turmoil to triumph, Spain earns its first Women's World Cup title with a 1-0 win over England\". Associated Press. Archived from the original on 23 August 2023. Retrieved 31 August 2023.\n- ↑ \"Football at the 1936 Berlin Summer Games\". Sports Reference. Archived from the original on 17 April 2020. Retrieved 6 December 2023.\n- ↑ \"Football Equipment and History\". International Olympic Committee (IOC). Archived from the original on 6 July 2014. Retrieved 4 March 2011.\n- ↑ \"Football: Five superstars who have won gold in the Olympics\". Olympics.com. Archived from the original on 6 June 2023. Retrieved 18 September 2023.\n- ↑ Borg, Simon (7 August 2021). \"Olympic",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4510262608528137,
+      "rank": 1
+    },
+    {
+      "id": "d86db2bb7504e479599515444eea745aa12b5b3a8082f3024a34154f7c810819",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 17628,
+      "end": 19267,
+      "text": "engines replaced by 1.6-litre turbocharged hybrid power units.[64] This prompted Honda to return to the series in 2015 as the championship's fourth power-unit manufacturer.[65] Mercedes emerged as the dominant force, with Lewis Hamilton winning the championship, closely followed by his main rival and teammate, Nico Rosberg, with the team winning 16 out of the 19 races that season.[66] The team continued this form in the next two seasons, again winning 16 races in 2015[67] before taking a record 19 wins in 2016,[68] with Hamilton claiming the title in the former year[69] and Rosberg winning it in the latter, by five points.[70] The 2016 season also saw a new team, Haas, join the grid,[71] while Max Verstappen became the youngest-ever race winner at age 18 in Spain.[72]\nAfter revised aerodynamic regulations were introduced, the 2017 and 2018 seasons featured a title battle between Mercedes and Ferrari.[73][74] Mercedes ultimately won the titles with multiple races to spare and continued to dominate until 2020.[75][76][77][78] In 2021, the Honda-powered Red Bull team began to seriously challenge Mercedes, with Verstappen beating Hamilton to the Drivers' Championship after a season-long battle that saw the pair exchange the championship lead multiple times.[79]\nThis era has seen an increase in car manufacturers' presence in the sport. After Honda's return as an engine manufacturer in 2015, Renault came back as a team in 2016, upon buying back the Lotus F1 Team.[80] In 2018, Aston Martin and Alfa Romeo became Red Bull and Sauber's title sponsors, respectively.[81][82] Sauber was rebranded as Alfa Romeo Racing for the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4463587999343872,
+      "rank": 2
+    },
+    {
+      "id": "4bffe46e2876cc5fe54f1e627fd771c8914850ac5c71c8a6827c355159f9f561",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 19268,
+      "end": 20923,
+      "text": "2019 season.[83] Racing Point part-owner Lawrence Stroll bought a stake in Aston Martin to rebrand the Racing Point team as Aston Martin for the 2021 season.[84] In August 2020, all ten F1 teams signed a new Concorde Agreement committing them to the sport until 2025, including a $145 million budget cap for car development to support equal competition and sustainable development. The budget decreased by $5 million in 2023, and again in 2024.[85][86]\nThe COVID-19 pandemic forced the series to adapt to budgetary and logistical limitations. A significant overhaul of the technical regulations intended to be introduced in the 2021 season was pushed back to 2022,[87] with constructors instead using their 2020 chassis for two seasons, and the introduction of a token system that limited which parts could be modified.[88] The start of the 2020 season was delayed by several months,[89] and both it and the 2021 seasons were subject to several postponements, cancellations, and rescheduling of races due to shifting restrictions on international travel. Many races took place behind closed doors and with only essential personnel present in order to adhere to rules regarding social distancing.[90]\nIn 2022, the F1 governing body announced a major rule and car design change intended to promote closer racing through the use of ground effects, new aerodynamics, larger wheels with low-profile tyres, and redesigned nose and wing regulations.[91][92] Red Bull emerged as the dominant force after the rule shakeup. The 2022 and 2023 Constructors' and Drivers' championships were won by Red Bull and Verstappen, with multiple races to spare.[93][94][95][96]",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.44439101219177246,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "207800f5926c7623499ea80b87bc062989511bcea674b5dfdcd4b406cc4fef44",
+  "seconds": 0.09768070001155138
+}

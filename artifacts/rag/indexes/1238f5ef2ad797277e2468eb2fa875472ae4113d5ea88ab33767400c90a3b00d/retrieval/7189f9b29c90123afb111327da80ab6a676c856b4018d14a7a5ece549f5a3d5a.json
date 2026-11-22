@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que museu de Madrid se encontra \"As Meninas\", de Diego Velázquez?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d9866f08bd0516955960d4781da186347cba236c6da1cf760dd6fea70388377f",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 162911,
+      "end": 163733,
+      "text": "April 2008. Retrieved on 31 January 2013.\n- ↑ Johnson, Picasso's Demoiselles d'Avignon and the Theater of the Absurd. 102–113\n- ↑ Richardson, J. Picasso's Apocalyptic Whorehouse. 40–47\n- ↑ Release: Tête – Amedeo Modigliani Archived 4 March 2016 at the Wayback Machine. Press Release, Christie's Paris. 26 May 2010. Accessed 20 October 2011.\n- ↑ Matisse may have purchased this piece from Emile Heymenn's shop of non-western artworks in Paris, see PabloPicasso.org.\n- ↑ Miller, Arthur I. (2001). \"Einstein, Picasso: Space, Time, and the Beauty That Causes Havoc\". The New York Times. Retrieved 10 June 2010. Les Demoiselles contains vestiges of Cézanne, El Greco, Gauguin and Ingres, among others, with the addition of conceptual aspects of primitive art properly represented with geometry.\nFurther reading\n[edit]\n- Clement",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.43264687061309814,
+      "rank": 1
+    },
+    {
+      "id": "aa4f2ed86f7fdbd441ee912b5a6c680650eb03594313e8770589782bee331923",
+      "document": "c5dc311111bbfe03e53e339359366c87751af6a8232eca1216e248298593739a",
+      "section": 0,
+      "start": 2367,
+      "end": 2381,
+      "text": "in modern art.",
+      "title": "Cubism",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-tate",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://www.tate.org.uk/art/art-terms/c/cubism",
+          "title": "Cubism",
+          "language": "en",
+          "author": "Tate",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.tate.org.uk/art/art-terms/c/cubism",
+          "retrieved_at": "2026-11-21T11:51:06.931460+00:00",
+          "raw_sha256": "ee34ac5dd33a94c65335dffc823c61c9a7dc915355252e6c770e61d48724286f"
+        }
+      ],
+      "score": 0.4300694465637207,
+      "rank": 2
+    },
+    {
+      "id": "d2ed65a9306a9d643342f08460b400604c404fbbc0f4304ca16088df35930a38",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 3349,
+      "end": 4131,
+      "text": "stencils, and figures depicting human–animal hybrids. The Chauvet Cave in the Ardèche Departments of France contains the most important preserved cave paintings of the Paleolithic era, painted around 31,000 BC.[21] The Altamira cave paintings in Spain were done 14,000 to 12,000 BC and depict bison, as well as other animals.[22] The hall of bulls in Lascaux, Dordogne, France, is one of the best known cave paintings and dates to about 15,000 to 10,000 BC.[23]\nIf there is meaning to the paintings, it remains unknown. The caves were not in an inhabited area, so they may have been used for seasonal rituals. The animals are accompanied by signs which suggest a possible magic use. Arrow-like symbols in Lascaux are sometimes interpreted as being used as calendars or almanacs, but",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.40748560428619385,
+      "rank": 3
+    },
+    {
+      "id": "65e81ea9adcbacdc9e2f4df26c4cc6bb99523e5d8710893add187ce4b43d8292",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 157334,
+      "end": 158107,
+      "text": "2026.\n- ↑ Spector, Nancy. \"The Tilled Field, 1923–1924 Archived 25 September 2008 at the Wayback Machine\". Guggenheim display caption. Retrieved on 30 May 2008.\n- 1 2 3 Durozoi, Gérard (2002). History of the Surrealist Movement. University of Chicago Press. ISBN 9780226174112. Retrieved 4 October 2026.\n- ↑ \"The Persistence of Memory\". MoMA Online Collection.\n- ↑ \"Max Ernst (1891–1976). Men Shall Know Nothing of This 1923 / Les Hommes n'en sauront rien\". tate.org.uk. Retrieved 30 November 2010.\n- ↑ \"Joan Miró Spanish, 1893–1983\". Museum of Modern Art. Retrieved 4 October 2026.\n- ↑ \"A Vital Body of Work\". the Economist. Retrieved 7 October 2026.\n- ↑ \"The Artists' Association Brücke\". Brücke Museum. Retrieved 7 September 2007.\n- ↑ The Art Story\n- ↑ Fineman, Mia, The",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.3979983329772949,
+      "rank": 4
+    },
+    {
+      "id": "5e181e047177ea8c3e628c4ff88bc016cd441d6a35846f99e67b05a84cf4a3b1",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 109055,
+      "end": 109816,
+      "text": "of the Portrait of Innocent X painted by the Spanish artist Diego Velázquez in 1650. The work is one of a series of variants of the Velázquez painting which Bacon executed throughout the 1950s and early 1960s, over a total of forty-five works.[108] When asked why he was compelled to revisit the subject so often, Bacon replied that he had nothing against the Popes, that he merely \"wanted an excuse to use these colours, and you can't give ordinary clothes that purple colour without getting into a sort of false fauve manner.\"[109] The Pope in this version seethes with anger and aggression, and the dark colors give the image a grotesque and nightmarish appearance.[110] The pleated curtains of the backdrop are rendered transparent, and seem to fall through",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.39788299798965454,
+      "rank": 5
+    },
+    {
+      "id": "3324df8e2e3cdae28c42313f66eb2d6932dd62dddab0cc3a193ee429b7db20ba",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 79399,
+      "end": 80210,
+      "text": "of Earthly Delights: similar flocks of birds; pools from which living creatures emerge; and oversize disembodied ears all echo the Dutch master's work that Miró saw as a young painter in The Prado. The more abstract Joan Miró, Jean Arp, André Masson, and Max Ernst were very influential, especially in the United States during the 1940s. Throughout the 1930s, Surrealism continued to become more visible to the public at large. A Surrealist group developed in Britain and, according to Breton, their 1936 London International Surrealist Exhibition was a high water mark of the period and became the model for international exhibitions. Surrealist groups in Japan, and especially in Latin America, the Caribbean and in Mexico produced innovative and original works.[87]\nDalí and Magritte created some of the most",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.39459294080734253,
+      "rank": 6
+    },
+    {
+      "id": "90dab6fd317c7c6d40b32b3ce6753279ce0f551c3c233bbf82d45132bf7d45e6",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89227,
+      "end": 89990,
+      "text": "and 7.8 metres (26 feet) wide mural painted in oil. The mural presents a scene of death, violence, brutality, suffering, and helplessness without portraying their immediate causes. The choice to paint in black and white contrasts with the intensity of the scene depicted and invokes the immediacy of a newspaper photograph.[96] Picasso painted the mural sized painting called Guernica in protest of the bombing. The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.39064109325408936,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f57244204a927d9294bc8f2b174d5592805924b1f26d84b077362b904a22ef33",
+  "seconds": 0.12643950001802295
+}

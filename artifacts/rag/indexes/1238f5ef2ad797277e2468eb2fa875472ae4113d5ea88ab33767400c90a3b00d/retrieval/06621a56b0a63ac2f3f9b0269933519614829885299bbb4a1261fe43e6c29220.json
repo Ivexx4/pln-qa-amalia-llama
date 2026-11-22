@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Em que ano foi fundada a Universidade de Coimbra?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "db6db84d675bd82c88f0a2ee7e8146dd1545f37197cd76b2f02a7b127ff2ec52",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 10508,
+      "end": 11208,
+      "text": "assinala dez anos da morte do filho: \"Mais um ano sem respostas\"\". www.jn.pt. Retrieved 2023-05-26.\nExternal links\n[edit]\n- (in Portuguese) About Queima das Fitas, from Associação Académica de Coimbra's webpage.\n- Universidade de Coimbra\n- (in Portuguese) Associação Académica de Coimbra\n- (in Portuguese) Coimbra's Municipality\n- (in Portuguese) Rádio Universidade de Coimbra (radio channel)\n- (in Portuguese) Queima das Fitas history\n- (in Portuguese) FAP - Federação Académica do Porto\n- (in Portuguese) Queima das Fitas do Porto - FAP\n- (in Portuguese) Informação sobre todas as semanas académicas de Portugal\n- (in English) Pictures and opinions about Queima das Fitas (Coimbra) - travelblog.org",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.02921395544346364,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "f12de9bed4764a36cb616e2b046b00c66d0210188932d718b9768bf50643a5a4",
+  "seconds": 0.03149180009495467
+}

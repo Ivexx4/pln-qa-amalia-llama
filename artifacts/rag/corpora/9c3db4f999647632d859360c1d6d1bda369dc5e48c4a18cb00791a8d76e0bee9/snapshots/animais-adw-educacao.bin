@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html data-gtag="G-0ZHSR6DBVK" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Education Resources | Animal Diversity Web
+  </title>
+  <!-- <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>"> -->
+  <link href="https://animaldiversity.org" rel="preconnect"/>
+  <link href="/favicon.ico" rel="shortcut icon"/>
+  <!-- the props -->
+  <link href="/static/open-props.min.css" rel="stylesheet">
+   <link href="/static/normalize.min.css" rel="stylesheet"/>
+   <link href="/static/buttons.min.css" rel="stylesheet"/>
+   <link href="/static/bootstrap-icons.css" rel="stylesheet"/>
+   <link href="/static/style.css" rel="stylesheet"/>
+  </link>
+ </head>
+ <body data-feature="TOPICS" data-referrer="default">
+  <header>
+   <div class="viewport-container">
+    <div class="header-container">
+     <a aria-hidden="true" class="invisible" href="/" tabindex="-1">
+      <img alt="" height="96.0" src="/static/logo/sm/Raleway-Black.png" style="" width="291.0"/>
+     </a>
+     <nav>
+      <div class="logo">
+       <a class="home raleway-regular" href="/">
+        Animal Diversity Web
+       </a>
+      </div>
+      <form action="/search/" method="GET">
+       <div>
+        <div class="shadow" data-field="q">
+         <label class="visually-hidden" for="q">
+          Keywords
+         </label>
+         <input autocomplete="on" id="q" name="q" placeholder="Search using keywords" type="text" value=""/>
+        </div>
+        <div class="shadow border-left" data-field="feature">
+         <label class="visually-hidden" for="feature">
+          in feature
+         </label>
+         <select autocomplete="on" id="feature" name="feature">
+          <option selected="" value="EVERYTHING">
+           Everything
+          </option>
+          <option value="INFORMATION">
+           Information
+          </option>
+          <option value="PICTURES">
+           Pictures
+          </option>
+          <option value="SPECIMENS">
+           Specimens
+          </option>
+          <option value="SOUNDS">
+           Sounds
+          </option>
+          <option value="MAPS">
+           Maps
+          </option>
+          <option value="TOPICS">
+           Topics
+          </option>
+          <option value="CLASSIFICATION">
+           Classification
+          </option>
+         </select>
+        </div>
+        <div data-field="submit">
+         <button type="submit">
+          <i class="bi bi-search">
+          </i>
+          <span class="visually-hidden">
+           Search
+          </span>
+         </button>
+        </div>
+       </div>
+       <div>
+        <p class="help">
+         <i class="bi bi-question-circle">
+         </i>
+         Enter one or more keywords. Use quotes to search for a phrase (e.g., wombats or "gray wolves"). More tips in the
+         <a href="/search_guide/">
+          Search Guide
+         </a>
+         .
+        </p>
+       </div>
+      </form>
+     </nav>
+    </div>
+   </div>
+  </header>
+  <main>
+   <div class="viewport-container">
+    <div class="heading stack">
+     <div class="context" data-referrer="default" hidden="">
+      <nav class="breadcrumbs">
+       <ol>
+        <li>
+         <a href="/">
+          Home
+         </a>
+        </li>
+        <li class="active">
+         <a href="/teach/">
+          Education Resources
+         </a>
+        </li>
+       </ol>
+      </nav>
+     </div>
+     <div class="context" data-referrer="search" hidden="">
+      <nav class="breadcrumbs">
+       <ol>
+        <li>
+         <a href="/">
+          ADW
+         </a>
+        </li>
+        <li>
+         <a href="/search/">
+          Search
+         </a>
+        </li>
+        <li class="active">
+         <a href="/teach/">
+          Education Resources
+         </a>
+        </li>
+       </ol>
+      </nav>
+      <nav class="context-navigation">
+       <a class="btn" data-action="go-previous" hidden="" href="">
+        <i class="bi bi-arrow-left">
+        </i>
+        <span class="visually-hidden">
+        </span>
+       </a>
+       <button data-action="no-previous" disabled="" hidden="">
+        <i class="bi bi-arrow-left">
+        </i>
+       </button>
+       <a class="btn" data-action="go-next" hidden="" href="">
+        <span class="visually-hidden">
+        </span>
+        <i class="bi bi-arrow-right">
+        </i>
+       </a>
+       <button data-action="no-next" disabled="" hidden="">
+        <i class="bi bi-arrow-right">
+        </i>
+       </button>
+      </nav>
+     </div>
+     <hgroup class="badged">
+      <i class="bi bi-file-richtext">
+      </i>
+      <div>
+       <h1>
+        Education Resources
+       </h1>
+      </div>
+     </hgroup>
+    </div>
+    <div class="grid-layout" xmlns:my="urn:my">
+     <aside class="page-aside" data-viewport="l">
+      <nav aria-label="Pages" class="outline">
+       <ul>
+        <li class="active-side-nav-page">
+         <a href="/teach/">
+          Education Resources
+         </a>
+        </li>
+        <li>
+         <a href="/teach/resources_for_college/">
+          We support undergraduate education
+         </a>
+        </li>
+        <li>
+         <a href="/teach/resources_for_k12/">
+          We support K-12 education
+         </a>
+        </li>
+        <li>
+         <a href="/feedback/contribute_request/">
+          Contribute to ADW
+         </a>
+        </li>
+       </ul>
+      </nav>
+     </aside>
+     <details class="feature-menu" data-viewport="sm">
+      <summary>
+       Pages
+      </summary>
+      <nav aria-label="Pages" class="outline">
+       <ul>
+        <li class="active-side-nav-page">
+         <a href="/teach/">
+          Education Resources
+         </a>
+        </li>
+        <li>
+         <a href="/teach/resources_for_college/">
+          We support undergraduate education
+         </a>
+        </li>
+        <li>
+         <a href="/teach/resources_for_k12/">
+          We support K-12 education
+         </a>
+        </li>
+        <li>
+         <a href="/feedback/contribute_request/">
+          Contribute to ADW
+         </a>
+        </li>
+       </ul>
+      </nav>
+     </details>
+     <article class="stack">
+      <section>
+       <body>
+        <p>
+         The Animal Diversity Web is an online database and encyclopedia of animal natural
+               history, built through contributions from students, photographers, and many others.
+               It is a rich and flexible resource designed both as an encyclopedia for exploring
+               biodiversity and for use in inquiry-based education.
+        </p>
+        <p>
+         Inquiry-based approaches to science education focus on student constructed learning
+               as opposed to teacher-transmitted information. More about the power of inquiry learning
+               can be found at the
+         <a href="http://visionandchange.org/">
+          Vision &amp; Change
+         </a>
+         web site (
+         <a href="http://visionandchange.org/">
+          http://visionandchange.org/
+         </a>
+         ). For more information on how to use inquiry learning in your own classrooms or to
+               promote its use in your institutions, see the
+         <a href="http://www.pulsecommunity.org/">
+          PULSE Fellows
+         </a>
+         page (
+         <a href="http://www.pulsecommunity.org/">
+          http://www.pulsecommunity.org/
+         </a>
+         ).
+        </p>
+        <p>
+         The Animal Diversity Web has been used by educators globally to support the learning
+               experiences of their students in organismal biology courses, such as zoology, evolution,
+               behavior, and ecology. One way students engage with ADW is through authorship of species
+               accounts as part of their coursework. In addition, because of the highly structured
+               nature of the web site, students can explore patterns and relationships in the data
+               through the Quaardvark advanced search interface. Read to learn more about our
+         <a href="/teach/resources_for_college/">
+          undergraduate
+         </a>
+         and
+         <a href="/teach/resources_for_k12/">
+          K-12
+         </a>
+         initiatives. Or
+         <a href="/feedback/contribute_request/">
+          contact us
+         </a>
+         to let us know how we can help you and your students explore animal diversity.
+        </p>
+       </body>
+       <body>
+        <p>
+         The Animal Diversity Web is an online database and encyclopedia of animal natural
+               history, built through contributions from students, photographers, and many others.
+               It is a rich and flexible resource designed both as an encyclopedia for exploring
+               biodiversity and for use in inquiry-based education.
+        </p>
+        <p>
+         Inquiry-based approaches to science education focus on student constructed learning
+               as opposed to teacher-transmitted information. More about the power of inquiry learning
+               can be found at the
+         <a href="http://visionandchange.org/">
+          Vision &amp; Change
+         </a>
+         web site (
+         <a href="http://visionandchange.org/">
+          http://visionandchange.org/
+         </a>
+         ). For more information on how to use inquiry learning in your own classrooms or to
+               promote its use in your institutions, see the
+         <a href="http://www.pulsecommunity.org/">
+          PULSE Fellows
+         </a>
+         page (
+         <a href="http://www.pulsecommunity.org/">
+          http://www.pulsecommunity.org/
+         </a>
+         ).
+        </p>
+        <p>
+         The Animal Diversity Web has been used by educators globally to support the learning
+               experiences of their students in organismal biology courses, such as zoology, evolution,
+               behavior, and ecology. One way students engage with ADW is through authorship of species
+               accounts as part of their coursework. In addition, because of the highly structured
+               nature of the web site, students can explore patterns and relationships in the data
+               through the Quaardvark advanced search interface. Read to learn more about our
+         <a href="/teach/resources_for_college/">
+          undergraduate
+         </a>
+         and
+         <a href="/teach/resources_for_k12/">
+          K-12
+         </a>
+         initiatives. Or
+         <a href="/feedback/contribute_request/">
+          contact us
+         </a>
+         to let us know how we can help you and your students explore animal diversity.
+        </p>
+       </body>
+       <div style="display: flex; flex-direction: column; gap: 1rem;">
+       </div>
+       <div style="display: flex; flex-direction: column; gap: 1rem;">
+        <a class="card" href="/teach/resources_for_college/">
+         <i class="bi bi-file-richtext">
+         </i>
+         We support undergraduate education
+        </a>
+        <a class="card" href="/teach/resources_for_k12/">
+         <i class="bi bi-file-richtext">
+         </i>
+         We support K-12 education
+        </a>
+        <a class="card" href="/feedback/contribute_request/">
+         <i class="bi bi-file-richtext">
+         </i>
+         Contribute to ADW
+        </a>
+       </div>
+      </section>
+     </article>
+    </div>
+   </div>
+   <div class="document-info">
+   </div>
+  </main>
+  <footer class="footer">
+   <div class="viewport-container">
+    <div class="footer__content">
+     <section>
+      <h2>
+       University of Michigan
+      </h2>
+      <ul>
+       <li>
+        <a href="https://umich.edu">
+         University of Michigan
+        </a>
+       </li>
+       <li>
+        <a href="https://lsa.umich.edu">
+         U-M Museum of Zoology
+        </a>
+       </li>
+       <li>
+        <a href="https://lsa.umich.edu/eeb/">
+         U-M Ecology and Evolutionary Biology
+        </a>
+       </li>
+      </ul>
+     </section>
+     <section>
+      <h2>
+       Animal Diversity Web
+      </h2>
+      <ul>
+       <li>
+        <a href="/accounts/Animalia/">
+         Browse Animalia
+        </a>
+       </li>
+       <li>
+        <a href="/about/">
+         About Us
+        </a>
+       </li>
+       <li>
+        <a href="/animal_names/">
+         About Animal Names
+        </a>
+       </li>
+       <li>
+        <a href="/teach/">
+         Educational Resources
+        </a>
+       </li>
+       <li>
+        <a href="/collections/">
+         Special Collections
+        </a>
+       </li>
+       <li>
+        <a href="/glossary/">
+         Glossary
+        </a>
+       </li>
+       <li>
+        <a href="https://animaldiversity.ummz.umich.edu/quaardvark/">
+         Quaardvark: Explore Data
+        </a>
+       </li>
+       <li>
+        <a href="/accessibility/">
+         Accessibility
+        </a>
+       </li>
+       <li>
+        <a href="/privacy-statement/">
+         Privacy Statement
+        </a>
+       </li>
+       <!-- <li>
+            <a href="https://umich.edu/about/privacy">Privacy Statement</a>
+          </li> -->
+      </ul>
+     </section>
+     <section class="footer__disclaimer">
+      <h2>
+       Disclaimer
+      </h2>
+      <p>
+       The Animal Diversity Web is an educational resource
+       <strong>
+        written largely by and for college students
+       </strong>
+       . ADW doesn't cover all species in the world, nor does it include all the latest scientific information about organisms we describe. Though we edit our accounts for accuracy, we cannot guarantee all information in those accounts. While ADW staff and contributors provide references to books and websites that we believe are reputable, we cannot necessarily endorse the contents of references beyond our control.
+      </p>
+     </section>
+    </div>
+    <!-- <div class="footer__classification">
+      <section>
+        <h2>Browse Animalia</h2>
+
+      </section>      
+    </div> -->
+   </div>
+   <div class="footer__links">
+    <div class="viewport-container">
+     <p>
+      © 2025, Regents of the University of Michigan
+     </p>
+     <p>
+      <a href="/feedback/comment_form/">
+       Contact Our Team
+      </a>
+     </p>
+     <p>
+      <a href="/feedback/error_form/">
+       Report Error
+      </a>
+     </p>
+    </div>
+   </div>
+  </footer>
+  <dialog aria-describedby="description" aria-labelledby="label">
+   <h2 id="label">
+    Privacy Consent Preference
+   </h2>
+   <p id="description">
+    This website uses some essential cookies to make it work. 
+    We’d like to set additional analytics 
+    cookies to analyze site usage. We won’t set these 
+    additional cookies unless you accept them.
+   </p>
+   <form method="dialog">
+    <button value="accept">
+     Accept
+    </button>
+    <button value="reject">
+     Reject
+    </button>
+   </form>
+  </dialog>
+  <script src="/static/app.js">
+  </script>
+ </body>
+</html>

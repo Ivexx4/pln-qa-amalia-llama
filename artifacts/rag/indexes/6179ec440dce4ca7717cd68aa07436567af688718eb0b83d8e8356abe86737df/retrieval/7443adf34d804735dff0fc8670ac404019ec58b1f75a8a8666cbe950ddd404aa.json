@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é a linguagem principal para desenvolvimento de jogos?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d6805b233c3092815ce490cd36f3cfa667e5c131938efe59637e34b4ad86e01b",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 6231,
+      "end": 9685,
+      "text": "an early real-time ball simulation.[13] The University of Michigan developed a pool game using MIDSAC, one of EDSAC's successors, in 1954, which continuously updated graphics on screen.[4] In 1958, William Higinbotham created Tennis for Two at Brookhaven National Laboratory, displaying a simplified tennis match on an oscilloscope;[14][15] this is considered one of the first games created specifically for entertainment rather than research.[16]\nIn 1962, Spacewar! was developed for the PDP-1 minicomputer at MIT by Steve Russell and colleagues.[17] It became the first widely shared video game, circulating across universities that had PDP-1 computers.[18] Modifications introduced features like a moving starfield, simulated gravity, and external controllers.[19] Despite the PDP-1's high cost and rarity, Spacewar! inspired others in programming communities to create their own games.[19] During the 1960s, other games also appeared on mainframes, including The Sumerian Game by Mabel Addis[4] and early simulations written in general-purpose languages like BASIC.[20] In 1966, while working at Sanders Associates, Ralph Baer began developing a television-based interactive game system. With a small team, he created the \"Brown Box\" prototype by 1968. It could run multiple games, including forms of table tennis and volleyball, directly on a TV set.[21]\n1970s\nMainframe computer games\nIn the 1960s, a number of computer games were created for mainframe and minicomputer systems, but these failed to achieve wide distribution due to the continuing scarcity of computer resources, a lack of sufficiently trained programmers interested in crafting entertainment products, and the difficulty in transferring programs between computers in different geographic areas. By the end of the 1970s, however, the situation had changed drastically. The BASIC and C high-level programming languages were widely adopted during the decade, which were more accessible than earlier more technical languages such as FORTRAN and COBOL, opening up computer game creation to a larger base of users. With the advent of time-sharing, which allowed the resources of a single mainframe to be parceled out among multiple users connected to the machine by terminals, computer access was no longer limited to a handful of individuals at an institution, creating more opportunities for students to create their own games. Furthermore, the widespread adoption of the PDP-10, released by Digital Equipment Corporation (DEC) in 1966, and the portable UNIX operating system, developed at Bell Labs in 1971 and released generally in 1973, created common programming environments across the country that reduced the difficulty of sharing programs between institutions. Finally, the founding of the first magazines dedicated to computing like Creative Computing (1974), the publication of the earliest program compilation books like 101 BASIC Computer Games (1973), and the spread of wide-area networks such as the ARPANET allowed programs to be shared more easily across great distances. As a result, many of the mainframe games created by college students in the 1970s influenced subsequent developments in the video game industry in ways that, Spacewar! aside, the games of the 1960s did not.\nIn the arcade and on home consoles, fast-paced action and real-time gameplay were the norm in genres like racing and target shooting. On the mainframe, however, such games were generally not",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5729404091835022,
+      "rank": 1
+    },
+    {
+      "id": "c9489065dfe1ed282ddd73a9701f4d7a2f8c1d1bf437ba7b4aee1f66d23671ff",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 3089,
+      "end": 6456,
+      "text": "in the industry; Nintendo followed this same model in the release of the Nintendo Switch.\nFrom the 2000s and into the 2010s, the industry has seen a shift of demographics as mobile gaming on smartphones and tablets displaced handheld consoles, and casual gaming became an increasingly larger sector of the market, as well as a growth in the number of players from China and other areas not traditionally tied to the industry. To take advantage of these shifts, traditional revenue models were supplanted with ongoing revenue stream models such as free-to-play, freemium, and subscription-based games. As triple-A video game production became more costly and risk-averse, opportunities for more experimental and innovative independent game development grew over the 2000s and 2010s, aided by the popularity of mobile and casual gaming and the ease of digital distribution. Hardware and software technology continues to drive improvement in video games, with support for high-definition video at high framerates and for virtual and augmented reality-based games.\nEarly history (1948–1970)\nThe term \"video game\" was originally used only for games that sent a video signal to a screen, such as a cathode-ray tube (CRT) or oscilloscope.[1] Over time, the definition broadened to include any interactive electronic game that displays visuals for the player.[2] The earliest known attempt at such a game was the cathode-ray tube amusement device, patented in 1947, which simulated missile fire on an oscilloscope.[3] However, it was never mass-produced.[4] In 1948, Alan Turing and David Champernowne designed Turochamp, a chess program, but it was too complex to run on the computers available at the time.[5]\nIn the 1950s, games began to appear alongside early digital computers like Electronic Delay Storage Automatic Calculator (EDSAC).[6] For example, Josef Kates built Bertie the Brain in 1950, a tic-tac-toe machine intended for exhibition rather than personal use.[4] The following year, the Ferranti company demonstrated Nimrod, a computer programmed specifically to play the game of Nim.[7] In 1952, Christopher Strachey created a Checkers game for the Ferranti Mark 1 computer,[4] inspiring Arthur Samuel to develop one of the first checkers-playing artificial intelligence programs on IBM hardware.[8] Military and research simulations, like CARMONETTE (Combined Arms Computer Model), which modeled ground combat scenarios, were also developed,[9] though most of these games were dismantled or forgotten once their immediate purpose was completed.[10]\nBy the early 1950s, interactive visual games started to emerge. By the summer of 1952 the program 'Bouncing Ball', which ran on MIT's Whirlwind I computer, had been converted from a simple demonstration on the computer's CRT display into a game, by the addition of a hole in the 'floor' through which the eponymous ball might be made to pass.[11] Also in 1952 Sandy Douglas created OXO on the EDSAC, allowing players to play tic-tac-toe on a CRT screen.[12] Around the same time, Strachey and Stanley Gill experimented with visual games, while the Whirlwind I computer at MIT featured an early real-time ball simulation.[13] The University of Michigan developed a pool game using MIDSAC, one of EDSAC's successors, in 1954, which continuously updated graphics on screen.[4] In 1958, William Higinbotham created",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5448773503303528,
+      "rank": 2
+    },
+    {
+      "id": "d1396954490ad922e5aa828f4a69d295e824f6f3d2aa5e2c705d53a71570fba4",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 36961,
+      "end": 40209,
+      "text": "video game development, particularly in the United Kingdom. The bedroom coders had since formed development teams and started producing games for these systems professionally. These included Bullfrog Productions, founded by Peter Molyneux, with the release of Populous (the first such god game), DMA Design with Lemmings, Psygnosis with Shadow of the Beast, and Team17 with Worms.[83]\nIBM PC compatible\nWhile the second wave of home computer systems flourished in the early 1980s, they remained as closed hardware systems from each other; while programs written in BASIC or other simple languages could be easily copied over, more advanced programs would require porting to meet the hardware requirements of the target system. Separately, IBM released the first of its IBM Personal Computers (IBM PC) in 1981, shipping with the MS-DOS operating system. The IBM PC was designed with an open architecture to allow new components to be added to it, but IBM intended to maintain control on manufacturing with the proprietary BIOS developed for the system.[84] As IBM struggled to meet demand for its PC, other computer manufacturers such as Compaq worked to reverse engineer the BIOS and created IBM PC compatible computers by 1983.[85][86][87][88][89][90] By 1987, IBM PC compatible computers dominated the home and business computer market.[91]\nFrom a video games standpoint, the IBM PC compatible invigorated further game development. A software developer could write to meet IBM PC compatible specifications and not worry about which make or model was being used. While the initial IBM PC supported only monochromatic text games, game developers nevertheless ported mainframe and other simple text games to the PC, such as Infocom with Zork. IBM introduced video display controllers such as the Color Graphics Adapter (CGA) (1981), the Enhanced Graphics Adapter (EGA) (1984) and the Video Graphics Array (VGA) (1987) that expanded the computer's ability to display color graphics, though even with the VGA, these still lagged behind those of the Amiga. The first dedicated sound cards for IBM PC compatibles were released starting in 1987, which provided digital sound conversion input and output far exceeding the computer's internal speakers, and with Creative Labs' Sound Blaster in 1989, the ability to plug in a game controller or similar device.\nIn 2008, Sid Meier listed the IBM PC as one of the three most important innovations in the history of video games.[92] The advancement in graphic and sound capabilities of the IBM PC compatible led to several influential games from this period. Numerous games that were already made for the earlier home computers were later ported to IBM PC compatible system to take advantage of the larger consumer base, including the Wizardry and Ultima series, with future installments released for the IBM PC. Sierra On-Line's first graphical adventure games launched with the King's Quest series. The first SimCity game by Maxis was released in 1989.[93]\nThe Apple Macintosh also arrived at this time. In contrast to the IBM PC, Apple maintained a more closed system on the Macintosh, creating a system based around a graphical user interface (GUI)-driven operating system. As a result, it did not have the",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5430397391319275,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "128d2e5212a2980707643848c5ffed8aab6f8b719018f74727c9d8c9cd2aee5a",
+  "seconds": 0.09529830003157258
+}

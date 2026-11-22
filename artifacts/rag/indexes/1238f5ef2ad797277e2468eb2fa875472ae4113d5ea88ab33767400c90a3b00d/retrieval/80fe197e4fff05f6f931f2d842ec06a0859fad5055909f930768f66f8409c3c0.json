@@ -1,0 +1,221 @@
+{
+  "identity": {
+    "question": "Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "73c8959caaee01b11b18d45c390d7b1758b3bacf6cf07dac46cab539df53d8bf",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 10765,
+      "end": 11479,
+      "text": "same name as the wine.[citation needed]\nSome Portuguese wine terms\n[edit]\n- Adega: Winery\n- Branco: White\n- Casta: Grape variety\n- Colheita: Vintage year\n- Doce: Sweet\n- Espumante: Sparkling wine\n- Garrafeira: A reserva red wine aged at least two years in a barrel and one year in a bottle; a white wine aged at least six months in a barrel and six months in a bottle.\n- Maduro: Mature (in opposition to verde). Mature wines are Portuguese wines produced in all regions except the ones produced in Vinho Verde region; due to this, the term \"maduro\" rarely appears on bottles.\n- Quinta: Vineyard\n- Reserva: Superior quality wine of a single vintage\n- Seco: Dry\n- Tinto: Red\n- Verde: Green (in opposition to maduro).",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5350487232208252,
+      "rank": 1
+    },
+    {
+      "id": "3e09e131d98c023502cba585dbfa85ad5199cb22d6dab5a470818d3cf031f048",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 1705,
+      "end": 2585,
+      "text": "a evolução da cor e manter o aroma frutado e a estrutura dos vinhos jovens. Neste tipo de vinhos, por ordem crescente de qualidade, inserem-se as designações: “Ruby”, “Ruby Reserva”, “Late Bottled Vintage” (LBV), “Crusted” e “Vintage”. Os vinhos das melhores categorias, principalmente “Vintage”, “Crusted” e “LBV” que não foram filtrados (podem incluir a menção “Unfiltered” nos rótulos), poderão ser mantidos em garrafa mais tempo, adquirindo complexidade com o envelhecimento.\nEstilo Tawny\nObtido por lotação de vinhos de grau de maturação variável, conduzida através do envelhecimento em madeira (pipas, tonéis ou balseiros). São vinhos que apresentam evolução ao nível do aspeto visual, devendo integrar-se nas tonalidades: tinto-alourado, alourado ou alourado-claro. Os aromas lembram os frutos secos e especiarias; quanto mais velho é o vinho, mais estas características se",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.5215007662773132,
+      "rank": 2
+    },
+    {
+      "id": "3634e9537843ae179e050f39614fed50aa65b8aea529d89da735bf1923ec749c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 817,
+      "end": 1648,
+      "text": "Pico Island Wine Region (Ilha do Pico Vinhateira). Portugal has a big variety of local kinds, producing a very wide variety of different wines with distinctive personality.[citation needed]\nHistory\n[edit]\nIn southern Iberian Peninsula, some archaeological finds attest that the consumption of wine occurred around the 7th to the 6th century B.C. and production started in the 5th to the 4th century B.C.[1] Romans did much to expand and promote viticulture in their settlements in the province of Lusitania, most especially Portuguese Estremadura and the south of Portugal. In Northern Portugal, and according to the current knowledge, wine-making started with Roman rule. Strabo notices that the indigenous peoples in Northern Portugal mostly consumed zhytos (a form of beer) and wine was rarely produced or consumed; the wine, of",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5087108016014099,
+      "rank": 3
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5012611150741577,
+      "rank": 4
+    },
+    {
+      "id": "b40a7bec1feb48ecc09503e3a42766c09499453568ef5c59e0599b3de04af403",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 817,
+      "end": 1704,
+      "text": "tintos, podem variar entre o retinto e o alourado-claro, sendo possíveis todas as tonalidades intermédias (tinto, tinto-alourado, alourado e alourado-claro). Os Vinhos do Porto brancos apresentam tonalidades diversas (branco-pálido, branco-palha e branco-dourado), intimamente relacionadas com a tecnologia de produção e envelhecimento. Quando envelhecidos em madeira por períodos prolongados, os vinhos brancos adquirem, por fenómenos de oxidação, uma tonalidade semelhante à dos vinhos tintos muito velhos.\nEm termos de doçura, o Vinho do Porto pode ser: muito doce, doce, meio-seco, seco ou extra seco. A doçura do vinho constitui uma opção de elaboração, condicionada pelo momento de interrupção da fermentação.\nOs Vinhos do Porto podem ser enquadrados em diversos estilos consoante a forma de elaboração e o tipo de envelhecimento.\nEstilo Ruby\nSão vinhos em que se procura minimizar",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.49076807498931885,
+      "rank": 5
+    },
+    {
+      "id": "2e40a0bf675bf31d84cddb23aa6a9bbf522f1accc79f09bbc50f80f6a94bbb9f",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 1649,
+      "end": 2447,
+      "text": "low production, was immediately consumed in family banquets, all orderly sited and consuming by age and status, proving that wine was a fascination to them.[1] Wines were then produced across the territory for both local consumption as well as export to Rome.[2][3]\nDuring the Reconquista in the 12th and 13th centuries, with the populating (povoamento) of the conquered territories, areas due to religion the Arabs reduced wine production. During this period, some new varieties were added to the ancient ones, from Burgundy came the French varieties. And during the period of discoveries, Henry the Navigator brought to the newly discovered island of Madeira the Moscatel and Malvasia from the Greek Island of Crete. In the Reign of King Carlos, the Região Demarcada do Vinho Verde and the Região",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.4794119596481323,
+      "rank": 6
+    },
+    {
+      "id": "b3da70257b6beb08058f39353ba8794972ec39afda24bc28dbdfdc182f9c37bd",
+      "document": "30e40465ac9c4d03e67c9b2e51a2581289e63329c461a2f3b1e3918ad563a5c0",
+      "section": 0,
+      "start": 2586,
+      "end": 3359,
+      "text": "acentuam. As categorias existentes são: “Tawny”, “Tawny Reserva”, “Tawny com Indicação de Idade” (10 anos, 20 anos, 30 anos, 40 anos, 50 anos), “Very Very Old” e “Data de Colheita”. São vinhos de lotes de vários anos, exceto os Data de Colheita (vinho de um só ano), que normalmente se assemelham a um Tawny com Indicação de Idade com o mesmo tempo de envelhecimento.\nOs Vinhos do Porto enquadrados no \"estilo Tawny”, estão prontos para serem consumidos a partir do momento em que são engarrafados e comercializados.\nBranco\nO Vinho do Porto Branco apresenta-se em vários estilos associados a períodos de envelhecimento mais ou menos prolongados e a diferentes graus de doçura (extra-seco, seco, meio-seco, doce e muito doce ou lágrima) que resultam do modo como é conduzida",
+      "title": "Vinhos do Porto: Introdução",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-ivdp",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "title": "Vinhos do Porto: Introdução",
+          "language": "pt",
+          "author": "Instituto dos Vinhos do Douro e do Porto",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/introducao/",
+          "retrieved_at": "2026-11-21T11:52:31.651002+00:00",
+          "raw_sha256": "3698eb064342529b5c06b1a8e5d37911550b987febe3a91da96dd5d2d6530b73"
+        }
+      ],
+      "score": 0.4784660339355469,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "174a1f37b5b2b732bd43b2d46acd3d40da67a9385cc16ab486859dff5b76497d",
+  "seconds": 0.1037034000037238
+}

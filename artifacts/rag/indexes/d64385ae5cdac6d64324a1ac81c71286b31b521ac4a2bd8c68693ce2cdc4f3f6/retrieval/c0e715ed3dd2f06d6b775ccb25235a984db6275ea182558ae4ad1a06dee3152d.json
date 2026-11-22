@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é o maior rio do Brasil e da América do Sul?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c0b63392aa35d1a86f65f730789749c099ee770b2adec57dbd3c106a491f6b04",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 6549,
+      "end": 7323,
+      "text": "reefs.[1] A recent global remote sensing analysis also suggested that there were 5,389 km2 of tidal flats in Brazil, making it the 7th ranked country in terms of how much tidal flat occurs there.[4]\nThe Parcel de Manuel Luís Marine State Park off the coast of Maranhão protects the largest coral reef in South America.[5]\nBrazil has one of the world's most extensive river systems, with eight major drainage basins, all of which drain into the Atlantic Ocean.[1] Two of these basins—the Amazon and Tocantins-Araguaia account for more than half the total drainage area.[1] The largest river system in Brazil is the Amazon, which originates in the Andes and receives tributaries from a basin that covers 45.7% of the country, principally the north and west.[1] The main Amazon",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6718096137046814,
+      "rank": 1
+    },
+    {
+      "id": "b5bdd055fd4f508da05a6bfdf3f6e57f6e52cfb9c5be475a7ade5f0b9fab7180",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 10278,
+      "end": 11109,
+      "text": "groupings of minor river basins (listed from north to south):\n- Atlântico Nordeste Ocidental (Western North-east Atlantic)\n- Atlântico Nordeste Oriental (Eastern North-east Atlantic)\n- Atlântico Leste (Eastern Atlantic)\n- Atlântico Sudeste (South-east Atlantic)\n- Atlântico Sul (South Atlantic)\nThe Amazon River is the widest and second longest river (behind the Nile) in the world. This huge river drains the greater part of the world's rainforests. Another major river, the Paraná, has its source in Brazil. It forms the border of Paraguay and Argentina, then winds its way through Argentina and into the Atlantic Ocean, along the southern coast of Uruguay.\nSoil and vegetation\n[edit]\nBrazil's tropical soils produce almost 210 million tons of grain crops per year,[7] from about 70 million hectares of crops.[8] The country also",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6561588048934937,
+      "rank": 2
+    },
+    {
+      "id": "95db072dd10c708ceb4789cf49cca09532b02e02f3ff197b9fa55882fc439c58",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 1617,
+      "end": 2394,
+      "text": "total area of 8,514,215 km2 (3,287,357 sq mi) which includes 8,456,510 km2 (3,265,080 sq mi) of land and 55,455 km2 (21,411 sq mi) of water. The highest point in Brazil is Pico da Neblina at 2,994 m (9,823 ft). Brazil is bordered by the countries of Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, and French Guiana.\nMuch of the climate is tropical, with the south being relatively temperate. The largest river in Brazil, and the second longest in the world, is the Amazon.\nSize and geographical location\n[edit]\nBrazil occupies most of the eastern part of the South American continent and its geographic heartland and various islands in the Atlantic Ocean.[1] The only countries in the world that are larger are Russia, Canada, China and the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.6339856386184692,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "585c264e54db96931e25e35d6c698aebde7141f54f9bb05e9ab22e636e4d3f82",
+  "seconds": 0.12623969989363104
+}

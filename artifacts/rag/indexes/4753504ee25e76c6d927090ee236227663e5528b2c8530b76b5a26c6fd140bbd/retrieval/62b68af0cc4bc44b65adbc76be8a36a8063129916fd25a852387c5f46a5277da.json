@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que motor gráfico é amplamente usado em jogos?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "462601b8ecd8ba709f182e372d720abcdb4e5960eba154a59b7f5c84475d6743",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 58603,
+      "end": 60261,
+      "text": "for. Instead, many games simulated 3D effects such as by using parallax rendering of different background layers, scaling of sprites as they moved towards or away from the player's view, or other rendering methods such as the SNES's Mode 7. These tricks to simulate 3D-rendered graphics through 2D systems are generally referred to as 2.5D graphics.\nTrue real-time 3D rendering using polygons were soon popularized by Yu Suzuki's Sega AM2 games Virtua Racing (1992) and Virtua Fighter (1993), both running on the Sega Model 1 arcade system board;[129] some of the Sony Computer Entertainment (SCE) staff involved in the creation of the original PlayStation video game console credit Virtua Fighter as inspiration for the PlayStation's 3D graphics hardware. According to SCE's former producer Ryoji Akagawa and chairman Shigeo Maruyama, the PlayStation was originally being considered as a 2D-focused hardware, and it wasn't until the success of Virtua Fighter in the arcades that they decided to design the PlayStation as a 3D-focused hardware.[130] Texture mapping and texture filtering were soon popularized by 3D racing and fighting games.[131]\nHome video game consoles such as the PlayStation, the Sega Saturn, and Nintendo 64 also became able to produce texture-mapped 3D graphics. Nintendo had already released Star Fox in 1993 which included the Super FX graphics co-processor chip built into the game cartridge to support polygonal rendering for the SNES, and the Nintendo 64 included a graphics coprocessor on the console directly.\nOn personal computers, John Carmack and John Romero of id Software had been experimenting with real-time rendering of",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.6040802001953125,
+      "rank": 1
+    },
+    {
+      "id": "5836031567851530e592b927b71e3cfa8d4e196a3cdd05a9111b90222f5e3db1",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 61457,
+      "end": 63108,
+      "text": "as with the Doom engine, id licensed the Quake engine, leading to a further growth in first-person shooters.[132] By 1997, the first consumer dedicated 3D graphics cards were available on the market driven by the demand for first-person shooters, and numerous 3D game engines were created in the years that followed, including Unreal Engine, GoldSrc, and CryEngine, and establishing 3D as the new standard in most computer video games.[132]\nResurgence and decline of arcades\nThe 1991 release of Capcom's Street Fighter II popularized competitive one-on-one fighting games.[134] Its success led to a wave of other popular fighting games, such as Mortal Kombat and The King of Fighters. Sports games such as NBA Jam also briefly became popular in arcades during this period.\nFurther drawing players from arcades were the latest home consoles which were now capable of playing \"arcade-accurate\" games, including the latest 3D games. Increasing numbers of players waited for popular arcade games to be ported to consoles rather than pumping coins into arcade kiosks.[135] This trend increased with the introduction of more realistic peripherals for computer and console game systems such as force feedback aircraft joysticks and racing wheel/pedal kits, which allowed home systems to approach some of the realism and immersion formerly limited to the arcades.[citation needed] To remain relevant, arcade manufacturers such as Sega and Namco continued pushing the boundaries of 3D graphics beyond what was possible in homes. Virtua Fighter 3 for the Sega Model 3, for instance, stood out for having real-time 3D graphics approaching the quality of CGI full",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5767345428466797,
+      "rank": 2
+    },
+    {
+      "id": "51835d02c9e0275d0ed2c2d4db9c734eb51ef1d3f8c48fb04147a39aa0bca5c8",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 68639,
+      "end": 70277,
+      "text": "screen, starting with Meridian 59 in 1996 and popularized by the success of Ultima Online in 1997 and EverQuest and Asheron's Call in 1999. Online connective play also became important in genres like FPS and RTS, allowing players to connect to human opponents over phone and Internet connectivity. Some companies have created clients to help with connectivity, such as Blizzard Entertainment's Battle.net.\nDuring the 1990s, Microsoft introduced its initial versions of the Microsoft Windows operating system for personal computers, a graphical user interface intended to replace MS-DOS. Game developers found it difficult to program for some of the earlier versions of Windows, as the operating system tended to block their programmatic access to input and output devices. Microsoft developed DirectX in 1995, later integrated into Microsoft Windows 95 and future Windows products, as a set of libraries to give game programmers direct access to these functions. This also helped to provide a standard interface to normalize the wide array of graphics and sound cards available for personal computers by this time, further aiding in ongoing game development.[145]\n32- and 64-bit home consoles\nSony's introduction of the first PlayStation in 1994 had hampered both Nintendo and Sega's console war, as well as made it difficult for new companies to enter the market. The PlayStation brought in not only the revolution in CD-ROM media but built-in support for polygonal 3D graphics rendering. Atari attempted to re-enter the market with the 32-bit Atari Jaguar in 1993, but it lacked the game libraries offered by Nintendo, Sega or Sony. The",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5596656799316406,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "02bb22b8131124732675fb73e38042e8086d49d99592f8bba214358e166d7e4a",
+  "seconds": 0.04289939999580383
+}

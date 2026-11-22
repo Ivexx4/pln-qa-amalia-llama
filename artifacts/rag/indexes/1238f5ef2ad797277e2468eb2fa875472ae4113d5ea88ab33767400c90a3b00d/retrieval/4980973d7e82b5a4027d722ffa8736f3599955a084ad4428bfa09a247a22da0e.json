@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o território ultramarino da França que faz fronteira com o Brasil?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "32cef10560fc3371e1598b4639bba32a32266659b4a244c3393ebb4efc701211",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 28705,
+      "end": 29539,
+      "text": "atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5355994701385498,
+      "rank": 1
+    },
+    {
+      "id": "1e5f4208049dd49385d304948fb7ed7010c19f28a8715c1baa3e9da09f3233b1",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 2996,
+      "end": 3824,
+      "text": "Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and atolls in the Atlantic - Abrolhos, Atol das Rocas, Penedos de São Pedro e São Paulo, Trindade, and Martim Vaz.[1] In the early 1970s, Brazil claimed a territorial sea extending 362 kilometers (225 mi) from the country's shores, including those of the islands.[1]\nOn Brazil's east coast, the Atlantic coastline extends 7,367 kilometers (4,578 mi).[1] In the west, in clockwise order from the south, Brazil has 15,719 kilometers (9,767 mi) of borders with Uruguay, Argentina, Paraguay, Bolivia, Peru, Colombia, Venezuela, Guyana, Suriname, and French Guiana (overseas department of France).[1] The only South American countries with which Brazil does not share borders are Chile and Ecuador.[1] A few short sections are in",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.5196079015731812,
+      "rank": 2
+    },
+    {
+      "id": "ee3c8b907e70772ca5cbb70b87175f9bd09ffb8559040bded46172d772a7f376",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 671,
+      "end": 1477,
+      "text": "| Exclusive economic zone | 1,727,408 km2 (666,956 mi2) |\nPortugal is a coastal nation in western Europe, located at the western end of the Iberian Peninsula, bordering Spain (on its northern and eastern frontiers: a total of 1,215 kilometres (755 mi)). The Portuguese territory also includes a series of archipelagos in the Atlantic Ocean (the Azores and Madeira), which are strategic islands along the North Atlantic. The extreme south is not too far from the Strait of Gibraltar, leading to the Mediterranean Sea. In total, the country occupies an area of 92,090 square kilometres (35,560 sq mi) of which 91,470 square kilometres (35,320 sq mi) is land and 620 square kilometres (240 sq mi) water.[2]\nDespite these definitions, the Portugal-Spain border remains an unresolved territorial dispute between",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5075910687446594,
+      "rank": 3
+    },
+    {
+      "id": "ca63e6e6d783768be9e260fc3fb406662b3b5b3e5caa703d18f0630cd5de455d",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 5532,
+      "end": 6343,
+      "text": "mountain ranges average elevations under 2,000 meters (6,562 ft).[1] The Serra do Mar Range hugs the Atlantic coast, and the Serra do Espinhaço Range, the largest in area, extends through the south-central part of the country.[1] The highest mountains are in the Tumucumaque, Pacaraima, and Imeri ranges, among others, which traverse the northern border with the Guianas and Venezuela.[1]\nIn addition to mountain ranges (about 0.5% of the country is above 1,200 m or 3,937 ft), Brazil's Central Highlands include a vast central plateau (Planalto Central).[1] The plateau's uneven terrain has an average elevation of 1,000 meters (3,281 ft).[1] The rest of the territory is made up primarily of sedimentary basins, the largest of which is drained by the Amazon and its tributaries.[1] Of the total territory, 41%",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4752199649810791,
+      "rank": 4
+    },
+    {
+      "id": "56cff0d5921b56afcc511017cb01d127b3ec2d9a97122b43a929ddb7f9500e2b",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 1425,
+      "end": 2200,
+      "text": "and severe oil spills |\n| Exclusive economic zone | 3,830,955 km2 (1,479,140 mi2) |\nThe country of Brazil occupies roughly half of South America, bordering the Atlantic Ocean. Brazil covers a total area of 8,514,215 km2 (3,287,357 sq mi) which includes 8,456,510 km2 (3,265,080 sq mi) of land and 55,455 km2 (21,411 sq mi) of water. The highest point in Brazil is Pico da Neblina at 2,994 m (9,823 ft). Brazil is bordered by the countries of Argentina, Bolivia, Colombia, Guyana, Paraguay, Peru, Suriname, Uruguay, Venezuela, and French Guiana.\nMuch of the climate is tropical, with the south being relatively temperate. The largest river in Brazil, and the second longest in the world, is the Amazon.\nSize and geographical location\n[edit]\nBrazil occupies most of the eastern",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4729004502296448,
+      "rank": 5
+    },
+    {
+      "id": "0f396bc11883fb1b3d551dc7b86e2e0f47d9d7d2a450fed5f5318362a98831cc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 3825,
+      "end": 4699,
+      "text": "question, but there are no true major boundary controversies with any of the neighboring countries.[1] Brazil has the 10th largest Exclusive Economic Zone of 3,830,955 km2 (1,479,140 mi2).\nBrazil's 49 major ecosystems include the Amazon Basin, Pantanal, Cerrado, Caatinga, Atlantic Forest, and Pampas, each contributing uniquely to the country's rich biodiversity and environmental diversity. In Brazil forest cover is around 59% of the total land area, equivalent to 496,619,600 hectares (ha) of forest in 2020, down from 588,898,000 hectares (ha) in 1990. In 2020, naturally regenerating forest covered 485,396,000 hectares (ha) and planted forest covered 11,223,600 hectares (ha). Of the naturally regenerating forest 44% was reported to be primary forest (consisting of native tree species with clearly visible indications of human activity) and around 30% of the forest",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.47085893154144287,
+      "rank": 6
+    },
+    {
+      "id": "fbd303e55e02adc3b69d5ae8991b6654b5cf5d827d9e9ecc84403c65fb3c4e20",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 8791,
+      "end": 9640,
+      "text": "Río de la Plata Basin, reaching the Atlantic between Argentina and Uruguay.[1] The headwaters of the Paraguai, the Paraná's major eastern tributary, constitute the Pantanal, the largest contiguous wetlands in the world, covering as much as 230,000 square kilometers (89,000 sq mi).[1]\nBelow their descent from the highlands, many of the tributaries of the Amazon are navigable.[1] Upstream, they generally have rapids or waterfalls, and boats and barges also must face sandbars, trees, and other obstacles.[1] Nevertheless, the Amazon is navigable by oceangoing vessels as far as 3,885 kilometers (2,414 mi) upstream, reaching Iquitos in Peru.[1] The Amazon river system was the principal means of access until new roads became more important.[1] Hydroelectric projects include Itaipu, in Paraná, with 12,600 MW; Tucuruí, in Pará, with 7,746 MW; and",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.46344518661499023,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2430191ba8b948d80aad9175d2d2bac91949b5da0c74953bd2331fd643a1bd23",
+  "seconds": 0.10448460001498461
+}

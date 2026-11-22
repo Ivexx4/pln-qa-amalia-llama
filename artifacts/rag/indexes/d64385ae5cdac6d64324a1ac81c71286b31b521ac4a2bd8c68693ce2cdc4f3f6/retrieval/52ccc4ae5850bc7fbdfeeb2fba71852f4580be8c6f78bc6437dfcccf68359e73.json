@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Em que país se encontra o Festival de Jazz de Montreux?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0ae03f32d155ad38cbbda262b82d7fcf4a21468c205ad7e6723028a297dbf4d4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 72505,
+      "end": 73341,
+      "text": "also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.44418323040008545,
+      "rank": 1
+    },
+    {
+      "id": "7ef8f6a46d776e952fd2a2fba203e719541125f6c34a3ae45626d6da5c7159bd",
+      "document": "1ae1992320817da4fad0584a1c7dd8a626fd125558bbd9373a2ad29abfb73f84",
+      "section": 0,
+      "start": 1181,
+      "end": 1832,
+      "text": "are most welcome! Please send them to Jennifer Moran.\n(Developed in May 2024; updated in October 2024)\n- Argentina\n- Australia\n- Austria\n- Belgium\n- Bolivia\n- Brazil\n- Canada\n- Chile\n- China\n- Colombia\n- Costa Rica\n- Croatia\n- Czech Republic\n- Ecuador\n- Egypt\n- El Salvador\n- Finland\n- France\n- Germany\n- Ghana\n- Guatemala\n- India\n- Indonesia\n- Iran\n- Ireland\n- Israel\n- Italy\n- Kenya\n- Republic of Korea\n- Lithuania\n- Mexico\n- The Netherlands\n- Nigeria\n- Norway\n- Peru\n- Philippines\n- Poland\n- Portugal\n- Romania\n- Samoa\n- Slovakia\n- South Africa\n- Spain\n- Sweden\n- Switzerland\n- Taiwan\n- Thailand\n- Ukraine\n- United States\n- Vatican City\n- Venezuela",
+      "title": "Open Access in Theology: List of Resources",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-bc-openaccess",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://libguides.bc.edu/OA_theological_resources",
+          "title": "Open Access in Theology: List of Resources",
+          "language": "en",
+          "author": "Boston College Libraries",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://libguides.bc.edu/OA_theological_resources",
+          "retrieved_at": "2026-11-21T11:54:26.909664+00:00",
+          "raw_sha256": "cd3e037ae5e0bdb6477cead39aa72ba96566fb70e3787bbeccb044a6fa565800"
+        }
+      ],
+      "score": 0.4438159465789795,
+      "rank": 2
+    },
+    {
+      "id": "49bf7ffbecfaa172cf7429a3bdd47fea4f548b5c2846807db20c951c1354d694",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 51240,
+      "end": 52073,
+      "text": "cities such as Lake Charles, Baton Rouge, Shreveport, Lafayette, Mamou, Houma, and Thibodaux, most of which were under French control at one time or another, also hold Carnival celebrations.[139] On the prairie country northwest of Lafayette, Louisiana, the Cajuns celebrate the traditional Courir de Mardi Gras, which has its roots in celebrations from rural Medieval France.[140]\nIn Puerto Rico, the most popular festivals are the Carnaval de Loíza and Carnaval de Ponce. The Carnaval de Ponce (officially \"Carnaval Ponceño\") is celebrated annually in Ponce. The celebration lasts one week and ends on the day before Ash Wednesday. It is one of the oldest carnivals of the Western Hemisphere, dating to 1858.[141] Some authorities trace the Ponce Carnaval to the eighteenth century.[142][143]\nIn New York City, a Caribbean Carnival",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.43331074714660645,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "251d44dce3ba28485ad77d421240a9f52c515395742b0eac472720c5648bc43c",
+  "seconds": 0.09797160001471639
+}

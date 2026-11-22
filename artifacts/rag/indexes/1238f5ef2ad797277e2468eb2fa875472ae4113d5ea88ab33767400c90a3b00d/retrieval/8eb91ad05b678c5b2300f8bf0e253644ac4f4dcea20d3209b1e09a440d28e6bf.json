@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantos afluentes tem o Rio Mondego?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c916671e341915d7b254ba3abcb4ee0b9bab33097fe8bbce73ee102aac38432e",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7203,
+      "end": 7953,
+      "text": "- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5329509377479553,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "085dda243977f87c349de1a598c1584de64f5c137e6bf56efdabfa36923535e7",
+  "seconds": 0.034366399981081486
+}

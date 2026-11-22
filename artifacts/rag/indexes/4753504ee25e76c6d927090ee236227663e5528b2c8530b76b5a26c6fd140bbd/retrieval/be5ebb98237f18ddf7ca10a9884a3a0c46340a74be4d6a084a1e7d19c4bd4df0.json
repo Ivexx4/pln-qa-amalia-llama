@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantas equipas estão na Fórmula 1 em 2026?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "83eee2fd7f9e9020b5a896e7079490a7e644387b4763a1bb0dbb3229b1430350",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 51067,
+      "end": 52752,
+      "text": "gearbox for every six consecutive races and three power units per season, beyond which they incur grid penalties.[283][284] Following feedback regarding driver energy management challenges during the opening phase of the 2026 season, the FIA, FOM, and power unit manufacturers officially agreed to a package of amendments on in June 2026, for the 2027 and 2028 seasons. To reduce reliance on heavy battery harvesting and \"lift-and-coast\" driving, the rules shift the engine-to-hybrid power split from the initial 53/47 ratio to 58/42 in 2027, and subsequently to a 60/40 split by 2028, increasing max internal combustion output up to 450kW.[285]\nRevenue and profits\nFor much of the sport's history, engine costs varied significantly between teams. In 2006, Honda, Toyota, McLaren-Mercedes, and Ferrari each spent an estimated $200 million, Renault $125 million, while Cosworth developed its V8 for just $15 million.[286] From 2007, however, the sporting regulations banned performance-related engine development.[287] The estimated cost of running a team was approximated to £193 million as of 2018.[288]\nFormula One teams pay entry fees of $500,000, plus $5,000 per point scored the previous year, or $6,000 per point for the winner of the Constructors' Championship. Formula One drivers pay a FIA Super Licence fee, which in 2013 was €10,000, plus €1,000 per point.[289]\nThere have been controversies with the way profits are shared among the teams. The smaller teams have complained that the profits are unevenly shared, favouring established top teams. In September 2015, Force India and Sauber officially lodged a complaint with the European Union against Formula One, questioning",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.644243597984314,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "fa49e3d03258556a5e2de044b29f4833f9b0e3274df77c24162b4055e22402e8",
+  "seconds": 0.016526999999769032
+}

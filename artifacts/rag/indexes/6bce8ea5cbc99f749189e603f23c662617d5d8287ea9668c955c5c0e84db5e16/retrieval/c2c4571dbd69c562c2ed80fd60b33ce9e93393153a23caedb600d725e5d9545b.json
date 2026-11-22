@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem é considerado o primeiro chefe de cozinha modernista do movimento cozinheiro francês?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "tfidf",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "2869fccae633af76b9f14130f542d75d87c86d867a7719550cc1e8763746c975",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 34695,
+      "end": 35507,
+      "text": "of Madeira was used by visiting Captain James Server to christen the USS Constitution in 1797.[citation needed] Chief Justice John Marshall was also known to appreciate Madeira, as did his fellow justices on the early U.S. Supreme Court.[citation needed]\nSee also\n[edit]\nReferences\n[edit]\n- ↑ \"Livro de Cozinha da Infanta D. Maria de Portugal\". Livro de Cozinha da Infanta D. Maria de Portugal. 24 March 2012.\n- 1 2 3 Guerreiro, Fábio Banza (January 2018). \"\"Uma Cozinha Portuguesa, com certeza: A 'Culinária Portuguesa' de António Maria de Oliveira Bello\", in Revista Trilhas da História, Vol.8, n.º15, Três Lagoas, 2018, pp. 221–236\". Revista Trilhas da História – via www.academia.edu.\n- ↑ MacVeigh, Jeremy (26 August 2008). International Cuisine. Cengage Learning. ISBN 978-1111799700 – via Google Books.\n- ↑",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.12569894823655442,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "0c569da9db060f32f5fa7af8a48579428dbdf52f79bd6119f75b79b99f102898",
+  "seconds": 0.01120690000243485
+}

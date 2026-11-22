@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?",
+    "index": "d64385ae5cdac6d64324a1ac81c71286b31b521ac4a2bd8c68693ce2cdc4f3f6",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "85d9ede2a698ffdfa80e0f55fe9032e4c2ced7ea2b2006d2a84fcab0aadeded0",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 609,
+      "end": 1441,
+      "text": "was created under the orientation of Marquis of Pombal, in the Douro Valley. Portugal has two wine-producing regions protected by UNESCO as World Heritage: the Douro Valley Wine Region (Douro Vinhateiro) and Pico Island Wine Region (Ilha do Pico Vinhateira). Portugal has a big variety of local kinds, producing a very wide variety of different wines with distinctive personality.[citation needed]\nHistory\n[edit]\nIn southern Iberian Peninsula, some archaeological finds attest that the consumption of wine occurred around the 7th to the 6th century B.C. and production started in the 5th to the 4th century B.C.[1] Romans did much to expand and promote viticulture in their settlements in the province of Lusitania, most especially Portuguese Estremadura and the south of Portugal. In Northern Portugal, and according to the current",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.6062577962875366,
+      "rank": 1
+    },
+    {
+      "id": "1e4b5ae16df845d6c30b5b55cbfd251d700e4300e4fcb20ef21bfce4b3253f3a",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 5308,
+      "end": 6221,
+      "text": "Pinot noir, Alicante-Bouschet, Grand noir, Moreto, Syrah; white varieties Arinto, Fernão Pires, Rabo-de-Ovelha, Tália, Trincadeira-das-Pratas, Vital, Verdelho, Tamarez, Cerceal branco, Alicante branco, Chardonnay, Malvasia-Rei, Pinot blanc, Sauvignon, Alvarinho, Moscatel-Graúdo, Síria, Viosinho.\nAppellation system\n[edit]\nThe appellation system of the Douro region was created nearly two hundred years before that of France, in order to protect its superior wines from inferior ones. The quality and great variety of wines in Portugal are due to noble castas, microclimates, soils and proper technology.[citation needed]\nOfficial designations:\n- Quality Wine Produced in a Specific Region (QWPSR) or VQPRD - Vinho de Qualidade Produzido em Região Demarcada\n- These are the most protected wine and indicates a specific vineyard, such as Port Wine, Vinhos Verdes, and Alentejo Wines. These wines are labeled D.O.C.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5831738114356995,
+      "rank": 2
+    },
+    {
+      "id": "c4b1d030c9041b5d6a60783e7aeedc4e19833d841b06ba5073f670133a54228a",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 8858,
+      "end": 9630,
+      "text": "the region. The Bairrada region produces table, white and red wines. Yet, it is notable for its sparkling natural wine.[citation needed]\n- Alentejo wine is produced from grapes planted in vast vineyards extending over rolling plains under the sun which shines on the grapes and ripens them for the production. Some producers of this region still do wine in great potteries as in Roman times.[3]\n- Colares wine is type of wine produced in sandy soils outside Lisbon between the foothills of Sintra and Roca Cape. Because of Lisbon's urban sprawl, the lands available for vineyards became so small, that the demands has always been higher than the production, making it one of the most expensive Portuguese wines.[citation needed]\nPort\n[edit]\nPort wine vines need to grow in",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5763700008392334,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "3335d24a2b79dab406692f36e0c0a2d781008585cbacc06deb62f46e3982cc5c",
+  "seconds": 0.11398339993320405
+}

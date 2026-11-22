@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quem eram os Primordiais?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "b24a2205961756cae1ddae52ce67bf1d563dc7090a0ec247e8fd09d4ea370383",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 5589,
+      "end": 7322,
+      "text": "Visigoths as Portucale.[citation needed] The name Portucale changed into Portugale during the 7th and 8th centuries. By the 9th century, Portugale was used extensively to refer to the region between the rivers Douro and Minho, the Minho flowing along what would become the northern Portugal–Spain border. By the 11th and 12th centuries, Portugale, Portugallia, Portvgallo or Portvgalliae was already referred to as Portugal.[citation needed]\nThe 14th-century Middle French name for the country, Portingal, which added an intrusive /n/ sound through the process of excrescence, spread to Middle English.[18] Middle English variant spellings included Portingall, Portingale,[note 1] Portyngale and Portingaill.[18][20] The spelling Portyngale is found in Chaucer's Epilogue to the Nun's Priest's Tale. These variants survive in the Torrent of Portyngale, a Middle English romance composed around 1400, and \"Old Robin of Portingale\", an English Child ballad. Portingal and variants were also used in Scots[18] and survive in the Cornish name for the country, Portyngal.\nEarly history\n[edit]\nThe early history of Portugal is shared with the rest of the Iberian Peninsula located in southwestern Europe. The name of Portugal derives from the joined Romano-Celtic name Portus Cale. The region was settled by Pre-Celts and Celts, giving origin to peoples like the Gallaeci, Lusitanians,[21] Celtici and Cynetes (also known as Conii).[22] Some coastal areas were visited by Phoenicians-Carthaginians and Ancient Greeks. It was incorporated in the Roman Republic dominions as Lusitania and part of Gallaecia, after 45 BC until 298 AD.\nPrehistory\n[edit]\nThe region of present-day Portugal was inhabited by humans since circa 400,000 years ago,",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4419844150543213,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "1bbc9b78838b116fc5e1717429ff60479604d2c2e48210ede4045611dc55ca36",
+  "seconds": 0.023197100032120943
+}

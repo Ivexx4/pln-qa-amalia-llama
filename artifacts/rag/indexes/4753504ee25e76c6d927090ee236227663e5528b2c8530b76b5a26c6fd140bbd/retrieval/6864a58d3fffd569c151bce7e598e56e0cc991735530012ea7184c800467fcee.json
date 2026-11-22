@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Como se chama a técnica de pintura que usa tinta diluída em água sobre papel?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "53990bee43622bd3b6f36cbf6b7d3ab8fc243bdac2bd88186e4c46f925341629",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 0,
+      "end": 1708,
+      "text": "History of painting\n| History of art |\n|---|\n| Art history |\nThe history of painting reaches back in time to artifacts and artwork created by pre-historic artists, and spans all cultures. It represents a continuous, though periodically disrupted, tradition from Antiquity. Across cultures, continents, and millennia, the history of painting consists of an ongoing river of creativity that continues into the 21st century.[1] Until the early 20th century it relied primarily on representational, religious and classical motifs, after which time more purely abstract and conceptual approaches gained favor.\nDevelopments in Eastern painting historically parallel those in Western painting, in general, a few centuries earlier.[2] African art, Jewish art, Islamic art, Indonesian art, Indian art,[3] Chinese art, and Japanese art[4] each had significant influence on Western art, and vice versa.[5]\nInitially serving utilitarian purpose, followed by imperial, private, civic, and religious patronage, Eastern and Western painting later found audiences in the aristocracy and the middle class. From the Modern era, the Middle Ages through the Renaissance painters worked for the church and a wealthy aristocracy.[6] Beginning with the Baroque era artists received private commissions from a more educated and prosperous middle class.[7] Finally in the West the idea of \"art for art's sake\"[8] began to find expression in the work of the Romantic painters like Francisco de Goya, John Constable, and J. M. W. Turner.[9] The 19th century saw the rise of the commercial art gallery, which provided patronage in the 20th century.[10]\nPre-history\n[edit]\nThe oldest known paintings are more than 40,000-60,000 years old",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.5173268914222717,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "ac07f49722f1b56e53c17e89517e7fea2264f382c236a8e9731a26765d746a18",
+  "seconds": 0.01752280001528561
+}

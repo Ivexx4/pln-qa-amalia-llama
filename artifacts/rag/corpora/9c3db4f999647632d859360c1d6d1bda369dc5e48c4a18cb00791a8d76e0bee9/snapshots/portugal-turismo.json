@@ -1,0 +1,25 @@
+{
+  "source": {
+    "id": "portugal-turismo",
+    "themes": [
+      "Geografia de Portugal"
+    ],
+    "url": "https://www.visitportugal.com/pt-pt/content/serra-da-estrela",
+    "title": "Serra da Estrela",
+    "language": "pt",
+    "author": "Turismo de Portugal",
+    "license": "Consultar os termos da fonte",
+    "specialist": true
+  },
+  "location": "https://www.visitportugal.com/pt-pt/content/serra-da-estrela",
+  "sections": [
+    {
+      "section": "Conteúdo principal",
+      "page": 0,
+      "text": "Making sure you're not a bot!\nLoading...\nYou are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.\nAnubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.\nUltimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.\nPlease note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain."
+    }
+  ],
+  "sections_sha256": "5e0fba543fb2891ad19257c2e0faea638f280958b068b441257133e035300e5d",
+  "raw_sha256": "1bf368ec5f651c84ffbfd67dd0ba11a68859bb656a1dc28db3e070e3af239d06",
+  "retrieved_at": "2026-11-21T11:49:30.149348+00:00"
+}

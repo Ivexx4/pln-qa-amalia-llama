@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "303d7162873d98aeca275af249821d518fb346e5315c864f0cd08f447aa94ad5",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 3196,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5747722387313843,
+      "rank": 1
+    },
+    {
+      "id": "c7ebd3c6d8b84c4587d6a0678a6414b4a9ecd5cdb0b4d2b073cb334f75d10c7d",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 2767,
+      "end": 6122,
+      "text": "Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories are often allowed to field their own teams. This growth has created numerous challenges and controversies, including boycotts, doping, match fixing, bribery, and terrorism. Every two years, the Olympics and its media exposure provide athletes with the chance to attain national and international fame. The Games also provide an opportunity for the host city and country to showcase themselves to the world.\nThe Olympic Games have become a significant global event, fostering international cooperation and cultural exchange.[8] At the same time, hosting the Olympic Games can also bring significant economic benefits and challenges to the host city, affecting infrastructure, tourism and local communities.[9]\nAncient Olympics\nThe \"Ancient Olympic Games\" (Ancient Greek: τὰ Ὀλύμπια, ta Olympia)[10] were religious and athletic festivals held every four years at the sanctuary of Zeus in Olympia, Greece. The date of the festival was determined according to a complicated formula whereby the midpoint of the festival would occur during the second full moon after the summer solstice—usually late August or early September.[11]: 26 [12]: 38 This \"came after the annual harvest but before the picking of the olives.\"[12] Heralds were sent from Elis to announce the dates.[11]: 26 [12]: 38 Competition at first was among only \"legitimate sons of free-born Greek parents.\"[12]: 49 However, after Macedonia, and then Rome, conquered Greece, the ten Olympic judges loosened the earlier standard and permitted anyone who spoke Greek to participate.[12]: 50 Tens of thousands of Greeks would make the difficult journey to attend the festival.[11]: 55 Some sources say as many as 40,000 attended.[13][14] These Games featured mainly athletic but also combat sports such as wrestling and the pankration, horse and chariot racing events. It has been widely written that during the Games, all conflicts among the participating city-states were postponed until the Games were finished. This cessation of hostilities was known as the Olympic peace or truce.[15] This idea is a modern myth because the Greeks never suspended",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5371441841125488,
+      "rank": 2
+    },
+    {
+      "id": "4255e49e620a9192910da92ee013ede57658ce08b480e703e3336f540e3e1c19",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 5715,
+      "end": 8899,
+      "text": "Games featured mainly athletic but also combat sports such as wrestling and the pankration, horse and chariot racing events. It has been widely written that during the Games, all conflicts among the participating city-states were postponed until the Games were finished. This cessation of hostilities was known as the Olympic peace or truce.[15] This idea is a modern myth because the Greeks never suspended their wars. The truce only allowed those religious pilgrims who were travelling to Olympia to pass through warring territories unmolested because they were protected by Zeus.[11]: 98–99 [16]\nThe origin of the Olympics is shrouded in mystery and legend;[17]: 12 one of the most popular myths identifies Heracles and his father Zeus as the progenitors of the Games.[17]: 12–13 [18][19][20] According to legend, it was Heracles who first called the Games \"Olympic\" and established the custom of holding them every four years.[19] The myth continues that after Heracles completed his twelve labours, he built the Olympic Stadium as an honour to Zeus. Following its completion, he walked in a straight line for 200 steps and called this distance a \"stadion\" (Ancient Greek: στάδιον, Latin: stadium, \"stage\"), which later became a unit of distance. The most widely accepted inception date for the Ancient Olympics is 776 BC; this is based on inscriptions, found at Olympia, listing the winners of a footrace held every four years starting in 776 BC.[2] For the first thirteen Olympics, the stadion footrace was the only event contested,[12]: 145 [21] and victory in that sprint was so valued that the next Olympiad was named after the winner, e.g. \"the third year of the eighteenth Olympiad when Ladas of Argos won the stadion.\"[12]: 145 The Ancient Games varied over time, but they came to feature running events, a pentathlon (consisting of a jumping event, discus and javelin throws, a foot race, and wrestling), boxing, wrestling, pankration, and equestrian events.[22][23] Tradition has it that Coroebus, a cook from the city of Elis, was the first Olympic champion,[24] which indicates that the competition was not limited to the aristocracy.[12]: 50–51\nThe Olympics were of fundamental religious importance, and the sporting events, which were held alongside ritual sacrifices honouring both Zeus (whose famous statue by Phidias stood in his temple at Olympia) and Pelops (divine hero and mythical king of Olympia), did not start until the festival's second day.[11]: 15 (Pelops was famous for his chariot race with King Oenomaus of Pisatis.[25]) The winners of the events were admired and immortalised in poems and statues.[26] Although a wreath made from the sacred olive tree in the precinct of Zeus was the only official prize at the Olympic Games, winners' fame brought them economic wealth, too, in the form of subsidies from their hometowns and wealthy sponsors. See, e.g., Finley and Pleket,[11]: 24, 76–82 and Perrottet[12]: 13–14 The Games were held every four years, and this period, known as an Olympiad, was used by Greeks as one of their units of time measurement. The Games were part of a cycle known as the Panhellenic Games, which included the Pythian Games,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5325396060943604,
+      "rank": 3
+    },
+    {
+      "id": "bdbbbb6088d8479e537b0ce5ea3b7a7279a90bc446802391fbbcc761f4cd3ede",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 77122,
+      "end": 80207,
+      "text": "Games,[270] and runner Maryam Yusuf Jamal of Bahrain became the first Persian Gulf female athlete to win a medal when she won a bronze for her showing in the 1500 m race.[271]\nThe only sports on the Olympic programme that features men and women individually competing against one another are the equestrian disciplines, as there is no \"Women's Eventing\", or \"Men's Dressage\". As of 2008, there were still more medal events for men than women. With the addition of women's boxing to the programme in the 2012 Summer Olympics, however, women athletes were able to compete in all the sports open to men.[272] In the winter Olympics, women are still unable to compete in the Nordic combined.[273] After men were included in artistic swimming at the Paris 2024 games,[274] the only remaining Olympic event in which male athletes may not compete is rhythmic gymnastics.[275] Despite being eligible to qualify for the 2024 Paris games, no men were included on any artistic swimming team.[276]\nA recent addition to the Games has been the inclusion of mixed events, whereby men and women of the same nation compete together against other teams. Beginning in 2018, the sport of curling introduced a mixed event where teams of one man and one woman competed in their own tournament for a medal. As of the 2024 Paris games, there are now 13 mixed medal events across 11 disciplines at the summer games.[277]\nWar and terrorism\nThe world wars caused three Olympiads to pass without a celebration of the Games: the 1916 Games were cancelled because of World War I, and the summer and winter games of 1940 and 1944 were cancelled because of World War II.[47] The Russo-Georgian War between Georgia and Russia erupted on the opening day of the 2008 Summer Olympics in Beijing. Both American President George W. Bush and Russian Prime Minister Vladimir Putin were attending the Olympics at that time and spoke together about the conflict at a luncheon hosted by the Chinese president Hu Jintao.[278][279]\nTerrorism most directly affected the Olympic Games in 1972. When the Summer Games were held in Munich, Germany, eleven members of the Israeli Olympic team were taken hostage by the Palestinian terrorist group Black September in what is now known as the Munich massacre. The terrorists killed two of the athletes soon after taking them hostage and killed the other nine during a failed liberation attempt. A German police officer and five of the terrorists also died.[280] Following the selection of Barcelona, Spain, to host the 1992 Summer Olympics, the separatist ETA terrorist organisation launched attacks in the region, including the 1991 bombing in the Catalonian city of Vic that killed ten people.[281][282]\nTerrorism affected two Olympic Games held in the United States. During the 1996 Summer Olympics in Atlanta, a bomb was detonated at the Centennial Olympic Park, killing two people and injuring 111 others. The bomb was set by Eric Rudolph, who is serving a life sentence for the bombing.[283] The 2002 Winter Olympics in Salt Lake City took place just five months after the September",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5284941792488098,
+      "rank": 4
+    },
+    {
+      "id": "cc6790ce8f5663ef065ecc1f23b517b213e3dbac1fa2ce7478e693354189d6c1",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 16900,
+      "end": 20055,
+      "text": "their efforts to use sports as an avenue to healing.\nIn 1960, Guttmann brought 400 athletes to Rome to compete in the \"Parallel Olympics\", which ran in parallel with the Summer Olympics and came to be known as the first Paralympics. Since then, the Paralympics have been held in every Olympic year and, starting with the 1988 Summer Games in Seoul, the host city for the Olympics has also played host to the Paralympics.[51][c] The International Olympic Committee (IOC) and the International Paralympic Committee (IPC) signed an agreement in 2001 which guaranteed that host cities would be contracted to manage both the Olympic and Paralympic Games.[53][54] The agreement came into effect at the 2008 Summer Games in Beijing, and at the 2010 Winter Games in Vancouver.\nTwo years before the 2012 Games, the LOCOG chairman Lord Coe made the following statement about the Paralympics and Olympics in London:[55]\nWe want to change public attitudes towards disability, celebrate the excellence of Paralympic sport and to enshrine from the very outset that the two Games are an integrated whole.\nYouth Games\nIn 2010, the Olympic Games were complemented by the Youth Games, which give athletes between the ages of 14 and 18 the chance to compete. The Youth Olympic Games were conceived by IOC president Jacques Rogge in 2001 and approved during the 119th Congress of the IOC.[56][57] The first Summer Youth Games were held in Singapore from 14 to 26 August 2010, while the inaugural Winter Games were hosted in Innsbruck, Austria, two years later.[58] These Games will be shorter than the senior Games; the summer version will last twelve days, while the winter version will last nine days.[59] The IOC allows 3,500 athletes and 875 officials to participate at the Summer Youth Games, and 970 athletes and 580 officials at the Winter Youth Games.[60][61] The sports to be contested will coincide with those scheduled for the senior Games, however there will be variations on the sports including mixed NOC and mixed gender teams as well as a reduced number of disciplines and events.[62] In 2026, IOC president Kirsty Coventry announced a restructuring of the Olympic movement and a pause on awarding any future editions of the Youth Olympic Games.[63]\n21st-century Games\nOver 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events.[64][65] The Summer Olympics have grown from 241 participants representing 14 nations in 1896, to more than 11,300 competitors representing 206 nations in 2020.[66] The scope and scale of the Winter Olympics is smaller; for example, Beijing hosted 2,971 athletes from 91 nations in 2022. Most of the athletes and officials are housed in the Olympic Village for the duration of the Games. This accommodation centre is designed to be a self-contained home for all Olympic participants, and is furnished with cafeterias, health clinics, and locations for religious expression.[67] The 2024 Summer Olympics were the first Olympics in history to reach full gender parity on the field of play, with equal numbers of male and female athletes.[68]\nThe IOC has allowed",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5211285948753357,
+      "rank": 5
+    },
+    {
+      "id": "2fc8d38e4f94aaa15fcbe4f37e24817dab1935cf01ef80cce38d47d961e3382b",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 52896,
+      "end": 56249,
+      "text": "very few professional male players to be top ranked in both singles and doubles at the same time,[113][114][115] and Yevgeny Kafelnikov is the most recent male player to win multiple Grand Slams in both singles and doubles during the same period of his career.\nIn terms of public attention and earnings (see below), singles champions have far surpassed their doubles counterparts. The Open Era, particularly the men's side, has seen many top-ranked singles players that only sparingly compete in doubles, while having \"doubles specialists\" who are typically being eliminated early in the singles draw but do well in the doubles portion of a tournament. Notable doubles pairings include The Woodies (Todd Woodbridge and Mark Woodforde) and the Bryan brothers (identical twin brothers Robert Charles \"Bob\" Bryan and Michael Carl \"Mike\" Bryan). Woodbridge has disliked the term \"doubles 'specialists'\", saying that he and Woodforde \"set a singles schedule and doubles fitted in around that\", although later in Woodbridge's career he focused exclusively on doubles as his singles ranking fell too low that it was no longer financially viable to recover at that age. Woodbridge noted that while top singles players earn enough that they do not need to nor want to play doubles, he suggested that lower-ranked singles players outside the Top Ten should play doubles to earn more playing time and money.[116][117]\nOlympics\nThe Olympics doubles tennis tournament necessitates that both members of a doubles pairing be from the same country, hence several top professional pairs such as Jamie Murray and Bruno Soares cannot compete in the Olympics. Top-ranked singles players that are usually rivals on the professional circuit, such as Boris Becker and Michael Stich, and Roger Federer and Stan Wawrinka have formed a rare doubles partnership for the Olympics. Unlike professional tennis tournaments (see below) where singles players receive much more prize money than doubles players, an Olympic medal for both singles and doubles has similar prestige. The Olympics is more of a priority for doubles champions while singles champions often skip the tournament.[116][117] While the ATP has voted for Olympic results to count towards player ranking points, WTA players voted against it.[118]\nFor the 2000 Olympics, Lisa Raymond was passed over for Team USA in favour of Serena Williams by captain Billie Jean King, even though Raymond was the top-ranked doubles player in the world at the time, and Raymond unsuccessfully challenged the selection.[118]\nPrize money\nIn professional tennis tournaments such as Wimbledon, the singles competition receives the most prize money and coverage, followed by doubles, and then mixed doubles usually receive the lowest monetary awards.[119] For instance in the US Open as of 2018, the men's and women's singles prize money (US$40,912,000) accounts for 80.9 percent of total player base compensation, while men's and women's doubles (US$6,140,840), men's and women's singles qualifying (US$3,008,000), and mixed doubles (US$505,000) account for 12.1 percent, 5.9 percent, and 1.0 percent, respectively. The singles winner receives US$3,800,000, while the doubles winning pair receives $700,000 and the mixed doubles winning pair receives US$155,000.[120]\nGrand Slam tournament winners\nThe following players have won at least",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5210091471672058,
+      "rank": 6
+    },
+    {
+      "id": "89cc5486e86dcbe503788d2ba271f2765e138ee211e8fb804479bf5398afdcae",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42824,
+      "end": 45932,
+      "text": "percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green, and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of 1891.[154]\nCoubertin's Olympic ideals are expressed in the Olympic creed:\nThe most important thing in the Olympic Games is not to win but to take part, just as the most important thing in life is not the triumph but the struggle. The essential thing is not to have conquered but to have fought well.[151]\nMonths before each Games, the Olympic flame is lit at the Temple of Hera in Olympia in a ceremony that reflects ancient Greek rituals. A female performer, acting as a priestess joined by ten female performers as Vestal Virgins, ignites a torch by placing it inside a parabolic mirror which focuses the sun's rays; she then lights the torch of the first relay bearer (who also is a Greek athlete), thus initiating the Olympic torch relay that will carry the flame to the host city's Olympic stadium, where it plays an important role in the opening ceremony.[155] Though the flame has been an Olympic symbol since 1928, the torch relay was only introduced at the 1936 Summer Games to promote the Third Reich.[151][156]\nThe Olympic mascot, an animal, a human or an anthropomorphic figure representing the cultural heritage of the host country, was introduced in 1968. It has played an important part of the identity and promotion of the Games since the 1980 Summer Olympics, when the Soviet bear cub Misha reached international stardom. The mascot of the Summer Olympics in London was named Wenlock after the town of Much Wenlock in Shropshire. Much Wenlock still hosts the Wenlock Olympian Games, which were an inspiration to Pierre de Coubertin for the Olympic Games.[157] The mascot for the Paris 2024 Olympic Games is an anthropomorphic Phrygian cap based on the one Marianne wore at the time of the French Revolution.[158]\nCeremonies\nOpening ceremony\nAs mandated by the Olympic Charter, various elements frame the opening ceremony of the Olympic Games. This ceremony takes place on a Friday and",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5046368837356567,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "eeed1f9c56446fae731fc014e7376042e80372bb8d466ac9a50660bf0bbcb716",
+  "seconds": 0.13751829997636378
+}

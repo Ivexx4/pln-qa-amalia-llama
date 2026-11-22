@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Por que São Tomás de Aquino é pai dos estudantes?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ca2aa8478b70d8c9c93b0a8278f08492b5bcc97188f36b4297270b6e8c79ea99",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1620,
+      "end": 2431,
+      "text": "Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.605754017829895,
+      "rank": 1
+    },
+    {
+      "id": "9c0ca1486acd95aecad7013713b8e0122ed2dfad9c75089224bd0cd8b4b67e39",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 27306,
+      "end": 28187,
+      "text": "to teach conclusions that were reconcilable with his thinking.\" Citing Pope Sixtus V, the encyclical mentions Aquinas and Bonaventure as the \"founders\" of scholastic theology.[98]\nIn 1880 Thomas was declared the patron saint of all Catholic educational establishments.[88][99] In 1879 Leo XIII instituted the Pontifical Academy of Saint Thomas Aquinas, putting into practice Aeterni Patris' recommendations.[100] Similarly, in Pascendi Dominici gregis, the 1907 encyclical by Pope Pius X, the Pope said, \"...let Professors remember that they cannot set St. Thomas aside, especially in metaphysical questions, without grave detriment.\"[101] On 1 September 1910 Pius X addressed the letter Sacrorum Antistitum to all bishops and teachers of religious orders, by which he decreed that the Scholastic philosophy of Thomas was to be 'established as the foundation of sacred studies' for",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5664315819740295,
+      "rank": 2
+    },
+    {
+      "id": "fb761508e13a6b11c4300351ad88724a1363d8ac38ddda7a63e01be87c5616da",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 3258,
+      "end": 4097,
+      "text": "Catholic Church's greatest theologians and philosophers.[13] As one of the 38 Doctors of the Church, he is known by multiple titles, including Doctor Angelicus (\"Angelic Doctor\"), Doctor Communis (\"Universal Doctor\"), and Doctor Humanitatis (\"Doctor of Humanity\").[a]\nBiography\n[edit]\nEarly life (1225–1244)\n[edit]\nThomas Aquinas was most likely born in the family castle of Roccasecca,[14] near Aquino, controlled at that time by the Kingdom of Sicily (in present-day Lazio, Italy), c. 1225.[15] He was born to the most powerful branch of the d'Aquino family, and his father, Landulf VI of Aquino, Lord of Roccasecca, was a miles in the service of Frederick II, Holy Roman Emperor and a man of means.[16] Thomas's mother, Theodora Galluccio, Countess of Teano, belonged to the Rossi branch of the Neapolitan Caracciolo family.[17] Thomas'",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5585728883743286,
+      "rank": 3
+    },
+    {
+      "id": "29941119cc3cf1650e10846649c808418931d490b03276e5f8d86cb7e8b58366",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 24857,
+      "end": 25629,
+      "text": "a Lesser Festival on 28 January.[93]\nThe Catholic Church honours Thomas Aquinas as a saint and regards him as the model teacher for those studying for the priesthood. In modern times, under papal directives, the study of his works was long used as a core of the required program of study for those seeking ordination as priests or deacons, as well as for those in religious formation and for other students of the sacred disciplines (philosophy, Catholic theology, church history, liturgy, and canon law).[94]\nDoctor of the Church and second scholasticism\n[edit]\nPope Pius V proclaimed St. Thomas Aquinas a Doctor of the Church on 15 April 1567[95] with the Papal bull Mirabilis Deus,[96] and ranked his feast with those of the four great Latin fathers: Ambrose, Augustine",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5501444935798645,
+      "rank": 4
+    },
+    {
+      "id": "f155f7470f9ad989a7054c633caa8e69fe2328ac96ff85cf2b8bf6c6e4c90b09",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 781,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy;",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5335612893104553,
+      "rank": 5
+    },
+    {
+      "id": "ad529aaf1ce5af18acfdbb0d34b8867cd48d621300c2401250b26d54033a0691",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 98600,
+      "end": 99440,
+      "text": "Thomas Aquinas, Vol. 1: The Person and His Work. Translated by Minerd, Matthew K.; Royal, Robert. The Catholic University of America Press. p. 376. ISBN 978-0-8132-3560-8.\n- ↑ \"Tommaso d'Aquino\". Treccani (in Italian). Archived from the original on 12 April 2024.\n- ↑ Heider, Daniel (2012). \"The Variety of Second Scholasticism: Introduction\". The Modern Schoolman. 89 (1/2): 3–7. doi:10.5840/schoolman2012891/22.\n- ↑ \"Aeterni Patris\".. Quote: \"By the divine favor of Him who alone gives the spirit of science wisdom, and understanding, and who thou ages, as there may be need, enriches His Church with new blessings and strengthens it with safeguards, there was founded by Our fathers, men of eminent wisdom, the scholastic theology, which two glorious doctors in particular angelic St. Thomas and the seraphic St. Bonaventure, illustrious",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5212603211402893,
+      "rank": 6
+    },
+    {
+      "id": "bda8b2dcd71872ec905f74a329d6b167cd5c19ad26cecbf014a0b245bcca0bef",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 782,
+      "end": 1619,
+      "text": "learning; pencil makers; philosophers; Saint Philip Neri Seminary; publishers; scholars; students; University of Santo Tomas; Sto. Tomas, Batangas; Mangaldan, Pangasinan; theologians[3] |\n| Other names | Doctor Angelicus (Angelic Doctor) Doctor Communis (Universal Doctor) Doctor Humanitatis (Doctor of Humanity/Humaneness) Bos Mutus (Dumb Ox) |\n| Education |  |\n| Education | Abbey of Monte Cassino University of Naples University of Paris |\n| Academic advisors |  |\n| Philosophical work |  |\n| Era | Medieval philosophy |\n| Region | Western philosophy |\n|  | Scholasticism Thomism Aristotelianism Theological intellectualism Moderate realism[4] Virtue ethics Natural law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n|",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5184685587882996,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "75ad285355be6cf8aa4736a66ee337d4e8fbdd67744185db99ba31dcc9569e07",
+  "seconds": 0.1061481999931857
+}

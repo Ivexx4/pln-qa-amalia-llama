@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em que ano o Carnaval de Podence foi classificado como Património Cultural Imaterial da Humanidade pela UNESCO?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "460e45c6195c2eaaf76e7e6144b580ea2e9b6a504304e47bd570aadd68414eaf",
+      "document": "d0bc392269c183eaf3476188ad879175ab2d35f94553116c9e1afb421c21e94f",
+      "section": 0,
+      "start": 0,
+      "end": 1538,
+      "text": "Inscribed in 2019 (14.COM) on the Representative List of the Intangible Cultural Heritage of Humanity\nWinter festivities, Carnival of Podence is a social practice which initially functioned as a rite of passage for men. Now extended to women and children, it has been readjusted to its contemporary context. The festivity is associated with the celebration of the end of winter and the arrival of spring and takes place over three days in the streets of the village and in the houses of neighbours who visit each other. During the performance, the Caretos – modelled on the traditional masked character – dance around women with their cowbells, rhythmically moving their hips. Possibly connected symbolically to old fertility rites, this action is performed by those behind the mask as a way of interacting with others anonymously. The Caretos wear tinplate or leather masks, costumes covered with colourful wool fringes and small bells. On the Monday night, there is a theatrical play, when a group of men announce a fictional list of engaged couples, satirizing them and eliciting collective laughter. On Shrove Tuesday, some people mask themselves as ‘matrafonas’, a masked character from rural carnivals. On Tuesday afternoon, the ritual of the burning of a Shrovetide figure takes place, and the group of Caretos then goes around the homes of friends and relatives. Participation in the Carnival begins during childhood, and the activities of the Group of Caretos Association have considerably boosted opportunities for transmission.",
+      "title": "Winter festivities, Carnival of Podence",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-unesco",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "title": "Winter festivities, Carnival of Podence",
+          "language": "en",
+          "author": "UNESCO",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "retrieved_at": "2026-11-21T11:51:49.142711+00:00",
+          "raw_sha256": "2b975bcc2ce78f05d445494891b288342438598cad7a22e128eb0e4f78442358"
+        }
+      ],
+      "score": 0.5654433965682983,
+      "rank": 1
+    },
+    {
+      "id": "6efb6fb667968b6c4d738cc5283166dc2a651014b7ef69243b80a3081cce0604",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 149804,
+      "end": 153137,
+      "text": "- ↑ \"Wat is carnaval?\". fenvlaanderen.be. Archived from the original on 22 April 2016. Retrieved 31 May 2016.\n- ↑ \"Geschiedenis van het carnavalsfeest\". ziggo.nl. Archived from the original on 3 March 2016. Retrieved 31 May 2016.\n- ↑ Caucaso, Osservatorio Balcani e. \"Carnivals in Macedonia: Between Paganism and Modernity\". OBC Transeuropa (in Italian). Retrieved 15 May 2024.\n- ↑ \"Vevcani Carnival\". Macedonia.co.uk. Archived from the original on 27 September 2011. Retrieved 12 February 2011.\n- ↑ \"Explore MK\". Explore Macedonia. Retrieved 19 May 2024.\n- ↑ \"Page 3\". Chicago History Museum. Retrieved 19 May 2024.\n- ↑ \"Fat Thursday: Poland's Tastiest Tradition\". Culture.pl. Retrieved 31 May 2024.\n- ↑ \"The Portugal Carnival\". www.portugalproperty.com. Archived from the original on 30 May 2023. Retrieved 10 February 2024.\n- 1 2 3 4 \"Carnaval in Portugal, and the Azores\". Portugal Adventures. Archived from the original on 9 March 2021. Retrieved 23 May 2020.\n- ↑ Biddle, Anthony (1900). The Madeira Islands Vol.1. Philadelphia and New York: Hurst & Blackett, limited. p. 278.\n- ↑ \"Carnaval da Madeira poderá ter influenciado festividades no Brasil\". sapo.pt. Archived from the original on 8 March 2016. Retrieved 29 July 2018.\n- ↑ \"SIC Notícias – Cultura\". SIC Notícias. Archived from the original on 28 August 2018. Retrieved 29 July 2018.\n- ↑ \"Carnival in Portugal | Portugal Voyager\". Archived from the original on 30 September 2019. Retrieved 16 April 2020.\n- ↑ \"Carnaval de Estarreja\". carnavalestarreja.pt. Retrieved 5 May 2026.\n- ↑ \"Carnaval de Estarreja\". carnavalestarreja.pt. Retrieved 5 May 2026.\n- ↑ \"Discovering pagan parades and pyrotechnics as part of Portugal's ancient mountain carnival\". Travel. 19 March 2022. Retrieved 19 May 2024.\n- ↑ \"Events\". www.cm-loures.pt. Archived from the original on 5 July 2022. Retrieved 12 February 2024.\n- ↑ \"▷ Torres Vedras Carnival, Portugal ▷ BEST Guide with Dates and info\". ▷ Discover the Best CARNIVALS of 2021 from around the world. 31 May 2020. Retrieved 12 February 2024.[permanent dead link]\n- ↑ \"Carnival-gmtlight\". Archived from the original on 11 October 2017. Retrieved 11 October 2017.\n- ↑ \"The \"Mascarados\" (masked figures) in Lazarim | www.visitportugal.com\". www.visitportugal.com. Retrieved 5 May 2026.\n- ↑ \"The \"Mascarados\" (masked figures) in Lazarim | www.visitportugal.com\". www.visitportugal.com. Retrieved 5 May 2026.\n- ↑ \"The \"Mascarados\" (masked figures) in Lazarim | www.visitportugal.com\". www.visitportugal.com. Retrieved 19 May 2024.\n- ↑ \"Origin of Russian Maslenitsa – Taste of Russia\". blogs.uoregon.edu. Retrieved 23 October 2024.\n- ↑ \"Carnival-gmtlight\". gmtlight.com. Archived from the original on 11 October 2017. Retrieved 11 October 2017.\n- ↑ a.s, Petit Press. \"Carnival, or Fašiangy, symbolises time of merriment and feasts\". spectator.sme.sk. Retrieved 23 October 2024.\n- ↑ \"Kurent\". Kurentovanje. Retrieved 23 October 2024.\n- ↑ \"A Parade of Fools in Cerknica, Slovenia\". John W Bills. Archived from the original on 6 December 2024. Retrieved 23 October 2024.\n- ↑ \"Unmissable Carnivals in Spain\". Spain.info. Retrieved 23 October 2024.\n- ↑ \"Carnival 2016, celebrations around the world\". 6tour MAGAZINE. 19 January 2016. Archived from the original on 25 July 2016. Retrieved 23 January 2020.\n- ↑ Torres, Javier (21 February 2012). \"The",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5077401399612427,
+      "rank": 2
+    },
+    {
+      "id": "7991fc48fd7769cea774fc850dadf0b8027020788c35c70ca47c83013fb888b7",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 65919,
+      "end": 69179,
+      "text": "organized in various European countries.\nBelgium\n[edit]\nMany parts of Belgium celebrate Carnival, typically with costume parades, partying and fireworks. These areas include the province of Limburg with its cities Maasmechelen, Maaseik and Lanaken along the river Meuse, the cities of Aalst, Ninove, Binche, Eupen, Halle, Heist, Kelmis, Malmedy, and Stavelot.[180]\nThe Carnival of Binche dates at least to the 14th century. Parades are held over the three days before Lent; the most important participants are the Gilles, who wear traditional costumes on Shrove Tuesday and throw blood oranges to the crowd.[181] In 2003, the Carnival of Binche was recognised as one of the Masterpieces of the Oral and Intangible Heritage of Humanity.[182]\nThe Carnival of Aalst, celebrated during the three days preceding Ash Wednesday, received the same recognition in 2010.[183]\nBelgium's oldest parade is the Carnival Parade of Maaseik, also held on Laetare Sunday, which originated in 1865.[184]\nThe Carnival of Malmedy is locally called Cwarmê. Even if Malmedy is located in the east Belgium, near the German-speaking area, the Cwarmê is a pure Walloon and Latin carnival. The celebration takes place during the four days before Shrove Tuesday. The Cwarmê Sunday is the most important and interesting to see. All the old traditional costumes parade in the street. The Cwarmê is a \"street carnival\" and is not only a parade. People who are disguised pass through the crowd and perform a part of the traditional costume they wear. The famous traditional costumes at the Cwarmê of Malmedy are the Haguète, the Longuès-Brèsses, and the Long-Né.[185]\nSome Belgian cities hold Carnivals during Lent. One of the best-known is Stavelot, where the Carnival de la Laetare takes place on Laetare Sunday, the fourth Sunday of Lent. The participants include the Blancs-Moussis, who dress in white, carry long red noses and parade through town attacking bystanders with confetti and dried pig bladders. The city of Halle also celebrates on Laetare Sunday.\nBosnia and Herzegovina\n[edit]\nIn Bosnia and Herzegovina, the Croat-majority city of Ljubuški holds a traditional Carnival (Bosnian: Karneval). Ljubuški is a member of the Federation of European Carnival Cities (FECC).[186]\nCroatia\n[edit]\nThe most famous Croatian Carnival (Croatian: karneval, also called maškare or fašnik) is the Rijeka Carnival, during which the mayor of Rijeka hands over the keys to the city to the Carnival master (meštar od karnevala). The festival includes several events, culminating on the final Sunday in a masked procession. (A similar procession for children takes place on the previous weekend.)[citation needed]\nMany towns in Croatia's Kvarner region (and in other parts of the country, e.g. in Međimurje County in Northern Croatia) observe the Carnival period, incorporating local traditions and celebrating local culture. Some of the towns and places are Grobnik, Permani, Kastav and many others places near Rijeka, then Čakovec, Samobor etc. Just before the end of Carnival, every Kvarner town burns a man-like doll called a \"Pust\", who is blamed for all the strife of the previous year. The Zvončari, or bell-ringers push away winter and all the bad things in the past year and calling spring,",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5053056478500366,
+      "rank": 3
+    },
+    {
+      "id": "ba9d66a92078450151dd0de4be44e39a96974e234da5feaa8c1ab1f2000c5f53",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 89642,
+      "end": 92987,
+      "text": "called carnaval, vastenavond (\"Eve of Lent\") or, in Limburgish, vastelaovend(j), and is mostly celebrated in traditionally Catholic regions, particularly in the southern provinces of North Brabant and Limburg, but also in Overijssel, especially in Twente. While Dutch carnival is officially celebrated on the Sunday through Tuesday preceding Ash Wednesday, since the 1970s the feast has gradually started earlier and generally includes now the preceding weekend and sometimes even multiple weekends before that. Although traditions vary from town to town, Dutch carnival usually includes a parade, a \"Prince Carnival\" plus cortège (\"Council of 11\", sometimes with a Jester or Adjutant), sometimes also the handing over by the mayor of the symbolic keys of the town to Prince Carnival, the burning or burial of a symbolic figure, a peasant wedding (boerenbruiloft), and eating herring (haring happen) on Ash Wednesday.[citation needed]\nTwo main variants can be distinguished: the Rhineland carnaval, found in the province of Limburg, and the Bourgondische carnaval, found mainly in North Brabant. Maastricht, Limburg's capital, holds a street carnival that features elaborate costumes.[232]\nThe first known documentation dates from the late 8th century (Indiculus superstitionum et paganiarum), but carnaval was already mentioned during the First Council of Nicaea in 325 and by Caesarius of Arles (470–542) around 500 CE. In the Netherlands itself, the first documentation is found in 1383 in 's-Hertogenbosch. The oldest-known images of Dutch carnival festivities date from 1485, also in 's-Hertogenbosch.[citation needed]\nNormal daily life comes to a stop for about a week in the southern part of the Netherlands during the carnival, with roads temporary blocked and many local businesses closed for the week as a result of employees who are en masse taking the days off during and the day after the carnival.[233][234]\nNorth Macedonia\n[edit]\nThe most popular Carnivals in North Macedonia are in Vevčani and Strumica.[235]\nThe Vevčani Carnival (Macedonian: Вевчански Kарневал, translated Vevchanski Karneval) has been held for over 1,400 years, and takes place on 13 and 14 January (New Year's Eve and New Year's Day by the old calendar). The village becomes a live theatre where costumed actors improvise on the streets in roles such as the traditional \"August the Stupid\".[236]\nThe Strumica Carnival (Macedonian: Струмички Карневал, translated Strumichki Karneval) has been held since at least 1670, when the Turkish author Evlija Chelebija wrote while staying there, \"I came into a town located in the foothills of a high hillock and what I saw that night was masked people running house–to–house, with laughter, scream and song.\" The Carnival took an organized form in 1991; in 1994, Strumica became a member of FECC and in 1998 hosted the XVIII International Congress of Carnival Cities. The Strumica Carnival opens on a Saturday night at a masked ball where the Prince and Princess are chosen; the main Carnival night is on Tuesday, when masked participants (including groups from abroad) compete in various subjects. As of 2000, the Festival of Caricatures and Aphorisms has been held as part of Strumica's Carnival celebrations.[237]\nPoland\n[edit]\nThe Polish Carnival season includes Fat Thursday (Polish: Tłusty Czwartek), when pączki",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5014700293540955,
+      "rank": 4
+    },
+    {
+      "id": "014cd431287942921fa69360b0675c6ba02b01284e7bb0015516cd13768aad2d",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 101307,
+      "end": 104562,
+      "text": "a mystery, and not much is known of the times, beliefs, or purposes connected with its first appearance. The origin of the name itself is obscure.[258]\nThe Cerknica Carnival is heralded by a figure called \"Poganjič\" carrying a whip. In the procession, organised by the \"Pust society\", a monstrous witch named Uršula is driven from the mountain Slivnica, to be burned at the stake on Ash Wednesday. Unique to this region is a group of dormice, driven by the Devil and a huge fire-breathing dragon. Cerkno and its surrounding area are known for the Laufarji, Carnival figures with artistically carved wooden masks.[259]\nThe Maškare from Dobrepolje used to represent a triple character: the beautiful, the ugly (among which the most important represented by an old man, an old woman, a hunchback, and a Kurent), and the noble (imitating the urban elite).[citation needed]\nThe major part of the population, especially the young and children, dress up in ordinary non-ethnic costumes, going to school, work, and organized events, where prizes are given for the best and most original costumes. Costumed children sometimes go from house to house asking for treats.[citation needed]\nSpain\n[edit]\nArguably the most famous Carnivals in Spain are Santa Cruz, Las Palmas, Sitges, Vilanova i la Geltrú, Tarragona, Águilas, Solsona, Cádiz, Badajoz, Bielsa (an ancestral Carnival celebration), Plan, San Juan de Plan, Laza, Verín, Viana, and Xinzo de Limia.[260]\nOne of the oldest pre-Indo-European carnival in Europe takes place in Ituren and Zubieta in Navarre in late January/early February. The carnival symbolises the eternal struggle between the forces of good and evil, light and darkness, winter and spring.\nAndalusia\n[edit]\nIn Cádiz, the costumes worn are often related to recent news, such as the bird flu epidemic in 2006, during which many people were disguised as chickens. The feeling of this Carnival is the sharp criticism, the funny play on words and the imagination in the costumes, more than the glamorous dressings. It is traditional to paint the face with lipstick as a humble substitute of a mask.[261]\nThe most famous groups are the chirigotas, choirs, and comparsas. The chirigotas are well known witty, satiric popular groups who sing about politics, new times, and household topics, wearing the same costume, which they prepare for the whole year. The Choirs (coros) are wider groups that go on open carts through the streets singing with an orchestra of guitars and lutes. Their signature piece is the \"Carnival Tango\", alternating comical and serious repertory. The comparsas are the serious counterpart of the chirigota in Cádiz, and the poetic lyrics and the criticism are their main ingredients. They have a more elaborated polyphony that is easily recognizable by the typical countertenor voice.[262]\nCanary Islands\n[edit]\nThe Santa Cruz Carnival is the most important festival for Spanish tourism and Spain's largest Carnival.[263][264][265][266] In 1980, it was declared a Festival Tourist International Interest.[267] Every February, Santa Cruz de Tenerife, the capital of the largest of the Canary Islands, hosts the event, attracting around a million people.[267]\nIn 1987, Cuban singer Celia Cruz with orchestra Billo's Caracas Boys",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5013304352760315,
+      "rank": 5
+    },
+    {
+      "id": "a2c868e8eb6e3e410b068c80c6137405b7f0e44d1fec7c61b1007ff1ce0412a2",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 51863,
+      "end": 55191,
+      "text": "Wednesday. It is one of the oldest carnivals of the Western Hemisphere, dating to 1858.[141] Some authorities trace the Ponce Carnaval to the eighteenth century.[142][143]\nIn New York City, a Caribbean Carnival known as the West Indian Day Parade is held in Crown Heights, Brooklyn on Labor Day. Founded by immigrants from Trinidad, the event was initially held at the beginning of Lent, but was later moved to Labor Day in order to allow an outdoor event in the summer.[144]\nStarting in 2013, the Slovenian-American community located in the St. Clair-Superior neighborhood of Cleveland began hosting a local version of Kurentovanje, the Carnival event held in the city of Ptuj, Slovenia.[145] The event is conducted on the Saturday prior to Ash Wednesday.[145]\nUruguay\n[edit]\nThe Carnival in Uruguay lasts more than 40 days, generally beginning towards the end of January and running through mid March. Celebrations in Montevideo are the largest. The festival is performed in the European parade style with elements from Bantu and Angolan Benguela cultures imported with slaves in colonial times. The main attractions of Uruguayan Carnival include two colorful parades called Desfile de Carnaval (Carnival Parade) and Desfile de Llamadas (Calls Parade, a candombe-summoning parade).[146]\nDuring the celebration, theaters called tablados are built in many places throughout the cities, especially in Montevideo.[147] Traditionally formed by men and now starting to be open to women, the different Carnival groups (Murgas, Lubolos, or Parodistas) perform a kind of popular opera at the tablados, singing and dancing songs that generally relate to the social and political situation. The 'Calls' groups, basically formed by drummers playing the tamboril, perform candombe rhythmic figures. The carnival in Uruguay have escolas de samba too, and the biggest samba parades are in Artigas and in Montevideo. Revelers wear their festival clothing. Vedettes, exuberant women wearing elegant, bright dresses, are also part of the parades.[citation needed]. Each group has its own theme.\nEuropean archetypes (Pierrot, Harlequin, and Columbina) merge with African ancestral elements (the Old Mother or Mama Vieja, the Medicine Man or Gramillero and the Magician or Escobero) in the festival.[148]\nVenezuela\n[edit]\nCarnival in Venezuela covers two days, 40 days before Easter. It is a time when youth in many rural towns have water fights (including the use of water balloons and water guns). Any pedestrian risks getting soaked. Coastal towns and provinces celebrate Carnival more fervently than elsewhere in the country. Venezuelans regard Carnival about the same way they regard Christmas and Semana Santa (Holy Week; the week before Easter Sunday) when they take the opportunity to visit their families.[149]\nAsia\n[edit]\nIndia\n[edit]\nIn India, Carnival is celebrated only in the state of Goa and was originally a local Roman Catholic tradition known as Intruz which means \"swindler\" in Konkani while Entrudo is the appropriate word in Portuguese for \"Carnival\". The present commercial version of the Goan carnival (King Momo, floats, etc.) was created based on the Rio Carnival only in the 1960s as a means of attracting tourism.[150] The largest celebration takes place in the capital Panaji. The commercial Carnival festivities occur",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4915202856063843,
+      "rank": 6
+    },
+    {
+      "id": "6c5a7ad3a6408de55af947e188d7c062f5bcc87161422d2583df864fecbef848",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 146887,
+      "end": 150231,
+      "text": "of Milan\". OrthoChristian.Com. Retrieved 2 December 2024.\n- ↑ \"Ambrosian Carnival 2023: dates and programme\". Italia.it. Retrieved 19 May 2024.\n- ↑ \"Ditzionàriu in Línia\". Archived from the original on 28 February 2021.\n- 1 2 \"Carnevale Luvulesu Su battileddu\". 2 March 2014. Archived from the original on 11 December 2021 – via YouTube.\n- ↑ \"\"Sa Filonzana\", personaggio femminile del carnevale in Sardegna\". 4 February 2014. Archived from the original on 11 December 2021 – via YouTube.\n- ↑ \"MAMUTHONES E ISSOHADORES\". Archived from the original on 17 January 2019. Retrieved 16 January 2019.\n- ↑ \"Cultural Association \"Boes and Merdules\" Ottana - Italy -\". Cultural Association \"Boes and Merdules\" Ottana - Italy. Archived from the original on 8 February 2018. Retrieved 16 January 2019.\n- ↑ \"Maschere della Sardegna - Elenco delle maschere tipiche sarde | Maschere Sarde\". mascheresarde.com. Archived from the original on 18 November 2018. Retrieved 16 January 2019.\n- ↑ \"Il Carnevale Tradizionale Sardo e le sue Maschere 2011\". 28 March 2012. Archived from the original on 11 December 2021 – via YouTube.\n- ↑ Tuttologi, I. (10 May 2008). \"Tradizioni popolari della Sardegna: Attittidu\". Archived from the original on 17 January 2019. Retrieved 16 January 2019.\n- ↑ \"Vocabolario Sardo-Logudorese / Italiano di Pietro Casu - tìtta\". vocabolariocasu.isresardegna.it. Archived from the original on 17 January 2019. Retrieved 16 January 2019.\n- ↑ \"Carrasciali Timpiesu - Carnevale Tempiese - 2019\". carnevaletempiese.it. Archived from the original on 17 January 2019. Retrieved 16 January 2019.\n- ↑ Balbieriūtė, Vaida (20 February 2019). \"Unmasking Užgavėnės. What is ancient Lithuanian cosplay?\". Vilniaus universitetas. Archived from the original on 25 December 2025. Retrieved 25 December 2025.\n- 1 2 \"Užgavėnės: Lithuanian Pancake Day | Lithuania Travel\". lithuania.travel. Archived from the original on 15 January 2025. Retrieved 5 April 2025.\n- ↑ Rao, Sarita (6 February 2021). \"Carnival: burning men, fancy dress and nuns' farts\". Luxembourg Times. Archived from the original on 6 February 2023. Retrieved 6 February 2023.\n- ↑ \"Visit RemichCarnival\". Visit Remich. Archived from the original on 3 March 2022. Retrieved 3 March 2022.\n- ↑ \"Fuesent\". luxembourg.public.lu. 8 February 2023. Archived from the original on 18 April 2023. Retrieved 18 April 2023. The best-known cavalcades are those in Diekirch, Schifflange, Esch-sur-Alzette, Remich and Pétange. A cavalcade especially for children is organised in Kayl.\n- 1 2 Cremona, Vicki Ann. Carnival and Power: Play and Politics in a Crown Colony. Germany, Springer International Publishing, 2018. Page 89.\n- ↑ Pauwels, Anne (1 January 1986). Immigrant Dialects and Language Maintenance in Australia: The Case of the Limburg and Swabian Dialects. Walter de Gruyter. ISBN 9783110883497. Archived from the original on 15 February 2017. Retrieved 27 January 2017.\n- ↑ \"Wat is carnaval?\". fenvlaanderen.be. Archived from the original on 22 April 2016. Retrieved 31 May 2016.\n- ↑ \"Geschiedenis van het carnavalsfeest\". ziggo.nl. Archived from the original on 3 March 2016. Retrieved 31 May 2016.\n- ↑ Caucaso, Osservatorio Balcani e. \"Carnivals in Macedonia: Between Paganism and Modernity\". OBC Transeuropa (in Italian). Retrieved 15 May 2024.\n- ↑ \"Vevcani Carnival\". Macedonia.co.uk. Archived",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4901869297027588,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "abf1f03a07b7ed38a526fd902c10edf8773a52c6645c1c5e056eea1cbd72741b",
+  "seconds": 0.08584880002308637
+}

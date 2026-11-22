@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Que deus grego é conhecido como o deus do sol?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c6dd28ce671a85c38abe6a01df02d31d4d294766c4800bbf9796a1d8172cb15b",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 3667,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9 pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides, Hesperus, Iris, Nephelae, Notus, Nyx, Selene, Zephyrus, Zeus (8 pages) <<more>>\nSEA GODS\nAmphitrite, Ceto, Charybdis, Doris, Eurybia, Galatea, Glaucus, Ichthyocentaurs, Leucothea, Nereids, Nereus, Palaemon, Phorcys, Poseidon (6 pages), Proteus, Psamathe, Scylla, Sirens, Telchines, Thaumas, Thetis (4 pages), Triton <<more>>\nUNDERWORLD GODS\nAcheron, Ascalaphus, Cerberus, Charon, Erinyes (6 pages), Eurynomus, Hades (6 pages), Hecate (3 pages), Judges of the Dead, Macaria, Melinoe, Menoetes, Persephone (8 pages), Styx <<more>>\nRUSTIC GODS\nBritomartis, Cabeiri, Chiron, Curetes-Dactyls, Dionysus (14 pages), Dryads, Echo, Hermes (13 pages), Naiads, Nymphs (numerous pages), Oreads, Palici, Pan, Potami, Priapus, Satyrs, Silens, Silenus, Zagreus <<more>>\nAGRARIAN GODS\nDemeter (15 pages), Despoena, Eubouleus, Iacchus, Persephone (8 pages), Plutus, Triptolemus <<more>>\nDAEMONES (SPIRITS)\nAchlys, Adicia, Aedos, Aletheia, Amphilogiae, Androctasiae, Apate, Aporia, Arete, Ate, Bia, Cacia, Caerus, Coalemus, Cratus, Deimus, Dike, Dolus, Dysnomia, Eleus, Elpis, Enyo, Eris, Erotes, Eucleia, Eunomia, Geras, Horcus, Hybris, Hypnus, Hysminae, Irene, Keres, Lethe, Limus, Litae, Lyssa, Machae, Momus, Neicea, Nemesis, Nike, Oneiri, Peitho, Penia, Pheme, Philotes, Phobus, Phonoi, Poenae, Ponus, Porus, Pseudologi, Sophrosyne, Soteria, Thanatus, Zelus <<more>>\nDEIFIED MORTALS\nAmphiaraus, Ariadne, Aristaeus, Asclepius (2 pages), Dioscuri, Ganymedes, Heracles, Ino, Leucippides, Melicertes, Oreithyia, Psyche, Trophonius <<more>>\nPHRYGIAN & THRACIAN GODS\nAgdistis, Attis, Bendis, Cotys, Cybele\nHESIOD'S FAMILY TREE OF THE GREEK GODS\nHesiod was the author of the Theogony, an ancient Greek poem describing the genealogy of the gods. A graphic chart of Hesiod's family tree can be found here.\nA larger set of family trees including all the gods not mentioned by Hesiod is available here.",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5865742564201355,
+      "rank": 1
+    },
+    {
+      "id": "740df93b150d24aa74abcbcf85b90f96acc29eb98f0bd9183ae3e2f261e71274",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 42000,
+      "end": 45474,
+      "text": "because the Romans had little mythology of their own, and inheritance of the Greek mythological tradition caused the major Roman gods to adopt characteristics of their Greek equivalents.[61]: 88 The gods Zeus and Jupiter are an example of this mythological overlap. In addition to the combination of the two mythological traditions, the association of the Romans with eastern religions led to further syncretizations.[69] For instance, the cult of Sun was introduced in Rome after Aurelian's successful campaigns in Syria. The Asiatic divinities Mithras (that is to say, the Sun) and Ba'al were combined with Apollo and Helios into one Sol Invictus, with conglomerated rites and compound attributes.[70] Apollo might be increasingly identified in religion with Helios or even Dionysus, but texts retelling his myths seldom reflected such developments. The traditional literary mythology was increasingly dissociated from actual religious practice. The worship of Sol as special protector of the emperors and the empire remained the chief imperial religion until it was replaced by Christianity.\nThe surviving 2nd-century collection of Orphic Hymns (second century AD) and the Saturnalia of Macrobius Ambrosius Theodosius (fifth century) are influenced by the theories of rationalism and the syncretizing trends as well. The Orphic Hymns are a set of pre-classical poetic compositions, attributed to Orpheus, himself the subject of a renowned myth.[71] The stated purpose of the Saturnalia is to transmit the Hellenic culture Macrobius has derived from his reading, even though much of his treatment of gods is colored by Egyptian and North African mythology and theology (which also affect the interpretation of Virgil). In Saturnalia reappear mythographical comments influenced by the Euhemerists, the Stoics and the Neoplatonists.[63]\nModern interpretations\nThe genesis of modern understanding of Greek mythology is regarded by some scholars as a double reaction at the end of the eighteenth century against \"the traditional attitude of Christian animosity\", in which the Christian reinterpretation of myth as a \"lie\" or fable had been retained.[72] In Germany, by about 1795, there was a growing interest in Homer and Greek mythology. In Göttingen, Johann Matthias Gesner began to revive Greek studies, while his successor, Christian Gottlob Heyne, worked with Johann Joachim Winckelmann, and laid the foundations for mythological research both in Germany and elsewhere.[5]: 9 About 100 years later the interest for Greek mythology was still alive when Hermann Steuding published his book Griechische und römische Götter- und Heldensage in 1897.[73][74][75][76][77]\nComparative and psychoanalytic approaches\nThe development of comparative philology in the 19th century, together with ethnological discoveries in the 20th century, established the science of myth. Since the Romantics, all study of myth has been comparative. Wilhelm Mannhardt, James Frazer, and Stith Thompson employed the comparative approach to collect and classify the themes of folklore and mythology.[78] In 1871 Edward Burnett Tylor published his Primitive Culture, in which he applied the comparative method and tried to explain the origin and evolution of religion.[79][80]: 9 Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures influenced both Carl Jung and Joseph Campbell. Max Müller applied the new science of comparative mythology to the study",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5532503128051758,
+      "rank": 2
+    },
+    {
+      "id": "b65527bdde2966b3fea343805c5770475a1e8d0051f1dfca95c609a5c531bf6f",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 15217,
+      "end": 18488,
+      "text": "some version of the Orphic theogony.[26]: 147 A silence would have been expected about religious rites and beliefs, however, and that nature of the culture would not have been reported by members of the society while the beliefs were held. After they ceased to become religious beliefs, few would have known the rites and rituals. Allusions often existed, however, to aspects that were quite public.\nImages existed on pottery and religious artwork that were interpreted and more likely, misinterpreted in many diverse myths and tales. A few fragments of these works survive in quotations by Neoplatonist philosophers and recently unearthed papyrus scraps. One of these scraps, the Derveni Papyrus, now proves that at least in the fifth-century BC a theogonic-cosmogonic poem of Orpheus was in existence.[19]: 236 [26]: 147\nThe first philosophical cosmologists reacted against, or sometimes built upon, popular mythical conceptions that had existed in the Greek world for some time. Some of these popular conceptions can be gleaned from the poetry of Homer and Hesiod. In Homer, the Earth was viewed as a flat disk afloat on the river of Oceanus and overlooked by a hemispherical sky with sun, moon, and stars. The Sun (Helios) traversed the heavens as a charioteer and sailed around the Earth in a golden bowl at night. Sun, earth, heaven, rivers, and winds could be addressed in prayers and called to witness oaths. Natural fissures were popularly regarded as entrances to the subterranean house of Hades and his predecessors, home of the dead.[27]: 45 Influences from other cultures always afforded new themes.\nGreek pantheon\nAccording to Classical-era mythology, after the overthrow of the Titans, the new pantheon of gods and goddesses was confirmed. Among the principal Greek gods were the Olympians, residing on Mount Olympus under the eye of Zeus. (The limitation of their number to twelve seems to have been a comparatively modern idea.)[28]: 8 Besides the Olympians, the Greeks worshipped various gods of the countryside, the satyr-god Pan, Nymphs (spirits of rivers), Naiads (who dwelled in springs), Dryads (who were spirits of the trees), Nereids (who inhabited the sea), river gods, Satyrs, and others. In addition, there were the dark powers of the underworld, such as the Erinyes (or Furies), said to pursue those guilty of crimes against blood-relatives.[29] In order to honor the Ancient Greek pantheon, poets composed the Homeric Hymns (a group of thirty-three songs).[30] Gregory Nagy (1992) regards \"the larger Homeric Hymns as simple preludes (compared with Theogony), each of which invokes one god.\"[31]: 54\nThe gods of Greek mythology are described as having essentially corporeal but ideal bodies. According to Walter Burkert, the defining characteristic of Greek anthropomorphism is that \"the Greek gods are persons, not abstractions, ideas or concepts.\"[19]: 182 Regardless of their underlying forms, the Ancient Greek gods have many fantastic abilities; most significantly, the gods are not affected by disease and can be wounded only under highly unusual circumstances. The Greeks considered immortality as the distinctive characteristic of their gods; this immortality, as well as unfading youth, was insured by the constant use of nectar and",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5312561392784119,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "6451cfc9bbbc38bc5fabfc8dac79a61fe4033c6cf47e95f7d9991e4f194de559",
+  "seconds": 0.05463599995709956
+}

@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Em relação à religiosidade, o que eram os antigos gregos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "28dd0b6e1c010c68811454ad7966d39e2ddb1c00d10a7032435c495b6880bf8d",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 0,
+      "end": 804,
+      "text": "Greek mythology\n| Mythology |\n|---|\nGreek mythology is the body of myths originally told by the ancient Greeks, and a genre of ancient Greek folklore, today absorbed alongside Roman mythology into the broader designation of classical mythology. These stories concern the origin and nature of the world, the lives of deities, and heroes and the significance of the ancient Greeks' cult and ritual practices. Modern scholars study the myths to shed light on the religious and political institutions of ancient Greece, and to better understand the nature of mythmaking itself.[1]\nThe Greek myths were initially propagated in an oral-poetic tradition most likely by Minoan and Mycenaean singers starting in the 18th century BC;[2] eventually the myths of the heroes of the Trojan War and its aftermath became",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.6287316083908081,
+      "rank": 1
+    },
+    {
+      "id": "034ec10bb125574a469b3d64f1d4a41e7f96899def603d3d4cd69a59067d1e10",
+      "document": "fe387a578ffd823e02307c6abc7f4f9e950a63183622b166b3353ad34a076b94",
+      "section": 0,
+      "start": 0,
+      "end": 770,
+      "text": "The history of the Ancient Olympic Games\nAs a sacred place used regularly in religious ceremonies, as well as playing host to the Ancient Games, Olympia was at the centre of Greek civilisation. Renowned expert Paul Christesen gives Olympics.com a unique insight into Olympia and how the site changed as the Games grew.\n“At its heart the Ancient Olympic Games was a religious festival held in a religious sanctuary,” Paul Christesen, professor of Ancient Greek History at Dartmouth College, USA, explained.\nAs Christesen went on to say, “it was not just a matter of playing sports”. And central to this concept was the site itself. Olympia lay on the north-western corner of the Peloponnese (currently in the Western Greece Region).\nZeus, King of the Greek Gods, was said",
+      "title": "History of the Ancient Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-ioc",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://www.olympics.com/ioc/ancient-olympic-games/history",
+          "title": "History of the Ancient Olympic Games",
+          "language": "en",
+          "author": "International Olympic Committee",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.olympics.com/ioc/ancient-olympic-games/history",
+          "retrieved_at": "2026-11-21T11:50:09.936056+00:00",
+          "raw_sha256": "da2e91a623c6a4ca077433c3abf7353a3380d96bc0fbcfb74eb3e0a7a0a601fe"
+        }
+      ],
+      "score": 0.5952227115631104,
+      "rank": 2
+    },
+    {
+      "id": "c74e8fb4616f9fdc7f0ee4a4d58ba183928c3c303d90b17d8ea196b71186f0db",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 17844,
+      "end": 18684,
+      "text": "54\nThe gods of Greek mythology are described as having essentially corporeal but ideal bodies. According to Walter Burkert, the defining characteristic of Greek anthropomorphism is that \"the Greek gods are persons, not abstractions, ideas or concepts.\"[19]: 182 Regardless of their underlying forms, the Ancient Greek gods have many fantastic abilities; most significantly, the gods are not affected by disease and can be wounded only under highly unusual circumstances. The Greeks considered immortality as the distinctive characteristic of their gods; this immortality, as well as unfading youth, was insured by the constant use of nectar and ambrosia, by which the divine blood was renewed in their veins.[28]: 4\nEach god descends from their own genealogy, pursues differing interests, has a certain area of expertise, and is governed by",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5653969049453735,
+      "rank": 3
+    },
+    {
+      "id": "a1dfc1370853b4116cdcb66f6aa63516445a5b3f89056e5748a09348ed06d165",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 47654,
+      "end": 48490,
+      "text": "much scholarship since Müller's time. For example, philologist Georges Dumézil draws a comparison between the Greek Uranus and the Sanskrit Varuna, although there is no hint that he believes them to be originally connected.[84] In other cases, close parallels in character and function suggest a common heritage, yet lack of linguistic evidence makes it difficult to prove, as in the case of the Greek Moirai and the Norns of Norse mythology.[85]\nIt appears that the Mycenaean religion was the mother of the Greek religion[86] and its pantheon already included many divinities that can be found in classical Greece.[87] However, Greek mythology is generally seen as having heavy influence of Pre-Greek and Near Eastern cultures, and as such contains few important elements for the reconstruction of the Proto-Indo-European religion.[88]",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5645971894264221,
+      "rank": 4
+    },
+    {
+      "id": "e1265f7016628186ea93fddca5c8a3ef54f2f55b75b72611928a9c2bdb4a8a0c",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 34369,
+      "end": 35219,
+      "text": "military historian, columnist, political essayist, and former classics professor, and John Heath, a classics professor, the profound knowledge of the Homeric epos was deemed by the Greeks the basis of their acculturation. Homer was the \"education of Greece\" (Ἑλλάδος παίδευσις), and his poetry \"the Book\".[56]\nPhilosophy and myth\nAfter the rise of philosophy, history, prose and rationalism in the late 5th century BC, the role of myth became less certain, and mythological genealogies gave place to a conception of history which tried to exclude the supernatural (such as the Thucydidean history).[57] While poets and dramatists were reworking the myths, Greek historians and philosophers were beginning to criticize them.[8][58]\nBy the 6th century BC, a few radical philosophers were already beginning to label the poets' tales as blasphemous lies:",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5519999265670776,
+      "rank": 5
+    },
+    {
+      "id": "370086c0341300f768b9db54617952a80934c979d6ba28219ead2ece23bf19f6",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 1558,
+      "end": 2432,
+      "text": "of gods, heroes, and mythic episodes are featured prominently in ancient vase paintings and the decoration of votive gifts and many other artifacts. Geometric designs on pottery of the eighth century BC depict scenes from the Epic Cycle as well as the adventures of Heracles. In the succeeding Archaic, Classical, and Hellenistic periods, Homeric and various other mythological scenes appear, supplementing the existing literary evidence.[3]\nGreek mythology has had an extensive influence on the culture, arts, and literature of Western civilization and remains part of Western heritage and language. Poets and artists from ancient times to the present have derived inspiration from Greek mythology and have discovered contemporary significance and relevance in the themes.[4]: 43\nSources\nGreek mythology is known today primarily from Greek literature and representations on",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.547412633895874,
+      "rank": 6
+    },
+    {
+      "id": "8850a4a469f4122943e5bde4dc88b093e077e9a3aeede2f003809c54d69a79af",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 18685,
+      "end": 19475,
+      "text": "a unique personality; however, these descriptions arise from a multiplicity of archaic local variants, which do not always agree with one another. When these gods are called upon in poetry, prayer, or cult, they are referred to by a combination of their name and epithets, that identify them by these distinctions from other manifestations of themselves (e.g., Apollo Musagetes is \"Apollo, [as] leader of the Muses\"). Alternatively, the epithet may identify a particular and localized aspect of the god, sometimes thought to be already ancient during the classical epoch of Greece.\nMost gods were associated with specific aspects of life. For example, Aphrodite was the goddess of love and beauty, Ares was the god of war, Hades the ruler of the underworld, and Athena the goddess of wisdom",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.542705237865448,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "eb8fce77d09ea227d41d151f031ac900e61b45c784c5e3d51a3d3f1adf9355b8",
+  "seconds": 0.08160190004855394
+}

@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "candidates\\teex_amalia_q4_K_M_db3345c3beac\\B0\\test\\test\\all_results.csv": "5b48aabbf761d54821e800475bd3d53dd50e33e03c9139d03e7a4f59a00c8111",
+    "candidates\\teex_amalia_q4_K_M_db3345c3beac\\C-3525eb4db1ebf4853890\\test\\test\\all_results.csv": "6f61f4773ab66d36388a42932116b584daba4af86c3fd671eafdc89c3cd7ddd1",
+    "candidates\\llama3.1_8b_8754b77c7eee\\B0\\test\\test\\all_results.csv": "85c86cf9df933bcc03c806051601decd167ed4a7e044322754c0c3dce76182a2",
+    "candidates\\llama3.1_8b_8754b77c7eee\\C-cdf88667ac110bf7817f\\test\\test\\all_results.csv": "d6638f76657ef6e335ad16e9572be4f6dd66a23858d379a157692ff68f4ffb5a"
+  },
+  "bootstrap_samples": 10000,
+  "seed": 42,
+  "pairing": "mesma pergunta e modelo, RAG menos B0"
+}

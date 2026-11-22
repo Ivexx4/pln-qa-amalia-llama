@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual é a pista mais extensa do calendário da Fórmula 1?",
+    "index": "6b5a81d22cb17bc10b704e953fa67fca186468ffe617aad1018c0e883983aa90",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "38f11bb159f058444805093093b26a56dcd9b5c1ef63ad16f091773cb61df83c",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 42545,
+      "end": 44100,
+      "text": "Prix held outside Europe.[66]\nThe British and Italian Grands Prix are the only events to have been held every Formula One season.[206] The Monaco Grand Prix was first held in 1929 and has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been run during the day, until the inaugural Singapore Grand Prix hosted the first Formula One night race in 2008,[209] which was followed by the day–night Abu Dhabi Grand Prix in 2009[210] and the Bahrain Grand Prix, which was converted to a night race in 2014.[211] Other Grands Prix in Asia have had their start times adjusted to benefit the European television audience.[212]\nContracted Grands Prix\nThe following twenty-three Grands Prix have contracts to be hosted at the listed circuits for the 2026 season:\nThe following Grands Prix are contracted for the 2027 season:\nThe African Grand Prix is to be hosted for the first time in Rwanda, approximately 40 kilometres south of the capital Kigali, in the early 2030s on a 10 year contract.[241]\nCircuits\nFormula One races are held on Grade One tracks, the highest grade-rating issued by the FIA for tracks.[242] Under the current regulations, circuit layouts and lap distances may vary considerably, provided that each Grand Prix covers a total race distance of 305 km (190 mi).[243][j] Most tracks are run in a clockwise direction, but a few are run anticlockwise.[245]\nA typical circuit features a stretch of straight",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5804185271263123,
+      "rank": 1
+    },
+    {
+      "id": "880e728314904de1ada1625fafa3c2674377872454d4e6f45b1e4370b9a17b69",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 40948,
+      "end": 42544,
+      "text": "to Formula One. Max Verstappen made his F1 debut following a single season in European F3.[197] More rarely, a driver may be picked from an even lower level, as was the case with 2007 World Champion Kimi Räikkönen, who went straight from Formula Renault to F1.[198]\nAmerican open-wheel car racing has also contributed to the Formula One grid. CART champions Mario Andretti and Jacques Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural 1950 World Championship season comprised only seven races,[200] alongside several non-championship Formula One events.[201] These, however, came to an end in 1983.[11] The 2024 season contained 24 races, the highest number of World Championship races in one season.[202]\nSix of the original seven races took place in Europe;[200] the only non-European race that counted towards the World Championship in 1950 was the Indianapolis 500, which was held to different regulations.[203] Some of these races pre-dated the formation of the World Championship, such as the French Grand Prix.[204] Over time, the F1 championship gradually expanded to other non-European countries. Argentina hosted the first South American Grand Prix in 1953, and Morocco hosted the first African Grand Prix in 1958. Asia and Oceania followed (Japan in 1976 and Australia in 1985), and the first race in the Middle East was held in 2004.[205] The 19 races of the 2014 season were spread over every populated continent except for Africa, with 10 Grands",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5703191161155701,
+      "rank": 2
+    },
+    {
+      "id": "9f5e60db2d0a30c79e9a7236c292968bb53f0303ec1b350febae025f73e2a066",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 66782,
+      "end": 68192,
+      "text": "1954–1994 or 2010–2011 iterations.\n- ↑ A mandatory two-pit stop rule was enforced for the 2025 Monaco Grand Prix.[122]\n- ↑ This number varies around each track. It is defined as the minimum amount of laps required for the total race distance to exceed 305 km, with the exception of the Monaco Grand Prix, for which it is set at 260km.[123]\n- ↑ From 2019 to 2024, an additional point was awarded to the car which set the fastest lap, if that car finished inside the top 10.\n- ↑ De facto status of the territories is shown.\n- ↑ The Bahrain Grand Prix was originally scheduled for 12 April at the Bahrain International Circuit but was postponed and moved to the Sepang International Circuit in Malaysia following the outbreak of the Iran war.[217]\n- ↑ The event will not be held in 2027, 2029 and 2031 under the rotational contract.\n- ↑ The event will not be held in 2028 and 2030 under the rotational contract.\n- ↑ The event will move to a purpose built city track in Qiddiya City in 2028.\n- ↑ The Monaco Grand Prix, run over 260 km (160 mi), is the only exception to this rule.[244]\n- ↑ The Portuguese Grand Prix featured on the 2020 calendar following the cancellation of events due to the COVID-19 pandemic. It featured on the 2021 calendar for reasons unrelated to the pandemic.\nReferences\n- ↑ La Stampa (1946-09-01) (in Italian). CSI Piemonte. Editrice La Stampa S.p.A. 1 September 1946. p. 3.{{cite book}}:",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5601513981819153,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "521f2cbca9db86cc90cd1a764e77e65b340f4505afacf01397e245eb7ce65d9b",
+  "seconds": 0.07834610005374998
+}

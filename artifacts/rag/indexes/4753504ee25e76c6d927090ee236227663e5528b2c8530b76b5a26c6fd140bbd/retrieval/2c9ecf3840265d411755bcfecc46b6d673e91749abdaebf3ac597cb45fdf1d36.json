@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "O que significa o conceito de \"dualismo\" na filosofia cartesiana?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c624e9afcf54e1687ac7f8777fc05ae7dca20ea725c81d3f63dbb1434363e50c",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 49318,
+      "end": 51003,
+      "text": "us. That is, appearances are aspects of the same objects that also exist in themselves. So, on this reading, appearances are not mental representations, and transcendental idealism is not a form of phenomenalism.[11]\nThere are at least two main versions of the two-aspects theory. One version treats transcendental idealism as a metaphysical theory according to which objects have two aspects in the sense that they have two sets of properties: one set of relational properties that appear to us and are spatial and temporal, and another set of intrinsic properties that do not appear to us and are not spatial or temporal (Langton 1998). This property-dualist interpretation faces epistemological objections similar to those faced by the two-objects interpretation, because we are in no better position to acquire knowledge about properties that do not appear to us than we are to acquire knowledge about objects that do not appear to us. Moreover, this interpretation also seems to imply that things in themselves are spatial and temporal, since appearances have spatial and temporal properties, and on this view appearances are the same objects as things in themselves. But Kant explicitly denies that space and time are properties of things in themselves.\nA second version of the two-aspects theory departs more radically from the traditional two-objects interpretation by denying that transcendental idealism is at bottom a metaphysical theory. Instead, it interprets transcendental idealism as a fundamentally epistemological theory that distinguishes between two standpoints on the objects of experience: the human standpoint, from which objects are viewed relative to epistemic",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4949737787246704,
+      "rank": 1
+    },
+    {
+      "id": "bee1242be6223cb2cb6adafedf9a2d8136033fdf227740f8c60c2d5b6fff76da",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 42331,
+      "end": 44061,
+      "text": "idealism. Two general types of interpretation have been especially influential, however. This section provides an overview of these two interpretations, although it should be emphasized that much important scholarship on transcendental idealism does not fall neatly into either of these two camps.\n3.1 The two-objects interpretation\nThe two-objects reading is the traditional interpretation of Kant’s transcendental idealism. It goes back to the earliest review of the Critique – the so-called Göttingen review by Christian Garve (1742–1798) and J. G. Feder (1740–1821)[9] – and it was the dominant way of interpreting Kant’s transcendental idealism during his own lifetime. It has been a live interpretive option since then and remains so today, although it no longer enjoys the dominance that it once did.[10]\nAccording to the two-objects interpretation, transcendental idealism is essentially a metaphysical thesis that distinguishes between two classes of objects: appearances and things in themselves. Another name for this view is the two-worlds interpretation, since it can also be expressed by saying that transcendental idealism essentially distinguishes between a world of appearances and another world of things in themselves.\nThings in themselves, on this interpretation, are absolutely real in the sense that they would exist and have whatever properties they have even if no human beings were around to perceive them. Appearances, on the other hand, are not absolutely real in that sense, because their existence and properties depend on human perceivers. Moreover, whenever appearances do exist, in some sense they exist in the mind of human perceivers. So appearances are mental entities or mental representations.",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4925350546836853,
+      "rank": 2
+    },
+    {
+      "id": "31327c2d636c8b8822d3b5c56dd0630c7bc6e71502da542b5f6e88c01d481868",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 29750,
+      "end": 31558,
+      "text": "1997 Catechism of the Catholic Church.[107] General Catholic appreciation for Thomas remained strong in the 20th century, as seen in the praise offered by Pope Benedict XV's 1921 encyclical Fausto Appetente Die,[108] and similarly in Pope John Paul II's 1998 encyclical Fides et ratio.[109][110]\nModern philosophical reception and influence\n[edit]\nSome modern ethicists within the Catholic Church (notably Alasdair MacIntyre) and outside it (notably Philippa Foot) have recently commented on the possible use of Thomas's virtue ethics as a way of avoiding utilitarianism or Kantian \"sense of duty\" (called deontology).[111] Through the work of twentieth-century philosophers such as Elizabeth Anscombe (especially in her book Intention), Thomas's principle of double effect specifically and his theory of intentional activity generally have been influential.[citation needed]\nThe cognitive neuroscientist Walter Freeman has proposed that Thomism is the philosophical system explaining cognition that is most compatible with neurodynamics.[112]\nHenry Adams's Mont Saint Michel and Chartres ends with a culminating chapter on Thomas, in which Adams calls Thomas an \"artist\" and constructs an extensive analogy between the design of Thomas's \"Church Intellectual\" and that of the gothic cathedrals of that period. Erwin Panofsky later would echo these views in Gothic Architecture and Scholasticism (1951).[113]\n20th-century philosopher Bertrand Russell criticized Thomas's philosophy. According to Russell, Thomas advocates the indissolubility of marriage \"on the ground that the father is useful in the education of the children, (a) because he is more rational than the mother, (b) because, being stronger, he is better able to inflict physical punishment.\"[114] Even though modern approaches to education do",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.491693377494812,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "475a8faaf37bfc1c2b143ca2dd6b8c4ccd9330fc6544de81cda25042d1fed63c",
+  "seconds": 0.07251099997665733
+}

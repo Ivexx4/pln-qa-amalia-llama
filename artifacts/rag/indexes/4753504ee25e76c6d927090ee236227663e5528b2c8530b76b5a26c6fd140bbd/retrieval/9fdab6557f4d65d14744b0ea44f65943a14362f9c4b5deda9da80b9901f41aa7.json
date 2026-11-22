@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que estúdio é responsável pela criação da famosa franquia \"Grand Theft Auto\" (GTA)?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "17beb4af499065f8c90bc8ef50092140a25526f027b3883233107f789aa9636f",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 13209,
+      "end": 14830,
+      "text": "working at Sanders Associates, Ralph Baer came up with an idea for an entertainment device that could be hooked up to a television monitor. Presenting this to his superiors at Sanders and getting their approval, he, along with William Harrison and William Rusch, refined Baer's concept into the \"Brown Box\" prototype of a home video game console that could play a simple table tennis game. The three patented the technology, and Sanders, not in the commercialization business, sold licenses to the patents to Magnavox to commercialize. With Baer's help, Magnavox developed the Magnavox Odyssey, the first commercial home console, in 1972.\nConcurrently, Nolan Bushnell and Ted Dabney had the idea of making a coin-operated system to run Spacewar! By 1971, the two had developed Computer Space with Nutting Associates, the first arcade video game.[24] Bushnell and Dabney struck out on their own and formed Atari. Bushnell, inspired by the table tennis game on the Odyssey, hired Allan Alcorn to develop an arcade version of the game, this time using discrete transistor–transistor logic (TTL) electronic circuitry. Atari's Pong was released in late 1972 and is considered the first successful arcade video game. It ignited the growth of the arcade game industry in the United States from both established coin-operated game manufacturers like Williams, Chicago Coin, and the Midway subsidiary of Bally Manufacturing, and new startups such as Ramtek and Allied Leisure. Many of these were Pong clones using ball-and-paddle controls, and led to saturation of the market in 1974, forcing arcade game makers to try to innovate",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5100381970405579,
+      "rank": 1
+    },
+    {
+      "id": "b34e292027ca8797f8950ee105f6828c657f2e726405cb1e9300beef0cc68fea",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 24654,
+      "end": 26271,
+      "text": "of the period, who were not generally credited for their work or given royalties; this led to Warren Robinett secretly programming his name in one of the earliest Easter eggs into his game Adventure.[41][42] Atari's policies drove four of the company's programmers, David Crane, Larry Kaplan, Alan Miller, and Bob Whitehead, to resign and form their own company Activision in 1979, using their knowledge of developing for the Atari VCS to make and publish their own games. Atari sued to stop Activision's activities, but the companies settled out of court, with Activision agreeing to pay a portion of their game sales as a license fee to Atari.[43] Another group of Atari and Mattel developers left and formed Imagic in 1981, following Activision's model.[44]\nAtari's dominance of the market was challenged by Coleco's ColecoVision in 1982. As Space Invaders had done for the Atari VCS, Coleco developed a licensed version of Nintendo's arcade hit Donkey Kong as a bundled game with the system. While the Colecovision only had 17% of the hardware market in 1982 compared to the Atari VCS' share of 58%, it outsold Atari's newer console, the Atari 5200.[45][25]\nA few games from this period have been considered milestones in the history of video games, and some of the earliest in popular genres. Robinett's Adventure was inspired from the text adventure Colossal Cave Adventure, and is considered one of the first graphic adventure and action-adventure games,[46][47] and first cartridge fantasy-themed game.[48] Activision's Pitfall!, beside being one of the more successful third-party games, also established the",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5053799152374268,
+      "rank": 2
+    },
+    {
+      "id": "dd014ee1c51ff11ca1c28bf42b3c91fabcfd1ca35e82003d77f23c1f3c9a509e",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 14642,
+      "end": 16253,
+      "text": "such as Ramtek and Allied Leisure. Many of these were Pong clones using ball-and-paddle controls, and led to saturation of the market in 1974, forcing arcade game makers to try to innovate new games in 1975. Many of the newer companies created in the wake of Pong failed to innovate on their own and shut down, and by the end of 1975, the arcade market had fallen by about 50% based on new game sale revenues.[25] Further, Magnavox took Atari and several other of these arcade game makers to court over violations of Baer's patents. Bushnell settled the suit for Atari, gaining perpetual rights for the patents for Atari as part of the settlement.[26] Others failed to settle, and Magnavox won around $100 million in damages from these patent infringement suits before the patents expired in 1990.[27]\nArcade video games caught on quickly in Japan due to partnerships between American and Japanese corporations that kept the Japan companies abreast of technology developments within the United States. The Nakamura Amusement Machine Manufacturing Company (Namco) partnered with Atari to import Pong into Japan in late 1973. Within the year, Taito and Sega released Pong clones in Japan by mid-1973. Japanese companies began developing novel games and exporting or licensing them through partners in 1974.[28] Among these included Taito's Gun Fight (originally Western Gun in its Japanese release), which was licensed to Midway. Midway's version, released in 1975, was the first arcade video game to use a microprocessor rather than discrete TTL components.[29] This innovation drastically reduced the complexity",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5052268505096436,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4af04f12e43961c86effc62aef9efb07bde07ea93b34d6bd86c2cef1ebeebd09",
+  "seconds": 0.0609740000218153
+}

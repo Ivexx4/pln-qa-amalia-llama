@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Onde é que o ténis teve origem?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "61a4cfa03c248ad136260e4afd263db234c21a7494e203cbf0b7f00c15120978",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 4457,
+      "end": 5255,
+      "text": "tennis declined, new racket sports emerged in England.[18]\nThe invention of the first lawn mower in Britain in 1830 is believed to have been a catalyst for the preparation of modern-style grass courts, sporting ovals, playing fields, pitches, greens, etc. This in turn led to the codification of modern rules for many sports, including lawn tennis, most football codes, lawn bowls and others.[19]\nOrigins of the modern game\nBetween 1859 and 1865, Harry Gem, a solicitor, and his friend Augurio Perera developed a game that combined elements of racquets and the Basque ball game pelota, which they played on Perera's croquet lawn in Birmingham, England.[20][21] In 1872, along with two local doctors, they founded the world's first tennis club on Avenue Road, Leamington Spa.[22] This is where \"lawn",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.7126553654670715,
+      "rank": 1
+    },
+    {
+      "id": "0de7dedfe35a3b43eb53dd333b7eb833ca2583f8bb1e54e972defae98c2880ee",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 1369,
+      "end": 2161,
+      "text": "across all ages. The original forms of tennis developed in France during the late Middle Ages.[3] The modern form of tennis originated in Birmingham, England, in the late 19th century as lawn tennis.[4] It had close connections to various field (lawn) games such as croquet and bowls as well as to the older racket sport today called real tennis.[5]\nThe rules of modern tennis have changed little since the 1890s. The two exceptions are the server needing to have one foot on the ground at all times prior to 1961,[6][7] and the adoption of the tiebreak in the 1970s.[8] In 2006, professional tennis adopted electronic review technology coupled with a point-challenge system known as Hawk-Eye[9][10], which has increasingly been succeeded by fully automated Electronic Line Calling (ELC Live)",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.7043361663818359,
+      "rank": 2
+    },
+    {
+      "id": "1958baf689b354919725526d56399717c0e8d5ce43a965367a0f3f08e14f6f19",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2162,
+      "end": 2956,
+      "text": "systems.\nTennis has millions of recreational players and is a popular spectator sport worldwide.[9] The four Grand Slam tournaments, also known as \"majors\", are especially popular and are considered the epitome of competitive tennis. The four Grand Slam tournaments are the Australian Open, played on hardcourts; the French Open, played on red clay courts; Wimbledon, played on grass courts; and the US Open, also played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin lay in 12th-century northern France, where a ball was struck with the palm of the hand.[11] Louis X of France was a keen player of jeu de paume (\"game of the palm\"),",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.7001907229423523,
+      "rank": 3
+    },
+    {
+      "id": "406369c1bc5bbfdb5464e61c502a29e0153067426c91b036f2e52914c5479c59",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 0,
+      "end": 668,
+      "text": "Tennis\n| Tennis |  |\n|---|---|\n| Highest governing body | World Tennis |\n|---|---|\n| First played | 19th century, Birmingham, England, United Kingdom |\n| Characteristics |  |\n| Contact | No |\n| Team members | Singles or doubles |\n| Mixed-sex | Yes, separate tours and mixed doubles |\n| Type | Outdoor or indoor |\n| Equipment | Ball, racket, net |\n| Venue | Tennis court |\n| Glossary | Glossary of tennis terms |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Part of Summer Olympic programme from 1896 to 1924 Demonstration sport in the 1968 and 1984 Summer Olympics Part of Summer Olympic programme since 1988 |\n| Paralympic | Part of Summer Paralympic",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6823863983154297,
+      "rank": 4
+    },
+    {
+      "id": "6708a440e0c55eda57b7c3b94c24bc1d56181d980b32fe4d22b4e9fdc1af1ec9",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 3749,
+      "end": 4456,
+      "text": "up at the Louvre Palace.[14]\nThe word tennis probably comes from the French term tenez, which can be translated as \"hold!\", \"receive!\" or \"take!\", an interjection used as a call from the server to his opponent.[15] It was popular in England and France, although the game was only played indoors, where the ball could be hit off the wall. Henry VIII of England was a big fan of this game, which is now known as real tennis.[16]\nAn epitaph in St Michael's Church, Coventry, written c. 1705, read, in part:[17]\nHere lyes an old toss'd Tennis Ball:\nWas racketted, from spring to fall,\nWith so much heat and so much hast,\nTime's arm for shame grew tyred at last.\nDuring the 18th and early 19th centuries, as real",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.660575807094574,
+      "rank": 5
+    },
+    {
+      "id": "3802dc7607dd00e469cb91209fabd1aff36f71bcb43789a0bafb0cb61c81a031",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 7593,
+      "end": 8430,
+      "text": "1881, the oldest nationwide tennis organization in the world[30] was formed, the United States National Lawn Tennis Association (now the United States Tennis Association) in order to standardize the rules and organize competitions.[31] The US National Men's Singles Championship, now the US Open, was first held in 1881 at the Newport Casino, Newport, Rhode Island.[32] The US National Women's Singles Championships were first held in 1887 in Philadelphia.[33]\nTennis also became popular in France, where the French Championships date to 1891, although until 1925 they were open only to tennis players who were members of French clubs.[34] Thus, Wimbledon, the US Open, the French Open and the Australian Open (dating to 1905) became and have remained the most prestigious events in tennis.[35][36] Together, these four events are called",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6530676484107971,
+      "rank": 6
+    },
+    {
+      "id": "07e83289c4b7c7b0ddea5fa2bca1bf9c730a8a819f620dca40ab5b57fbc4b7cf",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2957,
+      "end": 3748,
+      "text": "which evolved into real tennis, and became notable as the first person to construct indoor tennis courts in the modern style. Louis was unhappy with playing tennis outdoors and accordingly had indoor, enclosed courts made in Paris \"around the end of the 13th century\".[12] In due course this design spread across royal palaces all over Europe.[12] In June 1316 at Vincennes, Val-de-Marne, and following a particularly exhausting game, Louis drank a large quantity of cooled wine and subsequently died of either pneumonia or pleurisy, although there was also suspicion of poisoning.[13] Because of the contemporary accounts of his death, Louis X is history's first tennis player known by name.[13] Another of the early enthusiasts of the game was King Charles V of France, who had a court set",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6456723809242249,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "7d6bb5f41449f55c8f49486d9fc88d5bcc16c48949909a03ceb2e99180241cd9",
+  "seconds": 0.05036890006158501
+}

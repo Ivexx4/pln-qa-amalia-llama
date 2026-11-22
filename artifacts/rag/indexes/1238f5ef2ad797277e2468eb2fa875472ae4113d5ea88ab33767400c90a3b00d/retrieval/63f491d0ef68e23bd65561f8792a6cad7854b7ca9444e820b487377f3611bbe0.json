@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Diga uma diferença entre a igreja Catolica  e a Envagelica?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f155f7470f9ad989a7054c633caa8e69fe2328ac96ff85cf2b8bf6c6e4c90b09",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 0,
+      "end": 781,
+      "text": "Thomas Aquinas\n| Thomas Aquinas |  |\n|---|---|\n| Priest, Confessor, Doctor of the Church |  |\n| Born | c. 1225 Roccasecca, Kingdom of Sicily |\n| Died | 7 March 1274 (aged 48–49) Fossanova, Papal States |\n| Venerated in | Catholic Church Anglican Communion[1] Lutheranism[2] |\n| Canonized | 18 July 1323, Avignon, Papal States by Pope John XXII |\n| Major shrine | Church of the Jacobins, Toulouse, France |\n| Feast | 28 January, 7 March (pre-1969 Roman calendar/traditional Dominican calendar) |\n| Attributes | The Summa Theologiae, a model church, the sun on the chest of a Dominican friar |\n| Patronage | Academics; against storms; against lightning; apologists; Aquino, Italy; Belcastro, Italy; booksellers; Catholic academies, schools, and universities; chastity; Falena, Italy;",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.49114131927490234,
+      "rank": 1
+    },
+    {
+      "id": "14cc283af9f8f0880a3da163beeeab7359bae84cb0b143bc9edc3b86f124baef",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 54366,
+      "end": 55191,
+      "text": "getting soaked. Coastal towns and provinces celebrate Carnival more fervently than elsewhere in the country. Venezuelans regard Carnival about the same way they regard Christmas and Semana Santa (Holy Week; the week before Easter Sunday) when they take the opportunity to visit their families.[149]\nAsia\n[edit]\nIndia\n[edit]\nIn India, Carnival is celebrated only in the state of Goa and was originally a local Roman Catholic tradition known as Intruz which means \"swindler\" in Konkani while Entrudo is the appropriate word in Portuguese for \"Carnival\". The present commercial version of the Goan carnival (King Momo, floats, etc.) was created based on the Rio Carnival only in the 1960s as a means of attracting tourism.[150] The largest celebration takes place in the capital Panaji. The commercial Carnival festivities occur",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46994489431381226,
+      "rank": 2
+    },
+    {
+      "id": "3e1d653a97724add5013641f80b163fd64286c6fcf9fba376b69ca69fe204dcd",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 6573,
+      "end": 7429,
+      "text": "of pre-Christian cult, there is in fact no evidence that they existed much before 1200.\"[31] Because Lent was a period of fasting, \"Carnival therefore represented a last period of feasting and celebration before the spiritual rigors of Lent.\"[30] Meat was plentiful during this part of the Christian calendar and it was consumed during Carnival as people abstained from meat consumption during the following liturgical season, Lent.[30] This strong opposition between Lent and Carnival was reflected in medieval literary culture, notably in the 13th century French poem La bataille de Caresme et de Charnage (The Fight Between Carnival and Lent), which stages an allegorical conflict between festive excess and lenten austerity.\nDuring Carnival, also known as Shrovetide, people confessed (shrived) their sins in preparation for Lent as well. Shakespeare's",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46989327669143677,
+      "rank": 3
+    },
+    {
+      "id": "f56edcf64254f393f73aa18dcace77acccaec854cd51418839d4c063dad5b017",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 8946,
+      "end": 9763,
+      "text": "example of a vessel is used to explain Christian doctrine: \"the nave of the church of baptism\", \"the ship of Mary\", etc. The writings show that processions with ship-like carts were held and lavish feasts were celebrated on the eve of Lent or the greeting of spring in the early Middle Ages.[24][27]\nThe Lenten period of the liturgical calendar, the six weeks directly before Easter, was historically marked by fasting, study, and other pious or penitential practices. During Lent, no parties or celebrations were held, and people refrained from eating rich foods, such as meat, dairy, fat, and sugar. The first three classes were often totally unavailable during this period because of late winter shortages.[35]\nWhile Christian festivals such as Corpus Christi were Church-sanctioned celebrations, Carnival was also",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4644235372543335,
+      "rank": 4
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.46413320302963257,
+      "rank": 5
+    },
+    {
+      "id": "926d718d6f55ab2b9efb55c4b63553250da94718ca0efc1a016c68df497218d0",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 2489,
+      "end": 3347,
+      "text": "as Fastelavn in historically Evangelical Lutheran countries.[13][14] It is called Shrovetide in areas with a high concentration of Anglicans (Church of England/US Episcopal Church), Methodists, and other Protestants.[15] In Slavic Eastern Orthodox nations, Maslenitsa is celebrated during the last week before Great Lent. In German-speaking Europe and the Netherlands, the Carnival season traditionally opens on 11/11 (often at 11:11 a.m.). This dates back to celebrations before the Advent season or with harvest celebrations of St. Martin's Day.\nEtymology\n[edit]\nThe word carnival is said to come from the Late Latin expression carne levare, which means \"remove meat\"; a folk etymology derives it from carne vale, \"farewell to meat\". In either case, this signifies the approaching fast of Lent.[16] The word carne may also be translated as flesh, producing",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4574818015098572,
+      "rank": 6
+    },
+    {
+      "id": "ed6c07bdce950d85f4380099a59dd2f36fa2c77f0ccd7d83c2aca96c2f3e2312",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 103656,
+      "end": 104560,
+      "text": "Studies. 79: 84–102. doi:10.2307/301182. ISSN 1753-528X. JSTOR 301182. S2CID 161980467.\n- ↑ Thompson, E.A. \"The Conversion of the Spanish Suevi to Catholicism.\" Visigothic Spain: New Approaches. ed. Edward James. Oxford: Oxford University Press, 1980. ISBN 0-19-822543-1, p. 79.\n- ↑ Stanislawski, Dan (2015) [1959]. The Individuality of Portugal: A Study in Historical-Political Geography (PDF). Austin, TX: University of Texas Press. ISBN 9781477305072. Archived from the original (PDF) on 21 November 2023. Retrieved 19 September 2025.\n- 1 2 Kéry, Lotte; Kery, Lotte (1999). Canonical Collections of the Early Middle Ages (c. 400–1140): A Bibliographical Guide to the Manuscripts and Literature. CUA Press. ISBN 978-0-8132-0918-0.\n- ↑ Osborne, Jason Matthew (2016). The development of church/state relations in the Visigothic Kingdom during the sixth century (507–601) (PhD dissertation). University of",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4545583128929138,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "18cdad965d2402bf56393bd7e023bdd230fd2fc3b36048ffacf1fb902cf56d13",
+  "seconds": 0.055314900004304945
+}

@@ -1,0 +1,104 @@
+{
+  "identity": {
+    "question": "Que filósofo argumentou que a realidade é uma construção mental, sem existência independente?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6628030952348752c22ff3ff439308bc4f70380ea81a2ae177074c50060eaba6",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 45310,
+      "end": 46809,
+      "text": "idealism in this way have been – often very – critical of it, for reasons such as the following:\nFirst, at best Kant is walking a fine line in claiming on the one hand that we can have no knowledge about things in themselves, but on the other hand that we know that things in themselves exist, that they affect our senses, and that they are non-spatial and non-temporal. At worst his theory depends on contradictory claims about what we can and cannot know about things in themselves. This objection was influentially articulated by Jacobi, when he complained that “without that presupposition [of things in themselves] I could not enter into the system, but with it I could not stay within it” (Jacobi 1787, 336).\nSecond, even if that problem is surmounted, it has seemed to many that Kant’s theory, interpreted in this way, implies a radical form of skepticism that traps each of us within the contents of our own mind and cuts us off from reality. Some versions of this objection proceed from premises that Kant rejects. One version maintains that things in themselves are real while appearances are not, and hence that on Kant’s view we cannot have experience or knowledge of reality. But Kant denies that appearances are unreal: they are just as real as things in themselves but are in a different metaphysical class. Another version claims that truth always involves a correspondence between mental representations and things in themselves, from which it would follow that on Kant’s view it is",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.497575044631958,
+      "rank": 1
+    },
+    {
+      "id": "9c09b41f58673e5e04ed4f1f38987b4884df66330638aa41327a83e5899f7779",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 46598,
+      "end": 48175,
+      "text": "in a different metaphysical class. Another version claims that truth always involves a correspondence between mental representations and things in themselves, from which it would follow that on Kant’s view it is impossible for us to have true beliefs about the world. But just as Kant denies that things in themselves are the only (or privileged) reality, he also denies that correspondence with things in themselves is the only kind of truth. Empirical judgments are true just in case they correspond with their empirical objects in accordance with the a priori principles that structure all possible human experience. But the fact that Kant can appeal in this way to an objective criterion of empirical truth that is internal to our experience has not been enough to convince some critics that Kant is innocent of an unacceptable form of skepticism, mainly because of his insistence on our irreparable ignorance about things in themselves.\nThird and finally, Kant’s denial that things in themselves are spatial or temporal has struck many of his readers as incoherent. The role of things in themselves, on the two-object interpretation, is to affect our senses and thereby to provide the sensory data from which our cognitive faculties construct appearances within the framework of our a priori intuitions of space and time and a priori concepts such as causality. But if there is no space, time, change, or causation in the realm of things in themselves, then how can things in themselves affect us? Transcendental affection seems to involve a causal relation between things",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.4945584535598755,
+      "rank": 2
+    },
+    {
+      "id": "c881c245a030cae99f1a20dd2b16bb49a00dcfb25abadde155eb2f0b3a5cb671",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 4698,
+      "end": 6395,
+      "text": "and carefully, about the provocative, vexing, and enduring problems central to the human condition.[12]\nThe philosophical pursuit of wisdom involves asking general and fundamental questions. It often does not result in straightforward answers but may help a person to better understand the topic, examine their life, dispel confusion, and overcome prejudices and self-deceptive ideas associated with common sense.[13] For example, Socrates stated that \"the unexamined life is not worth living\" to highlight the role of philosophical inquiry in understanding one's own existence.[14][15] According to Bertrand Russell,[16]\nthe man who has no tincture of philosophy goes through life imprisoned in the prejudices derived from common sense, from the habitual beliefs of his age or his nation, and from convictions which have grown up in his mind without the cooperation or consent of his deliberate reason.\nAcademic definitions\nAttempts to provide more precise definitions of philosophy are controversial[17] and are studied in metaphilosophy.[18] Some approaches argue that there is a set of essential features shared by all parts of philosophy. Others see only weaker family resemblances or contend that it is merely an empty blanket term.[19] Precise definitions are often only accepted by theorists belonging to a certain philosophical movement and are revisionist according to Søren Overgaard et al. in that many presumed parts of philosophy would not deserve the title \"philosophy\" if they were true.[20]\nSome definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.4928780794143677,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "2e17dc6663b642be63ad61c285335ceacc92bde41c42c14fcce0081be0be34ba",
+  "seconds": 0.05140450003091246
+}

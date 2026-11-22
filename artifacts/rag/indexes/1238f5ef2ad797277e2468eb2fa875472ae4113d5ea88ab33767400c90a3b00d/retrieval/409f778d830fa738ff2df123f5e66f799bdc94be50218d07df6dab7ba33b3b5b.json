@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Que tipo de energia se liberta no processo de combustão de um motor convencional?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "627b7259c75aa5ec799308493404b2c54c52e48173ce0db4a51793b50da933e1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 860,
+      "end": 1684,
+      "text": "to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5771228075027466,
+      "rank": 1
+    },
+    {
+      "id": "690e4f36b7a319e346e01e3729aa50717c8659032c832019aeb38320f966a8b1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 66930,
+      "end": 67697,
+      "text": "garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5608139634132385,
+      "rank": 2
+    },
+    {
+      "id": "0f09ad13f55dc027b1df50007fd9e4636496da4bb4d3829b4878625d2d30caaa",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 49666,
+      "end": 50503,
+      "text": "been made to allow cars to follow each other at much closer distances, by helping to prevent lower downforce in the following car due to \"dirty air\".[91]\nIn 2014, the engines were changed from a 2.4-litre naturally aspirated V8 to turbocharged 1.6-litre V6 power units.[272] These run on unleaded fuel closely resembling publicly available petrol, get a significant amount of their power from electric motors, and include energy recovery technology.[273] The 2006 generation of engines spun up to 20,000 rpm and produced over 580 kW (780 bhp). Following the engine specification freeze, this was reduced to 19,000 rpm with limited development allowed in 2007 and 18,000 rpm in 2009.[274][275]\nA wide variety of technologies, including active suspension, are banned under the current regulations.[276] Despite this, the current generation",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5536804795265198,
+      "rank": 3
+    },
+    {
+      "id": "85df433d6bb2a8c424cbf782aa0ccee357a6e997b0de80248814b8b778560701",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 4154,
+      "end": 5008,
+      "text": "Civic, Accord, as well as the GM Belted Alternator/Starter (BAS Hybrid) system found in the Chevrolet Malibu hybrids are examples of production parallel hybrids.[19] The internal combustion engine of many parallel hybrids can also act as a generator for supplemental recharging. As of 2013[update], commercialized parallel hybrids use a full size combustion engine with a single, small (<20 kW) electric motor and small battery pack as the electric motor is designed to supplement the main engine, not to be the sole source of motive power from launch. But after 2015 parallel hybrids with over 50 kW are available, enabling electric driving at moderate acceleration. Parallel hybrids are more efficient than comparable non-hybrid vehicles especially during urban stop-and-go conditions where the electric motor is permitted to contribute,[19] and during",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.540497362613678,
+      "rank": 4
+    },
+    {
+      "id": "602e1bbf1b553c64991e4373727bb51638a4923d4680d8c5f8b966455c40ece6",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 71791,
+      "end": 72650,
+      "text": "contrary, in most HEV designs, the ICE operates closer to its range of highest efficiency more frequently. The power curve of electric motors is better suited to variable speeds and can provide substantially greater torque at low speeds compared with internal-combustion engines. The greater fuel economy of HEVs has implication for reduced petroleum consumption and vehicle air pollution emissions worldwide[247]\nMany hybrids use the Atkinson cycle, which gives greater efficiency, but less power for the size of engine.\nNoise\n[edit]\nReduced noise emissions resulting from substantial use of the electric motor at idling and low speeds, leading to roadway noise reduction,[248] in comparison to conventional petrol or diesel powered engine vehicles, resulting in beneficial noise health effects (although road noise from tires and wind, the loudest noises at",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5293892621994019,
+      "rank": 5
+    },
+    {
+      "id": "18354fdf28fd657470053bc43508b96e5914c28c1fee39bc5e3d740a05131d74",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 0,
+      "end": 859,
+      "text": "Hybrid electric vehicle\nA hybrid electric vehicle (HEV) is a type of hybrid vehicle that couples a conventional internal combustion engine (ICE) with one or more electric engines into a combined propulsion system. The presence of the electric powertrain, which has inherently better energy conversion efficiency, is intended to achieve either better fuel economy or better acceleration performance than a conventional vehicle. There is a variety of HEV types and the degree to which each functions as an electric vehicle (EV) also varies. The most common form of HEV is hybrid electric passenger cars, although hybrid electric trucks (pickups, tow trucks[2] and tractors), buses, motorboats,[3] and aircraft also exist.\nModern HEVs use energy recovery technologies such as motor–generator units and regenerative braking to recycle the vehicle's kinetic energy",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5169975757598877,
+      "rank": 6
+    },
+    {
+      "id": "d4e5f6d89c0f972e46704d2de4839e112eedd417c65f3bd724580e4d7cd1a5e0",
+      "document": "da7d15b16298fbcf711e89e59a54e2e630b9ba5ca0d82480451f59d833ebbc2d",
+      "section": 0,
+      "start": 926,
+      "end": 1727,
+      "text": "Electric Vehicles\nPHEVs are powered by an internal combustion engine and an electric motor that uses energy stored in a battery. PHEVs can operate in all-electric (or charge-depleting) mode. To enable operation in all-electric mode, PHEVs require a larger battery, which can be plugged in to an electric power source to charge. To support a driver’s typical daily travel needs, most PHEVs can travel between 20 and 40 miles on electricity alone, and then will operate solely on gasoline, similar to a conventional hybrid.\nHybrid Electric Vehicles\nHEVs are powered by an internal combustion engine and one or more electric motors that use energy stored in a battery. The vehicle is fueled with gasoline to operate the internal combustion engine, and the battery is charged through regenerative braking,",
+      "title": "Electric Vehicles",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-doe",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://afdc.energy.gov/vehicles/electric",
+          "title": "Electric Vehicles",
+          "language": "en",
+          "author": "U.S. Department of Energy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://afdc.energy.gov/vehicles/electric",
+          "retrieved_at": "2026-11-21T11:50:36.523274+00:00",
+          "raw_sha256": "6b89bffa83293d154d1dbcebd593ceff4c6cedd20910eeb9a070c0de1588022c"
+        }
+      ],
+      "score": 0.5134580731391907,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "11e967ff08ed0851e6691259df2b50a53d8c60e936693886a1120a56fe7ed57c",
+  "seconds": 0.09152919996995479
+}

@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Qual é a pista mais extensa do calendário da Fórmula 1?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "9973c5690e4494af920fd5de75a1b21b2bb4221252170ad7a47754e7f5fb9cc0",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 43703,
+      "end": 44458,
+      "text": "are held on Grade One tracks, the highest grade-rating issued by the FIA for tracks.[242] Under the current regulations, circuit layouts and lap distances may vary considerably, provided that each Grand Prix covers a total race distance of 305 km (190 mi).[243][j] Most tracks are run in a clockwise direction, but a few are run anticlockwise.[245]\nA typical circuit features a stretch of straight road on which the starting grid is situated, with the pit lane normally located right next to it.[246] The pit lane is home to each team's garage, where cars are stored and serviced before a race. During a pit stop, drivers enter the pit lane to change their tyres, receive repairs or aerodynamic adjustments from their pit crew, or retire from the race (if",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5894559025764465,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "f5ff79faa2d25d518a5d5cbcb40a8f2c23fb76e8cf53dc16d6f04df87e8b7f3d",
+  "seconds": 0.17156909999903291
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quem foi o rei que restaurou a independência de Portugal em 1640?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "190402d568b3bb5bf7745e0dc843b909bf4564e807b6bfe609063aea3e4e9b77",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 52201,
+      "end": 52945,
+      "text": "was peace under the first two Spanish kings, Philip II and Philip III. They maintained Portugal's status, gave positions to Portuguese nobles in the Spanish courts, and Portugal maintained an independent law, currency and government. It was proposed to move the Spanish capital to Lisbon. Later, Philip IV tried to make Portugal a Spanish province, and Portuguese nobles lost power.\nBecause of this, as well as the general strain on the finances of the Spanish throne as a result of the Thirty Years' War, the Duke of Braganza, one of the native noblemen and a descendant of King Manuel I, was proclaimed King of Portugal as John IV on 1 December 1640, and a war of independence against Spain was launched. The governors of Ceuta did not accept",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5246638059616089,
+      "rank": 1
+    },
+    {
+      "id": "744086755f4a88165d8398c92789718b8ece1e5a0c4640555392d4c3db5988a0",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 49777,
+      "end": 50560,
+      "text": "claimed to be King Sebastian in 1584, 1585, 1595 and 1598. \"Sebastianism\", the myth that the young king will return to Portugal on a foggy day, has prevailed until modern times.\nDecline of the Portuguese Empire under the Philippine Dynasty\n[edit]\nAfter the 16th century, Portugal gradually saw its wealth and influence decrease. Portugal was officially an autonomous state, but in actuality, the country was in a personal union with the Spanish crown from 1580 to 1640.[112] The Council of Portugal remained independent inasmuch as it was one of the key administrative units of the Castilian monarchy, legally on equal terms with the Council of the Indies.[113] The joining of the two crowns deprived Portugal of a separate foreign policy, and the enemies of Spain became the enemies",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4781187176704407,
+      "rank": 2
+    },
+    {
+      "id": "b689c0591795959b43bea53e8162f8084b6c515db85deee2384ee94a7eaa5210",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 51341,
+      "end": 52200,
+      "text": "Portugal. The Dutch captured the entire coast except that of Bahia and much of the interior of the contemporary Northeastern Brazilian states of Bahia, Sergipe, Alagoas, Pernambuco, Paraíba, Rio Grande do Norte and Ceará, while Dutch privateers sacked Portuguese ships in both the Atlantic and Indian Oceans. Beginning with a major Spanish–Portuguese military operation in 1625, this trend was reversed, and it laid the foundations for the recovery of remaining Dutch-controlled areas. The other smaller, less developed areas were recovered in stages and relieved of Dutch piracy in the next two decades by local resistance and Portuguese expeditions. After the dissolution of the Iberian Union in 1640, Portugal would re-establish its authority over some lost territories of the Portuguese Empire.\nPortuguese Restoration War (1640–1668)\n[edit]\nAt home, there",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4463151693344116,
+      "rank": 3
+    },
+    {
+      "id": "a3100fcd402a215f4b25e372158fbb4b45ddff6f63a57a4719b4d11e13f19ee9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 33398,
+      "end": 34221,
+      "text": "papal bull Manifestis Probatum of Pope Alexander III officially recognised Afonso I as king. After the Battle of São Mamede, the first capital of Portugal was Guimarães, from which the first king ruled. Later, when Portugal was already officially independent, he ruled from Coimbra.\nAffirmation of Portugal\n[edit]\nThe Algarve, the southernmost region of Portugal, was finally conquered from the Moors in 1249, and in 1255 the capital shifted to Lisbon.[75] Spain finally completed its Reconquista until 1492, almost 250 years later.[76] Portugal's land boundaries have been notably stable for the rest of the country's history. The border with Spain has remained almost unchanged since the 13th century. The Treaty of Windsor (1386) created an alliance between Portugal and England that remains in effect to this day. Since",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.44296252727508545,
+      "rank": 4
+    },
+    {
+      "id": "4a0c5b181b5e0685e2d1b9be3076524ad5bd384ee836c75564e7fbe643e78185",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 27863,
+      "end": 28652,
+      "text": "freeing themselves by the early 10th century\nReconquista\n[edit]\nIn 718 AD, a Visigothic noble named Pelagius was elected leader by the ousted Visigoth nobles. Pelagius called for the remnant of the Christian Visigothic armies to rebel against the Moors and re-group in the unconquered northern Asturian highlands, better known today as the Cantabrian Mountains, a mountain region in modern northwestern Spain adjacent to the Bay of Biscay.[69] He planned to use the Cantabrian Mountain range as a place of refuge and protection from the invaders and as a springboard to reconquer lands from the Moors. After defeating the Moors in the Battle of Covadonga in 722 AD, Pelagius was proclaimed king to found the Christian Kingdom of Asturias and start the war of reconquest known in Portuguese",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.436467707157135,
+      "rank": 5
+    },
+    {
+      "id": "a40bf8d7cde2a2f31d888e0789dcee50bb45da41ce4c9eb0c0826434b8f5a9f8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 1571,
+      "end": 2321,
+      "text": "of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4313007593154907,
+      "rank": 6
+    },
+    {
+      "id": "7b0005000468b2f00704d714c23fe7e3675076c0e5b6d35d923aab27224471c1",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 14175,
+      "end": 14992,
+      "text": "Romanized parts of Southern Portugal and Lusitania that involved the victimization of the inhabitants.[38][40]\nThe conquest of the Iberian Peninsula was complete two centuries after the Roman arrival, when they defeated the remaining Cantabri, Astures and Gallaeci in the Cantabrian Wars in the time of Emperor Augustus (19 BC). In 74 AD, Vespasian granted Latin Rights to most municipalities of Lusitania. In 212 AD, the Constitutio Antoniniana gave Roman citizenship to all free subjects of the empire and, at the end of the century, the emperor Diocletian founded the province of Gallaecia, which included modern-day northern Portugal, with its capital at Bracara Augusta (now Braga).[38] As well as mining, the Romans also developed agriculture, on some of the best agricultural land in the empire. In what is now",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.43100959062576294,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "946faf70ce4b1e041f989581226c88f1d0a7772cdc5e03a68753ffb7b16e5a11",
+  "seconds": 0.0889884999487549
+}

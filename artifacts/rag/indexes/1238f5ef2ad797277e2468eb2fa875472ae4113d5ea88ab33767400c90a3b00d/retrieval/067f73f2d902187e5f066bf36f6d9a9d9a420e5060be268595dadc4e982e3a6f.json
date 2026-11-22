@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "Em que unidade se mede a capacidade de uma bateria de um carro elétrico?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d4e5f6d89c0f972e46704d2de4839e112eedd417c65f3bd724580e4d7cd1a5e0",
+      "document": "da7d15b16298fbcf711e89e59a54e2e630b9ba5ca0d82480451f59d833ebbc2d",
+      "section": 0,
+      "start": 926,
+      "end": 1727,
+      "text": "Electric Vehicles\nPHEVs are powered by an internal combustion engine and an electric motor that uses energy stored in a battery. PHEVs can operate in all-electric (or charge-depleting) mode. To enable operation in all-electric mode, PHEVs require a larger battery, which can be plugged in to an electric power source to charge. To support a driver’s typical daily travel needs, most PHEVs can travel between 20 and 40 miles on electricity alone, and then will operate solely on gasoline, similar to a conventional hybrid.\nHybrid Electric Vehicles\nHEVs are powered by an internal combustion engine and one or more electric motors that use energy stored in a battery. The vehicle is fueled with gasoline to operate the internal combustion engine, and the battery is charged through regenerative braking,",
+      "title": "Electric Vehicles",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-doe",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://afdc.energy.gov/vehicles/electric",
+          "title": "Electric Vehicles",
+          "language": "en",
+          "author": "U.S. Department of Energy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://afdc.energy.gov/vehicles/electric",
+          "retrieved_at": "2026-11-21T11:50:36.523274+00:00",
+          "raw_sha256": "6b89bffa83293d154d1dbcebd593ceff4c6cedd20910eeb9a070c0de1588022c"
+        }
+      ],
+      "score": 0.5730904340744019,
+      "rank": 1
+    },
+    {
+      "id": "058191976682a8465ce5f5ea09d652c896706a1a459edee7f6ad3a46bcb25ae7",
+      "document": "da7d15b16298fbcf711e89e59a54e2e630b9ba5ca0d82480451f59d833ebbc2d",
+      "section": 0,
+      "start": 0,
+      "end": 925,
+      "text": "Electric Vehicles\nAll-electric vehicles—also referred to as battery electric vehicles (BEVs)—plug-in hybrid electric vehicles (PHEVs), and hybrid electric vehicles (HEVs) all use electricity, which improves vehicle efficiency. In colloquial references, these three vehicle types are sometimes called electric cars, electric-drive vehicles, electric vehicles, or simply EVs even though some of these vehicles still use liquid fuels in conjunction with electricity. BEVs and PHEVs are also referred to more specifically as plug-in electric vehicles (PEVs). View a short introductory video for more information on electric vehicle technology.\nAll-Electric Vehicles\nAll-electric vehicles, also called battery electric vehicles, have a battery that is charged by plugging the vehicle in to charging equipment. These vehicles always operate in all-electric mode and have typical driving ranges from 150 to 400 miles.\nPlug-In Hybrid",
+      "title": "Electric Vehicles",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-doe",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://afdc.energy.gov/vehicles/electric",
+          "title": "Electric Vehicles",
+          "language": "en",
+          "author": "U.S. Department of Energy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://afdc.energy.gov/vehicles/electric",
+          "retrieved_at": "2026-11-21T11:50:36.523274+00:00",
+          "raw_sha256": "6b89bffa83293d154d1dbcebd593ceff4c6cedd20910eeb9a070c0de1588022c"
+        }
+      ],
+      "score": 0.5677967071533203,
+      "rank": 2
+    },
+    {
+      "id": "627b7259c75aa5ec799308493404b2c54c52e48173ce0db4a51793b50da933e1",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 860,
+      "end": 1684,
+      "text": "to electric energy via an alternator, which is stored in a battery pack or a supercapacitor. Some varieties of HEV use an internal combustion engine to directly drive an electrical generator, which either recharges the vehicle's batteries or directly powers the electric traction motors; this combination is known as a range extender.[4] Many HEVs reduce idle emissions by temporarily shutting down the combustion engine at idle (such as when waiting at the traffic light) and restarting it when needed; this is known as a start-stop system. A hybrid-electric system produces less tailpipe emissions than a comparably sized petrol engine vehicle since the hybrid's petrol engine usually has smaller displacement and thus lower fuel consumption than that of a conventional petrol-powered vehicle. If the engine is not used to",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.561092734336853,
+      "rank": 3
+    },
+    {
+      "id": "5e50e2c289d3361310e77a8225fb08703e5760f45d2d0a1604f1e78ff41792e9",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 18095,
+      "end": 18913,
+      "text": "the transmission shaft on which the rotor of the electric motor is keyed, the latter powered by a 12-batteries pack.\nThe regenerative brake concept was further developed in the early 1980s by David Arthurs, an electrical engineer, using off-the shelf components, military surplus, and an Opel GT.[50] The voltage controller to link the batteries, motor (a jet-engine starter motor), and DC generator was Arthurs'. The vehicle exhibited 75 miles per US gallon (3.1 L/100 km; 90 mpg‑imp) fuel efficiency, and plans for it were marketed by Mother Earth News.[51]\nIn 1982, Fritz Karl Preikschat invented an electric propulsion and braking system for cars based on regenerative braking.[52] While clearly not the only patent relating to the hybrid electric vehicle, the patent was important based on 120+ subsequent patents",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5467515587806702,
+      "rank": 4
+    },
+    {
+      "id": "8726f15cf98dea52109f1eeef37d4664dd96a4eb13253c5c1539c6ffb17509d5",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 14809,
+      "end": 15626,
+      "text": "Birmingham Science Museum.[41][42] The United States Army's 1928 Experimental Motorized Force tested a petrol-electric bus in a truck convoy.[citation needed]\nIn 1931, Erich Gaichen invented and drove from Altenburg to Berlin a 1/2 horsepower electric car containing features later incorporated into hybrid cars. Its maximum speed was 25 miles per hour (40 km/h), but it was licensed by the Motor Transport Office, taxed by the German Revenue Department and patented by the German Reichs-Patent Amt. The car battery was re-charged by the motor when the car went downhill. Additional power to charge the battery was provided by a cylinder of compressed air which was re-charged by small air pumps activated by vibrations of the chassis and the brakes and by igniting oxyhydrogen gas. No production beyond the prototype",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5402434468269348,
+      "rank": 5
+    },
+    {
+      "id": "92114037db85106a50ff8c7d0a4f09c54dc549d3b9766ecde192264f38657437",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 77087,
+      "end": 77818,
+      "text": "| 2026 | 50 | 50 | 49 | 1250 | 178 | 8 | 6.0 |\n| Hyundai Elantra Hybrid | 2026 | 50 | 49 | 52 | 1250 | 177 | 8 | 6.0 |\n| Source: U.S. Department of Energy and U.S. Environmental Protection Agency[269] Notes: (1) Estimates assumes 15,000 miles (24,000 km) per year (45% highway, 55% city) using average fuel price of US$4.10/gallon for regular petrol and US$5.07/gallon for premium petrol (national average as of 2 August 2026[update]). (2) All states except California and Northeastern states.[269] |  |  |  |  |  |  |  |  |\nVehicle types\n[edit]\nMotorcycles\n[edit]\nCompanies such as Zero Motorcycles[271] and Vectrix have market-ready all-electric motorcycles available now, but the pairing of electrical components and an internal",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5348121523857117,
+      "rank": 6
+    },
+    {
+      "id": "cc7c88024aca94a635c643e44858a8491c3bd9cc7cbee2c6dc8e5bdd788d279a",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 8292,
+      "end": 9115,
+      "text": "Another example is the 2005–2007 Chevrolet Silverado Hybrid, a full-size pickup truck.[22] Chevrolet was able to get a 10% improvement on the Silverado's fuel efficiency by shutting down and restarting the engine on demand and using regenerative braking. General Motors has also used its mild BAS Hybrid technology in other models such as the Saturn Vue Green Line, the Saturn Aura Greenline, the 2008-2009 Chevrolet Malibu Hybrid and the 2013–2014 Chevrolet Malibu Eco.[22]\nPlug-in hybrids (PHEVs)\n[edit]\nA plug-in hybrid electric vehicle (PHEV), also known as a plug-in hybrid, is a hybrid electric vehicle with rechargeable batteries that can be restored to full charge by connecting a plug to an external electric power source. A PHEV shares the characteristics of both a conventional hybrid electric vehicle, having an",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5306527614593506,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "911ee4d835ead56809c9fcae9e34c513086ae7659dc6930feac3baa62cab8778",
+  "seconds": 0.1211959000211209
+}

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -166,31 +167,86 @@ def print_plan(args, suite, frame, themes):
 
 
 def prepare(args, suite, themes):
+    """Prepara corpus e índices, apresentando progresso de cada fase."""
     out = suite_dir(args, suite)
+
+    print("\\n========== PREPARAÇÃO RAG ==========", flush=True)
+    print(f"Suite: {suite['suite']}", flush=True)
+    print(f"Temas a cobrir: {len(themes)}", flush=True)
+
     if (out / "preparation.json").exists():
+        print("[1/5] A verificar preparação existente...", flush=True)
         read_preparation(args, suite)
-        print(f"Preparação existente e compatível: {out}")
+        print(f"Preparação existente e compatível: {out}", flush=True)
         return
+
+    print("[1/5] A calcular identidade da experiência...", flush=True)
     identity = suite_identity(args, suite)
-    digests = llm.model_digests(suite["models"] + [suite["judge_model"], suite["embedding_model"]])
+
+    required_models = suite["models"] + [suite["judge_model"], suite["embedding_model"]]
+    print(f"[2/5] A verificar modelos no Ollama: {', '.join(required_models)}", flush=True)
+    digests = llm.model_digests(required_models)
+    print(f"[OK] {len(digests)} modelos verificados.", flush=True)
+
+    print("[3/5] A recolher e validar documentos externos...", flush=True)
     corpus_path = ingest(source_path(args, suite), args.rag_dir / "corpora", themes)
+    print(f"[OK] Corpus guardado em: {corpus_path}", flush=True)
+
+    print("[4/5] A validar completude do corpus...", flush=True)
     corpus = load_corpus(corpus_path)
+    print(f"[OK] {len(corpus['documents'])} documentos; cobertura completa.", flush=True)
+
     indexes = {}
     # Preparar também as ablações opcionais evita alterar a preparação após congelar resultados.
+    entries = []
+    seen_layouts = set()
     for entry in suite["experiments"]:
         key = layout_key(entry)
-        if entry["method"] == "none" or key in indexes:
-            continue
-        path = build_index(corpus_path, args.rag_dir / "indexes", entry["chunk_words"],
-                           entry["overlap_words"], entry["sources"], suite["embedding_model"])
+        if entry["method"] != "none" and key not in seen_layouts:
+            entries.append((entry, key))
+            seen_layouts.add(key)
+
+    total = len(entries)
+    print(f"[5/5] A construir {total} índices documentais...", flush=True)
+
+    for position, (entry, key) in enumerate(entries, start=1):
+        print(
+            f"\\n[ÍNDICE {position}/{total}] Configuração {entry['id']} | "
+            f"chunks={entry['chunk_words']} | overlap={entry['overlap_words']} | "
+            f"fontes={entry['sources']} | embeddings={suite['embedding_model']}",
+            flush=True
+        )
+        started = time.perf_counter()
+        path = build_index(
+            corpus_path, args.rag_dir / "indexes", entry["chunk_words"],
+            entry["overlap_words"], entry["sources"], suite["embedding_model"]
+        )
         index = load_index_manifest(path)
         if index["embedding_digest"] != digests[suite["embedding_model"]]:
             raise ValueError("O modelo de embeddings mudou durante a preparação.")
         indexes[key] = {"path": str(path.resolve()), "sha256": fingerprint(index)}
-    save_json(out / "preparation.json", {"identity": identity, "corpus_path": str(corpus_path.resolve()),
-                                        "corpus_sha256": corpus["sha256"], "indexes": indexes,
-                                        "model_digests": digests})
-    print(f"Corpus e índices preparados: {out / 'preparation.json'}")
+        elapsed = time.perf_counter() - started
+        print(
+            f"[OK] Índice {entry['id']} concluído: {index['count']} chunks "
+            f"em {elapsed:.1f}s.",
+            flush=True
+        )
+
+    print("[FINAL] A guardar manifesto da preparação...", flush=True)
+    save_json(
+        out / "preparation.json",
+        {
+            "identity": identity,
+            "corpus_path": str(corpus_path.resolve()),
+            "corpus_sha256": corpus["sha256"],
+            "indexes": indexes,
+            "model_digests": digests
+        }
+    )
+    print("\\n========== PREPARAÇÃO CONCLUÍDA ==========", flush=True)
+    print(f"Documentos: {len(corpus['documents'])}", flush=True)
+    print(f"Índices: {len(indexes)}", flush=True)
+    print(f"Manifesto: {out / 'preparation.json'}", flush=True)
 
 
 def pipeline_args(args, suite, frame, entry, models, prepared):
@@ -209,12 +265,24 @@ def pipeline_args(args, suite, frame, entry, models, prepared):
 
 
 def run(args, suite, frame):
+    print("\\n========== EXECUÇÃO DAS EXPERIÊNCIAS ==========", flush=True)
+    print(f"Fase: {phase_name(args)} | etapa: {args.stage} | perguntas: {len(frame)}", flush=True)
     prepared = read_preparation(args, suite)
     if args.stage in {"all", "generate", "judge"}:
+        print("[RUN] A confirmar versões dos modelos no Ollama...", flush=True)
         if llm.model_digests(list(prepared["model_digests"])) != prepared["model_digests"]:
-            raise ValueError("Os modelos mudaram desde prepare; criar outra suite.")
-    for entry, models in jobs(args, suite):
+            raise ValueError("Os modelos mudaram desde prepare; criar outra --suite.")
+    selected_jobs = jobs(args, suite)
+    print(f"[RUN] Experiências/configurações a executar: {len(selected_jobs)}", flush=True)
+    for position, (entry, models) in enumerate(selected_jobs, start=1):
+        print(
+            f"\\n[EXPERIÊNCIA {position}/{len(selected_jobs)}] {entry['id']} "
+            f"| modelos: {', '.join(models)}",
+            flush=True
+        )
         cli.main(pipeline_args(args, suite, frame, entry, models, prepared))
+        print(f"[OK] Experiência {entry['id']} terminada.", flush=True)
+    print("\\n========== EXECUÇÃO CONCLUÍDA ==========", flush=True)
 
 
 def collect_results(args, suite, frame):

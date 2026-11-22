@@ -1,0 +1,14 @@
+\def\ragActualCampaign{meta3-doe-v1}
+\ifx\ragActualCampaign\ragExpectedCampaign
+\begin{tabular}{llrrr}
+\toprule
+Modelo & Condição & n & Judge & BERTScore \\
+\midrule
+AMALIA & B0 & 91 & 0.7033 & 0.7171 \\
+AMALIA & RAG & 91 & 0.3956 & 0.5959 \\
+llama3.1:8b & B0 & 91 & 0.6374 & 0.6733 \\
+llama3.1:8b & RAG & 91 & 0.2857 & 0.5859 \\
+\bottomrule
+\end{tabular}
+
+\else Resultados incompatíveis com a campanha selecionada.\fi

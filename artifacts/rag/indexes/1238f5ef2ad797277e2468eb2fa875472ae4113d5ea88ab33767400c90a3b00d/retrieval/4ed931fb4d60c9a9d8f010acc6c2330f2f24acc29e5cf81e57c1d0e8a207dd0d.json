@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "O que faz um NPC em videojogos?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "335bb36890a810b89c3e65b8d8fae2f017a65a3b18b3917ebc9517f1bdb6e91a",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 83218,
+      "end": 84041,
+      "text": "for example, Crush the Castle directly inspired the popular mobile game Angry Birds, while the founder of Newgrounds, Tom Fulp, teamed with animator Dan Paladin to create Alien Hominid as a Flash game, which they later built upon into the more complete Castle Crashers under the studio The Behemoth.[168]\nFlash and other in-browser platforms created a new trend in casual games, with limited complexity and designed for shortened or impromptu play sessions.[168] Many were puzzle games, such as Popcap's Bejeweled and PlayFirst's Diner Dash while others were games with a more relaxed pace and open-ended play. Sites like Kongregate and developers like PopCap, Zynga and King emerged as leaders in this area.[168] Casual games also entered into more mainstream computer games with numerous simulation games. The biggest hit",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.5072026252746582,
+      "rank": 1
+    },
+    {
+      "id": "839e7bdb007a9cff7a4be6b1e36b07dff48c531702b0dc36234c81677471888b",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 57151,
+      "end": 57981,
+      "text": "became a key game, as it expanded the idea of console role-playing games to console game consumers.[118][126] Since the PlayStation, all home gaming consoles have relied on optical media for physical game distribution, outside the Nintendo 64 and Switch.[121]\nOn the PC side, CD drives were initially available as peripherals for computers before becoming standard components within PCs. CD-ROM technology had been available as early as 1989, with Cyan Worlds' The Manhole being one of the first games distributed on the medium.[118] While CD-ROMs served as a better means to distribute larger games, the medium caught on with the 1993 releases of Cyan's Myst and Trilobyte's The 7th Guest, adventure games that incorporated full motion video segments among fixed pre-rendered scenes, incorporating the CD-ROM medium into the game",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4985126852989197,
+      "rank": 2
+    },
+    {
+      "id": "ded60bccfef270a18b5238a06f979c2da111fc6502c97aee7186d67f50d4e97f",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 48432,
+      "end": 49246,
+      "text": "the first mainstream stealth game.[107]\nWith Nintendo's dominance, Japan became the epicenter of the video game market, as many of the former American manufacturers had exited the market by the end of the 1980s.[108] At the same time, software developers from the home computer side recognized the strength of the consoles, and companies like Epyx, Electronic Arts, and LucasArts began devoting their attention to developing console games[109] By 1989 the market for cartridge-based console games was more than $2 billion, while that for disk-based computer games was less than $300 million.[110]\n16-bit consoles\nNEC released its PC Engine in 1987 in Japan, rebranded as the TurboGrafx-16 in North America. While the CPU was still an 8-bit system, the TurboGrafx-16 used a 16-bit graphics adapter, and NEC chose to",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4929831027984619,
+      "rank": 3
+    },
+    {
+      "id": "48007fefb12c1dbd9516b63bfb27d9862b781acb95d109d8eaf45ae06ac79ba7",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 80720,
+      "end": 81595,
+      "text": "as a way of innovating. Massively multiplayer online role-playing games (MMORPGs) featured significant PC games like RuneScape, EverQuest, and Ultima Online, with World of Warcraft as one of the most successful.[163] Other large-scale massively-multiplayer online games also were released, such as Second Life which focused mostly on social interactions with virtual player avatars and user creations, rather than any gameplay elements.[164]\nHistorically, console-based MMORPGs have been few due to the lack of bundled Internet connectivity options for the platforms. This made it hard to establish a large enough subscription community to justify the development costs. The first significant console MMORPGs were Phantasy Star Online on the Sega Dreamcast (which had a built in modem and aftermarket Ethernet adapter), followed by Final Fantasy XI for the Sony PlayStation 2",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.4912278652191162,
+      "rank": 4
+    },
+    {
+      "id": "786b61cdaa92e5a8c8f556bb75674ca80397689e9b19d3a1fb85ca7344a09996",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 20022,
+      "end": 20788,
+      "text": "during play, though they must use both their hands during a throw-in restart. Although players usually use their feet to move the ball around, they may use any part of their body (notably, \"heading\" with the forehead)[105] other than their hands or arms.[106] Within normal play, all players are free to play the ball in any direction and move throughout the pitch, though players may not pass to teammates who are in an offside position.[107]\nDuring gameplay, players attempt to create goal-scoring opportunities through individual control of the ball, such as by dribbling, passing the ball to a teammate, and by taking shots at the goal, which is guarded by the opposing goalkeeper. Opposing players may try to regain control of the ball by intercepting a pass or",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4896849989891052,
+      "rank": 5
+    },
+    {
+      "id": "0a9ebb9596c9d28d77a5fe02f6eccd67a089f09eda5e49ece61553ebd9f93d0d",
+      "document": "ff7a1e8aeaab12891e59c5fa45150b7ef1ab3a577a2e82bd24f2c828cf899c38",
+      "section": 0,
+      "start": 103184,
+      "end": 103921,
+      "text": "Within a battle pass are a number of in-game items that a player can earn at various levels of the battle pass, but requires them to complete in-game challenges as to earn the levels within the pass. Some battle passes include a free tier of items but most incorporate a tier that requires purchase of the pass. Battle passes can be cycled like season passes, offering a fresh set of items with new challenges on a regular basis, and supply recurring revenue for a game.[231]\nFrom mobile and free-to-play games, gacha games had grown popular in Japan by the early 2010s, based on the capsule toy vending machine concept, with the earliest known system being in MapleStory. In-game, players would earn currency that they could use to earn",
+      "title": "History of video games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "jogos-wiki",
+          "themes": [
+            "Videojogos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "title": "History of video games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_video_games",
+          "retrieved_at": "2026-11-21T11:52:06.837292+00:00",
+          "raw_sha256": "3b585bf97fe36341ad368b41ca011d963cea63b90b186c60d64fa06f18a140c3"
+        }
+      ],
+      "score": 0.48942387104034424,
+      "rank": 6
+    },
+    {
+      "id": "53a5daf2c938cfcf5f08e77c57eb0187c69e1a242d7a9792b2a745734c383f89",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 19350,
+      "end": 20021,
+      "text": "get the ball into the other team's goal (between the posts and under the bar), thereby scoring a goal. There are situations where a goal can be disallowed, such as an offside call or a foul in the build-up to the goal. The team that has scored more goals at the end of the game is the winner; if both teams have scored an equal number of goals then the game is a draw. Each team is led by a captain who has only one official responsibility as mandated by the Laws of the Game: to represent their team in the coin toss before kick-off or penalty kicks.[4]\nThe primary law is that players other than goalkeepers may not deliberately handle the ball with their hands or arms",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4888816475868225,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c1eb498475da9f6bd53e7ade503b0bc1c7807be7a42a91a83f6a940d17424ab9",
+  "seconds": 0.0896743000485003
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "79b2871100b38ebc4fb2e78fd2adfbb60c95bd371971755b59d81a08670d25c8",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 1478,
+      "end": 2266,
+      "text": "the two countries. Portugal does not recognise the border between Caia and Ribeira de Cuncos River deltas, since the beginning of the 1801 occupation of Olivenza by Spain. This territory, though under de facto Spanish occupation, remains a de jure part of Portugal, consequently no border is henceforth recognised in this area.[3]\nPhysical\n[edit]\nPortugal is located on the western coast of the Iberian Peninsula and plateau, that divides the inland Mediterranean Sea from the Atlantic Ocean. It is located on the Atlantic coast of this plateau and crossed by several rivers which have their origin in Spain. Most of these rivers flow from east to west disgorging in the Atlantic; from north to south, the primary rivers are the Minho, Douro, Mondego, Tagus and the Guadiana.[4]\nCoastline",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5136957168579102,
+      "rank": 1
+    },
+    {
+      "id": "c916671e341915d7b254ba3abcb4ee0b9bab33097fe8bbce73ee102aac38432e",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7203,
+      "end": 7953,
+      "text": "- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5120306611061096,
+      "rank": 2
+    },
+    {
+      "id": "24a083344e947a19f348ed5de660eea3c3c8521163e7c5ed89fe7014782ed050",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 7566,
+      "end": 8355,
+      "text": "the development of more fertile agricultural areas.\nThe south down as far as the Algarve features mostly rolling plains with a climate somewhat warmer and drier than the cooler and rainier north. Other major rivers include the Douro, the Minho and the Guadiana, similar to the Tagus in that all originate in Spain. Another important river, the Mondego, originates in the Serra da Estrela (the highest mountains in mainland Portugal at 1,993 m). A full list of rivers is available in List of rivers of Portugal.\nNo large natural lakes exist in Continental Portugal, and the largest inland water surfaces are dam-originated reservoirs, such as the Alqueva Reservoir, which is the largest artificial lake in Europe, with 83 kilometers in length and 250 square kilometres in area.[15] However,",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.49172019958496094,
+      "rank": 3
+    },
+    {
+      "id": "6ee558b668aa54d2b2c52da639dfb41224b4dffb9a68d2d15935d6c601fef6f8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 3162,
+      "end": 3939,
+      "text": "a settlement where present-day's conurbation of Porto and Vila Nova de Gaia (or simply, Gaia) stand, along the banks of river Douro in the north of what is now Portugal.\nPorto stems from the Latin word for port or harbour, portus, with the second element Cale's meaning and precise origin being less clear. The mainstream explanation points to an ethnonym derived from the Callaeci also known as the Gallaeci peoples, who occupied the north-west of the Iberian Peninsula.[4] The names Cale and Callaici are the origin of today's Gaia and Galicia.[5][6] Another theory proposes that Cale or Calle is a derivation of the Celtic word for 'port',[7] like the Irish caladh or Scottish Gaelic cala.[8] These explanations, would require the pre-Roman language of the area to have been",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4691234827041626,
+      "rank": 4
+    },
+    {
+      "id": "46dd3e23896f466092a58014c854731394037a634d04272005f32493362adca7",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 6790,
+      "end": 7565,
+      "text": "by the Central System, along an east-northeast to west-southwest alignment, parallel to the European Baetic Chain (an aspect of the Alpine Chain).[4] The Central Cordillera is itself divided into two blocks, while three main river systems drain the differing geomorphological terrains:[4]\n- the Northern Meseta (with a mean altitude of 800 metres (2,600 ft)) is drained by the Douro River (running east to west);\n- the Southern Meseta (within a range of 200 to 900 metres (660 to 2,950 ft) altitude) is drained by the Tagus River (running east to west) from Spain, and the Guadiana River (running north to south), comprising the Lower Tagus and Sado Basins.\nTo the north the landscape is mountainous in the interior areas with plateaus, cut by four breakings lines that allow",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.46219444274902344,
+      "rank": 5
+    },
+    {
+      "id": "5f55a91f80c4cd15d3f8973a88f1dcad7ede9b7b57d94baa9de85a297b8a7a44",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 2711,
+      "end": 3543,
+      "text": "granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and the Community of Portuguese Language Countries. It entered the European Economic Community (now the European Union) in 1986.\nEtymology\n[edit]\nThe word Portugal derives from the combined Roman-Celtic place name Portus Cale;[2][3] a settlement where present-day's conurbation of Porto and Vila Nova de Gaia (or simply, Gaia) stand, along the banks of river Douro in the north of what is now Portugal.\nPorto stems from the Latin word for port or harbour, portus, with the second element Cale's meaning and precise origin being less clear. The mainstream explanation points to an ethnonym derived from the Callaeci",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4554060101509094,
+      "rank": 6
+    },
+    {
+      "id": "9a18f9dc01d3f33c583957c98a0d916e7525d0e94bf02c73fc1ad3dadf8e0a98",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 8381,
+      "end": 9223,
+      "text": "few nutrients and little sediment.[1]\nThe major river system in the Northeast is the Rio São Francisco, which flows 1,609 kilometers (1,000 mi) northeast from the south-central region.[1] Its basin covers 7.6% of the national territory.[1] Only 277 kilometers (172 mi) of the lower river are navigable for oceangoing ships.[1] The Paraná system covers 14.5% of the country.[1] The Paraná flows south among the Río de la Plata Basin, reaching the Atlantic between Argentina and Uruguay.[1] The headwaters of the Paraguai, the Paraná's major eastern tributary, constitute the Pantanal, the largest contiguous wetlands in the world, covering as much as 230,000 square kilometers (89,000 sq mi).[1]\nBelow their descent from the highlands, many of the tributaries of the Amazon are navigable.[1] Upstream, they generally have rapids or waterfalls,",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.453432559967041,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "582bf76e2490302f72bf041941975707389ce73dff8fb02f6abec3171b819f3c",
+  "seconds": 0.2086831999476999
+}

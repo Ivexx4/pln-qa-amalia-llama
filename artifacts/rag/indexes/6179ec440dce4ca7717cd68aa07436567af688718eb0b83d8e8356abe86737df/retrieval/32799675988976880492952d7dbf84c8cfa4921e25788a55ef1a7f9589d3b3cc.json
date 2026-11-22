@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "873e7973bcea932905960b2871e5888b4ec502b57f103d363c6b89b28c6e18f2",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 30118,
+      "end": 33230,
+      "text": "War also elicited great interest in the Roman culture because of the story of Aeneas, a Trojan hero whose journey from Troy led to the founding of the city that would one day become Rome, as recounted in Virgil's Aeneid (Book II of Virgil's Aeneid contains the best-known account of the sack of Troy).[52][53] Finally there are two pseudo-chronicles written in Latin that passed under the names of Dictys Cretensis and Dares Phrygius.[54]\nThe Trojan War cycle, a collection of epic poems, starts with the events leading up to the war: Eris and the golden apple of Kallisti, the Judgement of Paris, the abduction of Helen, the sacrifice of Iphigenia at Aulis. To recover Helen, the Greeks launched a great expedition under the overall command of Menelaus's brother, Agamemnon, king of Argos, or Mycenae, but the Trojans refused to return Helen. The Iliad, which is set in the tenth year of the war, tells of the quarrel between Agamemnon and Achilles, who was the finest Greek warrior, and the consequent deaths in battle of Achilles' beloved comrade Patroclus and Priam's eldest son, Hector. After Hector's death, the Trojans were joined by two exotic allies, Penthesilea, queen of the Amazons, and Memnon, king of the Ethiopians and son of the dawn-goddess, Eos.[53] Achilles killed both of these, but Paris then managed to kill Achilles with an arrow in the heel. Achilles' heel was the only part of his body which was not invulnerable to damage by human weaponry. Before they could take Troy, the Greeks had to steal from the citadel the wooden image of Pallas Athena (the Palladium). Finally, with Athena's help, they built the Trojan Horse. Despite the warnings of Priam's daughter Cassandra, the Trojans were persuaded by Sinon, a Greek who feigned desertion, to take the horse inside the walls of Troy as an offering to Athena; the priest Laocoon, who tried to have the horse destroyed, was killed by sea-serpents. At night the Greek fleet returned, and the Greeks from the horse opened the gates of Troy. In the total sack that followed, Priam and his remaining sons were slaughtered; the Trojan women passed into slavery in various cities of Greece. The adventurous homeward voyages of the Greek leaders (including the wanderings of Odysseus and Aeneas (the Aeneid), and the murder of Agamemnon) were told in two epics, the Returns (the lost Nostoi) and Homer's Odyssey.[52] The Trojan cycle also includes the adventures of the children of the Trojan generation (e.g., Orestes and Telemachus).[53]\nThe Trojan War provided a variety of themes and became a main source of inspiration for Ancient Greek artists (e.g. metopes on the Parthenon depicting the sack of Troy); this artistic preference for themes deriving from the Trojan Cycle indicates its importance to the Ancient Greek civilization.[52] The same mythological cycle also inspired a series of later European literary writings. For instance, Trojan Medieval European writers, unacquainted with Homer at first hand, found in the Troy legend a rich source of heroic and romantic storytelling and a convenient framework into which to fit their own",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5752170085906982,
+      "rank": 1
+    },
+    {
+      "id": "b33fed3383a326723fee4f72e128280f4b68b94340f2bbe1778d1239751d209e",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 27295,
+      "end": 30288,
+      "text": "from the mythical land of Colchis. In the Argonautica, Jason is impelled on his quest by king Pelias, who receives a prophecy that a man with one sandal would be his nemesis. Jason loses a sandal in a river, arrives at the court of Pelias, and the epic is set in motion. Nearly every member of the next generation of heroes, as well as Heracles, went with Jason in the ship Argo to fetch the Golden Fleece. This generation also included Theseus, who went to Crete to slay the Minotaur; Atalanta, the female heroine, and Meleager, who once had an epic cycle of his own to rival the Iliad and Odyssey. Pindar, Apollonius and the Bibliotheca endeavor to give full lists of the Argonauts.[46][47][48]\nAlthough Apollonius wrote his poem in the 3rd century BC, the composition of the story of the Argonauts is earlier than Odyssey, which shows familiarity with the exploits of Jason (the wandering of Odysseus may have been partly founded on it).[49][50] In ancient times, the expedition was regarded as a historical fact, an incident in the opening up of the Black Sea to Greek commerce and colonization.[49] It was also extremely popular, forming a cycle to which a number of local legends became attached. The story of Medea, in particular, caught the imagination of the tragic poets.[50]\nHouse of Atreus and Theban Cycle\nIn between the Argo and the Trojan War, there was a generation known chiefly for its horrific crimes. This includes the doings of Atreus and Thyestes at Argos. Behind the myth of the house of Atreus (one of the two principal heroic dynasties with the house of Labdacus) lies the problem of the devolution of power and of the mode of accession to sovereignty. The twins Atreus and Thyestes with their descendants played the leading role in the tragedy of the devolution of power in Mycenae.[51]\nThe Theban Cycle deals with events associated especially with Cadmus, the city's founder, and later with the doings of Laius and Oedipus at Thebes; a series of stories that lead to the war of the Seven against Thebes and the eventual pillage of that city at the hands of the Epigoni.[7]: 317 (It is not known whether the Seven figured in early epic.) As far as Oedipus is concerned, early epic accounts seem to have him continuing to rule at Thebes after the revelation that Iokaste was his mother, and subsequently marrying a second wife who becomes the mother of his children—markedly different from the tale known to us through tragedy (e.g. Sophocles' Oedipus Rex) and later mythological accounts.[7]: 311\nTrojan War and aftermath\nGreek mythology culminates in the Trojan War, fought between Greece and Troy, and its aftermath. In Homer's works, such as the Iliad, the chief stories have already taken shape and substance, and individual themes were elaborated later, especially in Greek drama. The Trojan War also elicited great interest in the Roman culture because of the story of Aeneas, a Trojan hero whose journey from Troy led to the founding of the city that would one",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5310606360435486,
+      "rank": 2
+    },
+    {
+      "id": "48140e7d9697128a2fe147bc4f1460686bc7451630a2a7d005d12e92d55ebd0e",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 33035,
+      "end": 36251,
+      "text": "Medieval European writers, unacquainted with Homer at first hand, found in the Troy legend a rich source of heroic and romantic storytelling and a convenient framework into which to fit their own courtly and chivalric ideals. Twelfth-century authors, such as Benoît de Sainte-Maure (Roman de Troie [Romance of Troy, 1154–60]) and Joseph of Exeter (De Bello Troiano [On the Trojan War, 1183]) describe the war while rewriting the standard version they found in Dictys and Dares. They thus follow Horace's advice and Virgil's example: they rewrite a poem of Troy instead of telling something completely new.[55]\nSome of the more famous heroes noted for their inclusion in the Trojan War were:\nOn the Trojan side:\nOn the Greek side:\n- Ajax (there were two Ajaxes)\n- Achilles\n- King Agamemnon\n- Menelaus\n- Odysseus\n- Diomedes\nGreek and Roman conceptions of myth\nMythology was at the heart of everyday life in Ancient Greece.[15]: 15 Greeks regarded mythology as a part of their history. They used myth to explain natural phenomena, cultural variations, traditional enmities, and friendships. It was a source of pride to be able to trace the descent of one's leaders from a mythological hero or a god. Few ever doubted that there was truth behind the account of the Trojan War in the Iliad and Odyssey. According to Victor Davis Hanson, a military historian, columnist, political essayist, and former classics professor, and John Heath, a classics professor, the profound knowledge of the Homeric epos was deemed by the Greeks the basis of their acculturation. Homer was the \"education of Greece\" (Ἑλλάδος παίδευσις), and his poetry \"the Book\".[56]\nPhilosophy and myth\nAfter the rise of philosophy, history, prose and rationalism in the late 5th century BC, the role of myth became less certain, and mythological genealogies gave place to a conception of history which tried to exclude the supernatural (such as the Thucydidean history).[57] While poets and dramatists were reworking the myths, Greek historians and philosophers were beginning to criticize them.[8][58]\nBy the 6th century BC, a few radical philosophers were already beginning to label the poets' tales as blasphemous lies: Xenophanes of Colophon complained that Homer and Hesiod attributed to the gods \"all that is shameful and disgraceful among men; they steal, commit adultery, and deceive one another.\"[5]: 169–170 This line of thought found its most sweeping expression in Plato's Republic and Laws. Plato created his own allegorical myths (such as the vision of Er in the Republic), attacked the traditional tales of the gods' tricks, thefts, and adulteries as immoral, and objected to their central role in literature.[8] Plato's criticism was the first serious challenge to the Homeric mythological tradition;[56] he referred to the myths as \"old wives' chatter\".[59] For his part, Aristotle criticized the pre-Socratic quasi-mythical philosophical approach and underscored that \"Hesiod and the theological writers were concerned only with what seemed plausible to themselves, and had no respect for us ... But it is not worth taking seriously writers who show off in the mythical style; as for those who do proceed by proving their assertions, we",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5187886357307434,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "4ded109635ae084f6888393f7dc3ae527b3bd06adc46d6174fad75c1890da39c",
+  "seconds": 0.06667080009356141
+}

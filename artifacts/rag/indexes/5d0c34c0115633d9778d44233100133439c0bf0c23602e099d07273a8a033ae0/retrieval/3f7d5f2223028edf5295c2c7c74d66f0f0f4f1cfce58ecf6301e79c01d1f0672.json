@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "O que os Titãs têm a ver com os deuses gregos?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "c6dd28ce671a85c38abe6a01df02d31d4d294766c4800bbf9796a1d8172cb15b",
+      "document": "0c0001facd6b19c815df034a3746516924c1f49ef6504ade98711f09f3adf9b0",
+      "section": 0,
+      "start": 0,
+      "end": 3667,
+      "text": "GREEK GODS\nThe gods of the ancient Greek pantheon are divided into various categories on the following pages. The first of these--the Olympian gods, Titan gods, and primordial gods--represent the three generations of deities to rule the cosmos. The next five categories divide the gods by domain, namely the gods of sky, sea, earth (rustic and agrarian), and underworld. The final sections contain the daemones--minor deities or spirits representing abstract ideas, emotions and conditions--and apotheosed mortals.\nSUMMARY (A SELECTION OF PAGES)\nThe following categories are designed for ease of reference and are not meant to be definitive.\nREALMS OF THE GODS\nElysium, Erytheia, Hades (2 pages), Oceanus, Olympus, Tartarus (2 pages)\nOLYMPIAN GODS, MAJOR\nAphrodite (18 pages), Apollo (9 pages), Ares (13 pages), Artemis (15 pages), Athena (9 pages), Demeter (15 pages), Dionysus (14 pages), Hephaestus (12 pages), Hera (6 pages), Hermes (13 pages), Hestia (1 page), Poseidon (6 pages), Zeus (8 pages)\nOLYMPIAN GODS, MINOR\nCharites, Eileithyia, Eros (4 pages), Erotes, Harmonia, Hebe, Horae, Hygeia, Hymenaeus, Moirae, Muses (3 + 9 pages), Nike, Paeon, Pothos, Tyche <<more>>\nPRIMORDIAL GODS\nAether, Ananke, Chaos, Chronos, Erebus, Eros, Gaea (3 pages), Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa, Thesis, Uranus <<more>>\nTITAN GODS\nArce, Asteria, Astraeus, Atlas, Aura, Briareus, Clymene, Coeus, Crius, Cronus, Cyclopes, Dione, Epimetheus, Eurynome, Hecatoncheires, Hyperion, Iapetus, Lelantus, Leto, Menoetius, Metis, Mnemosyne, Oceanus, Ophion, Pallas, Perses, Phoebe, Prometheus, Rhea (6 pages), Tethys, Theia, Themis, Titanides Elder, Titans Elder <<more>>\nSKY GODS\nAeolus, Anemoi, Astra, Aurae, Boreas, Eos, Eosphorus, Eurus, Harpies, Helius (6 pages), Hesperides, Hesperus, Iris, Nephelae, Notus, Nyx, Selene, Zephyrus, Zeus (8 pages) <<more>>\nSEA GODS\nAmphitrite, Ceto, Charybdis, Doris, Eurybia, Galatea, Glaucus, Ichthyocentaurs, Leucothea, Nereids, Nereus, Palaemon, Phorcys, Poseidon (6 pages), Proteus, Psamathe, Scylla, Sirens, Telchines, Thaumas, Thetis (4 pages), Triton <<more>>\nUNDERWORLD GODS\nAcheron, Ascalaphus, Cerberus, Charon, Erinyes (6 pages), Eurynomus, Hades (6 pages), Hecate (3 pages), Judges of the Dead, Macaria, Melinoe, Menoetes, Persephone (8 pages), Styx <<more>>\nRUSTIC GODS\nBritomartis, Cabeiri, Chiron, Curetes-Dactyls, Dionysus (14 pages), Dryads, Echo, Hermes (13 pages), Naiads, Nymphs (numerous pages), Oreads, Palici, Pan, Potami, Priapus, Satyrs, Silens, Silenus, Zagreus <<more>>\nAGRARIAN GODS\nDemeter (15 pages), Despoena, Eubouleus, Iacchus, Persephone (8 pages), Plutus, Triptolemus <<more>>\nDAEMONES (SPIRITS)\nAchlys, Adicia, Aedos, Aletheia, Amphilogiae, Androctasiae, Apate, Aporia, Arete, Ate, Bia, Cacia, Caerus, Coalemus, Cratus, Deimus, Dike, Dolus, Dysnomia, Eleus, Elpis, Enyo, Eris, Erotes, Eucleia, Eunomia, Geras, Horcus, Hybris, Hypnus, Hysminae, Irene, Keres, Lethe, Limus, Litae, Lyssa, Machae, Momus, Neicea, Nemesis, Nike, Oneiri, Peitho, Penia, Pheme, Philotes, Phobus, Phonoi, Poenae, Ponus, Porus, Pseudologi, Sophrosyne, Soteria, Thanatus, Zelus <<more>>\nDEIFIED MORTALS\nAmphiaraus, Ariadne, Aristaeus, Asclepius (2 pages), Dioscuri, Ganymedes, Heracles, Ino, Leucippides, Melicertes, Oreithyia, Psyche, Trophonius <<more>>\nPHRYGIAN & THRACIAN GODS\nAgdistis, Attis, Bendis, Cotys, Cybele\nHESIOD'S FAMILY TREE OF THE GREEK GODS\nHesiod was the author of the Theogony, an ancient Greek poem describing the genealogy of the gods. A graphic chart of Hesiod's family tree can be found here.\nA larger set of family trees including all the gods not mentioned by Hesiod is available here.",
+      "title": "Greek Gods",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-met",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "title": "Greek Gods",
+          "language": "en",
+          "author": "Theoi Greek Mythology",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.theoi.com/greek-mythology/greek-gods.html",
+          "retrieved_at": "2026-11-21T11:50:22.565740+00:00",
+          "raw_sha256": "db4f22403c7f96785e41693a0527568d2bcf4c125a451b3c76db4f36fd4be797"
+        }
+      ],
+      "score": 0.5771026015281677,
+      "rank": 1
+    },
+    {
+      "id": "5f4b34e1c8f6ac430a1c2b9849b33478341ddeb901aee180fc9d564c2f70b1d1",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 48056,
+      "end": 51500,
+      "text": "Moirai and the Norns of Norse mythology.[85]\nIt appears that the Mycenaean religion was the mother of the Greek religion[86] and its pantheon already included many divinities that can be found in classical Greece.[87] However, Greek mythology is generally seen as having heavy influence of Pre-Greek and Near Eastern cultures, and as such contains few important elements for the reconstruction of the Proto-Indo-European religion.[88] Consequently, Greek mythology received minimal scholarly attention in the context of Indo-European comparative mythology until the mid-2000s.[89]\nArchaeology and mythography have revealed influence from Asia Minor and the Near East. Adonis seems to be the Greek counterpart—more clearly in cult than in myth—of a Near Eastern \"dying god\". Cybele is rooted in Anatolian culture while much of Aphrodite's iconography may spring from Semitic goddesses. There are also possible parallels between the earliest divine generations (Chaos and its children) and Tiamat in the Enuma Elish.[90][91] According to Meyer Reinhold, \"near Eastern theogonic concepts, involving divine succession through violence and generational conflicts for power, found their way…into Greek mythology.\"[92]\nIn addition to Indo-European and Near Eastern origins, some scholars have speculated on the debts of Greek mythology to the indigenous pre-Greek societies: Crete, Mycenae, Pylos, Thebes and Orchomenus.[19]: 23 Historians of religion were fascinated by a number of apparently ancient configurations of myth connected with Crete (the god as bull, Zeus and Europa, Pasiphaë who yields to the bull and gives birth to the Minotaur, etc.). Martin P. Nilsson asserts, based on the representations and general function of the gods, that a lot of Minoan gods and religious conceptions were fused in the Mycenaean religion.[93] and concluded that all great classical Greek myths were tied to Mycenaean centres and anchored in prehistoric times.[94] Nevertheless, according to Burkert, the iconography of the Cretan Palace Period has provided almost no confirmation for these theories.[19]: 24\nMotifs in Western art and literature\nThe widespread adoption of Christianity did not curb the popularity of the myths. The Matter of Rome, one of the major literary cycles of Medieval Europe, covered material from ancient Greek myths as well as stories from Greek and Roman history. With the revival of interest in classical literature in the Renaissance, the poetry of Ovid became a major influence on the imagination of poets, dramatists, musicians and artists.[3][95] From the early years of Renaissance, artists such as Leonardo da Vinci, Michelangelo, and Raphael, portrayed the pagan subjects of Greek mythology alongside more conventional Christian themes.[3][95] Through the medium of Latin and the works of Ovid, Greek myth influenced medieval and Renaissance poets such as Petrarch, Boccaccio and Dante in Italy.[3]\nIn Northern Europe, Greek mythology never took the same hold of the visual arts, but its effect was very obvious on literature.[96] The English imagination was fired by Greek mythology starting with Chaucer and John Milton and continuing through Shakespeare to Robert Bridges in the 20th century. Racine in France and Goethe in Germany revived Greek drama, reworking the ancient myths.[3][95] Although during the Enlightenment of the 18th century reaction against Greek myth spread throughout Europe, the myths continued to",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5751873850822449,
+      "rank": 2
+    },
+    {
+      "id": "740df93b150d24aa74abcbcf85b90f96acc29eb98f0bd9183ae3e2f261e71274",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 42000,
+      "end": 45474,
+      "text": "because the Romans had little mythology of their own, and inheritance of the Greek mythological tradition caused the major Roman gods to adopt characteristics of their Greek equivalents.[61]: 88 The gods Zeus and Jupiter are an example of this mythological overlap. In addition to the combination of the two mythological traditions, the association of the Romans with eastern religions led to further syncretizations.[69] For instance, the cult of Sun was introduced in Rome after Aurelian's successful campaigns in Syria. The Asiatic divinities Mithras (that is to say, the Sun) and Ba'al were combined with Apollo and Helios into one Sol Invictus, with conglomerated rites and compound attributes.[70] Apollo might be increasingly identified in religion with Helios or even Dionysus, but texts retelling his myths seldom reflected such developments. The traditional literary mythology was increasingly dissociated from actual religious practice. The worship of Sol as special protector of the emperors and the empire remained the chief imperial religion until it was replaced by Christianity.\nThe surviving 2nd-century collection of Orphic Hymns (second century AD) and the Saturnalia of Macrobius Ambrosius Theodosius (fifth century) are influenced by the theories of rationalism and the syncretizing trends as well. The Orphic Hymns are a set of pre-classical poetic compositions, attributed to Orpheus, himself the subject of a renowned myth.[71] The stated purpose of the Saturnalia is to transmit the Hellenic culture Macrobius has derived from his reading, even though much of his treatment of gods is colored by Egyptian and North African mythology and theology (which also affect the interpretation of Virgil). In Saturnalia reappear mythographical comments influenced by the Euhemerists, the Stoics and the Neoplatonists.[63]\nModern interpretations\nThe genesis of modern understanding of Greek mythology is regarded by some scholars as a double reaction at the end of the eighteenth century against \"the traditional attitude of Christian animosity\", in which the Christian reinterpretation of myth as a \"lie\" or fable had been retained.[72] In Germany, by about 1795, there was a growing interest in Homer and Greek mythology. In Göttingen, Johann Matthias Gesner began to revive Greek studies, while his successor, Christian Gottlob Heyne, worked with Johann Joachim Winckelmann, and laid the foundations for mythological research both in Germany and elsewhere.[5]: 9 About 100 years later the interest for Greek mythology was still alive when Hermann Steuding published his book Griechische und römische Götter- und Heldensage in 1897.[73][74][75][76][77]\nComparative and psychoanalytic approaches\nThe development of comparative philology in the 19th century, together with ethnological discoveries in the 20th century, established the science of myth. Since the Romantics, all study of myth has been comparative. Wilhelm Mannhardt, James Frazer, and Stith Thompson employed the comparative approach to collect and classify the themes of folklore and mythology.[78] In 1871 Edward Burnett Tylor published his Primitive Culture, in which he applied the comparative method and tried to explain the origin and evolution of religion.[79][80]: 9 Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures influenced both Carl Jung and Joseph Campbell. Max Müller applied the new science of comparative mythology to the study",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5719500780105591,
+      "rank": 3
+    },
+    {
+      "id": "d46223880d57f1e3ee91bb3f444ae75cf8765cf77616ea6cb17d739b2929690d",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 0,
+      "end": 3270,
+      "text": "Greek mythology\n| Mythology |\n|---|\nGreek mythology is the body of myths originally told by the ancient Greeks, and a genre of ancient Greek folklore, today absorbed alongside Roman mythology into the broader designation of classical mythology. These stories concern the origin and nature of the world, the lives of deities, and heroes and the significance of the ancient Greeks' cult and ritual practices. Modern scholars study the myths to shed light on the religious and political institutions of ancient Greece, and to better understand the nature of mythmaking itself.[1]\nThe Greek myths were initially propagated in an oral-poetic tradition most likely by Minoan and Mycenaean singers starting in the 18th century BC;[2] eventually the myths of the heroes of the Trojan War and its aftermath became part of the oral tradition of Homer's epic poems, the Iliad and the Odyssey. Two poems by Homer's near contemporary Hesiod, the Theogony and the Works and Days, contain accounts of the genesis of the world, the succession of divine rulers, the succession of human ages, the origin of human woes, and the origin of sacrificial practices. Myths are also preserved in the Homeric Hymns, in fragments of epic poems of the Epic Cycle, in lyric poems, in the works of the tragedians and comedians of the fifth century BC, in writings of scholars and poets of the Hellenistic Age, and in texts from the time of the Roman Empire by writers such as Plutarch and Pausanias.\nAside from this narrative deposit in ancient Greek literature, pictorial representations of gods, heroes, and mythic episodes are featured prominently in ancient vase paintings and the decoration of votive gifts and many other artifacts. Geometric designs on pottery of the eighth century BC depict scenes from the Epic Cycle as well as the adventures of Heracles. In the succeeding Archaic, Classical, and Hellenistic periods, Homeric and various other mythological scenes appear, supplementing the existing literary evidence.[3]\nGreek mythology has had an extensive influence on the culture, arts, and literature of Western civilization and remains part of Western heritage and language. Poets and artists from ancient times to the present have derived inspiration from Greek mythology and have discovered contemporary significance and relevance in the themes.[4]: 43\nSources\nGreek mythology is known today primarily from Greek literature and representations on visual media dating from the Geometric period from c. 900 BC to c. 800 BC onward.[5]: 200 Literary and archaeological sources often intersect either reinforcing each other or other times presenting contradictions. Despite the absence of complete consensus, the available evidence points to the historical roots of Greek mythology.[6]\nLiterary sources\nMythical narration plays an important role in nearly every genre of Greek literature. Nevertheless, the only general mythographical handbook to survive from Greek antiquity was the Library of Pseudo-Apollodorus. This work attempts to reconcile the contradictory tales of the poets and provides a grand summary of traditional Greek mythology and heroic legends.[7]: 1 Apollodorus of Athens lived from c. 180 BC to c. 125 BC and wrote on many of these topics. His writings may have formed",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5614544749259949,
+      "rank": 4
+    },
+    {
+      "id": "ae09cdbe02568e786db87a0dc7cb22e2dda320ea0c3c19e51f6985e5335f7a96",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 11518,
+      "end": 14616,
+      "text": "of Cronos, the subsequent races to the creation of Zeus. The presence of evil was explained by the myth of Pandora, when all of the best of human capabilities, save hope, had been spilled out of her overturned jar.[20] In Metamorphoses, Ovid follows Hesiod's concept of the four ages.[21]\nOrigins of the world and the gods\n\"Myths of origin\" or \"creation myths\" represent an attempt to explain the beginnings of the universe in human language.[9]: 10 The most widely accepted version at the time, although a philosophical account of the beginning of things, is reported by Hesiod, in his Theogony. He begins with Chaos, a yawning nothingness. Next comes Gaia (Earth), \"the ever-sure foundation of all\", and then Tartarus, \"in the depth of the wide-pathed Earth\", and Eros (Love), \"fairest among the deathless gods\".[22] Without male assistance, Gaia gave birth to Uranus (the Sky) who then fertilized her. From that union were born first the Titans—six males: Coeus, Crius, Cronus, Hyperion, Iapetus, and Oceanus; and six females: Mnemosyne, Phoebe, Rhea, Theia, Themis, and Tethys. After Cronus was born, Gaia and Uranus decreed no more Titans were to be born. They were followed by the one-eyed Cyclopes and the Hecatoncheires or Hundred-Handed Ones, who were both thrown into Tartarus by Uranus. This made Gaia furious. Cronus (\"the wily, youngest and most terrible of Gaia's children\")[22] was convinced by Gaia to castrate his father. He did this and became the ruler of the Titans with his sister-wife, Rhea, as his consort, and the other Titans became his court.\nA motif of father-against-son conflict was repeated when Cronus was confronted by his son, Zeus. Because Cronus had betrayed his father, he feared that his offspring would do the same, and so each time Rhea gave birth, he snatched up the child and ate it. Rhea hated this and tricked him by hiding Zeus and wrapping a stone in a baby's blanket, which Cronus ate. When Zeus was full-grown, he fed Cronus a drugged drink which caused him to vomit, throwing up Rhea's other children, including Poseidon, Hades, Hestia, Demeter, and Hera, and the stone, which had been sitting in Cronus's stomach all this time. Zeus then challenged Cronus to war for the kingship of the gods. At last, with the help of the Cyclopes (whom Zeus freed from Tartarus), Zeus and his siblings were victorious, while Cronus and the Titans were hurled down to imprisonment in Tartarus.[23]\nZeus was plagued by the same concern, and after a prophecy that the offspring of his first wife, Metis, would give birth to a god \"greater than he\", Zeus swallowed her.[24]: 98 She was already pregnant with Athena, however, and she burst forth from his head—fully-grown and dressed for war.[24]: 108\nThe earliest Greek thought about poetry considered the theogonies to be the prototypical poetic genre—the prototypical mythos—and imputed almost magical powers to it. Orpheus, the archetypal poet, also was the archetypal singer of theogonies, which he uses to calm seas and storms in Apollonius' Argonautica, and to move the stony hearts of the underworld gods in his",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5441279411315918,
+      "rank": 5
+    },
+    {
+      "id": "a33091158039f245fe6b21872ae07917d37c7f52a7f7958fdd7aa47b63299231",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 5774,
+      "end": 9212,
+      "text": "Roman poets Ovid, Statius, Valerius Flaccus, Seneca and Virgil with Servius's commentary.\n- The Greek poets of the Late Antique period: Nonnus, Antoninus Liberalis, and Quintus Smyrnaeus.\n- The Greek poets of the Hellenistic period: Apollonius of Rhodes, Callimachus, Pseudo-Eratosthenes, and Parthenius.\nProse writers from the same periods who make reference to myths include Apuleius, Petronius, Lollianus, and Heliodorus. Two other important non-poetical sources are the Fabulae and Astronomica of the Roman writer styled as Pseudo-Hyginus, the Imagines of Philostratus the Elder and Philostratus the Younger, and the Descriptions of Callistratus.\nFinally, several Byzantine Greek and various other writers provide important details of myth, much derived from earlier now lost Greek works. These preservers of myth include Arnobius, Hesychius, the author of the Suda, John Tzetzes, and Eustathius. They often treat mythology from a Christian moralizing perspective.[12]\nArchaeological sources\nThe discovery of the Mycenaean civilization by the German amateur archaeologist Heinrich Schliemann in the nineteenth century, and the discovery of the Minoan civilization in Crete by the British archaeologist Arthur Evans in the twentieth century, helped to explain many existing questions about Homer's epics and provided archaeological evidence for many of the mythological details about gods and heroes. The evidence about myths and rituals at Mycenaean and Minoan sites is entirely monumental, as the Linear B script (an ancient form of Greek found in both Crete and mainland Greece) was used mainly to record inventories, although certain names of gods and heroes have been tentatively identified.[3]\nGeometric designs on pottery of the eighth-century BC depict scenes from the Trojan cycle, as well as the adventures of Heracles.[13] These visual representations of myths are important for two reasons. Firstly, many Greek myths are attested on vases earlier than in literary sources: of the twelve labors of Heracles, for example, only the Cerberus adventure occurs in a contemporary literary text.[14] Secondly, visual sources sometimes represent myths or mythical scenes that are not attested in any extant literary source. In some cases, the first known representation of a myth in geometric art predates its first known representation in late archaic poetry, by several centuries.[5] In the Archaic (c. 750 – c. 500 BC), Classical (c. 480–323 BC), and Hellenistic (323–146 BC) periods, Homeric and various other mythological scenes appear, supplementing the existing literary evidence.[3]\nSurvey of mythic history\nThe earlier inhabitants of the Balkan Peninsula were an agricultural people who, using animism, assigned a spirit to every aspect of nature. Eventually, these vague spirits assumed human forms and entered the local mythology as gods.[15]: 17 When tribes from the north of the Balkan Peninsula invaded, they brought with them a new pantheon of gods, based on conquest, force, prowess in battle, and violent heroism. Other older gods of the agricultural world fused with those of the more powerful invaders or else faded into insignificance.[15]: 18\nAfter the middle of the Archaic period, myths about relationships between male gods and male heroes became more and more frequent, indicating the parallel development of pedagogic pederasty (παιδικὸς ἔρως, eros paidikos), thought to have been introduced around 630 BC.",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5437949895858765,
+      "rank": 6
+    },
+    {
+      "id": "ccdc2767dac6d6dadc95b860d89080ebcb34c54edca5cef9a06e0da63ffafe2e",
+      "document": "411f92e93eaa3348ca4d123a3b5ffba2ac3d47c4bd309a596c97771ee8dda9e0",
+      "section": 0,
+      "start": 45048,
+      "end": 48490,
+      "text": "of folklore and mythology.[78] In 1871 Edward Burnett Tylor published his Primitive Culture, in which he applied the comparative method and tried to explain the origin and evolution of religion.[79][80]: 9 Tylor's procedure of drawing together material culture, ritual and myth of widely separated cultures influenced both Carl Jung and Joseph Campbell. Max Müller applied the new science of comparative mythology to the study of myth, in which he detected the distorted remains of Aryan nature worship. Bronisław Malinowski emphasized the ways myth fulfills common social functions. Claude Lévi-Strauss and other structuralists have compared the formal relations and patterns in myths throughout the world.[78]\nSigmund Freud introduced a transhistorical and biological conception of man and a view of myth as an expression of repressed ideas. Dream interpretation is the basis of Freudian myth interpretation and Freud's concept of dreamwork recognizes the importance of contextual relationships for the interpretation of any individual element in a dream. This suggestion would find an important point of rapprochement between the structuralist and psychoanalytic approaches to myth in Freud's thought.[81] Carl Jung extended the transhistorical, psychological approach with his theory of the \"collective unconscious\" and the archetypes (inherited \"archaic\" patterns), often encoded in myth, that arise out of it.[3] According to Jung, \"myth-forming structural elements must be present in the unconscious psyche.\"[82] Comparing Jung's methodology with Joseph Campbell's theory, Robert A. Segal (1990) concludes that \"to interpret a myth Campbell simply identifies the archetypes in it. An interpretation of the Odyssey, for example, would show how Odysseus's life conforms to a heroic pattern. Jung, by contrast, considers the identification of archetypes merely the first step in the interpretation of a myth.\"[83] Karl Kerényi, one of the founders of modern studies in Greek mythology, gave up his early views of myth, in order to apply Jung's theories of archetypes to Greek myth.[5]: 38\nOrigin theories\nMax Müller attempted to understand an Indo-European religious form by tracing it back to its Indo-European (or, in Müller's time, \"Aryan\") \"original\" manifestation. In 1891, he claimed that \"the most important discovery which has been made during the nineteenth century concerning the ancient history of mankind ... was this sample equation: Sanskrit Dyaus-pitar = Greek Zeus = Latin Jupiter = Old Norse Tyr\".[80]: 12 The question of Greek mythology's place in Indo-European studies has generated much scholarship since Müller's time. For example, philologist Georges Dumézil draws a comparison between the Greek Uranus and the Sanskrit Varuna, although there is no hint that he believes them to be originally connected.[84] In other cases, close parallels in character and function suggest a common heritage, yet lack of linguistic evidence makes it difficult to prove, as in the case of the Greek Moirai and the Norns of Norse mythology.[85]\nIt appears that the Mycenaean religion was the mother of the Greek religion[86] and its pantheon already included many divinities that can be found in classical Greece.[87] However, Greek mythology is generally seen as having heavy influence of Pre-Greek and Near Eastern cultures, and as such contains few important elements for the reconstruction of the Proto-Indo-European religion.[88]",
+      "title": "Greek mythology",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "mitologia-wiki",
+          "themes": [
+            "Mitologia Grega"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "title": "Greek mythology",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Greek_mythology",
+          "retrieved_at": "2026-11-21T11:50:12.165785+00:00",
+          "raw_sha256": "7e81a7b8db60ee53435c29abac85d32361203d2e2e9fb58aa7d1330dc4b4ad02"
+        }
+      ],
+      "score": 0.5253561735153198,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0e46db7163ed2a7efea28c8f1433022d497c954c43a1c6aa8e2148ce9ef6f94d",
+  "seconds": 0.5162600000621751
+}

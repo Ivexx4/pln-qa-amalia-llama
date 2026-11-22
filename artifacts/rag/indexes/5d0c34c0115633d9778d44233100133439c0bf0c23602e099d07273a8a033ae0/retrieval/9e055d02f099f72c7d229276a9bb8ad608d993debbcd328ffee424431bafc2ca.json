@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Na última edição dos jogos olímpicos, que desporto teve a menor média de idades?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "303d7162873d98aeca275af249821d518fb346e5315c864f0cd08f447aa94ad5",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 0,
+      "end": 3196,
+      "text": "Olympic Games\n| Olympic Games Jeux olympiques (French) |  |\n|---|---|\n| Abbreviation | Olympiad (for summer games only) |\n| Motto |  |\n| Frequency | Every four years, alternated two years during the four-year cycle |\n| Inaugurated | Summer Athens, Greece in 1896 Winter Chamonix, France in 1924 |\n| President | Kirsty Coventry |\n| Headquarters | Lausanne, Switzerland |\n| Website | olympics.com |\n| Olympic Games |\n|---|\n| Main topics |\n| Games |\n| Continental games |\n| Regional games |\n| Defunct games |\nThe modern Olympic Games (Olympics; French: Jeux olympiques)[a][1] are a series of international multi-sport events. Considered among the biggest sporting events in the world, the Olympics are organised into distinct Summer and Winter Games, each featuring different sports. The Olympic Games, open to both amateur and professional athletes, involve thousands of athletes and more than 200 teams, each team representing a sovereign state or territory. The Games often, but not always, substitute for any world championships during the year in which they take place.[2] The Summer and Winter Olympics are each held every four years, and themselves occur two years apart within the four-year Olympiad. This arrangement has been in place since the 1994 Winter Olympics, prior to which the Summer and Winter Games were held in the same year.[3][4]\nTheir creation was inspired by the ancient Olympic Games, held in Olympia, Greece, from the 8th century BC to the 4th century AD. Baron Pierre de Coubertin founded the International Olympic Committee (IOC) in 1894, leading to the first modern Games in Athens in 1896. The IOC is the governing body of the Olympic Movement, which encompasses all entities and individuals involved in the Olympic Games. The Olympic Charter defines their structure and authority.\nThe evolution of the Olympic Movement during the 20th and 21st centuries has resulted in numerous changes to the Olympic Games. Some of these adjustments include the creation of the Winter Olympic Games for snow and ice sports, the Paralympic Games for athletes with disabilities, the Youth Olympic Games for athletes aged 14 to 18, the five Continental Games (Pan American, African, Asian, European, and Pacific), and the World Games for sports that are not contested in the Olympic Games. The IOC also endorses the Deaflympics and the Special Olympics. The IOC has adapted to a variety of economic, political, and technological advancements. The abuse of amateur rules prompted the IOC to shift away from pure amateurism, as envisioned by Coubertin, to the acceptance of professional athletes participating at the Games. The growing importance of mass media has created the issue of corporate sponsorship and general commercialisation of the Games. World Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5630971193313599,
+      "rank": 1
+    },
+    {
+      "id": "cc6790ce8f5663ef065ecc1f23b517b213e3dbac1fa2ce7478e693354189d6c1",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 16900,
+      "end": 20055,
+      "text": "their efforts to use sports as an avenue to healing.\nIn 1960, Guttmann brought 400 athletes to Rome to compete in the \"Parallel Olympics\", which ran in parallel with the Summer Olympics and came to be known as the first Paralympics. Since then, the Paralympics have been held in every Olympic year and, starting with the 1988 Summer Games in Seoul, the host city for the Olympics has also played host to the Paralympics.[51][c] The International Olympic Committee (IOC) and the International Paralympic Committee (IPC) signed an agreement in 2001 which guaranteed that host cities would be contracted to manage both the Olympic and Paralympic Games.[53][54] The agreement came into effect at the 2008 Summer Games in Beijing, and at the 2010 Winter Games in Vancouver.\nTwo years before the 2012 Games, the LOCOG chairman Lord Coe made the following statement about the Paralympics and Olympics in London:[55]\nWe want to change public attitudes towards disability, celebrate the excellence of Paralympic sport and to enshrine from the very outset that the two Games are an integrated whole.\nYouth Games\nIn 2010, the Olympic Games were complemented by the Youth Games, which give athletes between the ages of 14 and 18 the chance to compete. The Youth Olympic Games were conceived by IOC president Jacques Rogge in 2001 and approved during the 119th Congress of the IOC.[56][57] The first Summer Youth Games were held in Singapore from 14 to 26 August 2010, while the inaugural Winter Games were hosted in Innsbruck, Austria, two years later.[58] These Games will be shorter than the senior Games; the summer version will last twelve days, while the winter version will last nine days.[59] The IOC allows 3,500 athletes and 875 officials to participate at the Summer Youth Games, and 970 athletes and 580 officials at the Winter Youth Games.[60][61] The sports to be contested will coincide with those scheduled for the senior Games, however there will be variations on the sports including mixed NOC and mixed gender teams as well as a reduced number of disciplines and events.[62] In 2026, IOC president Kirsty Coventry announced a restructuring of the Olympic movement and a pause on awarding any future editions of the Youth Olympic Games.[63]\n21st-century Games\nOver 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events.[64][65] The Summer Olympics have grown from 241 participants representing 14 nations in 1896, to more than 11,300 competitors representing 206 nations in 2020.[66] The scope and scale of the Winter Olympics is smaller; for example, Beijing hosted 2,971 athletes from 91 nations in 2022. Most of the athletes and officials are housed in the Olympic Village for the duration of the Games. This accommodation centre is designed to be a self-contained home for all Olympic participants, and is furnished with cafeterias, health clinics, and locations for religious expression.[67] The 2024 Summer Olympics were the first Olympics in history to reach full gender parity on the field of play, with equal numbers of male and female athletes.[68]\nThe IOC has allowed",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5334608554840088,
+      "rank": 2
+    },
+    {
+      "id": "a7144073f4423b7fc2525db0758e2df4a1987d87b3ff6e1e7a4cc4ac3f1ac9af",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 41698,
+      "end": 45028,
+      "text": "the Soviet Bloc countries of Eastern Europe, where top athletes were state-sponsored while retaining their status as amateurs. Between 1948 and 1980, 23 out of 27 Olympic medals were won by Eastern Europe, with only Sweden (gold in 1948 and bronze in 1952), Denmark (bronze in 1948 and silver in 1960) and Japan (bronze in 1968) breaking their dominance. For the 1984 Los Angeles Games, the IOC allowed professional players to compete. Since 1992, male competitors must be under 23 years old, although since 1996, three players over the age of 23 have been allowed per squad.[172] A women's tournament was added in 1996; in contrast to the men's event, full international sides without age restrictions play the women's Olympic tournament.[173]\nAfter the World Cup, the most important international football competitions are the continental championships, which are organised by each continental confederation and contested between national teams. These are the European Championship (UEFA), the Copa América (CONMEBOL), the Africa Cup of Nations (CAF), the Asian Cup (AFC), the Gold Cup (CONCACAF) and the Nations Cup (OFC).[174] These competitions are not strictly limited to members of the continental confederations, with guest teams from other continents sometimes invited to compete.[175] The FIFA Confederations Cup was contested by the winners of all six continental championships, the current FIFA World Cup champions, and the country which was hosting the next World Cup. This was generally regarded as a warm-up tournament for the upcoming FIFA World Cup and did not carry the same prestige as the World Cup itself.[174] The tournament was discontinued following the 2017 edition, with its calendar slot replaced by an expanded FIFA Club World Cup.[176] The Finalissima was revived in 2022, and is contested between the Copa América and European Championship winners.[177] The UEFA Nations League and the CONCACAF Nations League were introduced in the late 2010s to replace international friendlies during the two-year cycle between major tournaments.[178]\nThe most prestigious competitions in club football are the respective continental championships, which are generally contested between national champions, for example, the UEFA Champions League in Europe and the Copa Libertadores in South America. The winners of each continental competition contest the FIFA Intercontinental Cup, held annually, and the FIFA Club World Cup, held once every four years.[179]\nDomestic competitions\nIn each country, football clubs are usually federated in associations or leagues that organise official tournaments among themselves, from which the champion of each country and the teams that will participate in international club tournaments emerge. There is no single system of competitions, and each national league organises them according to its own traditions.[181]\nThe governing bodies in each country operate league systems in a domestic season, normally comprising several divisions, in which the teams gain points throughout the season depending on results, usually three points for a win, one for a draw and zero for a defeat. Teams are put into tables, placed in order according to points accrued. In the Old World (Africa, Asia and Europe), it is common for each team to play every other team in its league at home and",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.5122981667518616,
+      "rank": 3
+    },
+    {
+      "id": "4255e49e620a9192910da92ee013ede57658ce08b480e703e3336f540e3e1c19",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 5715,
+      "end": 8899,
+      "text": "Games featured mainly athletic but also combat sports such as wrestling and the pankration, horse and chariot racing events. It has been widely written that during the Games, all conflicts among the participating city-states were postponed until the Games were finished. This cessation of hostilities was known as the Olympic peace or truce.[15] This idea is a modern myth because the Greeks never suspended their wars. The truce only allowed those religious pilgrims who were travelling to Olympia to pass through warring territories unmolested because they were protected by Zeus.[11]: 98–99 [16]\nThe origin of the Olympics is shrouded in mystery and legend;[17]: 12 one of the most popular myths identifies Heracles and his father Zeus as the progenitors of the Games.[17]: 12–13 [18][19][20] According to legend, it was Heracles who first called the Games \"Olympic\" and established the custom of holding them every four years.[19] The myth continues that after Heracles completed his twelve labours, he built the Olympic Stadium as an honour to Zeus. Following its completion, he walked in a straight line for 200 steps and called this distance a \"stadion\" (Ancient Greek: στάδιον, Latin: stadium, \"stage\"), which later became a unit of distance. The most widely accepted inception date for the Ancient Olympics is 776 BC; this is based on inscriptions, found at Olympia, listing the winners of a footrace held every four years starting in 776 BC.[2] For the first thirteen Olympics, the stadion footrace was the only event contested,[12]: 145 [21] and victory in that sprint was so valued that the next Olympiad was named after the winner, e.g. \"the third year of the eighteenth Olympiad when Ladas of Argos won the stadion.\"[12]: 145 The Ancient Games varied over time, but they came to feature running events, a pentathlon (consisting of a jumping event, discus and javelin throws, a foot race, and wrestling), boxing, wrestling, pankration, and equestrian events.[22][23] Tradition has it that Coroebus, a cook from the city of Elis, was the first Olympic champion,[24] which indicates that the competition was not limited to the aristocracy.[12]: 50–51\nThe Olympics were of fundamental religious importance, and the sporting events, which were held alongside ritual sacrifices honouring both Zeus (whose famous statue by Phidias stood in his temple at Olympia) and Pelops (divine hero and mythical king of Olympia), did not start until the festival's second day.[11]: 15 (Pelops was famous for his chariot race with King Oenomaus of Pisatis.[25]) The winners of the events were admired and immortalised in poems and statues.[26] Although a wreath made from the sacred olive tree in the precinct of Zeus was the only official prize at the Olympic Games, winners' fame brought them economic wealth, too, in the form of subsidies from their hometowns and wealthy sponsors. See, e.g., Finley and Pleket,[11]: 24, 76–82 and Perrottet[12]: 13–14 The Games were held every four years, and this period, known as an Olympiad, was used by Greeks as one of their units of time measurement. The Games were part of a cycle known as the Panhellenic Games, which included the Pythian Games,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5120576024055481,
+      "rank": 4
+    },
+    {
+      "id": "c7ebd3c6d8b84c4587d6a0678a6414b4a9ecd5cdb0b4d2b073cb334f75d10c7d",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 2767,
+      "end": 6122,
+      "text": "Wars I and II led to the cancellation of the 1916, 1940, and 1944 Olympics; large-scale boycotts during the Cold War limited participation in the 1980 and 1984 Olympics;[5] and the 2020 Olympics were postponed until 2021 because of the COVID-19 restrictions.\nThe Olympic Movement consists of international sports federations (IFs), National Olympic Committees (NOCs), and organising committees for each specific Olympic Games. As the decision-making body, the IOC is responsible for choosing the host city for each Games, and organises and funds the Games according to the Olympic Charter. The IOC also determines the Olympic programme, consisting of the sports to be contested at the Games. There are several Olympic rituals and symbols, such as the Olympic flag, the Olympic flame and torch relay, and the opening and closing ceremonies. Over 14,000 athletes competed at the 2020 Summer Olympics and 2022 Winter Olympics combined, in 40 different sports and 448 events. The first-, second-, and third-place finishers in each event receive Olympic medals: gold, silver, and bronze, respectively.[6]\nSince the 1996 Summer Olympics,[7] The Games have grown to the point that nearly every nation is now represented; colonies and overseas territories are often allowed to field their own teams. This growth has created numerous challenges and controversies, including boycotts, doping, match fixing, bribery, and terrorism. Every two years, the Olympics and its media exposure provide athletes with the chance to attain national and international fame. The Games also provide an opportunity for the host city and country to showcase themselves to the world.\nThe Olympic Games have become a significant global event, fostering international cooperation and cultural exchange.[8] At the same time, hosting the Olympic Games can also bring significant economic benefits and challenges to the host city, affecting infrastructure, tourism and local communities.[9]\nAncient Olympics\nThe \"Ancient Olympic Games\" (Ancient Greek: τὰ Ὀλύμπια, ta Olympia)[10] were religious and athletic festivals held every four years at the sanctuary of Zeus in Olympia, Greece. The date of the festival was determined according to a complicated formula whereby the midpoint of the festival would occur during the second full moon after the summer solstice—usually late August or early September.[11]: 26 [12]: 38 This \"came after the annual harvest but before the picking of the olives.\"[12] Heralds were sent from Elis to announce the dates.[11]: 26 [12]: 38 Competition at first was among only \"legitimate sons of free-born Greek parents.\"[12]: 49 However, after Macedonia, and then Rome, conquered Greece, the ten Olympic judges loosened the earlier standard and permitted anyone who spoke Greek to participate.[12]: 50 Tens of thousands of Greeks would make the difficult journey to attend the festival.[11]: 55 Some sources say as many as 40,000 attended.[13][14] These Games featured mainly athletic but also combat sports such as wrestling and the pankration, horse and chariot racing events. It has been widely written that during the Games, all conflicts among the participating city-states were postponed until the Games were finished. This cessation of hostilities was known as the Olympic peace or truce.[15] This idea is a modern myth because the Greeks never suspended",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5108501315116882,
+      "rank": 5
+    },
+    {
+      "id": "6f176c175cf595268246a3a733c5285bb8968a306f6bbcb5159a085d03f2acb7",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 8526,
+      "end": 11757,
+      "text": "in the form of subsidies from their hometowns and wealthy sponsors. See, e.g., Finley and Pleket,[11]: 24, 76–82 and Perrottet[12]: 13–14 The Games were held every four years, and this period, known as an Olympiad, was used by Greeks as one of their units of time measurement. The Games were part of a cycle known as the Panhellenic Games, which included the Pythian Games, the Nemean Games, and the Isthmian Games.[27]\nThe Olympic Games reached the height of their success in the 6th and 5th centuries BC, but then gradually declined in importance as the Romans gained power and influence in Greece. While there is no scholarly consensus as to when the Games officially ended, the most commonly held date is 393 AD, when the emperor Theodosius I decreed that all pagan cults and practices be eliminated.[b] Another date commonly cited is 426 AD, when his successor, Theodosius II, ordered the destruction of all Greek temples.[28]\nModern Games\nForerunners\nVarious uses of the term \"Olympic\" to describe athletic events in the modern era have been documented since the 17th century. The first such event was the Cotswold Games or \"Cotswold Olimpick Games\", an annual meeting near Chipping Campden, England, involving various sports. It was first organised by the lawyer Robert Dover between 1612 and 1642, with several later celebrations leading up to the present day. The British Olympic Association, in its bid for the 2012 Olympic Games in London, mentioned these games as \"the first stirrings of Britain's Olympic beginnings\".[29]\nL'Olympiade de la République, a national Olympic festival held annually from 1796 to 1798 in Revolutionary France also attempted to emulate the ancient Olympic Games.[30] The competition included several disciplines from the ancient Greek Olympics. The 1796 Games also marked the introduction of the metric system into sport.[30]\nIn 1834 and 1836, the Olympic Games were held in Ramlösa, Sweden, and in Stockholm in 1843, organised by Gustaf Johan Schartau and others. The Games were attended by 25,000 spectators at most.[31]\nIn 1850, an Olympian Class was started by William Penny Brookes at Much Wenlock, in Shropshire, England. In 1859, Brookes changed the name to the Wenlock Olympian Games. This annual sports festival continues to this day.[32]: 144 The Wenlock Olympian Society was founded by Brookes on 15 November 1860.[33]: 28\nBetween 1862 and 1867, Liverpool held an annual Grand Olympic Festival. Devised by John Hulley and Charles Pierre Melly, these games were the first to be wholly amateur in nature and international in outlook, although only 'gentlemen amateurs' could compete.[34][35] The programme of the first modern Olympiad in Athens in 1896 was almost identical to that of the Liverpool Olympics.[36] In 1865 Hulley, Brookes and E. G. Ravenstein founded the National Olympian Association in Liverpool, a forerunner of the British Olympic Association. Its articles of foundation provided the framework for the International Olympic Charter.[33]: 24 In 1866, a national Olympic Games in Great Britain was organised at London's Crystal Palace.[37]\nRevival\nGreek interest in reviving the Olympic Games began with the Greek War of Independence from the Ottoman Empire in 1821.",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5063766241073608,
+      "rank": 6
+    },
+    {
+      "id": "aa08c060406e14fb02f4d37f1c531b402bf0ce9f74d35eaaa93b4b27c7f7e203",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 48436,
+      "end": 51732,
+      "text": "the flag of the country hosting the next Summer or Winter Olympic Games.[163] The president of the organising committee and the IOC president make their closing speeches, the Games are officially closed, and the Olympic flame is extinguished.[164] In what is known as the Antwerp Ceremony, the current mayor of the city that organised the Games transfers a special Olympic flag to the president of the IOC, who then passes it on to the current mayor of the city hosting the next Olympic Games.[165] The next host nation then also briefly introduces itself with artistic displays of dance and theatre representative of its culture.[163]\nAs is customary, the last medal presentation of the Games is held as part of the closing ceremony. Typically, the marathon medals are presented at the Summer Olympics,[163][166] while the cross-country skiing mass start medals are awarded at the Winter Olympics.[167]\nMedal presentation\nA medal ceremony is held after the conclusion of each Olympic event. The winner, and the second- and third-place competitors or teams, stand on top of a three-tiered rostrum to be awarded their respective medals by a member of the IOC.[168] After the medals have been received, the national flags of the three medallists are raised while the national anthem of the gold medallist's country is played.[169] Volunteering citizens of the host country also act as hosts during the medal ceremonies, assisting the officials who present the medals and acting as flag-bearers.[170] In the Summer Olympics, each medal ceremony is held at the venue where the event has taken place,[171] but the ceremonies at the Winter Olympics are usually held in a special \"plaza\".[172]\nThe practice of awarding Olympic medals at podium ceremonies was established at the 1932 Winter Olympics, based on pedestals used at the 1930 British Empire Games, as proposed by Melville Marks Robinson.[173]\nSports\nThe Olympic Games programme consists of 35 sports, 30 disciplines and 408 events. For example, wrestling is a Summer Olympic sport, comprising two disciplines: Greco-Roman and Freestyle. It is further broken down into fourteen events for men and four events for women, each representing a different weight class.[174] The Summer Olympics programme includes 26 sports, while the Winter Olympics programme features 15 sports.[175] Athletics, swimming, fencing, and artistic gymnastics are the only summer sports that have never been absent from the Olympic programme. Cross-country skiing, figure skating, ice hockey, Nordic combined, ski jumping, and speed skating have been featured at every Winter Olympics programme since its inception in 1924. Current Olympic sports, like badminton, basketball, and volleyball, first appeared on the programme as demonstration sports and were later promoted to full Olympic sports. Some sports that were featured in earlier Games were later dropped from the programme.[176]\nOlympic sports are governed by international sports federations (IFs) recognised by the IOC as the global supervisors of those sports. There are 35 federations represented at the IOC.[177] There are sports recognised by the IOC that are not included in the Olympic programme. These sports are not considered Olympic sports, but they can be promoted to this status during a programme",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.5029444098472595,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "d22678d01ef32ab0a35f916c89d3b8213a818356aa0acefc83b7866e00b1a2cf",
+  "seconds": 0.050401999964378774
+}

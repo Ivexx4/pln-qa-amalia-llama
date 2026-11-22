@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Qual é a medida oficial do campo de jogo em metros, recomendado pela FIFA?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "ba80d5f2378010d69ca6c1da9e5da296837af3b8978d837c9ef3ec0901383ce4",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 26909,
+      "end": 29946,
+      "text": "with a latex bladder for pressurisation, but modern balls at all levels of the game are now synthetic.[129][130]\nPitch\nAs the Laws were formulated in England, and were initially administered solely by the four British football associations within IFAB, the standard dimensions of a football pitch were originally expressed in imperial units. The Laws now express dimensions with approximate metric equivalents (followed by traditional units in brackets), though use of imperial units remains popular in English-speaking countries with a relatively recent history of metrication (or only partial metrication), such as Britain.[131]\nThe length of the pitch, or field, for international adult matches is in the range of 100–110 m (110–120 yd) and the width is in the range of 64–75 m (70–80 yd). Fields for non-international matches may be 90–120 m (100–130 yd) in length and 45–90 m (50–100 yd) in width, provided the pitch does not become square. In 2008, the IFAB initially approved a fixed size of 105 m (115 yd) long and 68 m (74 yd) wide as a standard pitch dimension for international matches;[132] however, this decision was later put on hold and was never actually implemented.[133]\nThe longer boundary lines are touchlines, while the shorter boundaries (on which the goals are placed) are goal lines. A rectangular goal is positioned on each goal line, midway between the two touchlines.[134] The inner edges of the vertical goal posts must be 7.32 m (24 ft) apart, and the lower edge of the horizontal crossbar supported by the goal posts must be 2.44 m (8 ft) above the ground. Nets are usually placed behind the goal, but are not required by the Laws.[135]\nIn front of the goal is the penalty area. This area is marked by the goal line, two lines starting on the goal line 16.5 m (18 yd) from the goalposts and extending 16.5 m (18 yd) into the pitch perpendicular to the goal line, and a line joining them. This area has a number of functions, the most prominent being to mark where the goalkeeper may handle the ball and where a penalty foul by a member of the defending team becomes punishable by a penalty kick. Other markings define the position of the ball or players at kick-offs, goal kicks, penalty kicks and corner kicks.[136]\nDuration and tie-breaking methods\n90-minute ordinary time\nA standard adult football match consists of two halves of 45 minutes each. Each half runs continuously, meaning that the clock is not stopped when the ball is out of play. There is usually a 15-minute half-time break between halves. The end of the match is known as full-time.[137] The referee is the official timekeeper for the match, and may make an allowance for time lost through substitutions, injured players requiring attention, or other stoppages. This added time is called \"additional time\" in FIFA documents,[138][139] but is most commonly referred to as stoppage time or injury time, while lost time can also be used as a synonym. The duration of stoppage time is at the sole discretion of the referee. Stoppage time does",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6800580620765686,
+      "rank": 1
+    },
+    {
+      "id": "68a2ae954d12bdbe77f1dae30ce26cc141900a1ef030822388cc435551b96ec5",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 38,
+      "start": 0,
+      "end": 634,
+      "text": "36\nNote: As a guide for international competitions, the recommended minimum distance\nbetween the baselines and the backstops should be 21 feet (6.40 m) and between the\nsidelines and the sidestops the recommended minimum distance should be 12 feet\n(3.66 m).\nAs a guide for recreational and Club play, the recommended minimum distance\nbetween the baselines and the backstops should be 18 feet (5.48 m) and between the\nsidelines and the sidestops the recommended minimum distance should be 10 feet\n(3.05 m).\nAs a guide, the recommended minimum height measured at the net from the court\nsurface to the ceiling should be 29.6 feet (9.0 m).",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 39,
+      "label": "Página 39",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.6268970966339111,
+      "rank": 2
+    },
+    {
+      "id": "9f40e9fa7fec3d78fbf304327f8b5e7ad2cd6d5e4f930e38afeca9853e3cef28",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 0,
+      "end": 3013,
+      "text": "Association football\n| Association football |  |\n|---|---|\n| Highest governing body | FIFA |\n|---|---|\n| Nicknames |  |\n| First played | December 1863, England[3] |\n| Characteristics |  |\n| Contact | Yes |\n| Team members | 11 per side: Goalkeeper Defenders Midfielders Forwards |\n| Mixed-sex | No, separate competitions |\n| Type |  |\n| Equipment | Football (or soccer ball) Football boots Shin guards Kits Gloves (for goalkeepers) |\n| Venue | Football pitch (also known as football field, football ground, soccer field, or soccer pitch) |\n| Glossary | Glossary of association football |\n| Presence |  |\n| Country or region | Worldwide |\n| Olympic | Men's since the 1900 Olympics and women's since the 1996 Olympics |\n| Paralympic | 5-a-side since 2004 and 7-a-side from 1984 to 2016 |\nAssociation football, commonly known as football or soccer,[a] is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing field).\nThe objective of the game is to score more goals than the opposing team by moving the ball into the rectangular-framed goal which that team defends. Traditionally, the game has been played over two 45-minute halves, for a total match time of 90 minutes. With an estimated 250 million players active in over 200 countries and territories, it is the world's most popular sport.\nAssociation football is played in accordance with the Laws of the Game, a set of rules that has been in effect since 1863 and maintained by the International Football Association Board (IFAB) since 1886. The game is played with a football that is 68–70 cm (27–28 in) in circumference. When the ball is in play, the players mainly use their feet, but may also use any other part of their body, except for their hands or arms, to control, strike, or pass the ball; the head, chest, and thighs are commonly used. Only the goalkeepers may use their hands and arms, but only within their own penalty area. Depending on the format of the competition, an equal number of goals scored may result in a draw being declared with 1 point awarded to each team, or the game may go into extra time or a penalty shoot-out.[4]\nInternationally, association football is governed by FIFA. Under FIFA, there are six continental confederations: AFC, CAF, CONCACAF, CONMEBOL, OFC, and UEFA. National associations (e.g. the FA in England, U.S. Soccer in the United States, etc.) are responsible for managing the game in their own countries both professionally and at an amateur level, and coordinating competitions in accordance with the Laws of the Game. The most prestigious senior international competition is the FIFA World Cup. The men's World Cup is the most-viewed sporting event in the world, surpassing the Olympic Games.[5] The most prestigious competition in European club football is the UEFA Champions League, which attracts an extensive television audience worldwide. The final of the men's Champions League is the most-watched annual sporting event in the",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.6134317517280579,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "8fba03d9560ca7cd5b525b3b66aa8b9dfe6eea6d24e57e8ccce3e9856b5a1d1d",
+  "seconds": 0.03779420000500977
+}

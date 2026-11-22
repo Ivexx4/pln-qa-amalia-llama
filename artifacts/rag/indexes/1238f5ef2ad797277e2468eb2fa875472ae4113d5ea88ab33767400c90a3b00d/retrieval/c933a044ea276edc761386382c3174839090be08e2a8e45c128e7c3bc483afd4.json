@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o principal símbolo do St. Patrick's Day?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "54a92f600749f9179153e36908aa6d928b19d064682f5d04e3743292d9473c3b",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 110555,
+      "end": 111412,
+      "text": "effigies of the King and Queen. On Saturday, the main parade takes place with masked groups, zoomorphic figures, music, and percussion bands, and groups with fireworks (the devils, the dragon, the ox, the female dragon). Carnival groups stand out for their clothes full of elegance, showing brilliant examples of fabric crafts, at the Saturday and Sunday parades. About 5,000 people are members of the parade groups.[citation needed]\nGalicia\n[edit]\nIn Galicia, the celebration is commonly known as Entroido, or otherwise Antroido, Entroiro, Entruido or Entrudio.[278] Throughout history, the cities, towns and villages of Galicia had poor connections between each other, so Entroidos are very diverse with different cultural traditions and characters based in the zone you're in. Nine Entroido celebrations have been declared as places of touristic interest",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4750661849975586,
+      "rank": 1
+    },
+    {
+      "id": "3299624a87cb41ef1da35fadf01bcc5dab8bc302d2d2430cbc828935916a97fb",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42441,
+      "end": 43258,
+      "text": "incurs none of the cost, yet controls all the rights and profits from the Olympic symbols. The IOC also takes a percentage of all sponsorship and broadcast income.[125]: 194 Host cities continue to compete ardently for the right to host the Games, even though there is no certainty that they will earn back their investments.[125]: 194–195 Research has shown that trade is around 30 percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green,",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.45968759059906006,
+      "rank": 2
+    },
+    {
+      "id": "99c4599318c3e7d4fc9d5103da2f6344fffe46692712256a93d8a3e2d9974b6c",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 32592,
+      "end": 33287,
+      "text": "his portraits is a ray of light on the saint's chest or shoulder: often the rays emanate from the book of the Summa that is open on his chest. But the radiating light [...] is not the only attribute: often a dove appears as a symbol of the Holy Spirit, sometimes a lily to emphasise his chastity or a chalice; and finally a model of a church as in the panel of the Dominican saints in the sacristy of Santa Maria Novella in Florence.\nAquinas is often depicted in a Dominican habit with a cincture that refers to his prayers to God for being kept in perpetual virginity.[119] The chalice refers to his doctrine of Eucharistic transubstantiation.\nTheology\n[edit]\n| Part of a series on |\n| Catholic",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.45291125774383545,
+      "rank": 3
+    },
+    {
+      "id": "a3ec607ec499a067ee3351a4f7c47fdda9bff86754f20fbf72b535e0f9419ce3",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 86555,
+      "end": 87431,
+      "text": "begins on the night before Ash Wednesday, when an effigy of winter (usually named Morė) is burnt. A major element symbolizes the defeat of winter in the Northern Hemisphere. It is a staged battle between Lašininis (\"porky\") personifying winter and Kanapinis (\"hempen man\") personifying spring. Devils, witches, goats, the grim reaper, and other joyful and frightening characters appear in costumes during the celebrations.[227]\nEating pancakes is an important part of the celebration. Eating pancakes during Užgavėnės is a traditional practice symbolizing the sun's return and the anticipation of a bountiful harvest, aligning with the festival's theme of bidding farewell to winter and welcoming spring.[227]\nLuxembourg\n[edit]\nIn Luxembourg, the pre-Lenten holiday season is known as Fuesend. Throughout the Grand-Duchy, parades and parties are held.[228]\nPétange is the home",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.440543532371521,
+      "rank": 4
+    },
+    {
+      "id": "1676eca4f9cc77eb995dd2753c5b15ce4afcf88f55d1eacf876836165cb07d16",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 44761,
+      "end": 45536,
+      "text": "torch relay that will carry the flame to the host city's Olympic stadium, where it plays an important role in the opening ceremony.[155] Though the flame has been an Olympic symbol since 1928, the torch relay was only introduced at the 1936 Summer Games to promote the Third Reich.[151][156]\nThe Olympic mascot, an animal, a human or an anthropomorphic figure representing the cultural heritage of the host country, was introduced in 1968. It has played an important part of the identity and promotion of the Games since the 1980 Summer Olympics, when the Soviet bear cub Misha reached international stardom. The mascot of the Summer Olympics in London was named Wenlock after the town of Much Wenlock in Shropshire. Much Wenlock still hosts the Wenlock Olympian Games, which",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.43536245822906494,
+      "rank": 5
+    },
+    {
+      "id": "cc9441ce41224eb2fe3679682408f8618f2ddea42ae5f933b72626a8cad12ec6",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 43259,
+      "end": 44030,
+      "text": "and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.43369966745376587,
+      "rank": 6
+    },
+    {
+      "id": "9f4aa0c2e028ece23d99bf1ce6c545f9cf21cf1bf6709cacf7f835af5cf9de6f",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 41472,
+      "end": 42184,
+      "text": "the film also made extensive use of large numbers of Big Close Up shots of clutching hands and tapping feet as a means of emphasizing those parts of the body as indicators of psychological tension.[84]\nAtmospheric inserts are shots which neither contain any of the characters in the story, nor is a Point of View shot seen by one of them. An early example is when Maurice Tourneur directed The Pride of the Clan (1917), in which there is a series of shots of waves beating on a rocky shore to demonstrate the harsh lives of the fishing folk. Maurice Elvey's Nelson; The Story of England's Immortal Naval Hero (1919) has a symbolic sequence dissolving from a picture of Kaiser Wilhelm II to a peacock, and then to",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.4305412769317627,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6671c08e8db80cbb3cec6c2c272e333378318705f8cac71536d7cd8dcae3c0b9",
+  "seconds": 0.0939912999747321
+}

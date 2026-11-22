@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "question": "Segundo John Stuart Mill, qual é o princípio que dita a moralidade de uma ação?",
+    "index": "927296a573e421525d91f02e74aa6d923752b61414cbea400083aeb47b8d73e7",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "1bd48e47836421ad51fb4553c09bcbbb1d591dab5d26b7d6b606b42578a27150",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 101043,
+      "end": 103916,
+      "text": "or desire, but rather that it would be right or at least permissible to do so. Only when such a purely formal principle supplies the fundamental motive for my action do I act autonomously.\nSo the moral law is a law of autonomy in the sense that “freedom and unconditional practical law reciprocally imply each another” (5:29). Even when my maxims are originally suggested by my feelings and desires, if I act only on morally permissible (or required) maxims because they are morally permissible (or required), then my actions will be autonomous. And the reverse is true as well: for Kant this is the only way to act autonomously.[22]\n6. The highest good and practical postulates\nKant holds that reason unavoidably produces not only consciousness of the moral law but also the idea of a world in which there is both complete virtue and complete happiness, which he calls the highest good. Our duty to promote the highest good, on Kant’s view, is the sum of all moral duties, and we can fulfill this duty only if we believe that the highest good is a possible state of affairs. Furthermore, we can believe that the highest good is possible only if we also believe in the immortality of the soul and the existence of God, according to Kant. On this basis, he claims that it is morally necessary to believe in the immortality of the soul and the existence of God, which he calls postulates of pure practical reason. This section briefly outlines Kant’s view of the highest good and his argument for these practical postulates in the Critique of Practical Reason and other works.\n6.1 The highest good\nIn the previous section we saw that, on Kant’s view, the moral law is a purely formal principle that commands us to act only on maxims that have what he calls lawgiving form, which maxims have only if they can be willed as universal laws. Moreover, our fundamental reason for choosing to act on such maxims should be that they have this lawgiving form, rather than that acting on them would achieve some end or goal that would satisfy a desire (5:27). For example, I should help others in need not, at bottom, because doing so would make me feel good, even if it would, but rather because it is right; and it is right (or permissible) to help others in need because this maxim can be willed as a universal law.\nAlthough Kant holds that the morality of an action depends on the form of its maxim rather than its end or goal, he nevertheless claims both that every human action has an end and that we are unavoidably concerned with the consequences of our actions (4:437; 5:34; 6:5–7, 385). This is not a moral requirement but simply part of what it means to be a rational being. Moreover, Kant also holds the stronger view that it is an unavoidable feature of human reason that we form ideas not only about the immediate and near-term consequences of our actions, but also about",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5815832018852234,
+      "rank": 1
+    },
+    {
+      "id": "e89ae156ef2dd33c26496cfceadd43e38eb2d189bf18990c0144784eb0501c42",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 92676,
+      "end": 95436,
+      "text": "possible for him. He judges, therefore, that he can do something because he is aware that he ought to do it and cognizes freedom within him, which, without the moral law, would have remained unknown to him” (5:30). This is a hypothetical example of an action not yet carried out. It seems that pangs of guilt about the immorality of an action that you carried out in the past, on this reasoning, would imply more directly that you have (or at least had) the ability to act otherwise than you did, and therefore that you are free in Kant’s sense.\n5.4 The categorical imperative\nIn both the Groundwork of the Metaphysics of Morals and the Critique of Practical Reason, Kant also gives a more detailed argument for the conclusion that morality and freedom reciprocally imply one another, which is sometimes called the reciprocity thesis (Allison 1990). On this view, to act morally is to exercise freedom, and the only way to fully exercise freedom is to act morally. Kant’s arguments for this view differ in these texts, but the general structure of his argument in the Critique of Practical Reason may be summarized as follows.\nFirst, it follows from the basic idea of having a will that to act at all is to act on some principle, or what Kant calls a maxim. A maxim is a subjective rule or policy of action: it says what you are doing and why. Kant gives as examples the maxims “to let no insult pass unavenged” and “to increase my wealth by every safe means” (5:19, 27). We may be unaware of our maxims, we may not act consistently on the same maxims, and our maxims may not be consistent with one another. But Kant holds that since we are rational beings our actions always aim at some sort of end or goal, which our maxim expresses. The goal of an action may be something as basic as gratifying a desire, or it may be something more complex such as becoming a doctor or a lawyer. In any case, the causes of our actions are never our desires or impulses, on Kant’s view. If I act to gratify some desire, then I choose to act on a maxim that specifies the gratification of that desire as the goal of my action. For example, if I desire some coffee, then I may act on the maxim to go to a cafe and buy some coffee in order to gratify that desire.\nSecond, Kant distinguishes between two basic kinds of principles or rules that we can act on: what he calls material and formal principles. To act in order to satisfy some desire, as when I act on the maxim to go for coffee at a cafe, is to act on a material principle (5:21ff.). Here the desire (for coffee) fixes the goal, which Kant calls the object or matter of the action, and the principle says how to achieve that goal (go to a cafe). Corresponding to material principles, on Kant’s view, are what he calls",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5534876585006714,
+      "rank": 2
+    },
+    {
+      "id": "fd8186aeed46b3b5892dc0895efec1454fe1a64827299cea12e706a7c32bf84e",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 74308,
+      "end": 77433,
+      "text": "to oneself, and on Kant’s view our understanding provides laws that constitute the a priori framework of our experience. Our understanding does not provide the matter or content of our experience, but it does provide the basic formal structure within which we experience any matter received through our senses. Kant’s central argument for this view is the transcendental deduction, according to which it is a condition of self-consciousness that our understanding constructs experience in this way. So we may call self-consciousness the highest principle of Kant’s theoretical philosophy, since it is (at least) the basis for all of our a priori knowledge about the structure of nature.\nKant’s moral philosophy is also based on the idea of autonomy. He holds that there is a single fundamental principle of morality, on which all specific moral duties are based. He calls this moral law (as it is manifested to us) the categorical imperative (see 5.4). The moral law is a product of reason, for Kant, while the basic laws of nature are products of our understanding. There are important differences between the senses in which we are autonomous in constructing our experience and in morality. For example, Kant regards understanding and reason as different cognitive faculties, although he sometimes uses “reason” in a wide sense to cover both.[19] The categories and therefore the laws of nature are dependent on our specifically human forms of intuition, while reason is not. The moral law does not depend on any qualities that are peculiar to human nature but only on the nature of reason as such, although its manifestation to us as a categorical imperative (as a law of duty) reflects the fact that the human will is not necessarily determined by pure reason but is also influenced by other incentives rooted in our needs and inclinations; and our specific duties deriving from the categorical imperative do reflect human nature and the contingencies of human life. Despite these differences, however, Kant holds that we give the moral law to ourselves, as we also give the general laws of nature to ourselves, though in a different sense. Moreover, we each necessarily give the same moral law to ourselves, just as we each construct our experience in accordance with the same categories. To summarize:\n- Theoretical philosophy is about how the world is (A633/B661). Its highest principle is self-consciousness, on which our knowledge of the basic laws of nature is based. Given sensory data, our understanding constructs experience according to these a priori laws.\n- Practical philosophy is about how the world ought to be (ibid., A800–801/B828–829). Its highest principle is the moral law, from which we derive duties that command how we ought to act in specific situations. Kant also claims that reflection on our moral duties and our need for happiness leads to the thought of an ideal world, which he calls the highest good (see section 6). Given how the world is (theoretical philosophy) and how it ought to be (practical philosophy), we aim to make the world better by constructing or realizing the highest good.",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5378869771957397,
+      "rank": 3
+    },
+    {
+      "id": "49862ea09500b6262ff9aad2078227103b2ddf9d59e09aed858d4d4771ea4c03",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 79077,
+      "end": 82171,
+      "text": "would be contradictory to speak of a \"just schism\", a \"just brawling\" or a \"just sedition\", the word \"war\" permits sub-classification into good and bad kinds. Thomas, centuries after Augustine of Hippo, used the authority of Augustine's arguments in an attempt to define the conditions under which a war could be just.[208] He laid these out in the Summa Theologiae:\n- First, war must occur for a good and just purpose rather than the pursuit of wealth or power.\n- Second, just war must be waged by a properly instituted authority such as the state.\n- Third, peace must be a central motive even in the midst of violence.[209]\nPsychology and anthropology\n[edit]\nThomas maintains that a human is a single material substance. He understands the soul as the form of the body, which makes a human being the composite of the two. Thus, only living, form-matter composites can truly be called human; dead bodies are \"human\" only analogously. One actually existing substance comes from body and soul. A human is a single material substance, but still should be understood as having an immaterial soul, which continues after bodily death.\nIn the Summa Theologiae Thomas states his position on the nature of the soul; defining it as \"the first principle of life\".[210] The soul is not corporeal, or a body; it is the act of a body. Because the intellect is incorporeal, it does not use the bodily organs, as \"the operation of anything follows the mode of its being\".[211]\nAccording to Thomas, the soul is not matter, not even incorporeal or spiritual matter. If it were, it would not be able to understand universals, which are immaterial. A receiver receives things according to the receiver's own nature, so for the soul (receiver) to understand (receive) universals, it must have the same nature as universals. Yet, any substance that understands universals may not be a matter-form composite. So, humans have rational souls, which are abstract forms independent of the body. But a human being is one existing, single material substance that comes from body and soul: that is what Thomas means when he writes that \"something one in nature can be formed from an intellectual substance and a body\", and \"a thing one in nature does not result from two permanent entities unless one has the character of substantial form and the other of matter.\"[212]\nEconomics\n[edit]\nThomas addressed most economic questions within the framework of justice, which he contended was the highest of the moral virtues.[213] He says that justice is \"a habit whereby man renders to each his due by a constant and perpetual will.\"[214] He argued that this concept of justice has its roots in natural law. Joseph Schumpeter, in his History of Economic Analysis, concluded that \"All the economic questions put together matters less to him than did the smallest point of theological or philosophical doctrine, and it is only where economic phenomena raise questions of moral theology that he touches upon them at all.\"[215]\nModern Western views concerning capitalism, unfair labor practice, living wage, price gouging, monopolies,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.529708206653595,
+      "rank": 4
+    },
+    {
+      "id": "1965568467c24eb13aac4872c7f1c63b7dc912e11b03de6fe064388f3038f955",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 69918,
+      "end": 72994,
+      "text": "are prescribed by the natural law: for many things are done virtuously, to which nature does not incline at first; but that, through the inquiry of reason, have been found by men to be conducive to well living.\nTherefore, we must determine if we are speaking of virtuous acts as under the aspect of virtuous or as an act in its species.[189]\nThomas defined the four cardinal virtues as prudence, temperance, justice, and fortitude. The cardinal virtues are natural and revealed in nature, and they are binding on everyone. There are, however, three theological virtues: faith, hope, and charity. Thomas also describes the virtues as imperfect (incomplete) and perfect (complete) virtues. A perfect virtue is any virtue with charity, charity completes a cardinal virtue. A non-Christian can display courage, but it would be courage with temperance. A Christian would display courage with charity. These are somewhat supernatural and are distinct from other virtues in their object, namely, God:\nNow the object of the theological virtues is God Himself, Who is the last end of all, as surpassing the knowledge of our reason. On the other hand, the object of the intellectual and moral virtues is something comprehensible to human reason. Therefore the theological virtues are specifically distinct from the moral and intellectual virtues.[190]\nThomas Aquinas wrote \"[Greed] is a sin against God, just as all mortal sins, in as much as man condemns things eternal for the sake of temporal things.\"[191]\nFurthermore, in his Treatise on Law, Thomas distinguished four kinds of law: eternal, natural, human, and divine. Eternal law is the decree of God that governs all creation: \"That Law which is the Supreme Reason cannot be understood to be otherwise than unchangeable and eternal.\"[192] Natural law is the human \"participation\" in the eternal law and is discovered by reason.[193] Natural law is based on \"first principles\":\nthis is the first precept of the law, that good is to be done and promoted, and evil is to be avoided. All other precepts of the natural law are based on this..[194]\nWhether the natural law contains several precepts, or one only is explained by Thomas, \"All the inclinations of any parts whatsoever of human nature, e.g., of the concupiscible and irascible parts, in so far as they are ruled by reason, belong to the natural law, and are reduced to one first precept, as stated above: so that the precepts of the natural law are many in themselves, but are based on one common foundation.\"[195]\nThe desires to live and to procreate are counted by Thomas among those basic (natural) human values on which all human values are based. According to Thomas, all human tendencies are geared towards real human goods. In this case, the human nature in question is marriage, the total gift of oneself to another that ensures a family for children and a future for mankind.[196] He defined the dual inclination of the action of love: \"towards the good which a man wishes to someone (to himself or to another) and towards that to which he wishes some good\".[197]",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.5278917551040649,
+      "rank": 5
+    },
+    {
+      "id": "31d27bf0f6766ccdeb5e9c3694aa77226836ac0af1fc69f09582717f5baca42b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 95437,
+      "end": 98344,
+      "text": "hypothetical imperatives. A hypothetical imperative is a principle of rationality that says I should act in a certain way if I choose to satisfy some desire. If maxims in general are rules that describe how one does act, then imperatives in general prescribe how one should act. An imperative is hypothetical if it says how I should act only if I choose to pursue some goal in order to gratify a desire (5:20). This, for example, is a hypothetical imperative: if you want coffee, then go to the cafe. This hypothetical imperative applies to you only if you desire coffee and choose to gratify that desire.\nIn contrast to material principles, formal principles describe how one acts without making reference to any desires. This is easiest to understand through the corresponding kind of imperative, which Kant calls a categorical imperative. A categorical imperative commands unconditionally that I should act in some way. So while hypothetical imperatives apply to me only on the condition that I have and set the goal of satisfying the desires that they tell me how to satisfy, categorical imperatives apply to me no matter what my goals and desires may be. Kant regards moral laws as categorical imperatives, which apply to everyone unconditionally. For example, the moral requirement to help others in need does not apply to me only if I desire to help others in need, and the duty not to steal is not suspended if I have some desire that I could satisfy by stealing. Moral laws do not have such conditions but rather apply unconditionally. That is why they apply to everyone in the same way.\nThird, insofar as I act only on material principles or hypothetical imperatives, I do not act freely, but rather I act only to satisfy some desire(s) that I have, and what I desire is not ultimately within my control. To some limited extent we are capable of rationally shaping our desires, but insofar as we choose to act in order to satisfy desires we are choosing to let nature govern us rather than governing ourselves (5:118). We are always free in the sense that we always have the capacity to govern ourselves rationally instead of letting our desires set our ends for us. But we may (freely) fail to exercise that capacity. Moreover, since Kant holds that desires never cause us to act, but rather we always choose to act on a maxim even when that maxim specifies the satisfaction of a desire as the goal of our action, it also follows that we are always free in the sense that we freely choose our maxims. Nevertheless, our actions are not free in the sense of being autonomous if we choose to act only on material principles, because in that case we do not give the law to ourselves, but instead we choose to allow nature in us (our desires) to determine the law for our actions.\nFinally, the only way to act freely in the full sense of exercising autonomy is therefore to act on formal principles or",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5269741415977478,
+      "rank": 6
+    },
+    {
+      "id": "1a053b0a06b78a6e840c826291d5d3b3e7ea8726867b713bec434a80fa48fff7",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 98345,
+      "end": 101042,
+      "text": "categorical imperatives, which is also to act morally. Kant does not mean that acting autonomously requires that we take no account of our desires, which would be impossible (5:25, 61). Rather, he holds that we typically formulate maxims with a view to satisfying our desires, but that “as soon as we draw up maxims of the will for ourselves” we become immediately conscious of the moral law (5:29). This immediate consciousness of the moral law takes the following form:\nI have, for example, made it my maxim to increase my wealth by every\nsafe means. Now I have a deposit in my hands, the owner of which has\ndied and left no record of it. This is, naturally, a case for my\nmaxim. Now I want only to know whether that maxim could also hold as a\nuniversal practical law. I therefore apply the maxim to the present\ncase and ask whether it could indeed take the form of a law, and\nconsequently whether I could through my maxim at the same time give\nsuch a law as this: that everyone may deny a deposit which no one can\nprove has been made. I at once become aware that such a principle, as\na law, would annihilate itself since it would bring it about that\nthere would be no deposits at all. (5:27)\nIn other words, to assess the moral permissibility of my maxim, I ask whether everyone could act on it, or whether it could be willed as a universal law. The issue is not whether it would be good if everyone acted on my maxim, or whether I would like it, but only whether it would be possible for my maxim to be willed as a universal law. This gets at the form, not the matter or content, of the maxim. A maxim has morally permissible form, for Kant, only if it could be willed as a universal law. If my maxim fails this test, as this one does, then it is morally impermissible for me to act on it.\nIf my maxim passes the universal law test, then it is morally permissible for me to act on it, but I fully exercise my autonomy only if my fundamental reason for acting on this maxim is that it is morally permissible or required that I do so. Imagine that I am moved by a feeling of sympathy to formulate the maxim to help someone in need. In this case, my original reason for formulating this maxim is that a certain feeling moved me. Such feelings are not entirely within my control and may not be present when someone actually needs my help. But this maxim passes Kant’s test: it could be willed as a universal law that everyone help others in need from motives of sympathy. So it would not be wrong to act on this maxim when the feeling of sympathy so moves me. But helping others in need would not fully exercise my autonomy unless my fundamental reason for doing so is not that I have some feeling",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5234445333480835,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "83cad3e094845c45d5c51e53ad10378fb0be694a212895eda52b81c1713a2403",
+  "seconds": 0.01024690002668649
+}

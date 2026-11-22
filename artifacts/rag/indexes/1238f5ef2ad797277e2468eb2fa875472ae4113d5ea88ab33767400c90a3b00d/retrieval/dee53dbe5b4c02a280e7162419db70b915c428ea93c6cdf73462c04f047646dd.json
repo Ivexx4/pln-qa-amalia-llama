@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é o circuito que acolheu o primeiro campeonato mundial de Fórmula 1, em 1950?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6ff992a5d9cdb493f0ccf0a2cb9192a507709acc4a72d7c7b7e72b17be72c404",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 3093,
+      "end": 3894,
+      "text": "but due to the suspension of racing during the conflict, a new International Formula for cars did not become formalised until after the war. Formula One was a formula agreed upon in 1946 to officially become effective in 1947. The first Grand Prix in accordance with the new regulations was the 1946 Turin Grand Prix, anticipating the formula's official start. The new World Championship was instituted to commence in 1950.[1][2][3]\nThe first world championship race, the 1950 British Grand Prix, took place at Silverstone Circuit in the United Kingdom on 13 May 1950.[4] Giuseppe Farina, competing for Alfa Romeo, won the first Drivers' World Championship, narrowly defeating his teammate Juan Manuel Fangio. Fangio won the championship in 1951, 1954, 1955, 1956, and 1957.[5] This set the record for",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.7173846364021301,
+      "rank": 1
+    },
+    {
+      "id": "79418d92ba352f891a712653603d40c669f8ea537561b9ea3e0a262350bde982",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 41746,
+      "end": 42544,
+      "text": "World Championship races in one season.[202]\nSix of the original seven races took place in Europe;[200] the only non-European race that counted towards the World Championship in 1950 was the Indianapolis 500, which was held to different regulations.[203] Some of these races pre-dated the formation of the World Championship, such as the French Grand Prix.[204] Over time, the F1 championship gradually expanded to other non-European countries. Argentina hosted the first South American Grand Prix in 1953, and Morocco hosted the first African Grand Prix in 1958. Asia and Oceania followed (Japan in 1976 and Australia in 1985), and the first race in the Middle East was held in 2004.[205] The 19 races of the 2014 season were spread over every populated continent except for Africa, with 10 Grands",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6180099844932556,
+      "rank": 2
+    },
+    {
+      "id": "f6910f9a3df23cf6264573b808358a2d7285f9572d131f8707b5ee1fbf814cb1",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 0,
+      "end": 711,
+      "text": "Formula One\n| Formula One |  |\n|---|---|\n| Category | Open-wheel single-seater Formula auto racing |\n|---|---|\n| Country | International |\n| Inaugural season | 1950 |\n| Drivers | 22 |\n| Constructors | 11 |\n| Engine manufacturers |  |\n| Tyre suppliers | Pirelli |\n| Drivers' champion | Kimi Antonelli (2026) (Mercedes) |\n| Constructors' champion | Mercedes (2026) |\n| Most titles |  |\n| Official website | formula1.com |\n| Current season |  |\n| This article is part of a series on |\n| Formula One |\n|---|\nFormula One (F1) is the highest class of worldwide racing for open-wheel, single-seater formula racing cars run by the Formula One Group and sanctioned by the Fédération Internationale de l'Automobile (FIA).",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6138487458229065,
+      "rank": 3
+    },
+    {
+      "id": "f5d915aa36459931f5f14eff3e9f726a7c550c2d474a4c7301e2b6c8d36a1932",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 96084,
+      "end": 96824,
+      "text": "Grand Prix - 1950\". statsf1.com. Retrieved 23 August 2025.\n- ↑ \"F1 2024 calendar revealed: Saturday night Grands Prix in Bahrain and Saudi Arabia to kick off record 24-race season\". Sky Sports. Archived from the original on 8 July 2023. Retrieved 5 July 2023.\n- ↑ Coleman, Madeline (13 May 2025). \"F1 at 75: The historic tracks that held the sport's first world championship season\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"French Grand Prix: Adding to the history of F1's oldest race\". pirelli.com (in Italian). Retrieved 23 August 2025.\n- ↑ \"Since 2004: How Bahrain's International Circuit put Middle East on global F1 map with its first race\". The Times of India. 26 July 2025. Retrieved 23 August 2025.\n- ↑ \"Which country has",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5832901000976562,
+      "rank": 4
+    },
+    {
+      "id": "96f80ce828d7206094630aa9516e94b28a5652ffd35d12e3a69bd5956342790b",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 712,
+      "end": 1468,
+      "text": "The FIA Formula One World Championship has been one of the world's premier forms of motorsport since its inaugural running in 1950 and is often considered to be the pinnacle of motorsport. The word formula in the name refers to the set of rules all participant cars must follow. A Formula One season consists of a series of races, known as Grands Prix. Grands Prix take place in multiple countries and continents on either purpose-built circuits or closed roads, as street circuits.\nA points scoring system is used at Grands Prix to determine two annual World Championships: one for the drivers, and one for the constructors—now synonymous with teams. Each driver must hold a valid Super Licence, the highest class of racing licence the FIA issues, and the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5811890959739685,
+      "rank": 5
+    },
+    {
+      "id": "92d4d880ffcd2da2984eea3b7466cf688cc49129c36f8beb98a09a3c1dbc28bd",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 40948,
+      "end": 41745,
+      "text": "to Formula One. Max Verstappen made his F1 debut following a single season in European F3.[197] More rarely, a driver may be picked from an even lower level, as was the case with 2007 World Champion Kimi Räikkönen, who went straight from Formula Renault to F1.[198]\nAmerican open-wheel car racing has also contributed to the Formula One grid. CART champions Mario Andretti and Jacques Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural 1950 World Championship season comprised only seven races,[200] alongside several non-championship Formula One events.[201] These, however, came to an end in 1983.[11] The 2024 season contained 24 races, the highest number of",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5764536261558533,
+      "rank": 6
+    },
+    {
+      "id": "ca8ef48331b29d300ab1c68a923302d18a13187cd9d0ffdab4096427e6843851",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 52954,
+      "end": 53739,
+      "text": "dollars, while the cost of converting a public road into a temporary circuit is much less.[291] The Shanghai International Circuit cost over $300 million,[292] and the Istanbul Park circuit cost $150 million to build.[293]\nIn the second quarter of 2020, Formula One reported revenues of $24 million, down from the previous year's $620 million, with an operating loss of $122 million, down from a profit of $26 million the previous year. This was a result of the delay of the racing championship start due to the COVID-19 pandemic.[294]\nCost cap\nWhen Formula 1 began in 1950, the sport's governing body did not have any regulations limiting spending by a team. Over time, this led to teams with large budgets performing significantly better than their competitors.[295] For instance, in",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5618789792060852,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "f9d1e76d194f0a72de1ff1edc2858fa5d8176ed8d78bcce8e33b8c77bcc82ab6",
+  "seconds": 0.10123569995630533
+}

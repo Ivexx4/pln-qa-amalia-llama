@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "4a0301db82daabbcc67f689e56dd7aee4e4851782521f52eb12a43efa5cd96cc",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 0,
+      "end": 805,
+      "text": "Queima das Fitas\nThe Queima das Fitas (Portuguese for Ribbon Burning) is a traditional festivity of the students of some Portuguese universities, organized originally by the students of the University of Coimbra.\nHistory\n[edit]\nAlthough student traditions and student lore in Portugal are much older and include features like the Praxe and the Latada, the first Queima das Fitas, or the ceremonial burning of the ribbons, was organized by the students of the University of Coimbra in the 1850s.[1] The university is the oldest university of the country, and for many centuries it was the only one in Portugal.\nCoimbra\n[edit]\nCoimbra's Queima das Fitas, the oldest and most famous, is organized by a students' commission formed by members of the students' union Associação Académica de Coimbra. Celebrating",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.6600115299224854,
+      "rank": 1
+    },
+    {
+      "id": "525e80fffc05fcb8cde36255c00dff2e79c427bf9c1c481b23ff4b27f2f419d5",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 3220,
+      "end": 4052,
+      "text": "generations of militants of the radical right at the University of Coimbra and other universities, guided by a revolutionary nationalism partly influenced by the political sub-culture of European neofascism. The core of these radical students' struggle lay in an uncompromising defence of the Portuguese Empire in the days of the authoritarian regime.[4]\nThe restarting of the celebrations took place in 1980, in the middle of an intense political controversy between left-wing students who opposed the celebration, and conservative students, who wanted to resume the practice. Such struggle took some time to heal, but the \"Queima das Fitas\" is now only contested by a small fringe of the more radical left-wing student movements.\nNowadays, the beer industry has become an important sponsor of Coimbra's Queima das Fitas, which has",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.6036190986633301,
+      "rank": 2
+    },
+    {
+      "id": "db6db84d675bd82c88f0a2ee7e8146dd1545f37197cd76b2f02a7b127ff2ec52",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 10508,
+      "end": 11208,
+      "text": "assinala dez anos da morte do filho: \"Mais um ano sem respostas\"\". www.jn.pt. Retrieved 2023-05-26.\nExternal links\n[edit]\n- (in Portuguese) About Queima das Fitas, from Associação Académica de Coimbra's webpage.\n- Universidade de Coimbra\n- (in Portuguese) Associação Académica de Coimbra\n- (in Portuguese) Coimbra's Municipality\n- (in Portuguese) Rádio Universidade de Coimbra (radio channel)\n- (in Portuguese) Queima das Fitas history\n- (in Portuguese) FAP - Federação Académica do Porto\n- (in Portuguese) Queima das Fitas do Porto - FAP\n- (in Portuguese) Informação sobre todas as semanas académicas de Portugal\n- (in English) Pictures and opinions about Queima das Fitas (Coimbra) - travelblog.org",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5670205950737,
+      "rank": 3
+    },
+    {
+      "id": "21669ccfbfa956adfed8eeff5e7306a8fd4e8104964477a5153d3d47352fb22a",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 8813,
+      "end": 9637,
+      "text": "to trial and the FAP, the student federation of Porto which organizes the Queima das Fitas in the city, was acquitted of paying indemnification to the parents of the victim because no wrongdoing or fault was found on the part of FAP as temporary employer and organizer of the event.[11]\nSee also\n[edit]\nReferences\n[edit]\n- ↑ \"Queima das Fitas – AAC\". Retrieved 2023-05-29.\n- ↑ Moniz, Gonçalo Canto (2008). \"The Portuguese \"May 68\": Politics, Education and Architecture\". European Journal of American Studies. 3 (2). doi:10.4000/ejas.7253. hdl:10316/101290. Retrieved 2016-11-17.\n- ↑ Portal Região Centro (Portuguese) Archived April 5, 2005, at the Wayback Machine\n- ↑ A direita radical na Universidade de Coimbra (1945-1974) Archived March 3, 2009, at the Wayback Machine, MARCHI, Riccardo. A direita radical na Universidade",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5275743007659912,
+      "rank": 4
+    },
+    {
+      "id": "88a5af24fc7c0b0c5db42576f5bc718b99b4c4296edaf65005f985b29203924f",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 9638,
+      "end": 10507,
+      "text": "de Coimbra (1945-1974). Anál. Social, jul. 2008, no.188, p.551-576. ISSN 0003-2573.\n- ↑ \"Alameda da Universidade cheia em benção das fitas em Lisboa\". SIC Notícias (in Portuguese). 2023-05-20. Retrieved 2023-05-26.\n- ↑ \"Semana Académica de Lisboa - Lisboa | Guia para visitar em 2023 - oGuia\". www.guiadacidade.pt (in Portuguese). Retrieved 2023-05-26.\n- ↑ \"Cortejo académico em Lisboa\" (in European Portuguese). Retrieved 2023-05-26.\n- ↑ \"Primeira edição da Queima das Fitas de Lisboa começa quarta-feira em Carcavelos\". www.dn.pt (in European Portuguese). 2019-05-14. Retrieved 2023-05-26.\n- ↑ \"Assassinos de Marlon usavam coletes à prova de bala\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Morte de Marlon em festa académica no Porto sem culpados\". Archived from the original on 2022-01-02. Retrieved 2022-01-02.\n- ↑ \"Mãe de Marlon Correia",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.5241600275039673,
+      "rank": 5
+    },
+    {
+      "id": "7df959825cf503bb6761b54d2b8861833463a13790b5ad9e7ae8c9e9a3125b7f",
+      "document": "c0caaf4f1abb51d742a3c4ef50d425b0d14f0365dc4f2275d7fa6c06c3a2b4b9",
+      "section": 0,
+      "start": 0,
+      "end": 801,
+      "text": "With a diverse programme of activities, stunning landscapes and the iconic University of Coimbra as a backdrop, this vibrant city is a welcoming destination for all ages and interests, whatever the season.\nIn March and April, Coimbra blooms with the arrival of spring. The historic gardens, such as the Jardim Botânico, or Jardins da Quinta das Lágrimas, become perfect settings for peaceful walks, while the Mondego River invites you to enjoy outdoor activities. It is also during this season that the city experiences one of its most emblematic moments: the Queima das Fitas, in May. This student event, full of tradition and energy, celebrates Coimbra's connection to its University, filling the streets with joy, concerts and parades that reflect the city's young and dynamic soul.\nThe long summer",
+      "title": "Coimbra at any time of the year",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-visitcoimbra-seasons",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "title": "Coimbra at any time of the year",
+          "language": "en",
+          "author": "Visit Coimbra",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://visitecoimbra.pt/en/practical-guide/coimbra-at-any-time-of-the-year/",
+          "retrieved_at": "2026-11-21T11:54:41.944004+00:00",
+          "raw_sha256": "63214f18b85409cef1eadd0eb637958e35d1a30ea921de9aebd04d4d8e4c32ce"
+        }
+      ],
+      "score": 0.5125681161880493,
+      "rank": 6
+    },
+    {
+      "id": "80311d15f20db121648fbffa0c88c360cf03ce382cd240d4b40c5becb564a415",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 1633,
+      "end": 2408,
+      "text": "stairs of the Old Cathedral of Coimbra for a crowd of thousands of students, tourists and other spectators.\nThe Ribbon Burning festivities are the big yearly celebration for the students and townspeople as well. The festivities run for a full week in May, beginning with the traditional nighttime fado serenade in the square of the Old Cathedral of Coimbra. The square is packed with students in their black capes and according to the ritual, studies are forgotten for a week of joy and all-night revelry. The high point of the festivities is the Cortejo, a parade beginning in Alta (upper Coimbra, the university historic centre and home to the Rector's Office and the famous University tower) with the graduating students burning their grelo. The parade progresses down the",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.48558616638183594,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "b885166d03837e83da6418ffadcf34a51a35dbd5b1c9fac09f4f27e494ecb1ef",
+  "seconds": 0.10243890003766865
+}

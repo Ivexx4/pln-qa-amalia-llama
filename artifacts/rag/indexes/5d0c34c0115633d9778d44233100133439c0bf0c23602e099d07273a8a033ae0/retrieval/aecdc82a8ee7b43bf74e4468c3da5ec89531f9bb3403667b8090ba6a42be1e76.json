@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual substancia dá cor à pele?",
+    "index": "5d0c34c0115633d9778d44233100133439c0bf0c23602e099d07273a8a033ae0",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "180bb23f892a6f312bffedc05d6e16cd4981a8a3888a9107122a91de12681947",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 0,
+      "end": 2717,
+      "text": "Human body\n| Part of a series of lists about |\n| Human anatomy |\n|---|\nThe human body is composed of many different types of cells that together create tissues and subsequently organs and then organ systems.\nThe external human body consists of a head, hair, neck, torso (which includes the thorax and abdomen), genitals, arms, hands, legs, and feet. The internal human body includes organs, teeth, bones, muscles, tendons, ligaments, blood vessels and blood, lymphatic vessels and lymph.\nThe study of the human body includes anatomy, physiology, histology, and embryology. The body varies anatomically in known ways. Physiology focuses on the systems and organs of the human body and their functions. Many systems and mechanisms interact in order to maintain homeostasis, with safe levels of substances such as sugar, iron, and oxygen in the blood.\nThe human body is studied by health professionals, physiologists, anatomists, and artists to assist them in their work.\nComposition\n[edit]\n| Elements of the human body by mass. Trace elements are less than 1% combined (and each less than 0.1%). |  |  |  |  |\n|---|---|---|---|---|\n|  | Element | Symbol | Percent of mass | Percent of atoms |\n|  | Oxygen | O | 65.0 | 24.0 |\n|  | Carbon | C | 18.5 | 12.0 |\n|  | Hydrogen | H | 9.5 | 62.0 |\n|  | Nitrogen | N | 3.2 | 1.1 |\n|  | Calcium | Ca | 1.5 | 0.22 |\n|  | Phosphorus | P | 1.0 | 0.22 |\n|  | Potassium | K | 0.4 | 0.03 |\n|  | Sulfur | S | 0.3 | 0.038 |\n|  | Sodium | Na | 0.2 | 0.037 |\n|  | Chlorine | Cl | 0.2 | 0.024 |\n|  | Magnesium | Mg | 0.1 | 0.015 |\n|  | Trace elements |  | < 0.1 | < 0.3 |\nThe human body is composed of elements including hydrogen, oxygen, carbon, nitrogen, calcium and phosphorus. These elements reside in trillions of cells and non-cellular components of the body.\nThe adult male body is about 60% total body water content of some 42 litres (9.2 imp gal; 11 US gal). This is made up of about 19 litres (4.2 imp gal; 5.0 US gal) of extracellular fluid including about 3.2 litres (0.70 imp gal; 0.85 US gal) of blood plasma and about 8.4 litres (1.8 imp gal; 2.2 US gal) of interstitial fluid, and about 23 litres (5.1 imp gal; 6.1 US gal) of fluid inside cells.[1] The content, acidity and composition of the water inside and outside cells is carefully maintained. The main electrolytes in body water outside cells are sodium and chloride, whereas within cells it is potassium and other phosphates.[2]\nCells\n[edit]\nThe body contains trillions of cells, the fundamental unit of life. At maturity, there are roughly 30 trillion cells, and 38 trillion bacteria in the body,[3][4] an estimate arrived at by totaling the cell numbers of all the organs of the body and cell types. The skin of the",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.5054541230201721,
+      "rank": 1
+    },
+    {
+      "id": "66dd16ba63ed7257cbc62d38151d0ac08dd6fd676ca6de7bf5688675eb93875a",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 2342,
+      "end": 5478,
+      "text": "are sodium and chloride, whereas within cells it is potassium and other phosphates.[2]\nCells\n[edit]\nThe body contains trillions of cells, the fundamental unit of life. At maturity, there are roughly 30 trillion cells, and 38 trillion bacteria in the body,[3][4] an estimate arrived at by totaling the cell numbers of all the organs of the body and cell types. The skin of the body is also host to billions of commensal organisms as well as immune cells.[5] Not all parts of the body are made from cells. Cells sit in an extracellular matrix that consists of proteins such as collagen, surrounded by extracellular fluids.\nEach of the cells of the human body experiences, on average, tens of thousands of DNA damages per day.[6] These damages can block genome replication or genome transcription, and if they are not repaired or are repaired incorrectly, they may lead to mutations, or other genome alterations that threaten cell viability.[6]\nGenome\n[edit]\nCells in the body function because of DNA. DNA sits within the nucleus of a cell. Here, parts of DNA are copied and sent to the body of the cell via RNA.[7] The RNA is then used to create proteins, which form the basis for cells, their activity, and their products. Proteins dictate cell function and gene expression, a cell is able to self-regulate by the amount of proteins produced.[8] However, not all cells have DNA; some cells such as mature red blood cells lose their nucleus as they mature.\nTissues\n[edit]\nThe body consists of many different types of tissue, defined as cells that act with a specialised function.[9] The study of tissues is called histology and is often done with a microscope. The body consists of four main types of tissues. These are lining cells (epithelia), connective tissue, nerve tissue and muscle tissue.[10]\nCells\n[edit]\nCells that line surfaces exposed to the outside world or gastrointestinal tract (epithelia) or internal cavities (endothelium) come in numerous shapes and forms – from single layers of flat cells, to cells with small beating hair-like cilia in the lungs, to column-like cells that line the stomach. Endothelial cells are cells that line internal cavities including blood vessels and glands. Lining cells regulate what can and cannot pass through them, protect internal structures, and function as sensory surfaces.[10]\nOrgans\n[edit]\nOrgans, structured collections of cells with a specific function,[11] mostly sit within the body, with the exception of skin. Examples include the heart, lungs and liver. Many organs reside within cavities within the body. These cavities include the abdomen (which contains the stomach, for example) and pleura, which contains the lungs.\nHeart\n[edit]\nThe heart is an organ located in the thoracic cavity between the lungs and slightly to the left. It is surrounded by the pericardium, which holds it in place in the mediastinum and serves to protect it from blunt trauma, infection and help lubricate the movement of the heart via pericardial fluid.[12] The heart works by pumping blood around the body allowing oxygen, nutrients, waste, hormones and white blood cells to be transported.\nThe",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.47709304094314575,
+      "rank": 2
+    },
+    {
+      "id": "d07f7ff9371d25035179dbe5789e0f4c0b888dcb6dff87e6b2968766c6f3223f",
+      "document": "b0c6d70413da3c80b9c27db1a6cd6421572ba2ef8f296d1f0e6677101a215b4f",
+      "section": 0,
+      "start": 10689,
+      "end": 14079,
+      "text": "as signals from one body system to another regarding an enormous array of conditions, resulting in variety of changes of function.[30]\nImmune system\n[edit]\nThe immune system consists of the white blood cells, the thymus, lymph nodes and lymph channels, which are also part of the lymphatic system. The immune system provides a mechanism for the body to distinguish its own cells and tissues from outside cells and substances and to neutralize or destroy the latter by using specialized proteins such as antibodies, cytokines, and toll-like receptors, among many others.[31]\nIntegumentary system\n[edit]\nThe integumentary system consists of the covering of the body (the skin), including hair and nails as well as other functionally important structures such as the sweat glands and sebaceous glands. The skin provides containment, structure, and protection for other organs, and serves as a major sensory interface with the outside world.[32][33]\nLymphatic system\n[edit]\nThe lymphatic system extracts, transports and metabolizes lymph, the fluid found in between cells. The lymphatic system is similar to the circulatory system in terms of both its structure and its most basic function, to carry a body fluid.[34]\nMusculoskeletal system\n[edit]\nThe musculoskeletal system consists of the human skeleton (which includes bones, ligaments, tendons, joints and cartilage) and attached muscles. It gives the body basic structure and the ability for movement. In addition to their structural role, the larger bones in the body contain bone marrow, the site of production of blood cells. Also, all bones are major storage sites for calcium and phosphate. This system can be split up into the muscular system and the skeletal system.[35]\nNervous system\n[edit]\nThe nervous system consists of the body's neurons and glial cells, which together form the nerves, ganglia and gray matter, which in turn form the brain and related structures. The brain is the organ of thought, emotion, memory, and sensory processing; it serves many aspects of communication and controls various systems and functions. The special senses consist of vision, hearing, taste, and smell. The eyes, ears, tongue, and nose gather information about the body's environment.[36]\nFrom a structural perspective, the nervous system is typically subdivided into two component parts: the central nervous system (CNS), composed of the brain and the spinal cord; and the peripheral nervous system (PNS), composed of the nerves and ganglia outside the brain and spinal cord. The CNS is mostly responsible for organizing motion, processing sensory information, thought, memory, cognition and other such functions.[37] It remains a matter of some debate whether the CNS directly gives rise to consciousness.[citation needed] The peripheral nervous system (PNS) is mostly responsible for gathering information with sensory neurons and directing body movements with motor neurons.[37]\nFrom a functional perspective, the nervous system is again typically divided into two component parts: the somatic nervous system (SNS) and the autonomic nervous system (ANS). The SNS is involved in voluntary functions like speaking and sensory processes. The ANS is involved in involuntary processes, such as digestion and regulating blood pressure.[38]\nThe nervous system is subject to many different diseases. In epilepsy, abnormal electrical activity in",
+      "title": "Human body",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "anatomia-wiki",
+          "themes": [
+            "Corpo Humano e Anatomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Human_body",
+          "title": "Human body",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Human_body",
+          "retrieved_at": "2026-11-21T11:48:17.402193+00:00",
+          "raw_sha256": "235ef0833425f9c0bfda29b507e427e3e41c2927ec617dcb71b92152d14adf1f"
+        }
+      ],
+      "score": 0.42715680599212646,
+      "rank": 3
+    },
+    {
+      "id": "d0fec251e3f6006e6e41d7273b33f0b31171f92e317f773b6fa2ff143448c3cf",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 2932,
+      "end": 6192,
+      "text": "old, establishing them as the oldest known paintings in the world.[19][20]\nIn Paleolithic times, the representation of humans in cave paintings was rare. Mostly, animals were painted, not only animals that were used as food but also animals that represented strength like the rhinoceros or large Felidae, as in the Chauvet Cave. Signs like dots were sometimes drawn. Rare human representations include handprints and stencils, and figures depicting human–animal hybrids. The Chauvet Cave in the Ardèche Departments of France contains the most important preserved cave paintings of the Paleolithic era, painted around 31,000 BC.[21] The Altamira cave paintings in Spain were done 14,000 to 12,000 BC and depict bison, as well as other animals.[22] The hall of bulls in Lascaux, Dordogne, France, is one of the best known cave paintings and dates to about 15,000 to 10,000 BC.[23]\nIf there is meaning to the paintings, it remains unknown. The caves were not in an inhabited area, so they may have been used for seasonal rituals. The animals are accompanied by signs which suggest a possible magic use. Arrow-like symbols in Lascaux are sometimes interpreted as being used as calendars or almanacs, but the evidence remains inconclusive.[24] An important work of the Mesolithic era were the marching warriors, a rock painting at Cingle de la Mola, Castellón, Spain dated to about 7000 to 4000 BC. The technique used was probably spitting or blowing the pigments onto the rock. The paintings are quite naturalistic, though stylized. The figures are not three-dimensional, even though they overlap.[citation needed]\nThe earliest known Indian paintings were the rock paintings of prehistoric times, the petroglyphs as found in places like the Rock Shelters of Bhimbetka, and some of them are older than 5500 BC. Such works continued and after several millennia, in the 7th century, carved pillars of Ajanta, Maharashtra state present a fine example of Indian paintings. The colors, mostly various shades of red and orange, were derived from hematite and other mineral pigments.[25]\n- Lascaux, Horse\n- Lascaux, Bulls and Horses\n- Spanish cave painting of Bulls\n- Petroglyphs, from Sweden, Nordic Bronze Age (painted)\n- Cueva de las Manos (Spanish for Cave of the Hands) in the Santa Cruz province in Argentina, c. 7300 BC\n- Gwion Gwion rock paintings found in the north-west Kimberley region of Western Australia c. 15,000 BC[26]\nEastern\n[edit]\nThe history of Eastern painting includes a vast range of influences from various cultures and religions. Developments in Eastern painting historically parallel those in Western painting, in general a few centuries earlier.[2] African art, Jewish art, Islamic art, Indonesian art, Indian art,[27] Chinese art, Korean Art, and Japanese art[4] each had significant influence on Western art, and, vice versa.[5]\nChinese painting is one of the oldest continuous artistic traditions in the world. The earliest paintings were not representational but ornamental; they consisted of patterns or designs rather than pictures. Early pottery was painted with spirals, zigzags, dots, or animals. It was only during the Warring States period (403–221 B.C.) that artists began to represent the world around them. Japanese painting is one",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.42422664165496826,
+      "rank": 4
+    },
+    {
+      "id": "9724e6d578ec6bac1d6a7adda1ee6b80c5800fa8c7978a41c4d246ce10e77204",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 0,
+      "end": 3348,
+      "text": "History of painting\n| History of art |\n|---|\n| Art history |\nThe history of painting reaches back in time to artifacts and artwork created by pre-historic artists, and spans all cultures. It represents a continuous, though periodically disrupted, tradition from Antiquity. Across cultures, continents, and millennia, the history of painting consists of an ongoing river of creativity that continues into the 21st century.[1] Until the early 20th century it relied primarily on representational, religious and classical motifs, after which time more purely abstract and conceptual approaches gained favor.\nDevelopments in Eastern painting historically parallel those in Western painting, in general, a few centuries earlier.[2] African art, Jewish art, Islamic art, Indonesian art, Indian art,[3] Chinese art, and Japanese art[4] each had significant influence on Western art, and vice versa.[5]\nInitially serving utilitarian purpose, followed by imperial, private, civic, and religious patronage, Eastern and Western painting later found audiences in the aristocracy and the middle class. From the Modern era, the Middle Ages through the Renaissance painters worked for the church and a wealthy aristocracy.[6] Beginning with the Baroque era artists received private commissions from a more educated and prosperous middle class.[7] Finally in the West the idea of \"art for art's sake\"[8] began to find expression in the work of the Romantic painters like Francisco de Goya, John Constable, and J. M. W. Turner.[9] The 19th century saw the rise of the commercial art gallery, which provided patronage in the 20th century.[10]\nPre-history\n[edit]\nThe oldest known paintings are more than 40,000-60,000 years old (art of the Upper Paleolithic) and found in the caves in the district of Maros (Sulawesi, Indonesia). They are constructed from hand stencils and simple geometric shapes.[11]{{efn|Some hand prints have been found in Tibet and dated to about 200,000 years-old.[12]\nIn November 2018, scientists reported the discovery of the then-oldest known figurative art painting, over 40,000 (perhaps as old as 52,000) years old, of an unknown animal, in the cave of Lubang Jeriji Saléh in the Indonesian island of Borneo.[13][14] In December 2019, cave paintings portraying pig hunting within the Maros-Pangkep karst region in Sulawesi were discovered to be even older, with an estimated age of at least 43,900 years. This finding was recognized as \"the oldest known depiction of storytelling and the earliest instance of figurative art in human history.\"[15][16] In 2021, cave art of a pig found in Sulawesi, Indonesia, and dated to over 45,500 years ago, has been reported.[17][18] On July 3, 2024, the journal Nature published research findings indicating that the cave paintings which depict anthropomorphic figures interacting with a pig and measure 36 by 15 inches (91 by 38 cm) in Leang Karampuang are approximately 51,200 years old, establishing them as the oldest known paintings in the world.[19][20]\nIn Paleolithic times, the representation of humans in cave paintings was rare. Mostly, animals were painted, not only animals that were used as food but also animals that represented strength like the rhinoceros or large Felidae, as in the Chauvet Cave. Signs like dots were sometimes drawn. Rare human representations include handprints and",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4144110679626465,
+      "rank": 5
+    },
+    {
+      "id": "89cc5486e86dcbe503788d2ba271f2765e138ee211e8fb804479bf5398afdcae",
+      "document": "7cea313769b5505165ff54a1c3dd754bfa325427013a9e1d315c9c10107d813b",
+      "section": 0,
+      "start": 42824,
+      "end": 45932,
+      "text": "percent higher for countries that have hosted the Olympics.[150]\nSymbols\nThe Olympic Movement uses symbols to represent the ideals embodied in the Olympic Charter. The main emblem of the Games is the Olympic rings—five intertwined rings symbolising the unity of the five inhabited continents (Africa, the Americas (considered as one continent), Asia, Europe, and Oceania). The coloured version of the rings—blue, yellow, black, green, and red—over a white field forms the Olympic flag. These colours were chosen because every nation had at least one of them on its national flag. The flag was adopted in 1914 but flown for the first time only at the 1920 Summer Olympics in Antwerp, Belgium. It has since been hoisted during each celebration of the Games.[151][152] The IOC maintains exclusive ownership and control[153] of the use of Olympic symbols through the Nairobi Treaty on the Protection of the Olympic Symbol.\nThe Olympic motto, Citius, Altius, Fortius, a Latin expression meaning \"Faster, Higher, Stronger\" was proposed by Pierre de Coubertin in 1894 and has been official since 1924. The motto was coined by Coubertin's friend, the Dominican priest Henri Didon OP, for a Paris youth gathering of 1891.[154]\nCoubertin's Olympic ideals are expressed in the Olympic creed:\nThe most important thing in the Olympic Games is not to win but to take part, just as the most important thing in life is not the triumph but the struggle. The essential thing is not to have conquered but to have fought well.[151]\nMonths before each Games, the Olympic flame is lit at the Temple of Hera in Olympia in a ceremony that reflects ancient Greek rituals. A female performer, acting as a priestess joined by ten female performers as Vestal Virgins, ignites a torch by placing it inside a parabolic mirror which focuses the sun's rays; she then lights the torch of the first relay bearer (who also is a Greek athlete), thus initiating the Olympic torch relay that will carry the flame to the host city's Olympic stadium, where it plays an important role in the opening ceremony.[155] Though the flame has been an Olympic symbol since 1928, the torch relay was only introduced at the 1936 Summer Games to promote the Third Reich.[151][156]\nThe Olympic mascot, an animal, a human or an anthropomorphic figure representing the cultural heritage of the host country, was introduced in 1968. It has played an important part of the identity and promotion of the Games since the 1980 Summer Olympics, when the Soviet bear cub Misha reached international stardom. The mascot of the Summer Olympics in London was named Wenlock after the town of Much Wenlock in Shropshire. Much Wenlock still hosts the Wenlock Olympian Games, which were an inspiration to Pierre de Coubertin for the Olympic Games.[157] The mascot for the Paris 2024 Olympic Games is an anthropomorphic Phrygian cap based on the one Marianne wore at the time of the French Revolution.[158]\nCeremonies\nOpening ceremony\nAs mandated by the Olympic Charter, various elements frame the opening ceremony of the Olympic Games. This ceremony takes place on a Friday and",
+      "title": "Olympic Games",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "olimpicos-wiki",
+          "themes": [
+            "Jogos Olímpicos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "title": "Olympic Games",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "retrieved_at": "2026-11-21T11:49:57.065665+00:00",
+          "raw_sha256": "b11ef309fe4d46674447d2002848789119637e5c0081e81af7ee0ffea23eff94"
+        }
+      ],
+      "score": 0.41177093982696533,
+      "rank": 6
+    },
+    {
+      "id": "594196d6111b042de50f8df8a541e2d785f577b23392da6cb502bc5a308873c1",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 2495,
+      "end": 5560,
+      "text": "own hair and fingernails.\nDr Natalie Cooper, one of our scientists who studied Hope’s hidden history, says that baleen incorporates certain molecules as the whale grows, preserving a biological record of its life.\n“The nice thing about keratin is that once it’s laid down, it doesn’t change,” says Natalie.\n“Bones and blood will turn over in the body and be replaced, but once keratin has been made it stays like that until it falls off. The same thing applies to baleen.”\nThe team looked at the ratio of carbon isotopes inside the baleen to find out more about Hope’s life. These isotopes are different forms of the same element. They differ in mass depending on their structure and are referred to as light and heavy isotopes.\n“We can look at the ratio between light and heavy carbon isotopes recorded in the baleen over time, and then we can compare that ratio to what’s going on in the oceans and see where they match up,” Natalie adds.\nTo do this, the researchers took more than 100 samples from Hope’s baleen, working out at around one sample for every four weeks of her final years. These samples were then burnt, and their chemical make-up recorded.\nThe team then modelled how the isotope ratio varies across the ocean, incorporating the swirling ocean currents, temperature and seasons. Professor Clive Trueman, a University of Southampton researcher who led research into Hope’s movements, says that this allowed them to investigate a range of possibilities.\n“We built some computer-generated whales and put them into our isotope model – something that no one has done before,” Clive explains. “We made them migrate along different routes, and, as they swam and ate, they acquired the isotopes found in particular places at a particular time.”\nAfter running hundreds of simulations, the team could then see what computer-generated baleen had a pattern of isotopes that best matched Hope’s. This allowed them to piece together the final years of her life.\nBlue whale migration\nThe results of the team’s study, published in the journal PeerJ, divide the last seven years of Hope’s life into three separate phases. Hope begins this period living in the subtropical waters of the Atlantic, though it’s not certain exactly where. A few different areas fit the bill, including the seas off the Azores, Cape Verde and Mauritania.\nThe warmth of these waters means that they’re highly productive, providing everything a growing whale needs. After at least a year spent here, Hope then began migrating.\nModern blue whales in the northern Atlantic tend to spend their summers feeding around Iceland, Norway and the Arctic Circle. Ocean upwellings drive plankton blooms across the region during the summer, providing food for the krill that whales feed on.\nAs winter sets in and ice begins to form, the whales return south. They travel past the western coasts of Ireland and Iberia until they reach the warmer subtropical waters again. The pattern of carbon isotopes in Hope shows that she was following the same routes.\nIn the final year of her life, however, Hope’s",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.41122961044311523,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "6478f32bc496021cade5dd1a5cb69b4d4e4e46799cdf91784cda048b78db2687",
+  "seconds": 0.5365992999868467
+}

@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "question": "Em que museu se encontra a \"Mona Lisa\" de Leonardo da Vinci?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d0e87eba8f76f6c72f997c202ce5fba1559d8132b4d892e23132b1842e6e48b7",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89639,
+      "end": 91108,
+      "text": "The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where it was exhibited for nearly thirty years. Finally in accord with Pablo Picasso's wish to give the painting to the people of Spain as a gift, it was sent to Spain in 1981.\nDuring the Great Depression of the 1930s, through the years of World War II American art was characterized by Social Realism and American Scene Painting in the work of Grant Wood, Edward Hopper, Ben Shahn, Thomas Hart Benton, and several others. Nighthawks (1942) is a painting by Edward Hopper that portrays people sitting in a downtown diner late at night. It is not only Hopper's most famous painting, but one of the most recognizable in American art. It is currently in the collection of the Art Institute of Chicago. The scene was inspired by a diner (since demolished) in Greenwich Village, Hopper's home neighborhood in Manhattan. Hopper began painting it immediately after the attack on Pearl Harbor. After this event there was a large feeling of gloominess over the country, a feeling that is portrayed in the painting. The urban street is empty outside the diner, and inside none of the three patrons is apparently looking or talking to",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4490971565246582,
+      "rank": 1
+    },
+    {
+      "id": "6a73e1c865e82258f6b706244f63a1a7d8de08df5b66c9b537526c4bf00ab123",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 162911,
+      "end": 164600,
+      "text": "April 2008. Retrieved on 31 January 2013.\n- ↑ Johnson, Picasso's Demoiselles d'Avignon and the Theater of the Absurd. 102–113\n- ↑ Richardson, J. Picasso's Apocalyptic Whorehouse. 40–47\n- ↑ Release: Tête – Amedeo Modigliani Archived 4 March 2016 at the Wayback Machine. Press Release, Christie's Paris. 26 May 2010. Accessed 20 October 2011.\n- ↑ Matisse may have purchased this piece from Emile Heymenn's shop of non-western artworks in Paris, see PabloPicasso.org.\n- ↑ Miller, Arthur I. (2001). \"Einstein, Picasso: Space, Time, and the Beauty That Causes Havoc\". The New York Times. Retrieved 10 June 2010. Les Demoiselles contains vestiges of Cézanne, El Greco, Gauguin and Ingres, among others, with the addition of conceptual aspects of primitive art properly represented with geometry.\nFurther reading\n[edit]\n- Clement Greenberg, Art and Culture, Beacon Press, 1961\n- Lyrical Abstraction, Exhibition Catalogue, Whitney Museum of American Art, NYC, 1971.\n- O'Connor, Francis V. Jackson Pollock Exhibition Catalogue, (New York, Museum of Modern Art, [1967]) OCLC 165852\n- Pictures of Nothing: Abstract Art since Pollock (A.W. Mellon Lectures in the Fine Arts), Kirk Varnedoe, 2003\n- The Triumph of Modernism: The Art World, 1985–2005, Hilton Kramer, 2006, ISBN 0-15-666370-8\n- Piper, David (1986). The Illustrated Library of Art: History, Appreciation, and Tradition. Portland House. ISBN 978-0-517-62336-7.\nExternal links\n[edit]\n- History of Art: From Paleolithic Age to Contemporary Art Archived 19 November 2020 at the Wayback Machine\n- Kandinsky Kandinsky (translated by Michael T. H. Sadler), Wassily. \"Concerning the Spiritual in Art\". mnstate.edu. Archived from the original on 28",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.42847585678100586,
+      "rank": 2
+    },
+    {
+      "id": "c7abd5c905ebc43e5114038717d5e6402b1c30ce9c9c6584dca92a00db38f61d",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 157334,
+      "end": 158896,
+      "text": "2026.\n- ↑ Spector, Nancy. \"The Tilled Field, 1923–1924 Archived 25 September 2008 at the Wayback Machine\". Guggenheim display caption. Retrieved on 30 May 2008.\n- 1 2 3 Durozoi, Gérard (2002). History of the Surrealist Movement. University of Chicago Press. ISBN 9780226174112. Retrieved 4 October 2026.\n- ↑ \"The Persistence of Memory\". MoMA Online Collection.\n- ↑ \"Max Ernst (1891–1976). Men Shall Know Nothing of This 1923 / Les Hommes n'en sauront rien\". tate.org.uk. Retrieved 30 November 2010.\n- ↑ \"Joan Miró Spanish, 1893–1983\". Museum of Modern Art. Retrieved 4 October 2026.\n- ↑ \"A Vital Body of Work\". the Economist. Retrieved 7 October 2026.\n- ↑ \"The Artists' Association Brücke\". Brücke Museum. Retrieved 7 September 2007.\n- ↑ The Art Story\n- ↑ Fineman, Mia, The Most Famous Farm Couple in the World: Why American Gothic still fascinates., Slate, 8 June 2005\n- ↑ Lewis, Helena. Dada Turns Red. 1990. University of Edinburgh Press. A history of the uneasy relations between Surrealists and Communists from the 1920s through the 1950s.\n- ↑ \"Pablo Picasso – Biography, Quotes & Paintings\". arthistoryarchive.com. Retrieved 14 June 2007.\n- ↑ \"Willem De Kooning: Woman V 1952–53\". National Gallery of Australia. Retrieved 30 November 2010.\n- ↑ \"Painting at the Speed of Sight: Franz Kline's Rapid Transit\". Hyperallergic. 16 March 2013.\n- ↑ \"Art History Definition: Action Painting\". ThoughtCo. Retrieved 4 May 2018.\n- ↑ \"Franz Kline. Painting Number 2. 1954 | MoMA\". www.moma.org.\n- ↑ Rudolf Arnheim, The Power of the Center: A Study of Composition in the",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.42030811309814453,
+      "rank": 3
+    },
+    {
+      "id": "261b35dbf01e1c326842e61a2f77d40901da7eee55a7c758dab0f5deaf1d7a0d",
+      "document": "fa294843769734f9226e2b3bfeae4abbec4ff9d04b98e8d5d7cb2944cf7ac19e",
+      "section": 0,
+      "start": 1451,
+      "end": 3074,
+      "text": "law Correspondence theory of truth[5] |\n| Institutions | University of Paris University of Naples |\n| Notable students |  |\n| Main interests |  |\n| Notable works |  |\n| Notable ideas |  |\nThomas Aquinas (/əˈkwaɪnəs/ ⓘ ə-KWY-nəs; Italian: Tommaso d'Aquino, lit. 'Thomas of Aquino'; c. 1225 – 7 March 1274) was an Italian Dominican friar and priest, theologian, and philosopher. He is considered one of the most influential thinkers in the history of Catholic theology and Western philosophy.[6][7] He is the father of a school of thought (encompassing both theology and philosophy) known as Thomism.\nA proponent of natural theology, Thomas argued that God is the source of the light of natural reason and the light of faith.[8] He embraced[9] several ideas put forward by Aristotle and sought to synthesize Aristotelian philosophy with the principles of Christianity.[10] Among his best-known ideas include his Five Ways for proving the existence of God, his virtue ethics, and his sacramental theology. In addition to its vast influence on Catholic thought, his philosophy has influenced modern virtue ethics, aesthetics, and cognitive theory.\nThomas's best-known work is the unfinished Summa Theologica, or Summa Theologiae (1265–1274), which is a comprehensive guide to the theology of the Catholic Church. His body of work also includes the Disputed Questions on Truth (1256–1259), the Summa contra Gentiles (1259–1265), and numerous commentaries on Christian Scripture and on Aristotle. He is also known for his Eucharistic hymns, which form a part of the Church's liturgy.[11] In 1323, nearly 50 years after his death,",
+      "title": "Thomas Aquinas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-wiki",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "title": "Thomas Aquinas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+          "retrieved_at": "2026-11-21T11:51:09.673335+00:00",
+          "raw_sha256": "1809ffc5a9b1ea0c61fc3f45525e7c37e29e53f5f4091aaf8cb2579bd1a05592"
+        }
+      ],
+      "score": 0.4048670530319214,
+      "rank": 4
+    },
+    {
+      "id": "33e563f2f3bb6bac64464da93cce46854db7d2d84585d19602af29c1d18d072d",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 12859,
+      "end": 13067,
+      "text": "We may occasionally include third-party content from our corporate partners and other museums. We will not share your personal details with these third parties. You must be over the age of 13. Privacy notice.",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.4028942584991455,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "5a1de931d74ee476cd0d71a29e1daba13a8d35bf6e303d434c590b81aaa8298a",
+  "seconds": 0.01873599993996322
+}

@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Em que ano Max Verstappen venceu o seu primeiro título mundial?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "788a2b817601854cf534b86e8de162b66e6007c2ca19fc274ac9ca365fc0ae90",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 2669,
+      "end": 4285,
+      "text": "is the hub of Formula One racing, with six out of the eleven teams based there.\nHistory\nFormula One originated from the World Manufacturers' Championship (1925–1927) and European Drivers' Championship (1931–1939). The formula is a set of rules that all participants' cars must follow. Before World War II, several Grand Prix racing organisations made suggestions for a new championship to replace the European Championship, but due to the suspension of racing during the conflict, a new International Formula for cars did not become formalised until after the war. Formula One was a formula agreed upon in 1946 to officially become effective in 1947. The first Grand Prix in accordance with the new regulations was the 1946 Turin Grand Prix, anticipating the formula's official start. The new World Championship was instituted to commence in 1950.[1][2][3]\nThe first world championship race, the 1950 British Grand Prix, took place at Silverstone Circuit in the United Kingdom on 13 May 1950.[4] Giuseppe Farina, competing for Alfa Romeo, won the first Drivers' World Championship, narrowly defeating his teammate Juan Manuel Fangio. Fangio won the championship in 1951, 1954, 1955, 1956, and 1957.[5] This set the record for the most World Championships won by a single driver, a record that stood for 46 years until Michael Schumacher won his sixth championship in 2003.[5]\nA Constructors' Championship was added in the 1958 season. Stirling Moss, despite often being regarded as one of the greatest Formula One drivers in the 1950s and 1960s, never won the Formula One championship.[6] Between 1955 and 1961, Moss",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.6099697947502136,
+      "rank": 1
+    },
+    {
+      "id": "c85181744be4d151f400494d2758a9280b4806c83acdc8d029e9e7af9f79d82d",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 18231,
+      "end": 19877,
+      "text": "the latter, by five points.[70] The 2016 season also saw a new team, Haas, join the grid,[71] while Max Verstappen became the youngest-ever race winner at age 18 in Spain.[72]\nAfter revised aerodynamic regulations were introduced, the 2017 and 2018 seasons featured a title battle between Mercedes and Ferrari.[73][74] Mercedes ultimately won the titles with multiple races to spare and continued to dominate until 2020.[75][76][77][78] In 2021, the Honda-powered Red Bull team began to seriously challenge Mercedes, with Verstappen beating Hamilton to the Drivers' Championship after a season-long battle that saw the pair exchange the championship lead multiple times.[79]\nThis era has seen an increase in car manufacturers' presence in the sport. After Honda's return as an engine manufacturer in 2015, Renault came back as a team in 2016, upon buying back the Lotus F1 Team.[80] In 2018, Aston Martin and Alfa Romeo became Red Bull and Sauber's title sponsors, respectively.[81][82] Sauber was rebranded as Alfa Romeo Racing for the 2019 season.[83] Racing Point part-owner Lawrence Stroll bought a stake in Aston Martin to rebrand the Racing Point team as Aston Martin for the 2021 season.[84] In August 2020, all ten F1 teams signed a new Concorde Agreement committing them to the sport until 2025, including a $145 million budget cap for car development to support equal competition and sustainable development. The budget decreased by $5 million in 2023, and again in 2024.[85][86]\nThe COVID-19 pandemic forced the series to adapt to budgetary and logistical limitations. A significant overhaul of the technical regulations intended to be",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5675215721130371,
+      "rank": 2
+    },
+    {
+      "id": "a8086cbb717900864027696379444a30a6e9776a050f4e2068f57a4541afffb5",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 11193,
+      "end": 12837,
+      "text": "era from 1998 onwards resulted in cars with smaller rear tyres, a narrower track overall, and the introduction of grooved tyres to reduce mechanical grip. According to the FIA, the objective behind this decision was to reduce cornering speeds and produce racing similar to rainy conditions by enforcing a smaller contact patch between the tyre and the track.[34]\nNo driver died of injuries sustained on the track at the wheel of a Formula One car for 20 years until the 2014 Japanese Grand Prix, where Jules Bianchi collided with a recovery vehicle after aquaplaning off the circuit, dying on 17 July 2015 from his injuries.[35]\nManufacturers' return\nMichael Schumacher and Ferrari won five consecutive Drivers' Championships and six consecutive Constructors' Championships. Schumacher set many new records, including those for Grand Prix wins, wins in a season, and most Drivers' Championships.[36] Schumacher's championship streak ended on 25 September 2005, when Renault driver Fernando Alonso became Formula One's youngest champion at that time (until Lewis Hamilton in 2008 and followed by Sebastian Vettel in 2010).[37] In 2006, Renault and Alonso won both titles again.[38][39] Schumacher retired at the end of 2006, after 16 years in Formula One, but came out of retirement for the 2010 season, racing for the newly formed Mercedes works team, following the rebrand of Brawn GP.[40]\nDuring this period, FIA frequently changed the championship rules with the intention of improving the on-track action and cutting costs.[41] Team orders, legal since the championship started in 1950, were banned in 2002, after several incidents in which",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.554672122001648,
+      "rank": 3
+    },
+    {
+      "id": "cda5ebc2991dc6c26f55f3e060d6afda77549b9882b775c75b45ccc3da4443e2",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 39838,
+      "end": 41519,
+      "text": "exceed 170 bpm during a race.[187]\nFeeder series\nMost F1 drivers start in kart racing competitions and then progress through traditional entry-level European single-seater series such as Formula Ford,[188] Formula Renault,[189] and Formula 4.[190] From there, drivers typically progress to higher-level regional championships at the Formula Three level, which include championships such as British F3 and European F3 historically, although similar series now hold the Formula Regional designation. In addition to this, there are also international F3 championships, including GP3 and its present-day successor, FIA F3.[191] The highest level series on the F1 ladder is the FIA Formula 2 Championship. In the past, the top level series was GP2 (2005–2016), International Formula 3000 (1985–2004 under the Formula 3000 class), and Formula Two (1948–1984).[192][193]\nDrivers are not required to have competed at all levels to enter Formula One. British F3 has supplied many F1 drivers, with champions, including Nigel Mansell,[194] Ayrton Senna,[195] and Mika Häkkinen[196] having moved straight from that series to Formula One. Max Verstappen made his F1 debut following a single season in European F3.[197] More rarely, a driver may be picked from an even lower level, as was the case with 2007 World Champion Kimi Räikkönen, who went straight from Formula Renault to F1.[198]\nAmerican open-wheel car racing has also contributed to the Formula One grid. CART champions Mario Andretti and Jacques Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5471400618553162,
+      "rank": 4
+    },
+    {
+      "id": "77cdaf3b0c63dd66e3d767fdb37f7353753fc68ecced77ab689bd99a7b2ea244",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 41333,
+      "end": 42931,
+      "text": "Villeneuve became F1 World Champions, while Juan Pablo Montoya won seven races in F1.[199]\nGrands Prix\nThe number of Grands Prix held in a season has varied over the years. The inaugural 1950 World Championship season comprised only seven races,[200] alongside several non-championship Formula One events.[201] These, however, came to an end in 1983.[11] The 2024 season contained 24 races, the highest number of World Championship races in one season.[202]\nSix of the original seven races took place in Europe;[200] the only non-European race that counted towards the World Championship in 1950 was the Indianapolis 500, which was held to different regulations.[203] Some of these races pre-dated the formation of the World Championship, such as the French Grand Prix.[204] Over time, the F1 championship gradually expanded to other non-European countries. Argentina hosted the first South American Grand Prix in 1953, and Morocco hosted the first African Grand Prix in 1958. Asia and Oceania followed (Japan in 1976 and Australia in 1985), and the first race in the Middle East was held in 2004.[205] The 19 races of the 2014 season were spread over every populated continent except for Africa, with 10 Grands Prix held outside Europe.[66]\nThe British and Italian Grands Prix are the only events to have been held every Formula One season.[206] The Monaco Grand Prix was first held in 1929 and has run continuously since 1955, except in 2020,[207] and is widely considered to be one of the most important and prestigious automobile races in the world.[208]\nAll Grands Prix have traditionally been",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.5464592576026917,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "dc9f6c608fc1c12238a9bfee434d904fabc127e10335fff8ea6cd3f75545c5ed",
+  "seconds": 0.01974239991977811
+}

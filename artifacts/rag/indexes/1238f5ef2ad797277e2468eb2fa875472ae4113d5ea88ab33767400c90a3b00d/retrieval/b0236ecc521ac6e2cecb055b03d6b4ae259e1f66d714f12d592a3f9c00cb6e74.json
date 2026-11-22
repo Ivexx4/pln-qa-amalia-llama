@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual é a maior ilha do arquipélago da Madeira?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "d407e6f94e5435989d66a4da25c0bb6f5fd7785d65883e80bc8a70f338a60b61",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 8736,
+      "end": 9536,
+      "text": "archipelago lakes were formed in the caldera of extinct volcanoes. Lagoa do Fogo and Lagoa das Sete Cidades (two small lakes connected by a narrow way) are among the site lakes in São Miguel Island.\nLagoons in the shores of the Atlantic exist. For instance, the Albufeira Lagoon and Óbidos Lagoon (near Foz do Arelho, Óbidos).\nArchipelagos\n[edit]\nIn addition to continental Europe, Portugal consists of two Autonomous Regions in the Atlantic Ocean, consisting of the archipelagos of Madeira and Azores. Madeira is located on the African Tectonic Plate, and comprises the main island of Madeira, Porto Santo and the smaller Savage Islands. The Azores, which are located between the junction of the African, European and North American Plates, straddle the Mid-Atlantic Ridge. There are nine islands in",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.562358021736145,
+      "rank": 1
+    },
+    {
+      "id": "e660045722e582176439e5903e26bd24bcff025443b302408d6232cbad89a4ca",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 95099,
+      "end": 95945,
+      "text": "On the island of Madeira, the island's capital, Funchal, wakes up on the Friday before Ash Wednesday to the sound of brass bands and Carnival parades throughout downtown. Festivities continue with concerts and shows in the Praça do Município for five consecutive days. The main Carnival street parade takes place on Saturday evening, with thousands of samba dancers filling the streets. The traditional street event takes place on Tuesday, featuring daring caricatures.[242]\nArguably, Brazil's Carnival could be traced to the period of the Portuguese Age of Discoveries when their caravels passed regularly through Madeira, a territory that emphatically celebrated Carnival.[243][244]\nOvar\n[edit]\nCarnival in the town of Ovar, in the Aveiro Region, began in 1952 and is the region's largest festivity, representing a large investment and the most",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.5310959815979004,
+      "rank": 2
+    },
+    {
+      "id": "7fd37fab5ac4e2f199b3353673dfeba7cadfba53ad014610cf13221daacdf8c7",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 4626,
+      "end": 5469,
+      "text": "inland deltas in some major rivers to overflow.[4]\nAs a result of its maritime possessions and long coastline, Portugal has an Exclusive Economic Zone of 1,727,408 km2 (666,956 mi2). This is the third largest EEZ of all countries in the European Union and the 20th in the world. This sea-zone, over which Portugal exercises special territorial rights over the economic exploration and use of marine resources, encircles an area of 1,727,408 square kilometres (666,956 sq mi) (divided as: Continental Portugal 327,667 km2, Azores Islands 953,633 km2, Madeira Islands 446,108 km2).\nContinent\n[edit]\nThe Portuguese territory came into existence during the history of Gondwana and became aligned with European landforms after the super-continent Pangea began its slow separation into several smaller plates. The Iberian plate was formed during the",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5190431475639343,
+      "rank": 3
+    },
+    {
+      "id": "745090d4de44b4478bd868e6c179a30d56ad94f28da236bcbe72a22c0ff84c68",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 19884,
+      "end": 20704,
+      "text": "where it was known as negrilho. The last survivors have been left to die without treatment, contaminating any others that may exist healthy.[40][41]\nNatural heritage\n[edit]\nNotable in its natural heritage is a site declared a World Heritage Site by UNESCO in 1999 for the size and quality of the laurisilva, a type of laurel forest: the Laurisilva of Madeira.[42] It has seven biosphere reserves: Paúl do Boquilobo (1981), Corvo Island (2007), Graciosa Island (2007), Flores Island (2009), Gerês–Xurés, transboundary with Spain, the Berlengas Archipelago (2011) and Santana (2011).[43] A total of 86,581 hectares are protected as wetlands of international importance under the Ramsar Convention, with a total of 28 Ramsar sites.[44]\nFauna\n[edit]\nThe fauna of mammals is very diverse and includes the fox, the badger, the",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5038614869117737,
+      "rank": 4
+    },
+    {
+      "id": "934763c74fa80cb703b9440bc3448adad0404b55fffdbbdb2c598fbab447e2d9",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 27919,
+      "end": 28704,
+      "text": "The only countries in the world that are larger are Russia, Canada, China, and the United States.[1] The national territory extends 4,395 kilometers (2,731 mi) from north to south (5°16'20\" N to 33°44'32\" S latitude), and 4,319 kilometers (2,684 mi) from east to west (34°47'30\" W to 73°59'32\" W longitude).[1] It spans four time zones, the westernmost of which is equivalent to Eastern Standard Time in the United States.[1] The time zone of the capital (Brasília) and of the most populated part of Brazil along the east coast (UTC-3) is two hours ahead of Eastern Standard Time.[1] The Atlantic islands are in the easternmost time zone.[1]\nBrazil possesses the archipelago of Fernando de Noronha, located 350 kilometers (217 mi) northeast of its \"horn\", and several small islands and",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.498494029045105,
+      "rank": 5
+    },
+    {
+      "id": "ee3c8b907e70772ca5cbb70b87175f9bd09ffb8559040bded46172d772a7f376",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 671,
+      "end": 1477,
+      "text": "| Exclusive economic zone | 1,727,408 km2 (666,956 mi2) |\nPortugal is a coastal nation in western Europe, located at the western end of the Iberian Peninsula, bordering Spain (on its northern and eastern frontiers: a total of 1,215 kilometres (755 mi)). The Portuguese territory also includes a series of archipelagos in the Atlantic Ocean (the Azores and Madeira), which are strategic islands along the North Atlantic. The extreme south is not too far from the Strait of Gibraltar, leading to the Mediterranean Sea. In total, the country occupies an area of 92,090 square kilometres (35,560 sq mi) of which 91,470 square kilometres (35,320 sq mi) is land and 620 square kilometres (240 sq mi) water.[2]\nDespite these definitions, the Portugal-Spain border remains an unresolved territorial dispute between",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.492740273475647,
+      "rank": 6
+    },
+    {
+      "id": "66b7fd3b566fd741a4c8e4eae3aeff3ce3ca5634b1172fb063ad4f2fb1b7d2e6",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 93411,
+      "end": 94275,
+      "text": "and has become more commercialized, with stores offering Carnival-season sales.[239]\nPortugal\n[edit]\nCarnival is Carnaval in Portugal, celebrated throughout the country, most famously in Ovar, Sesimbra, Madeira, Loulé, Nazaré, Mealhada, and Torres Vedras. Carnaval in Podence and Lazarim incorporates pagan traditions such as the careto, while the Torres Vedras celebration is probably the most typical.[240]\nAzores\n[edit]\nOn the islands of the Azores, local clubs and Carnival groups create colorful and creative costumes that jab at politics or culture.[241]\nOn São Miguel Island, Carnival features street vendors selling fried dough, called a malassada. The festival on the biggest island starts off with a black tie grand ball, followed by Latin music at Coliseu Micaelense. A children's parade fills the streets of Ponta Delgada with children from each school",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.48279547691345215,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "741fddcebd99ad1e2ddd2419a168a8372108d32a14bb77e18027b6446cd2e187",
+  "seconds": 0.10877190006431192
+}

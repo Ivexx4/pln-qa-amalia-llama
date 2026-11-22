@@ -1,0 +1,161 @@
+{
+  "identity": {
+    "question": "Em que ano faleceu Andy Warhol?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "6926b16e980cf86d08edede72a61ffa7b807d00028b4e906c012638b29d4c49a",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 104001,
+      "end": 105624,
+      "text": "cans and the American flag; Rivers paintings of subjects drawn from popular culture such as George Washington crossing the Delaware, and his inclusions of images from advertisements like the camel from Camel cigarettes, and Rauschenberg's surprising constructions using inclusions of objects and pictures taken from popular culture, hardware stores, junkyards, the city streets, and taxidermy gave rise to a radical new movement in American art. Eventually by 1963 the movement came to be known worldwide as pop art.\nAmerican pop art is exemplified by artists: Andy Warhol, Claes Oldenburg, Wayne Thiebaud, James Rosenquist, Jim Dine, Tom Wesselmann and Roy Lichtenstein among others. Lichtenstein's most important work is arguably Whaam! (1963, Tate Modern, London[103]), one of the earliest known examples of pop art, adapted a comic-book panel from a 1962 issue of DC Comics' All-American Men of War.[104] The painting depicts a fighter aircraft firing a rocket into an enemy plane, with a red-and-yellow explosion. The cartoon style is heightened by the use of the onomatopoeic lettering \"Whaam!\" and the boxed caption \"I pressed the fire control... and ahead of me rockets blazed through the sky...\"[103] Pop art merges popular and mass culture with fine art, while injecting humor, irony, and recognizable imagery and content into the mix. In October 1962 the Sidney Janis Gallery mounted The New Realists the first major pop art group exhibition in an uptown art gallery in New York City. Sidney Janis mounted the exhibition in a 57th Street storefront near his gallery at 15 E. 57th Street. The show sent shockwaves",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4501253366470337,
+      "rank": 1
+    },
+    {
+      "id": "8685fc6854f2c1277aeea40758cff41caa3e1de10716f25afadf49bc03821794",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 124852,
+      "end": 126640,
+      "text": "clean-lined, brashly sharp-edged, or minimalist in character. The Bykert Gallery, and the Park Place Gallery were important showcases for Minimalism and shaped canvas painting in New York City during the 1960s.\nDuring the 1960s and 1970s artists such as Robert Motherwell, Adolph Gottlieb, Phillip Guston, Lee Krasner, Cy Twombly, Robert Rauschenberg, Jasper Johns, Richard Diebenkorn, Josef Albers, Elmer Bischoff, Agnes Martin, Al Held, Sam Francis, Ellsworth Kelly, Morris Louis, Helen Frankenthaler, Gene Davis, Frank Stella, Kenneth Noland, Joan Mitchell, Friedel Dzubas, and younger artists like Brice Marden, Robert Mangold, Sam Gilliam,[127] John Hoyland, Sean Scully, Pat Steir, Elizabeth Murray, Larry Poons, Walter Darby Bannard, Larry Zox, Ronnie Landfield, Ronald Davis, Dan Christensen, Joan Snyder, Ross Bleckner, Archie Rand, Susan Crile, and dozens of others produced a wide variety of paintings.\nDuring the 1960s and 1970s, there was a reaction against abstract painting. Some critics viewed the work of artists like Ad Reinhardt, and declared the 'death of painting'. Artists began to practice new ways of making art. New movements gained prominence some of which are: postminimalism, Earth art, video art, installation art, arte povera, performance art, body art, fluxus, happening, mail art, the situationists and conceptual art among others.\nHowever still other important innovations in abstract painting took place during the 1960s and the 1970s characterized by monochrome painting and hard-edge painting inspired by Ad Reinhardt, Barnett Newman, Milton Resnick, and Ellsworth Kelly.[128] Ranging from geometric abstraction in a variety of mediums to non-representational gestural painting, monochromatic works continue to be an important influence in contemporary",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4310106039047241,
+      "rank": 2
+    },
+    {
+      "id": "d0e87eba8f76f6c72f997c202ce5fba1559d8132b4d892e23132b1842e6e48b7",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 89639,
+      "end": 91108,
+      "text": "The painting was first exhibited in Paris in 1937, then Scandinavia, then London in 1938 and finally in 1939 at Picasso's request the painting was sent to the United States in an extended loan (for safekeeping) at MoMA. The painting went on a tour of museums throughout the USA until its final return to the Museum of Modern Art in New York City where it was exhibited for nearly thirty years. Finally in accord with Pablo Picasso's wish to give the painting to the people of Spain as a gift, it was sent to Spain in 1981.\nDuring the Great Depression of the 1930s, through the years of World War II American art was characterized by Social Realism and American Scene Painting in the work of Grant Wood, Edward Hopper, Ben Shahn, Thomas Hart Benton, and several others. Nighthawks (1942) is a painting by Edward Hopper that portrays people sitting in a downtown diner late at night. It is not only Hopper's most famous painting, but one of the most recognizable in American art. It is currently in the collection of the Art Institute of Chicago. The scene was inspired by a diner (since demolished) in Greenwich Village, Hopper's home neighborhood in Manhattan. Hopper began painting it immediately after the attack on Pearl Harbor. After this event there was a large feeling of gloominess over the country, a feeling that is portrayed in the painting. The urban street is empty outside the diner, and inside none of the three patrons is apparently looking or talking to",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.43092525005340576,
+      "rank": 3
+    },
+    {
+      "id": "e3fdfd5ae235de625fb0a976a147b339858bedcbef0b2893691458c93dc96347",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 109817,
+      "end": 111511,
+      "text": "the Pope's face.[111] Italian painter Giorgio Morandi was an important 20th-century early pioneer of Minimalism. Born in Bologna, Italy, in 1890, throughout his career, Morandi concentrated almost exclusively on still lifes and landscapes, except for a few self-portraits. With great sensitivity to tone, color, and compositional balance, he would depict the same familiar bottles and vases again and again in paintings notable for their simplicity of execution. Morandi executed 133 etchings, a significant body of work in its own right, and his drawings and watercolors often approach abstraction in their economy of means. Through his simple and repetitive motifs and economical use of color, value and surface, Morandi became a prescient and important forerunner of Minimalism. He died in Bologna in 1964.\nAfter World War II the term School of Paris often referred to Tachisme, the European equivalent of American Abstract expressionism and those artists are also related to Cobra. Important proponents being Jean Dubuffet, Pierre Soulages, Nicolas de Staël, Hans Hartung, Serge Poliakoff, and Georges Mathieu, among several others. During the early 1950s Dubuffet (who was always a figurative artist), and de Staël, abandoned abstraction, and returned to imagery via figuration and landscape. De Staël 's work was quickly recognised within the post-war art world, and he became one of the most influential artists of the 1950s. His return to representation (seascapes, footballers, jazz musicians, seagulls) during the early 1950s can be seen as an influential precedent for the American Bay Area Figurative Movement, as many of those abstract painters like Richard Diebenkorn, David Park,",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4307096004486084,
+      "rank": 4
+    },
+    {
+      "id": "7e43a30a9359374eb45865e9ddf50b1a1ab54baeb50f4d5215729bd9debef1b7",
+      "document": "5f7541dbc3d1f4b3d0a90aa2a328960966f94a36af7f08f8a300fae1fc1f5426",
+      "section": 0,
+      "start": 10211,
+      "end": 11704,
+      "text": "by the Helen Blake Lifeboat, based at Fethard-on-Sea, just south of Wexford, ultimately ended in failure. Nine of its crew lost their lives.\nFive of the lifeboat’s crew and eight from the Mexico eventually managed to safely make it to the shore of Keeragh Island that Friday afternoon. Ned was part of the Wexford lifeboat’s repeated attempts to rescue the survivors, which finally proved successful on Monday morning.\nNed passed away in 1945, but his descendants are still involved in the work of the RNLI today.\nA family reunion\nAfter Hope was remounted in Hintze Hall in 2017, Ned’s descendants were invited to see the whale that played such an important part in their family’s history. His granddaughter Mary Costello, her husband Edward, their six children and numerous grandchildren stood beneath the suspended skeleton to pay their respects on behalf of their ancestor.\nThe whale’s dramatic death in Wexford had passed into legend by the time Mary was born almost 50 years later. Her son Eddie, Ned’s great grandson, says that seeing the skeleton for the first time was “incredible”.\n“My mum used to tell us about this whale, but when we were young, we thought she was making it all up,” Eddie said. “Then we discovered newspaper clippings in an old scrapbook and realised the Museum’s whale was the Wexford whale.”\n“I don’t blame Ned for doing what he did. It was a fight for survival at the time. All those people saw was food and an opportunity to make money. Now, times have changed",
+      "title": "Hope the blue whale: history",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "animais-nhm",
+          "themes": [
+            "Animais"
+          ],
+          "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "title": "Hope the blue whale: history",
+          "language": "en",
+          "author": "Natural History Museum",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+          "retrieved_at": "2026-11-21T11:47:59.714638+00:00",
+          "raw_sha256": "15731549274c658131276c9bf72d938f6dd822f24d1ffa7dec4e4c67a8627d68"
+        }
+      ],
+      "score": 0.42916011810302734,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "629b70ee92221e0abaeae3cdc0d96360c620893c4304aa5731602441fed94a9a",
+  "seconds": 0.018622000003233552
+}

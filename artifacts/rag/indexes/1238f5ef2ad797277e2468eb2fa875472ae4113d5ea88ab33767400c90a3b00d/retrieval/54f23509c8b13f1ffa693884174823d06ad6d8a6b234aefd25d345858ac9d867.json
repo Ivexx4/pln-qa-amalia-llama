@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual país da Europa é o maior produtor de azeite na região mediterrânea?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f1c4f4724110c9d6b4f082726a41502c04474f62c13c19ebacc00ab928b52b0c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 12082,
+      "end": 12639,
+      "text": "Moldova | 254.18 |\n| World |  | 7,929.85 |\n| 2005 Export market shares |  |  |\n|---|---|---|\n| Rank | Country | Market share (% of value in US$) |\n|---|---|---|\n| 1 | France | 34.01% |\n| 2 | Italy | 18.03% |\n| 3 | Australia | 10.24% |\n| 4 | Spain | 9.18% |\n| 5 | Chile | 4.13% |\n| 6 | Germany | 3.25% |\n| 7 | Portugal | 3.17% |\n| 8 | United States | 3.00% |\n| 9 | South Africa | 2.90% |\n| 10 | New Zealand | 1.61% |\nSee also\n[edit]\nReferences\n[edit]\n- 1 2 \"O vinho na antiguidade clássica - Alguns apontamentos sobre Lousada\" (PDF) (in Portuguese). Oppidum.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.48266875743865967,
+      "rank": 1
+    },
+    {
+      "id": "3a8721dd7ada5c4b274b465f692f8335caa85f1a47c78eacbe3c506fa2e073fb",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 45672,
+      "end": 46487,
+      "text": "by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal U.[168]\nThe growth of the European hybrid market has been driven substantially by European Union fleet-average CO2 emissions regulations, which impose mandatory targets on each manufacturer with financial penalties for non-compliance under Regulation (EU) 2019/631. From January 2025, new passenger cars registered in the EU must emit on average 15% less CO2 than the targets applicable in 2021, equating to a fleet-wide ceiling of 93.6 g CO2/km under the WLTP cycle; from 2030 the target tightens to 55% below 2021 levels (49.5 g CO2/km).[169]\nChina\n[edit]\nChina is the world's largest plug-in vehicle market and the",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.46083593368530273,
+      "rank": 2
+    },
+    {
+      "id": "f18c24fa8bb971e3978e943f0e02b6f798c703058fbfeaee8032325f3b37c70c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 11480,
+      "end": 12081,
+      "text": "Wines produced in Vinho Verde region with a distinctive method.\n- Vinho: Wine\nExport\n[edit]\nWine has been one of the most noted Portuguese exports. The country is the seventh largest exporter of the product worldwide, by value.[citation needed]\n| Top ten wine exporting countries in 2005 |  |  |\n|---|---|---|\n| Rank | Country | 1000 tonnes |\n|---|---|---|\n| 1 | Italy | 1,552.10 |\n| 2 | France | 1,367.86 |\n| 3 | Spain | 1,364.75 |\n| 4 | Australia | 695.51 |\n| 5 | Portugal | 534.47 |\n| 6 | Chile | 422.42 |\n| 7 | South Africa | 349.28 |\n| 8 | United States | 345.92 |\n| 9 | Germany | 284.50 |\n| 10 |",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.4521852731704712,
+      "rank": 3
+    },
+    {
+      "id": "310770867f2b7a1c8906bf739adc9f794c97ee82c61165f46ce87531c7997edc",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 23031,
+      "end": 23848,
+      "text": "Brazil.[1] In 1994 Piauí had the lowest per capita income in the region and the country, only US$835, while Sergipe had the highest average income in the region, with US$1,958.[1]\nNorth\n[edit]\nThe equatorial North, also known as the Amazon or Amazônia, includes, from west to east, the states of Rondônia, Acre, Amazonas, Roraima, Pará, Amapá, and, as of 1988, Tocantins (created from the northern part of Goiás State, which is situated in the Center-West).[1] Rondônia, previously a federal territory, became a state in 1986.[1] The former federal territories of Roraima and Amapá were raised to statehood in 1988.[1]\nWith 3,869,638 square kilometers (1,494,076 sq mi), the North is the country's largest region, covering 45.3% of the national territory.[1] The region's principal biome is the humid tropical forest,",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.4421581029891968,
+      "rank": 4
+    },
+    {
+      "id": "2c25c3489da8d3885cf8dc64f1d35ea99746da5afeee553b046406ba64bc5114",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 51668,
+      "end": 52612,
+      "text": "47,505 units for the quarter, a 29.8% year-on-year increase achieved without material government subsidy support.[189] Toyota holds the dominant position in Thailand's hybrid market.[190]\nThailand's Board of Investment (BOI) supports local hybrid production through its Category 3.8 promotional scheme for HEV and PHEV manufacturing, offering exemption from import duties on machinery and a 50% corporate income tax exemption.[191] However, the government's EV 3.0 subsidy programme has introduced competitive pressure that eroded the market share of Japanese HEV producers.[192][193]\nLatin America\n[edit]\nBrazil\n[edit]\nBrazil is the largest automotive market in Latin America and the only major market to have developed mass-production flex-fuel hybrids, arising from the country's long-established sugarcane ethanol fuel infrastructure. Toyota launched the Corolla hybrid with a 1.8-litre flex-fuel Atkinson cycle engine at its Sorocaba plant",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.4406259059906006,
+      "rank": 5
+    },
+    {
+      "id": "b495649b0301135fa597fb4bc53d0600c1a965508c07598bd3a58d19ba430473",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 4893,
+      "end": 5617,
+      "text": "rice pudding known as arroz doce[14] decorated with cinnamon, and apple tart known as tarte de maçã. A wide variety of cheeses are made from sheep, goat or cow's milk, and can also contain a mixture of different kinds of milk. The most famous are queijo da serra from the region of Serra da Estrela, queijo São Jorge from the island of São Jorge, and requeijão.[15] A popular pastry is the pastel de nata, a small custard tart often sprinkled with cinnamon.\nFish and seafood\n[edit]\nPortugal is a seafaring nation with a well-developed fishing industry and this is reflected in the amount of fish and seafood eaten. The country has Europe's highest fish consumption per capita, and is among the top four in the world for this",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.4382755756378174,
+      "rank": 6
+    },
+    {
+      "id": "2e40a0bf675bf31d84cddb23aa6a9bbf522f1accc79f09bbc50f80f6a94bbb9f",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 1649,
+      "end": 2447,
+      "text": "low production, was immediately consumed in family banquets, all orderly sited and consuming by age and status, proving that wine was a fascination to them.[1] Wines were then produced across the territory for both local consumption as well as export to Rome.[2][3]\nDuring the Reconquista in the 12th and 13th centuries, with the populating (povoamento) of the conquered territories, areas due to religion the Arabs reduced wine production. During this period, some new varieties were added to the ancient ones, from Burgundy came the French varieties. And during the period of discoveries, Henry the Navigator brought to the newly discovered island of Madeira the Moscatel and Malvasia from the Greek Island of Crete. In the Reign of King Carlos, the Região Demarcada do Vinho Verde and the Região",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.43406689167022705,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "c2b50ad13dfd642158a8bd482fd9bfbf0d658794f761cdb05980caf910847570",
+  "seconds": 0.1220138999633491
+}

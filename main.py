@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 """Ponto de entrada. Exemplos:
     python main.py generate --limit 5

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual combustível renovável é derivado da biomassa e utilizado em alguns automóveis?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "11ede1c85a7bf466f3c74736851cc5077454e6003a23a47ebf68b538734ca510",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 65082,
+      "end": 68271,
+      "text": "suggested for these vehicles, but press statements have suggested production vehicles would not appear before 2009.\nAt the Frankfurt Motor Show in September 2009 both Mercedes and BMW displayed diesel-electric hybrids.[232]\nRobert Bosch GmbH is supplying hybrid diesel-electric technology to diverse automakers and models, including the Peugeot 308.[233]\nSo far, production diesel-electric engines have mostly[vague] appeared in mass transit buses.[citation needed]\nFedEx, along with Eaton Corp. in the US and Iveco in Europe, has begun deploying a small fleet of Hybrid diesel electric delivery trucks.[234] As of October 2007, Fedex operates more than 100 diesel electric hybrids in North America, Asia and Europe.[235]\nHuman power\n[edit]\nThere are bicycles that consist of an electric motor fitted turned by a generator powered from pedals almost similar to but different from pedal only bicycles. It also combines an Electric battery to store surplus power which can be charged from regenerative braking, from battery chargers like a Battery electric vehicle or Plug-in hybrid and also from the pedal powered generator just like in an internal combustion engine vehicle that uses the engine to charge the battery. It is quite likely that such vehicles are considered hybrids since power to the electric motor is coming from two sources (i.e. pedal power via a generator and battery power).\n- Liquefied petroleum gas\nHyundai introduced in 2009 the Hyundai Elantra LPI Hybrid, which is the first mass production hybrid electric vehicle to run on liquefied petroleum gas (LPG).[75]\nHydrogen\n[edit]\nHydrogen can be used in cars in two ways: a source of combustible heat, or a source of electrons for an electric motor. The burning of hydrogen is not being developed in practical terms; it is the hydrogen fuel-cell electric vehicle (HFEV) which is garnering all the attention. Hydrogen fuel cells create electricity fed into an electric motor to drives the wheels. Hydrogen is not burned, but it is consumed. This means molecular hydrogen, H2, is combined with oxygen to form water. 2H2 (4e−) + O2 --> 2H2O (4e−). The molecular hydrogen and oxygen's mutual affinity drives the fuel cell to separate the electrons from the hydrogen, to use them to power the electric motor, and to return them to the ionized water molecules that were formed when the electron-depleted hydrogen combined with the oxygen in the fuel cell. Recalling that a hydrogen atom is nothing more than a proton and an electron; in essence, the motor is driven by the proton's atomic attraction to the oxygen nucleus, and the electron's attraction to the ionized water molecule.\nAn HFEV is an all-electric car featuring an open-source battery in the form of a hydrogen tank and the atmosphere. HFEVs may also comprise closed-cell batteries for the purpose of power storage from regenerative braking, but this does not change the source of the motivation. It implies the HFEV is an electric car with two types of batteries. Since HFEVs are purely electric, and do not contain any type of heat engine, they are not hybrids.\nSolar power\n[edit]\nSome vehicles like mostly cars and occasionally other vehicles combine the solar",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5381370782852173,
+      "rank": 1
+    },
+    {
+      "id": "9123d78b967847b1b0957a26b3714ec412f24d8d582fac6a19dd18e8f37a7407",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 6212,
+      "end": 9561,
+      "text": "its electric motor for a period of time.[21] Ford's hybrid system, Toyota's Hybrid Synergy Drive, Peugeot-Citroën's HYbrid4 and General Motors/Chrysler's Two-Mode Hybrid technologies are full hybrid systems.[22] The Toyota Prius, Peugeot 508 RXH HYbrid4, Ford Escape Hybrid, and Ford Fusion Hybrid are examples of full hybrids, as these cars can be moved forward on battery power alone. A large, high-capacity battery pack is needed for battery-only operation. These vehicles have a split power path allowing greater flexibility in the drivetrain by interconverting mechanical and electrical power, at some cost in complexity.\n- A mild hybrid is a vehicle that cannot be driven solely on its electric motor, because the electric motor does not have enough power to propel the vehicle on its own.[21][22] Mild hybrids include only some of the features found in hybrid technology, and usually achieve limited fuel consumption savings, up to 15 percent in urban driving and 8 to 10 percent overall cycle.[21][22] A mild hybrid is essentially a conventional vehicle with an oversized starter motor, allowing the engine to be turned off whenever the car is coasting, braking, or stopped, yet restart quickly and cleanly. The motor is often mounted between the engine and transmission, taking the place of the torque converter, and is used to supply additional propulsion energy when accelerating. Accessories can continue to run on electrical power while the petrol engine is off, and as in other hybrid designs, the motor is used for regenerative braking to recapture energy. As compared to full hybrids, mild hybrids have smaller batteries and a smaller, weaker motor/generator, which allows manufacturers to reduce cost and weight.[22] Honda's early hybrids including the first generation Insight used this design,[22] leveraging their reputation for design of small, efficient petrol engines; their system is dubbed Integrated Motor Assist (IMA). Starting with the 2006 Civic Hybrid, the IMA system now can propel the vehicle solely on electric power during medium speed cruising. Another example is the 2005–2007 Chevrolet Silverado Hybrid, a full-size pickup truck.[22] Chevrolet was able to get a 10% improvement on the Silverado's fuel efficiency by shutting down and restarting the engine on demand and using regenerative braking. General Motors has also used its mild BAS Hybrid technology in other models such as the Saturn Vue Green Line, the Saturn Aura Greenline, the 2008-2009 Chevrolet Malibu Hybrid and the 2013–2014 Chevrolet Malibu Eco.[22]\nPlug-in hybrids (PHEVs)\n[edit]\nA plug-in hybrid electric vehicle (PHEV), also known as a plug-in hybrid, is a hybrid electric vehicle with rechargeable batteries that can be restored to full charge by connecting a plug to an external electric power source. A PHEV shares the characteristics of both a conventional hybrid electric vehicle, having an electric motor and an internal combustion engine; and of an all-electric vehicle, also having a plug to connect to the electrical grid. PHEVs have a much larger all-electric range as compared to conventional petrol-electric hybrids, and also eliminate the \"range anxiety\" associated with all-electric vehicles, because the combustion engine works as a backup when the batteries are depleted.[21][23][24]\nFlex-fuel hybrid\n[edit]\nIn December 2018,",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5318896174430847,
+      "rank": 2
+    },
+    {
+      "id": "8769a4ad368d1c2b0098a8b866fc59aa9f0164d90963dbda4e25d0cca97980cb",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 21418,
+      "end": 24542,
+      "text": "used a gas turbine engine to drive the generator for recharging.\nThe Clinton administration initiated the Partnership for a New Generation of Vehicles (PNGV) program on 29 September 1993, that involved Chrysler, Ford, General Motors, USCAR, the DoE, and other various governmental agencies to engineer the next efficient and clean vehicle.[55] The United States National Research Council (USNRC) cited automakers' moves to produce HEVs as evidence that technologies developed under PNGV were being rapidly adopted on production lines, as called for under Goal 2. Based on information received from automakers, NRC reviewers questioned whether the \"Big Three\" would be able to move from the concept phase to cost effective, pre-production prototype vehicles by 2004, as set out in Goal 3.[56] The program was replaced by the hydrogen-focused FreedomCAR initiative by the George W. Bush administration in 2001,[57] an initiative to fund research too risky for the private sector to engage in, with the long-term goal of developing effectively carbon emission- and petroleum-free vehicles.\n1998 saw the Esparante GTR-Q9 became the first Petrol-Electric Hybrid to race at Le Mans, although the car failed to qualify for the main event. The car managed to finished second in class at Petit Le Mans the same year.\nModern hybrids\n[edit]\nAutomotive hybrid technology became widespread beginning in the late 1990s. The first mass-produced hybrid vehicle was the Toyota Prius, launched in Japan in 1997, and followed by the Honda Insight, launched in 1999 in the United States and Japan.[5] The Prius was launched in Europe, North America and the rest of the world in 2000.[59] The first-generation Prius sedan has an estimated fuel economy of 52 miles per US gallon (4.5 L/100 km; 62 mpg‑imp) in the city and 45 miles per US gallon (5.2 L/100 km; 54 mpg‑imp) in highway driving. The two-door first-generation Insight was estimated at 61 miles per US gallon (3.9 L/100 km; 73 mpg‑imp) in city driving and 68 miles per US gallon (3.5 L/100 km; 82 mpg‑imp) on the highway.[5]\nThe Toyota Prius sold 300 units in 1997 and 19,500 in 2000, and cumulative worldwide Prius sales reached the one million mark in April 2008.[59] By early 2010, the Prius global cumulative sales were estimated at 1.6 million units.[60][61] Toyota launched a second-generation Prius in 2004 and a third in 2009.[62] The 2010 Prius has an estimated U.S. Environmental Protection Agency combined fuel economy cycle of 50 miles per US gallon (4.7 L/100 km; 60 mpg‑imp).[62][63]\nThe Audi Duo III was introduced in 1997, based on the Audi B5 A4 Avant, and was the only Duo to ever make it into series production.[3] The Duo III used the 1.9-litre Turbocharged Direct Injection (TDI) diesel engine, which was coupled with a 21 kilowatts (29 PS; 28 bhp) electric motor. Due to low demand for it because of its high price,[clarification needed] only about sixty Audi Duos were produced. Until the release of the Audi Q7 Hybrid in 2008, the Duo was the only European hybrid ever put into production.[3][64]\nThe Honda Civic Hybrid was introduced in February 2002 as a 2003",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5307852625846863,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "04e11f2e32b5688de5e30168986e95c724c7896e9000980ae114b9a6d5ccb41f",
+  "seconds": 0.05678129999432713
+}

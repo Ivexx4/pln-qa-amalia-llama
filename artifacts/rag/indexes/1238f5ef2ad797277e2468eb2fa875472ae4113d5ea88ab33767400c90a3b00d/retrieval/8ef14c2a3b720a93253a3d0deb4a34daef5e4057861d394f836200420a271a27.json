@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Quantos afluentes tem o Rio Mondego?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "hybrid",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "aa6fac312868886c4477adb5a40b2eebda6954e763dbad670c5782262470cb85",
+      "document": "f01faa0b0f2428a9f165ac184a745c76cafa402bab5491721918d6e590be47d4",
+      "section": 0,
+      "start": 7943,
+      "end": 8790,
+      "text": "side, the largest tributaries are the Branco, Japurá, Jari, and Rio Negro.[1] The above-mentioned tributaries carry more water than the Mississippi (its discharge is less than one-tenth that of the Amazon).[1] The Amazon and some of its tributaries, called \"white\" rivers, bear rich sediments and hydrobiological elements.[1] The black-white and clear rivers—such as the Negro, Tapajós, and Xingu—have clear (greenish) or dark water with few nutrients and little sediment.[1]\nThe major river system in the Northeast is the Rio São Francisco, which flows 1,609 kilometers (1,000 mi) northeast from the south-central region.[1] Its basin covers 7.6% of the national territory.[1] Only 277 kilometers (172 mi) of the lower river are navigable for oceangoing ships.[1] The Paraná system covers 14.5% of the country.[1] The Paraná flows south among the",
+      "title": "Geography of Brazil",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "brasil-wiki",
+          "themes": [
+            "Geografia do Brasil"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "title": "Geography of Brazil",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Brazil",
+          "retrieved_at": "2026-11-21T11:49:17.304667+00:00",
+          "raw_sha256": "eb68b187156d03487ddfaf437e98d7bb0e31d71fe88aa61da6d5267c57537807"
+        }
+      ],
+      "score": 0.0315136476426799,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "230842b1348a85f42fb71f001aca020d2107b4cd5718ff106eebbd287e88c3e0",
+  "seconds": 0.034477900015190244
+}

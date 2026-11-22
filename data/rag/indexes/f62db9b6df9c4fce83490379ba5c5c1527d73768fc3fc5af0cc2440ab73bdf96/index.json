@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "corpus_sha256": "68dfdcbbd8f7574d471b4e43d6a627cc86802ad74132ffd253714d869d2b2b7b",
+  "embedding_model": "bge-m3:latest",
+  "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "chunk_words": 256,
+  "overlap_words": 32,
+  "sources": "all",
+  "chunks_sha256": "f442b49d4d6e879628b33fcd8f1de5a830f935804c3cea4cdd806c488efeb43a",
+  "code_sha256": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5",
+  "id": "f62db9b6df9c4fce83490379ba5c5c1527d73768fc3fc5af0cc2440ab73bdf96",
+  "count": 1796,
+  "complete": true,
+  "vectors_sha256": "15e74aa8ac4c28e93740fa1f5827c3be5a1e15f511ef0367542379c1e871e581"
+}

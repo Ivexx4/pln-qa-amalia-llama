@@ -1,0 +1,219 @@
+{
+  "identity": {
+    "question": "Qual é a peregrinação muçulmana a Meca?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "54bda5111e21d3dc83a0bc217ac322e0e710a59841a10996bf3e3d114b383c78",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 25520,
+      "end": 26284,
+      "text": "had just become Muslim in the decades prior; \"most of the Berber warriors who provided the manpower of the conquest crossed the strait with their kin with the aim of colonizing the fertile expanses of the peninsula\" as historian Brian Catlos says. Catlos continues, \"the invasion was not one prong of a grand campaign on the part of the caliphate to conquer 'Europe,' which was at that time a poor and underdeveloped backwater and did not figure at all in the Arabo-Islamic imagination.\" Leaders of the forces were more interested in advancing their military careers than in converting to Islam, and their chance at increasing the tax base for their rulers in the seat of empire relied on their maintaining the continuity and stability of the conquered population,",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.41962724924087524,
+      "rank": 1
+    },
+    {
+      "id": "b9d2eab923cd5f9dc38f67727bba87c9bc001af7b49aab00f170a292fa13d799",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 26285,
+      "end": 27098,
+      "text": "which they largely did, rather than displace them. They crossed the Pyrenees to use Visigothic Septimania as a base of operations. Muslims called their conquests in Iberia 'al-Andalus' and in what was to become Portugal, they mainly consisted of the old Roman province of Lusitania (the central and southern regions of the country), while Gallaecia (the northern regions) remained unsubdued. Until the Berber revolt in the 730s, al-Andalus was treated as a dependency of Umayyad North Africa. Subsequently, links were strained until the caliphate was overthrown in the late 740s.[68] The Medieval Muslim Moors, who conquered and destroyed the Christian Visigothic kingdom in the Iberian Peninsula, were a mix of Berbers from North Africa and Arabs from the Middle East.\nBy 714 Évora, Santarém and Coimbra had been",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.41320908069610596,
+      "rank": 2
+    },
+    {
+      "id": "1b288810fb612a9a6abd7d38a30c0b28a179259fe09a15403e8c431e2849babd",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 55192,
+      "end": 56021,
+      "text": "during the three days and nights preceding Ash Wednesday. Sixtus Eric Dias from Candolim was the King Momo for the Carnival 2021. All-night parades occur throughout the state with bands, dances, and floats. Grand balls are held in the evenings.[151]\nIndonesia\n[edit]\nIn Indonesia, the word \"carnival\" or karnaval is not related to pre-Lent festivities, but more to festivals in general, especially those with processions and extravagant costumes. One of the largest carnivals in Indonesia is the Solo Batik Carnival, held in Solo, Central Java. The Jember Fashion Carnaval is held in Jember, East Java.[152]\nThe Roman Catholic community of Kupang, East Nusa Tenggara, held an Easter procession in form of an Easter Carnival called Pawai Paskah Kupang.[153]\nIsrael\n[edit]\nPhilippines\n[edit]\nIn the Philippines, the Manila Carnival",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.40812742710113525,
+      "rank": 3
+    },
+    {
+      "id": "7046151dbe6c6798953d46eb0e1f2496ff6df31a9a61a824ea529f3c7c3e4f40",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 36640,
+      "end": 37429,
+      "text": "The Armada was accompanied by King John I, his sons Prince Duarte (a future king), Prince Pedro, and Prince Henry the Navigator, and the legendary Portuguese hero Nuno Álvares Pereira.[82] On 21 August 1415, Ceuta was conquered by Portugal, and the long-lived Portuguese Empire was founded.[83]\nThe conquest of Ceuta was facilitated by a major civil war that had been engaging the Muslims of the Maghreb (North Africa) since 1411.[83] This civil war prevented a re-capture of Ceuta from the Portuguese, when the king of Granada Muhammed IX, the Left-Handed, laid siege to Ceuta and attempted to coordinate forces in Morocco and attract aid and assistance for the effort from Tunis.[84] The Muslim attempt to retake Ceuta was ultimately unsuccessful and Ceuta remained the first part of the",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.40549951791763306,
+      "rank": 4
+    },
+    {
+      "id": "bd5add2b3984ae6ea8e37b66a35dea8eb278db2e4df9423f692162dd2a60f7b4",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 0,
+      "end": 883,
+      "text": "Carnival\nCarnival (known as Shrovetide in certain localities) is a festive season at the close of the Christian pre-Lenten period,[2] consisting of Quinquagesima or Shrove Sunday, Shrove Monday, and Shrove Tuesday or Mardi Gras.[3]\nCarnival typically involves public celebrations, including events such as parades, public street parties and other entertainments, combining some elements of a circus. Elaborate costumes and masks allow people to set aside their everyday individuality and experience a heightened sense of social unity.[4] Participants often indulge in excessive consumption of alcohol,[5] meat, and other foods that will be forgone during upcoming Lent. Traditionally, butter, milk, and other animal products were not consumed \"excessively\", rather, their stock was fully consumed during Shrovetide as to reduce waste. This festival is known for being a time of great",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.3968687057495117,
+      "rank": 5
+    },
+    {
+      "id": "bc649a0527108d85995981a17f3d872b730d60d966464f0854d48ce23e12df7a",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 137008,
+      "end": 137840,
+      "text": "by Muhammad 'Alî, Isfahan, Iran, mid-17th century\n- Youth and Suitors, Mashhad, Iran, 1556–1565 AD\nThe depiction of humans, animals or any other figurative subjects is forbidden within Islam to prevent believers from idolatry so there is no religiously motivated painting (or sculpture) tradition within Muslim culture. Pictorial activity was reduced to Arabesque, mainly abstract, with geometrical configuration or floral and plant-like patterns. Strongly connected to architecture and calligraphy, it can be widely seen as used for the painting of tiles in mosques or in illuminations around the text of the Koran and other books. In fact, abstract art is not an invention of modern art but it is present in pre-classical, barbarian and non-western cultures many centuries before it and is essentially a decorative or applied art.",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.39613091945648193,
+      "rank": 6
+    },
+    {
+      "id": "0ecbb9922f8ccc0c8527116ecd9548b18a0ffef00aa3c3e9bf64444285a8065c",
+      "document": "1ae1992320817da4fad0584a1c7dd8a626fd125558bbd9373a2ad29abfb73f84",
+      "section": 0,
+      "start": 10230,
+      "end": 11031,
+      "text": "Google Scholar]\n-\nGhana Journal of Religion and Theology This link opens in a new window[BC Libraries' Website | Google Scholar | Atla Religion Database]\nJournals from Guatemala:\n-\nRevista Fe y Libertad This link opens in a new window[Google Scholar | Atla Religion Database]\nJournals from India:\n-\nJnanadeepa: Pune Journal of Religious Studies This link opens in a new window[Atla Religion Database]\nJournals from Indonesia:\n-\nGema Teologika This link opens in a new window[BC Libraries' Website | Google Scholar | Atla Religion Database]\n-\nIndonesian Journal of Theology This link opens in a new window[Google Scholar]\n-\nMelintas This link opens in a new window[Google Scholar]\nJournals from Iran:\n-\nComparative Theology (translated from the Persian) This link opens in a new window[Google Scholar |",
+      "title": "Open Access in Theology: List of Resources",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "teologia-bc-openaccess",
+          "themes": [
+            "Teologia e Filosofia"
+          ],
+          "url": "https://libguides.bc.edu/OA_theological_resources",
+          "title": "Open Access in Theology: List of Resources",
+          "language": "en",
+          "author": "Boston College Libraries",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://libguides.bc.edu/OA_theological_resources",
+          "retrieved_at": "2026-11-21T11:54:26.909664+00:00",
+          "raw_sha256": "cd3e037ae5e0bdb6477cead39aa72ba96566fb70e3787bbeccb044a6fa565800"
+        }
+      ],
+      "score": 0.3874583840370178,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "0ad5bbe40d59d2583970850bf6fbae0721f2d080aaee4e3f4f3ff5ae1606471e",
+  "seconds": 0.12903549999464303
+}

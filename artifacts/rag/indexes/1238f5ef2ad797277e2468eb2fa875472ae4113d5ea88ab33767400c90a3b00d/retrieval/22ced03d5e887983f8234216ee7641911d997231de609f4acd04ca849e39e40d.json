@@ -1,0 +1,44 @@
+{
+  "identity": {
+    "question": "Que peixe é tradicionalmente assado na brasa e comido no pão, especialmente durante as festas de verão e os Santos Populares?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 1,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "8bd55989b67c21dc2127f1ffab6d82a9d53e72d6dc2645ad1c4842c217950f61",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 6404,
+      "end": 7339,
+      "text": "this cod trade accounts for its widespread use in the cuisine.[citation needed] Other popular seafoods includes fresh sardines (especially as sardinhas assadas),[19] sea bass, snapper, swordfish, mackerel, sole, brill, halibut, John Dory, turbot, monkfish, octopus, squid, cuttlefish, crabs, shrimp and prawns, lobster, spiny lobster, and many other crustaceans, such as barnacles, hake, horse mackerel (scad), scabbard (especially in Madeira), and a great variety of other fish and shellfish, as well as molluscs, such as clams, mussels, oysters, scallops and periwinkles.\nCaldeirada is a range of different stews consisting of a variety of fish (turbot, monkfish, hake, mussels) and shellfish, resembling the Provençal bouillabaisse, or meats and game, together with multiple vegetable ingredients. These stews traditionally consist of (rapini) grelos,[20] and/or potatoes, tomatoes, peri-peri, bell peppers, parsley, garlic, onions,",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5747326016426086,
+      "rank": 1
+    }
+  ],
+  "hits_sha256": "b2b96dee138b6316db520b568a4407c41b74d1be625e7e43c5abb6ad4b10fae4",
+  "seconds": 0.029325700015760958
+}

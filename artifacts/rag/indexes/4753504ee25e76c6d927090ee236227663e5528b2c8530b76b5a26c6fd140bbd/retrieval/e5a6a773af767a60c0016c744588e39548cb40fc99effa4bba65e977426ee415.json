@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "fa0b6a3c71da57c778b6edd3b80b4330b449ef58f30d8c85ce0683fbf1bd4205",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 91075,
+      "end": 92677,
+      "text": "in American box office receipts.\nThe list of top-grossing films was dominated by Disney, with 2019 having the most films in the top 50. The 2019 superhero film Avengers: Endgame was the most successful movie of all-time at the box office. Other top earners included Star Wars: The Force Awakens, Avengers: Infinity War, and Jurassic World. Disney releases were frequently the top-grossing films annually in the latter half of the decade, with titles like Toy Story 3, The Avengers, and Frozen. Disney's success culminated in the acquisition of 21st Century Fox by Disney.\nMajor film studios tried to emulate Disney's Marvel Cinematic Universe's success with their own franchises. Warner Bros. created franchises like DC Extended Universe. Disney produced live-action or photorealistic remakes of its classic animated films, such as Aladdin, and The Lion King. Film series based on young adult novels became popular, shifting from fantasy to dystopian sci-fi. Notable series included The Hunger Games.\nThe Tale of Princess Kaguya, Summer 1993, Leave No Trace and Minding the Gap achieved 100% ratings on Rotten Tomatoes. Other acclaimed films included Mad Max: Fury Road, The Social Network, and Get Out. Films like Portrait of a Lady on Fire, The Tree of Life, Moonlight, and Parasite were frequently listed in critics' polls for the best films of the 2010s. In 2010, the first woman to win the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.46321964263916016,
+      "rank": 1
+    },
+    {
+      "id": "566b82efe80becc9e85f36dff93a9bd479e28f33158ecabc0720b139c52115bd",
+      "document": "b7e9183b8b4a0f1c904e8fc37b893960855da4107f8d3dd55d1d75740bd51a10",
+      "section": 0,
+      "start": 92466,
+      "end": 94209,
+      "text": "the Best Director Award in Oscar history appeared. Katherine Bigelow's The Hurt Locker won six awards.[141] In 2020, Parasite became the first non-English-language film to win the Academy Award for Best Picture.\n2020s\n[edit]\nCOVID-19 pandemic\n[edit]\nThe COVID-19 pandemic resulted in the closure of film theaters around the world in response to lockdowns. Many films stated to release in the early 2020s faced delays, with others released on streaming services with little or no theatrical window. The era witnessed a profound transformation in how films are produced, distributed, and consumed globally. The pandemic led to a rapid acceleration in the shift towards streaming, as a primary means of film distribution.[142] The film industry adapted and produced notable works that reflected changing dynamics of the era.\nSee also\n[edit]\nReferences\n[edit]\n- ↑ Ruffles, Tom (27 September 2004). Ghost Images: Cinema of the Afterlife. McFarland. pp. 15–17. ISBN 9780786420056.\n- ↑ Meier, Allison C. (12 May 2018). \"The Magic Lantern Shows that Influenced Modern Horror\". JSTOR Daily. Retrieved 15 August 2020.\n- ↑ Castle, Terry (1988). \"Phantasmagoria: Spectral Technology and the Metaphorics of Modern Reverie\". Critical Inquiry. 15 (1): 26–61. doi:10.1086/448473. ISSN 0093-1896. JSTOR 1343603. S2CID 162264583.\n- ↑ Mannoni, Laurent; Brewster, Ben (1996). \"The Phantasmagoria\". Film History. 8 (4): 390–415. ISSN 0892-2160. JSTOR 3815390.\n- ↑ Eisenhauer, Jennifer F. (2006). \"Next Slide Please: The Magical, Scientific, and Corporate Discourses of Visual Projection Technologies\". Studies in Art Education. 47 (3): 198–214. doi:10.2307/25475781. ISSN 0039-3541. JSTOR 25475781.\n- ↑ Marsh, Joss (2013). \"Dickensian 'Dissolving Views': The Magic",
+      "title": "History of film",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "cinema-wiki",
+          "themes": [
+            "Cinema"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_film",
+          "title": "History of film",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_film",
+          "retrieved_at": "2026-11-21T11:48:13.487063+00:00",
+          "raw_sha256": "2924567f94354f17b43be83ccecdc079506543db296d9b5d88c7e1a8488fde4e"
+        }
+      ],
+      "score": 0.44453275203704834,
+      "rank": 2
+    },
+    {
+      "id": "617a03cd15e3969ce928977ad67b3dae65f52023a2064d3b8f59f47401b4ac02",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40271,
+      "end": 41895,
+      "text": "is the world's most widely viewed and most followed sporting event, with the 2022 tournament estimated to be watched by 5 billion people, more than 60% of the global population.[165] The 1958 World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA and the International Olympic Committee (IOC) had disagreed over the status of amateur players.[170][171] Before the inception of the World Cup, the Olympics (especially during the 1920s) were the most prestigious international event. Originally, the tournament was for amateurs only.[47] As professionalism spread around the world, the gap in quality between the World Cup and the Olympics widened. The countries that benefited most were the Soviet Bloc countries of Eastern Europe, where top athletes were state-sponsored while retaining their status as amateurs. Between 1948 and 1980, 23 out of 27 Olympic medals were won by Eastern",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4416472315788269,
+      "rank": 3
+    },
+    {
+      "id": "44ef9ab146d2646a91153ce82bba1a86839091aa064198392b484a3af8247ceb",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 115359,
+      "end": 116924,
+      "text": "2024.\n- ↑ Slotnik, Daniel E. (16 January 2016). \"Maria Teresa de Filippis, Pioneer of Auto Racing, Dies at 89\". The New York Times. ISSN 0362-4331. Retrieved 11 February 2016.\n- ↑ Fearnley, Paul (28 August 2015). \"Lella Lombardi: She made her point\". Motor Sport Magazine. Retrieved 23 August 2025.\n- ↑ Small, Steve (1994). The Guinness Complete Grand Prix Who's Who. Enfield: Guinness Publishing. p. 415. ISBN 0-85112-702-9.\n- ↑ Nathanson, Patrick (13 November 2015). \"Giovanna Amati: The remarkable story of F1's last female driver\". BBC Sport. Archived from the original on 17 July 2024. Retrieved 10 February 2025.\n- ↑ Benson, Andrew (24 February 2014). \"Susie Wolff to drive for Williams in F1 race practice sessions\". BBC Sport. Retrieved 23 August 2025.\n- ↑ Holding, Joe (4 November 2015). \"Susie Wolff retires from motorsport, saying F1 seat 'didn't look achievable'\". Top Gear. Retrieved 23 August 2025.\n- ↑ \"F1 Academy: Formula 1 announces F1 Academy, a new all-female driver series for 2023\". Formula 1®. Retrieved 23 August 2025.\n- ↑ \"F1 Academy: All 10 F1 teams to have drivers and liveries for 2024 season in all-female single-seater series\". Sky Sports. Retrieved 23 August 2025.\n- ↑ \"Marta Garcia wins inaugural F1 Academy title\". formula1.com. Retrieved 23 August 2025.\n- ↑ Coleman, Madeline (25 June 2025). \"F1 Academy's Netflix debut opens doors, but struggles to tell the series' full story\". The New York Times. Retrieved 23 August 2025.\n- ↑ \"F1 ACADEMY announces Tommy Hilfiger as Official Partner\". formula1.com. Retrieved 23 August 2025.\n- ↑",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4313814640045166,
+      "rank": 4
+    },
+    {
+      "id": "8db2e465380fb7131ae8e3adadf12dcdb9a7ae6452f26c653a7ce776546d94b4",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 61092,
+      "end": 62733,
+      "text": "sessions for Williams during her four years with the team as a development driver.[332][333]\nIn 2022, Formula One announced the creation of F1 Academy in an effort to \"change perceptions and inspire the next generation of girls\".[327][334] It is the only female single-seater racing championship.[335] Its inaugural championship was won by Marta García of Prema Racing.[336] The establishment of F1 Academy has attracted significant levels of attention to women in motorsport. Netflix premiered a docuseries in 2025 about the academy.[337] In addition to this, companies such as Tommy Hilfiger,[338] Charlotte Tilbury,[339] and Puma[340] have become sponsors due to the sport's increasing popularity.[341]\nTeam personnel\nAustrian Monisha Kaltenborn became the sport's first-ever female team principal when she took over the role at Sauber Formula One Team in 2010.[342] English Claire Williams became the only other woman to ever manage a Formula One team when she assumed the role of Deputy Team Principal for Williams Racing in 2013.[343]\nAs of 2025[update], Hannah Schmitz holds the role of principal strategy engineer at Red Bull Racing. She has been with the team since 2009 and has played a strong role in its victories in 2021, 2022, and 2023.[344] Beginning in 2025, Laura Müller has served as the race engineer for Esteban Ocon at Haas, making her the first woman to serve as a race engineer on a full-time basis.[345][346]\nMedia coverage\nFormula One is broadcast live or tape delayed in almost every country and territory, and attracts one of the largest global television audiences.[347] The cumulative television audience for the",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4236519932746887,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "3256c20ca93a2cf5b381a04d160ef545b7c823cc11a2dae1fc0f5f16035d158f",
+  "seconds": 0.01220850006211549
+}

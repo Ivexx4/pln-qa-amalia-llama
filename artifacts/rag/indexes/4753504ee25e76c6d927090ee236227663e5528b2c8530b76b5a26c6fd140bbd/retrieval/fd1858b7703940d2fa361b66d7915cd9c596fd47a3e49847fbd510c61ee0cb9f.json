@@ -1,0 +1,160 @@
+{
+  "identity": {
+    "question": "Em que ano aconteceu o grande terramoto em Lisboa?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "a4a624d044968edc773b9444db2e6b4088741b521adc6c248b0c68347e4f0084",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 57430,
+      "end": 59058,
+      "text": "The new Lisbon downtown was designed to resist subsequent earthquakes. Architectural models were built for tests, and the effects of an earthquake were simulated by marching troops around the models. The buildings and big squares of the Pombaline Downtown of Lisbon still remain as one of Lisbon's tourist attractions: they represent the world's first Earthquake-resistant structures.[117] Sebastião de Melo also made an important contribution to the study of seismology by designing an inquiry that was sent to every parish in the country.\nFollowing the earthquake, Joseph I gave his prime minister even more power, and Sebastião de Melo became a powerful, progressive dictator. As his power grew, his enemies increased in number, and bitter disputes with the high nobility became frequent. In 1758, Joseph I was wounded in an attempted assassination. The Távora family and the Duke of Aveiro were implicated and executed after a quick trial. The Jesuits were expelled from the country and their assets confiscated by the crown. Sebastião de Melo showed no mercy and prosecuted every person involved, even women and children. This was the final stroke that broke the power of the aristocracy and ensured the victory of the minister against his enemies. Based upon his swift resolve, Joseph I made his loyal minister Count of Oeiras in 1759.\nFollowing the Távora affair, the new Count of Oeiras knew no opposition. Made \"Marquis of Pombal\" in 1770, he effectively ruled Portugal until Joseph I's death in 1779. However, historians also argue that Pombal's \"enlightenment\" and economic progress, while far-reaching, was primarily",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4828647971153259,
+      "rank": 1
+    },
+    {
+      "id": "0cb384bed15447cc68ff5c0df707ce86730c64499505bb8267ead973d3e12de9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 56061,
+      "end": 57643,
+      "text": "in the Portuguese colonies in India; reorganized the army and the navy; restructured the University of Coimbra; and ended discrimination against different Christian sects in Portugal.\nBut Sebastião de Melo's greatest reforms were economic and financial, with the creation of several companies and guilds to regulate every commercial activity. He demarcated the region for production of port to ensure the wine's quality, and this was the first attempt to control wine quality and production in Europe. He ruled with a strong hand by imposing strict law on all classes of Portuguese society, from the high nobility to the poorest working class, along with a widespread review of the country's tax system. These reforms gained him enemies in the upper classes, especially among the high nobility, who despised him as a social upstart.\nDisaster fell upon Portugal in the morning of 1 November 1755, when Lisbon was struck by a violent earthquake with an estimated Richter scale magnitude of 9. The city was razed to the ground by the earthquake and the subsequent tsunami and fires. De Melo survived by a stroke of luck and immediately embarked on rebuilding the city, with his famous quote: \"What now? We bury the dead and feed the living.\"\nDespite the natural disaster, Lisbon's population suffered no epidemics and within less than one year the city was being rebuilt. The new Lisbon downtown was designed to resist subsequent earthquakes. Architectural models were built for tests, and the effects of an earthquake were simulated by marching troops around the models. The buildings",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4738062620162964,
+      "rank": 2
+    },
+    {
+      "id": "0e854edbb59b835712fa4d268c7f35da2caa5d5cd91f0aa0a5118447d006f248",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 67351,
+      "end": 68923,
+      "text": "the coast of Dahomey, was also under Portuguese rule. In addition, Portugal still ruled the Asian territories of Portuguese India, Portuguese Timor and Portuguese Macau.\nOn 1 February 1908, King Dom Carlos I of Portugal and his heir apparent and his eldest son, Prince Royal Dom Luís Filipe, Duke of Braganza, were assassinated in Lisbon in the Terreiro do Paço by two Portuguese republican activist revolutionaries, Alfredo Luís da Costa and Manuel Buíça. Under his rule, Portugal had been declared bankrupt twice – first on 14 June 1892, and then again on 10 May 1902 – causing social turmoil, economic disturbances, angry protests, revolts and criticism of the monarchy. His second and youngest son, Manuel II of Portugal, became the new king, but was eventually overthrown by the 5 October 1910 Portuguese republican revolution, which abolished the monarchy and installed a republican government in Portugal, causing him and his royal family to flee into exile in London, England.\nThe First Republic (1910–1926)\n[edit]\nThe First Republic has, over the course of the recent past, been neglected by many historians in favor of the Estado Novo. As a result, it is difficult to attempt a global synthesis of the republican period in view of the important gaps that still persist in our knowledge of its political history. As far as the 5 October 1910 Revolution is concerned, a number of valuable studies have been made,[125] first among which ranks Vasco Pulido Valente's polemical thesis. This historian posited the Jacobin and urban nature of the revolution carried out",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.46314430236816406,
+      "rank": 3
+    },
+    {
+      "id": "57906eefa14efc09e9587aa5dd7e2a37c29dbec9a9dcdaeb42004ff992c3fd0c",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 1397,
+      "end": 2932,
+      "text": "the late Middle Ages, in the 15th and 16th centuries, Portugal ascended to the status of a world power during Europe's \"Age of Discovery\" as it built up a vast empire. Signs of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and the loss of its largest colony, Brazil, in 1822. From the middle of the 19th century to the late 1950s, nearly two million Portuguese left Portugal to live in Brazil and the United States.[1]\nIn 1910, a revolution deposed the monarchy. A military coup in 1926 installed a dictatorship that remained until another coup in 1974. The new government instituted sweeping democratic reforms and granted independence to all of Portugal's African colonies in 1975. Portugal is a founding member of NATO, the Organisation for Economic Co-operation and Development (OECD), the European Free Trade Association (EFTA), and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.46050363779067993,
+      "rank": 4
+    },
+    {
+      "id": "4da6d6fb333ca550571a0c0a1e3a2116ca5cd7f17f81d268bc659c304df7ae5c",
+      "document": "bc3c96f403806b85e0a32a93e9f9a719db3cd2d047928af98ecc7d27d74d8b73",
+      "section": 0,
+      "start": 2821,
+      "end": 4452,
+      "text": "outbreak in 1969 (April 17) of a crisis opposing the students to the dictatorial government of Marcelo Caetano,[2] the festivities, as well as all other manifestations of the academic traditions, were suspended by the students as an act of protest (decided on May 8, 1969).[3] This was known as the luto académico (Portuguese for academic mourning). However, between 1945 and 1974, there were three generations of militants of the radical right at the University of Coimbra and other universities, guided by a revolutionary nationalism partly influenced by the political sub-culture of European neofascism. The core of these radical students' struggle lay in an uncompromising defence of the Portuguese Empire in the days of the authoritarian regime.[4]\nThe restarting of the celebrations took place in 1980, in the middle of an intense political controversy between left-wing students who opposed the celebration, and conservative students, who wanted to resume the practice. Such struggle took some time to heal, but the \"Queima das Fitas\" is now only contested by a small fringe of the more radical left-wing student movements.\nNowadays, the beer industry has become an important sponsor of Coimbra's Queima das Fitas, which has given still a wider projection to the festival, quite popular among young people from all around the country and even from Spain. During the festival's week groups of students from other universities, such as Lisbon or Porto, among thousands of other visitors, come to enjoy it. This growth in popularity has involved significant change to the festival, ever more professionalized, moving it a great",
+      "title": "Queima das Fitas",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "coimbra-wiki",
+          "themes": [
+            "Tradições Académicas de Coimbra"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "title": "Queima das Fitas",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Queima_das_Fitas",
+          "retrieved_at": "2026-11-21T11:51:24.381056+00:00",
+          "raw_sha256": "c3a2b2da6d5416d95aceaa57c0e197c38273e1751062339b9afb3e30791616eb"
+        }
+      ],
+      "score": 0.4358642101287842,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "4ed707b121845f80420870e72a7a916f99655818b59d01a356e0cd48855838c3",
+  "seconds": 0.01709019998088479
+}

@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "O que é um break no ténis?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "0ee89f25572cbfd588cc3edb6d91e51c3d6534589b9d6bd48fd11c421c7e842b",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 26345,
+      "end": 27771,
+      "text": "break point or triple break point, respectively. If the receiver does, in fact, win their break point, the game is awarded to the receiver, and the receiver is said to have converted their break point. If the receiver fails to win their break point it is called a failure to convert. Winning break points, and thus the game, is also referred to as breaking serve, as the receiver has disrupted, or broken the natural advantage of the server. If in the following game the previous server also wins a break point it is referred to as breaking back. Except where tiebreaks apply, at least one break of serve is required to win a set (otherwise a two-game lead would never occur).\nRule variations\n- No ad\n- From 'No advantage'. Scoring method created by Jimmy Van Alen. The first player or doubles team to win four points wins the game, regardless of whether the player or team is ahead by two points. When the game score reaches three points each, the receiver chooses which side of the court (advantage court or deuce court) the service is to be delivered on the seventh and game-deciding point. Utilized by World Team Tennis professional competition, ATP tours, WTA tours, ITF Pro Doubles and ITF Junior Doubles.[75][76]\n- Pro set\n- Instead of playing multiple sets, players may play one pro set. A pro set is first to 8 (or 10) games by a margin of two games, instead of first to 6 games. A 12-point tiebreak is usually played",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6976613998413086,
+      "rank": 1
+    },
+    {
+      "id": "5014a773f709287d2bcb7897a1c41d6bf6784e0a5cfd742885b98dec17818714",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 27623,
+      "end": 29023,
+      "text": "play one pro set. A pro set is first to 8 (or 10) games by a margin of two games, instead of first to 6 games. A 12-point tiebreak is usually played when the score is 8–8 (or 10–10). These are often played with no-ad scoring.\n- Match tiebreak\n- This is sometimes played instead of a third set. A match tiebreak (also called super tiebreak) is played like a regular tiebreak, but the winner must win ten points instead of seven. Match tiebreaks are used in the Hopman Cup, Grand Slams (excluding Wimbledon) and the Olympic Games for mixed doubles; on the ATP (since 2006), WTA (since 2007) and ITF (excluding four Grand Slam tournaments and the Davis Cup) tours for doubles and as a player's choice in USTA league play.\n- Fast4\n- Fast4 is a shortened format that offers a \"fast\" alternative, with four points, four games and four rules: there are no advantage scores, lets are played, tiebreakers apply at three games all, with it being first to five points with a \"sudden death\" point at four points all, and the first to four games wins the set. In the event of a no advantage deuce, the receiver gets to choose the service side. If a let occurs, the point continues as normal, and the non-receiver (in a doubles game) is permitted to return the serve. When players swap sides, they are not permitted to sit down and must be ready to play within sixty seconds. Between sets, players are permitted to",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6456114053726196,
+      "rank": 2
+    },
+    {
+      "id": "548c337eaa8232e3043f019ba002b9c9a467225d6a4e684340adb1af1a67c617",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 25038,
+      "end": 26527,
+      "text": "indefinitely until one player has a two-game lead, occasionally leading to some remarkably long matches.\nIn tournament play, the chair umpire announces the end of the match with the well-known phrase \"Game, set, match\" followed by the winning person's or team's name.\nSpecial point terms\nGame point\nA game point occurs in tennis whenever the player who is in the lead in the game needs only one more point to win the game. The terminology is extended to sets (set point), matches (match point), and even championships (championship point). For example, if the player who is serving has a score of 40–love, the player has a triple game point (triple set point, etc.) as the player has three consecutive chances to win the game. Game points, set points, and match points are not part of official scoring and are not announced by the chair umpire in tournament play.\nBreak point\nA break point occurs if the receiver, not the server, has a chance to win the game with the next point. Break points are of particular importance because serving is generally considered advantageous, with servers being expected to win games in which they are serving. A receiver who has one (score of 30–40 or advantage), two (score of 15–40) or three (score of love–40) consecutive chances to win the game has break point, double break point or triple break point, respectively. If the receiver does, in fact, win their break point, the game is awarded to the receiver, and the receiver is said to have converted",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6455802917480469,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "1e1beff5dfad08c1e343e4941659059c2dc829e1d0f5eb82a6e226bb913e812b",
+  "seconds": 0.06258390005677938
+}

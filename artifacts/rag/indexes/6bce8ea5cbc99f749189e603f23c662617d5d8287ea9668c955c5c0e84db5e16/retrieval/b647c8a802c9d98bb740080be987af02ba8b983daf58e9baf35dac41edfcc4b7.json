@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?",
+    "index": "6bce8ea5cbc99f749189e603f23c662617d5d8287ea9668c955c5c0e84db5e16",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e61d97cdfe4003df7a70bd598666a5556117b8668420baa44e5128d125fd4b7e",
+      "document": "42c48d6a9cd0ab071c1ffebb7633de219b23a61eb0577eecd82e337c430c3abe",
+      "section": 0,
+      "start": 37287,
+      "end": 38099,
+      "text": "allocated spare numbers, except for the number 13, which has only ever been used by Divina Galica and Pastor Maldonado.[172]\nAs teams kept their numbers for long periods of time, car numbers became associated with a team, such as Ferrari's 27 and 28.[170] A different system was used from 1996 to 2013. During that time, at the start of each season the current Drivers' Champion was designated number one, their teammate number two, and the rest of the teams assigned ascending numbers according to the previous season's Constructors' Championship order.[171]\nAs of 2025[update], a total of 35 separate drivers have won the World Drivers' Championship, with Michael Schumacher and Lewis Hamilton holding the record for most championships, each with seven.[173] Jochen Rindt is the only posthumous World Champion,",
+      "title": "Formula One",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "f1-wiki",
+          "themes": [
+            "F1"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "title": "Formula One",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Formula_One",
+          "retrieved_at": "2026-11-21T11:48:23.013423+00:00",
+          "raw_sha256": "cf9b76ce0762db71781b74a718dde182fc60b66d670eaa08ddfabb67671e3b1d"
+        }
+      ],
+      "score": 0.4657938480377197,
+      "rank": 1
+    },
+    {
+      "id": "8b4b60f63c55734436956166eb99d80be2fbc6b3ed6b2d4e325a07a9e848fcb0",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 79600,
+      "end": 80389,
+      "text": "January 2025. Retrieved 8 April 2025.\n- ↑ Priori, Jorge (14 January 2025). \"Uma solução para os campeonatos estaduais\". Monitor Mercantil (in Portuguese). Archived from the original on 18 January 2025. Retrieved 8 April 2025.\n- ↑ Parrela, Leonardo (12 April 2024). \"A história do Campeonato Brasileiro: formatos e campeões\". CNN Brasil (in Portuguese). Archived from the original on 7 December 2024. Retrieved 8 April 2025.\n- ↑ \"Competition Guidelines\". MLS soccer. Archived from the original on 1 April 2025. Retrieved 8 April 2025.\n- ↑ \"Official Documents and Rules\". A-Leagues. Archived from the original on 14 March 2025. Retrieved 8 April 2025.\n- ↑ Rueter, Jeff (22 August 2023). \"What is the U.S. Open Cup? Soccer tournament history, how to watch and Messi's path to another trophy\".",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4633949398994446,
+      "rank": 2
+    },
+    {
+      "id": "d3f49e81235f6ec570f9abbee55dff8226f9667b727be1d5327488b61f17cd32",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40056,
+      "end": 40866,
+      "text": "of continental confederations for a place in the finals.[163] The finals tournament involved 32 national teams (expanded to 48 teams for the 2026 tournament) competing over a four-week period.[164][f] The World Cup is the world's most widely viewed and most followed sporting event, with the 2022 tournament estimated to be watched by 5 billion people, more than 60% of the global population.[165] The 1958 World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4628814458847046,
+      "rank": 3
+    },
+    {
+      "id": "b4d57a6fceab1a87022e18f019341610a5870f9e6125286d8c472658b5faf61d",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 40463,
+      "end": 41258,
+      "text": "World Cup saw the emergence of Pelé as a global sporting star, a period that coincided with \"the explosive spread of television, which massively amplified his presence everywhere\".[166] The current champions are Spain, who won their second title at the 2026 tournament in the United States.[167] The FIFA Women's World Cup has been held every four years since 1991. Under the tournament's current format that was expanded in 2023, national teams vie for 31 slots in a three-year qualification phase, while the host nation's team enters automatically as the 32nd slot.[168] The current champions are Spain, after winning their first title in the 2023 tournament.[169]\nThere has been a football tournament at every Summer Olympic Games since 1900, except at the 1932 games in Los Angeles when FIFA",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4588533043861389,
+      "rank": 4
+    },
+    {
+      "id": "e1651b35bbc71b7b0a65e8391f7b93462d07f4601611f5113689ee6baec37fc7",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 47404,
+      "end": 48239,
+      "text": "on a knock-out basis. These include the domestic cup, which may be open to all eligible teams in a country's league system—both professional and amateur—and is organised by the national federation.[190]\nSome countries' top divisions feature highly-paid star players; in smaller countries, lower divisions, and many women's clubs, players may be part-timers with a second job, or amateurs. The top five European leagues – Premier League (England),[191] Bundesliga (Germany), La Liga (Spain), Serie A (Italy), and Ligue 1 (France) – attract most of the world's best players and, during the 2006–07 season, each of these leagues had a total wage cost in excess of €600 million.[192] These leagues also generated a combined €17.2 billion in revenue in the 2021–22 season from television contracts, matchday tickets, sponsorships, and other",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.4557487964630127,
+      "rank": 5
+    },
+    {
+      "id": "ceefaafe80b4c3592995794934efd78607d56451bb674edeb559d7a394a3cb98",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 75653,
+      "end": 76426,
+      "text": "The ultimate soccer showcase, explained\". USA Today. Archived from the original on 2 September 2023. Retrieved 1 September 2023.\n- ↑ \"Qatar 2022 to be watched by 5bn people, says Gianni Infantino\". SportsPro. 25 May 2022. Archived from the original on 14 November 2022. Retrieved 27 October 2024.\n- ↑ Goldblatt, David (29 December 2022). \"Pelé set the standards by which footballing greatness is judged\". The Guardian. Archived from the original on 5 October 2023. Retrieved 18 September 2023.\n- ↑ McNulty, Phil (19 July 2026). \"Spain beat Argentina after extra time to win World Cup\". BBC Sport. BBC. Retrieved 22 July 2026.[dead link]\n- ↑ Lewis, Russell (23 July 2023). \"The Women's World Cup expanded to 32 teams this year. Has the quality suffered?\". NPR. Archived from",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.44817841053009033,
+      "rank": 6
+    },
+    {
+      "id": "cab2a7d2a02cbf6c4ec8e9eb4cc3520a9c6c6d300d6ed6fe9aa097b611667d7f",
+      "document": "505ca4757e8f977d42ad039a824e36cec5470f1ba32b19b893c377ebaf5327f2",
+      "section": 0,
+      "start": 79220,
+      "end": 80011,
+      "text": "year – the Apertura and Clausura.\n- ↑ \"En Uruguay, Liverpool hizo historia con un ex Boca\". Olé (in Spanish). 17 December 2023. Archived from the original on 21 September 2024. Retrieved 8 April 2025.\n- ↑ Oliveira, Letícia (10 April 2024). \"Como funciona o Campeonato Brasileiro? Veja tudo sobre a competição\". ge (in Portuguese). Rio de Janeiro. Archived from the original on 20 January 2025. Retrieved 8 April 2025.\n- ↑ Priori, Jorge (14 January 2025). \"Uma solução para os campeonatos estaduais\". Monitor Mercantil (in Portuguese). Archived from the original on 18 January 2025. Retrieved 8 April 2025.\n- ↑ Parrela, Leonardo (12 April 2024). \"A história do Campeonato Brasileiro: formatos e campeões\". CNN Brasil (in Portuguese). Archived from the original on 7 December 2024. Retrieved 8",
+      "title": "Association football",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "futebol-wiki",
+          "themes": [
+            "Futebol"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "title": "Association football",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Association_football",
+          "retrieved_at": "2026-11-21T11:48:52.589836+00:00",
+          "raw_sha256": "e83dcf7c14be19969a239e75b1ba33593788ca24656198eadacd3aebf9dec459"
+        }
+      ],
+      "score": 0.44773566722869873,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "3ffed6d317f61f177ea581f609c92b6919d6f003aa79bd1f5b9453c6490d798f",
+  "seconds": 0.18625659996178
+}

@@ -1,0 +1,220 @@
+{
+  "identity": {
+    "question": "O que dita a tradição sobre a postura a adotar com a capa durante a Serenata Monumental?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "514a73fc46e84ee5075e8bbe0d7f8c40dc9ea8d28dfeb4752a4932896b3a2523",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 106568,
+      "end": 107396,
+      "text": "Carnival of Vilanova i la Geltrú has a documented history from 1790[272] and is one of the richest in the variety of its acts and rituals. It adopts an ancient style in which satire, the grotesque body[4] (particularly cross-dressing and displays of exaggerated bellies, noses, and phalli), and, above all, active participation are valued over glamorous, media-friendly spectacles that Vilanovins mock as \"thighs and feathers\".[273] It is best known for Les Comparses, a tumultuous dance held on Sunday in which thousands of dancers in traditional dresses and Mantons de Manila (Manila Shawls), organized into groups of couples march in the street forming lines while throwing tons of hard candies at one another. Vilanovinians organize several rituals during the week. On Dijous Gras, Vilanovin children are excused from school",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4360613226890564,
+      "rank": 1
+    },
+    {
+      "id": "81c4c4a68ca4e22a9972aee1751c74176db6c62d9feec133d1cc7eae2745a60e",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 33681,
+      "end": 34429,
+      "text": "alter their stance depending on the circumstances and the type of shot they intend to play. Any given stance also alters dramatically based upon the actual playing of the shot with dynamic movements and shifts of body weight occurring.[86][87]\nOpen stance\nThis is the most common stance in tennis. The player's feet are placed parallel to the net. They may be pointing sideways, directly at the net or diagonally towards it. This stance allows for a high degree of torso rotation which can add significant power to the stroke. This process is sometimes likened to the coiling and uncoiling of a spring. i.e. the torso is rotated as a means of preloading the muscular system in preparation for playing the stroke: this is the coiling phase. When the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4255768656730652,
+      "rank": 2
+    },
+    {
+      "id": "10ac48b1234d44f879b68502e28ffaf8dd3edbfdd987c22baa4d04a24acbd937",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 3348,
+      "end": 4159,
+      "text": "\"a farewell to the flesh\", a phrase embraced by certain Carnival celebrants to embolden the festival's carefree spirit.[16]\nOther scholars argue that the origin of the word is a common meat-based country feast (in Latin carnualia)[17] or the festival of the Navigium Isidis (\"ship of Isis\"), where the image of Isis was carried to the seashore to bless the start of sailing season.[18] The festival consisted of a parade of masks following an adorned wooden boat, called in Latin carrus navalis,[17] possibly the source of both the name and the parade floats.\nHistory\n[edit]\nOrigins\n[edit]\nThe characteristics of the celebration of Carnival take their origins from ancient European festivals, such as the Greek Dionysian (the Anthesteria) or the Roman Saturnalia. During these festivities, there was a temporary",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.41369324922561646,
+      "rank": 3
+    },
+    {
+      "id": "a47c0fd67035dbc625264728b779b9f5da4ecfe532ae8fa91dc752649d63fd22",
+      "document": "4231c5516a69eea243a4581c24cf0cc39ca5ea9d5e8ad80c7ad48206bb3a5c94",
+      "section": 24,
+      "start": 2209,
+      "end": 2230,
+      "text": "attached to a racket.",
+      "title": "ITF Rules of Tennis 2026",
+      "page": 25,
+      "label": "Página 25",
+      "provenance": [
+        {
+          "id": "tenis-itf",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "title": "ITF Rules of Tennis 2026",
+          "language": "en",
+          "author": "International Tennis Federation",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf",
+          "retrieved_at": "2026-11-21T11:52:04.690061+00:00",
+          "raw_sha256": "4c344003eb17a0119a1699ee4603c8750e04f900cac364811f5e3a47a9851592"
+        }
+      ],
+      "score": 0.40584832429885864,
+      "rank": 4
+    },
+    {
+      "id": "41afa32d3947485a69f30d191a2459eaa47d5b6c856066f4165ba6ae81e9464e",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 32917,
+      "end": 33680,
+      "text": "court on a limited basis during a match.[81][82][83][84] This has been introduced in women's tennis for WTA Tour events in 2009 and allows the player to request her coach once per set.[85]\nStance\nStance refers to the way a player prepares themselves in order to best be able to return a shot. Essentially, it enables them to move quickly in order to achieve a particular stroke. There are four main stances in modern tennis: open, semi-open, closed, and neutral. All four stances involve the player crouching in some manner: as well as being a more efficient striking posture, it allows them to isometrically preload their muscles in order to play the stroke more dynamically. What stance is selected is strongly influenced by shot selection. A player may quickly",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.4036339521408081,
+      "rank": 5
+    },
+    {
+      "id": "9d4825ca503f262658a94e3032bd5ff3d937a236c815eb6df38bf34558d5a75e",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 63220,
+      "end": 63973,
+      "text": "November 2018, Tennis.com polled its readers to choose the greatest women's tennis player of all time and Graf came in first.[153] In July 2020, The Guardian polled its readers to determine the greatest female tennis player of the past 50 years, and Graf was the clear favorite, picking up nearly twice as many votes as any other player.[154]\nOfficials\nIn most professional play and some amateur competition, there is an officiating head judge or chair umpire (usually referred to simply as the umpire), who sits in a raised chair to one side of the court. The umpire has absolute authority to make factual determinations. The umpire may be assisted by line judges, who determine whether the ball has landed within the required part of the court and who",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.3959587812423706,
+      "rank": 6
+    },
+    {
+      "id": "9d03c6af63c440d9b3958777cbb4bfacfc6e6733c988bdba30c7792ccd347e5d",
+      "document": "d0bc392269c183eaf3476188ad879175ab2d35f94553116c9e1afb421c21e94f",
+      "section": 0,
+      "start": 0,
+      "end": 787,
+      "text": "Inscribed in 2019 (14.COM) on the Representative List of the Intangible Cultural Heritage of Humanity\nWinter festivities, Carnival of Podence is a social practice which initially functioned as a rite of passage for men. Now extended to women and children, it has been readjusted to its contemporary context. The festivity is associated with the celebration of the end of winter and the arrival of spring and takes place over three days in the streets of the village and in the houses of neighbours who visit each other. During the performance, the Caretos – modelled on the traditional masked character – dance around women with their cowbells, rhythmically moving their hips. Possibly connected symbolically to old fertility rites, this action is performed by those behind the mask as a",
+      "title": "Winter festivities, Carnival of Podence",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-unesco",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "title": "Winter festivities, Carnival of Podence",
+          "language": "en",
+          "author": "UNESCO",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+          "retrieved_at": "2026-11-21T11:51:49.142711+00:00",
+          "raw_sha256": "2b975bcc2ce78f05d445494891b288342438598cad7a22e128eb0e4f78442358"
+        }
+      ],
+      "score": 0.3954618573188782,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "2b80b04db5767efbc1a98f101b03f6556e3fef2c8f980540db7ab917654002f6",
+  "seconds": 0.09995740000158548
+}

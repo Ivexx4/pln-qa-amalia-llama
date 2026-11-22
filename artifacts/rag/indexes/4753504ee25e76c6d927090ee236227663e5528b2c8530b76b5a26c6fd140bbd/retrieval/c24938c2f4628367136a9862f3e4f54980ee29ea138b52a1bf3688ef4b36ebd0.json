@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "question": "Que conceito estuda a natureza da beleza e do belo na arte?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 5,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "e9d8313e320717d93c529b1aa6ed202e08c49faa2693b116f419b50a8eadf046",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 29029,
+      "end": 30739,
+      "text": "including individual persons or specific objects.[128] Other metaphysical questions are whether the past fully determines the present and what implications this would have for the existence of free will.[129]\nOther major branches\nThere are many other subfields of philosophy besides its core branches. Some of the most prominent are aesthetics, philosophy of language, philosophy of mind, philosophy of religion, philosophy of science, and political philosophy.[130]\nAesthetics in the philosophical sense is the field that studies the nature and appreciation of beauty and other aesthetic properties, like the sublime.[131] Although it is often treated together with the philosophy of art, aesthetics is a broader category that encompasses other aspects of experience, such as natural beauty.[132] In a more general sense, aesthetics is \"critical reflection on art, culture, and nature\".[133] A key question in aesthetics is whether beauty is an objective feature of entities or a subjective aspect of experience.[134] Aesthetic philosophers also investigate the nature of aesthetic experiences and judgments. Further topics include the essence of works of art and the processes involved in creating them.[135]\nThe philosophy of language studies the nature and function of language. It examines the concepts of meaning, reference, and truth. It aims to answer questions such as how words are related to things and how language affects human thought and understanding. It is closely related to the disciplines of logic and linguistics.[136] The philosophy of language rose to particular prominence in the early 20th century in analytic philosophy due to the works of Frege and Russell. One of its central topics",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.6155996322631836,
+      "rank": 1
+    },
+    {
+      "id": "58babce8d08b1754a0b282b98d34e597b28237021ff3ebdb2ee4b38403aafd6b",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 122175,
+      "end": 123843,
+      "text": "because they gratify our desires, since aesthetic judgments are disinterested, but rather because apprehending their form stimulates what he calls the harmonious “free play” of our understanding and imagination, in which we take a distinctively aesthetic pleasure (5:204–207, 217–218, 287). So beauty is not a property of objects, but a relation between their form and the way our cognitive faculties work. Yet we make aesthetic judgments that claim intersubjective validity because we assume that there is a common sense that enables all human beings to communicate aesthetic feeling (5:237–240, 293–296). Beautiful art is intentionally created to stimulate this universally communicable aesthetic pleasure, although it is effective only when it seems unintentional (5:305–307). Natural beauty, however, is unintentional: landscapes do not know how to stimulate the free play of our cognitive faculties, and they do not have the goal of giving us aesthetic pleasure. In both cases, then, beautiful objects appear purposive to us because they give us aesthetic pleasure in the free play of our faculties, but they also do not appear purposive because they either do not or do not seem to do this intentionally. Kant calls this relation between our cognitive faculties and the formal qualities of objects that we judge to be beautiful “subjective purposiveness” (5:221). Although it is only subjective, the purposiveness exhibited by natural beauty in particular may be interpreted as a sign that nature is hospitable to our moral interests (5:300). Moreover, Kant also interprets the experience of sublimity in nature as involving purposiveness. But in this case it is",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5627613663673401,
+      "rank": 2
+    },
+    {
+      "id": "b1a771cfe3244372826bc1013441de1db1bc8762d1955fe6908cfd1a7405355f",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 120788,
+      "end": 122398,
+      "text": "particular, empirical laws, such as that fire causes smoke, which we cannot know without consulting experience. To discover these laws, we must form hypotheses and devise experiments on the assumption that nature is governed by empirical laws that we can grasp (Bxiii–xiv). Reflecting judgment makes this assumption through its principle to regard nature as purposive for our understanding, which leads us to treat nature as if its empirical laws were designed to be understood by us (5:180–181). Since this principle only regulates our cognition but is not constitutive of nature itself, this does not amount to assuming that nature really is the product of intelligent design, which according to Kant we are not justified in believing on theoretical grounds. Rather, it amounts only to approaching nature in the practice of science as if it were designed to be understood by us. We are justified in doing this because it enables us to discover empirical laws of nature. But it is only a regulative principle of reflecting judgment, not genuine theoretical knowledge, that nature is purposive in this way.\nSecond, Kant thinks that aesthetic judgments about both beauty and sublimity involve a kind of purposiveness, and that the beauty of nature in particular suggests to us that nature is hospitable to our ends. According to his aesthetic theory, we judge objects to be beautiful not because they gratify our desires, since aesthetic judgments are disinterested, but rather because apprehending their form stimulates what he calls the harmonious “free play” of our understanding and imagination, in which we",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.5132875442504883,
+      "rank": 3
+    },
+    {
+      "id": "ae3541f955a3447f74115599f79f9d7577689002aca293c8dbaa81ef0409cc16",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 6206,
+      "end": 7876,
+      "text": "Some definitions characterize philosophy in relation to its method, like pure reasoning. Others focus on its topic; for example, as the study of the biggest patterns of the world as a whole or as the attempt to answer the big questions.[21] Such an approach is pursued by Immanuel Kant, who holds that the task of philosophy is united by four questions: \"What can I know?\", \"What should I do?\", \"What may I hope?\", and \"What is the human being?\"[22] Both approaches have the problem that they are usually either too wide, by including non-philosophical disciplines, or too narrow, by excluding some philosophical subdisciplines.[23]\nMany definitions of philosophy emphasize its intimate relation to science.[24] In this sense, philosophy is sometimes understood as a proper science in its own right. According to some naturalistic philosophers, such as W. V. O. Quine, philosophy is an empirical yet abstract science that is concerned with wide-ranging empirical patterns instead of particular observations.[25] Science-based definitions usually face the problem of explaining why philosophy in its long history has not progressed to the same extent or in the same way as the sciences.[26] This problem is avoided by seeing philosophy as an immature or provisional science whose subdisciplines cease to be philosophy once they have fully developed.[27] In this sense, philosophy is sometimes described as \"the midwife of the sciences\".[28]\nOther definitions focus on the contrast between science and philosophy. A common theme among many such conceptions is that philosophy is concerned with meaning, understanding, or the clarification of language.[29] According to one",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.5077738165855408,
+      "rank": 4
+    },
+    {
+      "id": "40af79eb8e28878f1fab064eef11fd38abefefd1ed2987a7d3ecc7e25fc1a76f",
+      "document": "167088a314273ec861ee4e38e18e6292045adbf4757370fceaa8b2394f8acdd4",
+      "section": 0,
+      "start": 7652,
+      "end": 9472,
+      "text": "definitions focus on the contrast between science and philosophy. A common theme among many such conceptions is that philosophy is concerned with meaning, understanding, or the clarification of language.[29] According to one view, philosophy is conceptual analysis, which involves finding the necessary and sufficient conditions for the application of concepts.[30] Another definition characterizes philosophy as thinking about thinking to emphasize its self-critical, reflective nature.[31] A further approach presents philosophy as a linguistic therapy. According to Ludwig Wittgenstein, for instance, philosophy aims at dispelling misunderstandings to which humans are susceptible due to the confusing structure of ordinary language.[32]\nPhenomenologists, such as Edmund Husserl, characterize philosophy as a \"rigorous science\" investigating essences.[33] They practice a radical suspension of theoretical assumptions about reality to get back to the \"things themselves\"; that is, as originally given in experience. They contend that this base-level of experience provides the foundation for higher-order theoretical knowledge and that one needs to understand the former to understand the latter.[34]\nAn early approach found in ancient Greek and Roman philosophy is that philosophy is the spiritual practice of developing one's rational capacities.[35] This practice is an expression of the philosopher's love of wisdom and has the aim of improving one's well-being by leading a reflective life.[36] For example, the Stoics saw philosophy as an exercise to train the mind and thereby achieve eudaimonia and flourish in life.[37]\nHistory\nAs a discipline, the history of philosophy aims to provide a systematic and chronological exposition of philosophical concepts and doctrines.[38] Some theorists see it as a part of",
+      "title": "Philosophy",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-wiki",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Philosophy",
+          "title": "Philosophy",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Philosophy",
+          "retrieved_at": "2026-11-21T11:48:38.286547+00:00",
+          "raw_sha256": "baa27dc262881f1b02f6a45eafe0d6a1337b56e259952abde8b201d325c7d336"
+        }
+      ],
+      "score": 0.504765510559082,
+      "rank": 5
+    }
+  ],
+  "hits_sha256": "79638a6c784f2b6279a9a269b40fa8bfa46cd9cbf0df5063f0ce2978ccfabca5",
+  "seconds": 0.016818400006741285
+}

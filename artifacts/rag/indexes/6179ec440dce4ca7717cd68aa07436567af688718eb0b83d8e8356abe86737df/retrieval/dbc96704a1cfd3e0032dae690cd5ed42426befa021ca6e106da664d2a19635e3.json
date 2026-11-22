@@ -1,0 +1,103 @@
+{
+  "identity": {
+    "question": "Em que país nasceu Gustav Klimt?",
+    "index": "6179ec440dce4ca7717cd68aa07436567af688718eb0b83d8e8356abe86737df",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7d91f597b7493a3f1e335084f56641a079141d60278b67ae90a6f53e52ca7294",
+      "document": "48d4fc27b194da81dcd8c9d4be305038dc13706b546b51345a4374eeda54ccb1",
+      "section": 0,
+      "start": 0,
+      "end": 3351,
+      "text": "Immanuel Kant\nImmanuel Kant (1724–1804) is the central figure in modern philosophy. He synthesized early modern rationalism and empiricism, set the terms for much of nineteenth and twentieth century philosophy, and continues to exercise a significant influence today in metaphysics, epistemology, ethics, political philosophy, aesthetics, and other fields. The fundamental idea of Kant’s “critical philosophy” – especially in his three Critiques: the Critique of Pure Reason (1781, 1787), the Critique of Practical Reason (1788), and the Critique of the Power of Judgment (1790) – is human autonomy. He argues that the human understanding is the source of the general laws of nature that structure all our experience; and that human reason gives itself the moral law, which is our basis for belief in God, freedom, and immortality. Therefore, scientific knowledge, morality, and religious belief are mutually consistent and secure because they all rest on the same foundation of human autonomy, which is also the final end of nature according to the teleological worldview of reflecting judgment that Kant introduces to unify the theoretical and practical parts of his philosophical system.\n1. Life and works\nImmanuel Kant was born April 22, 1724 in Königsberg, near the southeastern shore of the Baltic Sea. Today Königsberg has been renamed Kaliningrad and is part of Russia. But during Kant’s lifetime Königsberg was the capital of East Prussia, and its dominant language was German. Though geographically remote from the rest of Prussia and other German cities, Königsberg was then a major commercial center, an important military port, and a relatively cosmopolitan university town.[1]\nKant was born into an artisan family of modest means. His father was a master harness maker, and his mother was the daughter of a harness maker, though she was better educated than most women of her social class. Kant’s family was never destitute, but his father’s trade was in decline during Kant’s youth and his parents at times had to rely on extended family for financial support.\nKant’s parents were Pietist and he attended a Pietist school, the Collegium Fridericianum, from ages eight through fifteen. Pietism was an evangelical Lutheran movement that emphasized conversion, reliance on divine grace, the experience of religious emotions, and personal devotion involving regular Bible study, prayer, and introspection. Kant reacted strongly against the forced soul-searching to which he was subjected at the Collegium Fridericianum, in response to which he sought refuge in the Latin classics, which were central to the school’s curriculum. Later the mature Kant’s emphasis on reason and autonomy, rather than emotion and dependence on either authority or grace, may in part reflect his youthful reaction against Pietism. But although the young Kant loathed his Pietist schooling, he had deep respect and admiration for his parents, especially his mother, whose “genuine religiosity” he described as “not at all enthusiastic.” According to his biographer, Manfred Kuehn, Kant’s parents probably influenced him much less through their Pietism than through their artisan values of “hard work, honesty, cleanliness, and independence,” which they taught him by example.[2]\nKant attended college at the University of Königsberg, known as the Albertina, where",
+      "title": "Immanuel Kant",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "filosofia-stanford",
+          "themes": [
+            "Filosofia"
+          ],
+          "url": "https://plato.stanford.edu/entries/kant/",
+          "title": "Immanuel Kant",
+          "language": "en",
+          "author": "Stanford Encyclopedia of Philosophy",
+          "license": "Consultar os termos da fonte",
+          "specialist": true,
+          "location": "https://plato.stanford.edu/entries/kant/",
+          "retrieved_at": "2026-11-21T11:48:50.331825+00:00",
+          "raw_sha256": "ea0e46f8a27c83fc68647c77f9e6cedd8df7b887693c1597c6c1a4b2510a7d96"
+        }
+      ],
+      "score": 0.498066782951355,
+      "rank": 1
+    },
+    {
+      "id": "50e0c16513a4ee4964ead378bbb2af02390ea45b77ae0efbe6ec3d4cb995a090",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 71329,
+      "end": 74644,
+      "text": "between pure abstraction and cubism). His later works were more abstract, reminiscent of Paul Klee. His key contributions to abstract painting refer to his bold use of color, and a clear love of experimentation of both depth and tone. At the invitation of Wassily Kandinsky, Delaunay and his wife the artist Sonia Delaunay, joined The Blue Rider (Der Blaue Reiter), a Munich-based group of abstract artists, in 1911, and his art took a turn to the abstract.[71]\nOther major pioneers of early abstraction include Russian painter Kasimir Malevich, who after the Russian Revolution in 1917, and after pressure from the Stalinist regime in 1924 returned to painting imagery [72] and Peasants and Workers in the field, and Swiss painter Paul Klee whose masterful color experiments made him an important pioneer of abstract painting at the Bauhaus. Still other important pioneers of abstract painting include the Swedish artist Hilma af Klint, Czech painter František Kupka as well as American artists Stanton Macdonald-Wright and Morgan Russell who, in 1912, founded Synchromism, an art movement that closely resembles Orphism.[73]\nExpressionism and Symbolism are broad rubrics that involve several important and related movements in 20th-century painting that dominated much of the avant-garde art being made in Western, Eastern and Northern Europe. Expressionist works were painted largely between World War I and World War II, mostly in France, Germany, Norway, Russia, Belgium, and Austria. Expressionist artists are related to both Surrealism and Symbolism and are each uniquely and somewhat eccentrically personal. Fauvism, Die Brücke, and Der Blaue Reiter are three of the best known groups of Expressionist and Symbolist painters.[74]\nArtists as interesting and diverse as Marc Chagall, whose painting I and the Village, (above) tells an autobiographical story that examines the relationship between the artist and his origins, with a lexicon of artistic Symbolism. Gustav Klimt, Egon Schiele, Edvard Munch, Emil Nolde, Chaïm Soutine, James Ensor, Oskar Kokoschka, Ernst Ludwig Kirchner, Max Beckmann, Franz Marc, Käthe Schmidt Kollwitz, Georges Rouault, Amedeo Modigliani and some of the Americans abroad like Marsden Hartley, and Stuart Davis, were considered influential expressionist painters.[75][76]\n- André Derain, 1905, Le séchage des voiles (The Drying Sails), Fauvism\n- Henri Matisse, 1905, Woman with a Hat, Fauvism\n- Edvard Munch, Death of Marat I (1907), an example of Expressionism\n- Gustav Klimt, expressionism, 1907–1908\n- Pablo Picasso, 1908, Dryad, Proto-Cubism\n- Franz Marc 1912, Der Blaue Reiter\n- Robert Delaunay, 1911, Orphism\n- Wassily Kandinsky 1913, birth of abstract art\nPioneers of abstraction\n[edit]\nPiet Mondrian's art was also related to his spiritual and philosophical studies. In 1908 he became interested in the theosophical movement launched by Helena Petrovna Blavatsky in the late 19th century. Blavatsky believed that it was possible to attain a knowledge of nature more profound than that provided by empirical means, and much of Mondrian's work for the rest of his life was inspired by his search for that spiritual knowledge.[77]\nDe Stijl also known as neoplasticism, was a Dutch artistic movement founded in 1917. The term De Stijl is used to refer to a body of work from",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4137412905693054,
+      "rank": 2
+    },
+    {
+      "id": "5382eed403ab2ef61d225a4ec2642ff78fcdbd4199ccd8d8def216811e6f457c",
+      "document": "a782c3fb2c942188777adec1b9a2999cd813c52b9567b33b25d98670598187f0",
+      "section": 0,
+      "start": 70602,
+      "end": 73952,
+      "text": "an effigy) rides through the city on his carriage. The second is held on the first Sunday of the festival, and the participants are mainly children. The third and largest takes place on the last day of Carnival and involves hundreds of people walking in costume along the town's longest avenue. The latter two parades are open to anyone who wishes to participate.[citation needed]\nCzech Republic\n[edit]\nIn the Czech Republic, the Masopust Festival takes place from Epiphany (Den tří králů) through Ash Wednesday (Popeleční středa). The word masopust translates literally from old Czech to mean \"meat fast\", and the festival often includes a pork feast. The tradition is most common in Moravia but also occurs in Bohemia. While practices vary, masks and costumes are present everywhere.[187]\nDenmark\n[edit]\nCarnival in Denmark is called Fastelavn, and is held on the Sunday or Monday before Ash Wednesday. The holiday is sometimes described as a Nordic Halloween, with children dressing in costume and gathering treats for the Fastelavn feast. One popular custom is the fastelavnsris, a switch that children use to flog their parents to wake them up on Fastelavns Sunday.[188]\nNorway\n[edit]\nIn Norway, students having seen celebrations in Paris introduced Carnival processions, masked balls, and Carnival balls to Christiana in the 1840s and 1850s. From 1863, the artist federation Kunstnerforeningen held annual Carnival balls in the old Freemasons lodge, which inspired Johan Svendsen's compositions Norsk Kunstnerkarneval and Karneval in Paris. The following year, Svendsen's Festpolonaise was written for the opening procession. Edvard Grieg attended and wrote \"Aus dem Karneval\" (Folkelivsbilleder Op. 19). Since 1988, the student organization Tårnseilerne has produced annual masquerade balls in Oslo, with masks, costumes, and processions after attending an opera performance. The Carnival season also includes Fastelavens søndag (with cream buns) and fastelavensris with decorated branches.[189]\nFinland\n[edit]\nThe Helsinki Samba Carnaval, modelled after the samba carnivals in Brazil, takes place every year in middle June. The carnival lacks a proper historical tradition and has instead mostly grown from experimenting.\nFrance\n[edit]\nSome major Carnivals of mainland France are the Nice Carnival, the Dunkirk Carnival and the Limoux Carnival. The Nice Carnival was held as far back as 1294, and annually attracts over a million visitors during the two weeks preceding Lent.\nSince 1604, a characteristic masked Carnival is celebrated in Limoux.\nThe Dunkirk Carnival is among the greatest and most exuberant carnivals celebrated in Europe. Its traditions date back to the 17th century and are based on the vischerbende as fishermen went from one café to another accompanied by their relatives and friends just before departing to Icelandic fishing grounds.[190]\nIn the French West Indies, it occurs between the Sunday of Epiphany and Ash Wednesday;[191] this dates back to the arrival of French colonists in the islands.[192]\nGermany and Austria\n[edit]\nGermany\n[edit]\nThe earliest written record of Carnival in Germany was in 1296 in Speyer.[193] The first worldwide Carnival parade took place in Cologne in 1823.[48] The most active Carnival week begins on the Thursday before Ash Wednesday, with parades during the weekend, and finishes the",
+      "title": "Carnival",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "festas-wiki",
+          "themes": [
+            "Tradições e festas"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Carnival",
+          "title": "Carnival",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Carnival",
+          "retrieved_at": "2026-11-21T11:51:37.700006+00:00",
+          "raw_sha256": "d42c588a592aa42c8144fe6830467b691abc58eb756287de6c889f9aae724de9"
+        }
+      ],
+      "score": 0.4006373882293701,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "9df40e1df41b45317e6be409cb4437df934783bf00fdf4c35a4df0e3f972883a",
+  "seconds": 0.04533300001639873
+}

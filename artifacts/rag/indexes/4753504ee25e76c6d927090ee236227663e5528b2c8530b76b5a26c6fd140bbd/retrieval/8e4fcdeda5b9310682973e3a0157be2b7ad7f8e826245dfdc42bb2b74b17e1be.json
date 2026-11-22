@@ -1,0 +1,102 @@
+{
+  "identity": {
+    "question": "Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal?",
+    "index": "4753504ee25e76c6d927090ee236227663e5528b2c8530b76b5a26c6fd140bbd",
+    "method": "dense",
+    "top_k": 3,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "7e878436169a19378f40a833174be3cf27c56ecd51f8d1fd8eafdda3e860dc52",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 21016,
+      "end": 22704,
+      "text": "the arrival of potatoes from the New World, chestnuts (Castanea sativa) were widely used as seasonal staple ingredients. There is a revival of chestnut dishes, desserts and compotes in Portugal and production is relevant in inland areas of central and northern Portugal.[50][51]\nOther seasonal fruits, nuts and berries such as pears,[52] apples,[53] table grapes, plums, peaches, cherries, sour cherries,[54] melons, watermelons, citrus, figs,[55] pomegranates, apricots, walnuts, pine nuts, almonds, hazelnuts, strawberries, raspberries, blackberries, redcurrant and blueberries[56][57] are part of the Portuguese diet. These are consumed naturally or used as desserts, marmalades, compotes, jellies and liqueurs.[58][59]\nCheese\n[edit]\nThere are a wide variety of Portuguese cheeses, made from cow's, goat's or sheep's milk. Usually these are very strongly flavoured and fragrant. Traditional Portuguese cuisine does not include cheese in its recipes, so it is usually eaten on its own before or after the main dishes. The Queijo da Serra da Estrela, which is very strong in flavour, can be eaten soft or more matured. Serra da Estrela is handmade from fresh sheep's milk and thistle-derived rennet. In the Azores islands, there is a type of cheese made from cow's milk with a spicy taste, the Queijo São Jorge. Other well known cheeses with protected designation of origin, such as Queijo de Azeitão, Queijo de Castelo Branco. Queijo mestiço de Tolosa , is the only Portuguese cheese with protected geographical indication[60] and is made in the civil parish of Tolosa, part of the municipality of Nisa, which itself has another local variation within the Portalegre District, Queijo de",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5509470105171204,
+      "rank": 1
+    },
+    {
+      "id": "57181bda5a13b5622e48ad93044880a74a8d9fe0b627bd4151c41e37088ce127",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 15264,
+      "end": 16914,
+      "text": "or thicker version) is a distinct sausage and not to be confused with chorizo. It is made (at least) with pork, fat, paprika, garlic, and salt (wine and sometimes pepper also being common ingredients in some regions). It is then stuffed into natural casings from pig or lamb and slowly dried over smoke.[34] The many different varieties differ in color, shape, spices and taste. White pepper, piri-piri, cumin and cinnamon are often an addition in Portuguese ex-colonies and islands. Traditional Portuguese cured chouriço varieties are more meaty, often use red wine and not many spices.[35] Many Portuguese dishes use chouriço, including cozido à portuguesa and feijoada.[36]\nFarinheira is another Portuguese smoked sausage, which uses wheat flour as base ingredient. This sausage is one of the ingredients of traditional dishes like Cozido à Portuguesa. Borba, Estremoz and Portalegre farinheiras all have a \"PGI\" in the European Union.[37][38]\nPresunto (prosciutto ham) comes in a wide variety in Portugal, the most famous presunto being from the Chaves region. Presunto is usually cut in thin slices or small pieces and consumed as aperitif, tea, or added as ingredient to different dishes.\nSeveral varieties of presunto are protected by European law with protected designations of origin (PDO) or protected geographical indication (PGI), such as Presunto de Barrancos or Presunto Bísaro de Vinhais.[39][40]\nPorco bísaro is a prized native pig breed in Portugal with PDO status.[41] Several products derived from this breed, such as «Bucho de Vinhais», «Chouriço de Ossos de Vinhais» and «Chouriça Doce de Vinhais» also have PGI status. According",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.5061704516410828,
+      "rank": 2
+    },
+    {
+      "id": "294acb8035e615142fd19f64ecbc7ad1ada1bfc0d8e91c9c13463b12a6457c98",
+      "document": "73a12e408c473ee7ee3a487120cfbfac0935dc34bba44ba55421760000f50bcd",
+      "section": 0,
+      "start": 4301,
+      "end": 5846,
+      "text": "lunch and dinner usually including a soup. A common Portuguese soup is caldo verde, which consists of a base of cooked, then pureed, potato, onion and garlic, to which shredded collard greens are then added. Slices of chouriço (a smoked or spicy Portuguese sausage) are often added as well, but may be omitted, thereby making the soup fully vegan.\nAmong fish recipes, salted cod (bacalhau) dishes are pervasive. The most popular desserts are caramel custard, known as pudim de ovos or flã de caramelo, chocolate mousse known as mousse de chocolate,[12] crème brûlée known as leite-creme,[13] rice pudding known as arroz doce[14] decorated with cinnamon, and apple tart known as tarte de maçã. A wide variety of cheeses are made from sheep, goat or cow's milk, and can also contain a mixture of different kinds of milk. The most famous are queijo da serra from the region of Serra da Estrela, queijo São Jorge from the island of São Jorge, and requeijão.[15] A popular pastry is the pastel de nata, a small custard tart often sprinkled with cinnamon.\nFish and seafood\n[edit]\nPortugal is a seafaring nation with a well-developed fishing industry and this is reflected in the amount of fish and seafood eaten. The country has Europe's highest fish consumption per capita, and is among the top four in the world for this indicator.[16][17] Fish is served grilled, boiled (including poached and simmered), fried or deep-fried, stewed known as caldeirada (often in clay pot cooking), roasted, or even steamed.\nForemost amongst these is bacalhau (cod),",
+      "title": "Portuguese cuisine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "gastronomia-wiki",
+          "themes": [
+            "Gastronomia"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "title": "Portuguese cuisine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_cuisine",
+          "retrieved_at": "2026-11-21T11:49:04.962213+00:00",
+          "raw_sha256": "e116fd9cd0b996621ff377f2bd350924aa76eaa598318b926e885f6b87d39200"
+        }
+      ],
+      "score": 0.48571979999542236,
+      "rank": 3
+    }
+  ],
+  "hits_sha256": "8e551b5a99f507e465174580a5424ecb212035a86af555429afca08969d678f4",
+  "seconds": 0.046544999931938946
+}

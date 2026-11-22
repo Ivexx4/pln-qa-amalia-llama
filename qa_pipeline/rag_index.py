@@ -55,7 +55,18 @@ def build_index(corpus_path, root, size=256, overlap=32, sources="all", model=EM
                 *, store=None, control=None, embed_fn=None):
     corpus = load_corpus(corpus_path)
     digest = llm.model_digests([model])[model]
+    print(
+        f"[ÍNDICE] A preparar chunks | modelo={model} | "
+        f"chunk_words={size} | overlap={overlap} | fontes={sources}",
+        flush=True
+    )
+    chunk_started = time.perf_counter()
     chunks = chunk_documents(corpus["documents"], size, overlap, sources)
+    print(
+        f"[ÍNDICE] Segmentação concluída: {len(chunks)} chunks "
+        f"em {time.perf_counter() - chunk_started:.1f}s.",
+        flush=True
+    )
     if not chunks:
         raise ValueError("Não existem excertos para indexar.")
     manifest = {"version": 1, "corpus_sha256": corpus["sha256"], "embedding_model": model,
@@ -66,33 +77,67 @@ def build_index(corpus_path, root, size=256, overlap=32, sources="all", model=EM
     out = Path(root) / index_id
     cache.ensure_manifest(out, manifest)
     if (out / "index.json").exists():
+        print(f"[ÍNDICE] Índice já existente; a validar: {out}", flush=True)
         load_index_manifest(out)
+        print("[ÍNDICE] Índice existente válido; não é necessário recalcular embeddings.", flush=True)
         return out
     save_json(out / "chunks.json", chunks)
     vector_path = out / "vectors.jsonl"
     vectors = cache.read_cache(vector_path, store)
     client, collection = chroma_collection(out)
-    for offset in range(0, len(chunks), 32):
+    batch_size = 32
+    total_batches = (len(chunks) + batch_size - 1) // batch_size
+    index_started = time.perf_counter()
+    print(
+        f"[EMBEDDINGS] A indexar {len(chunks)} chunks em {total_batches} lotes "
+        f"de até {batch_size} | modelo={model}",
+        flush=True
+    )
+    for batch_number, offset in enumerate(range(0, len(chunks), batch_size), start=1):
         if control:
             control()
-        batch = chunks[offset:offset + 32]
+        batch = chunks[offset:offset + batch_size]
         missing = [chunk for chunk in batch if chunk["id"] not in vectors]
+        print(
+            f"[EMBEDDINGS] Lote {batch_number}/{total_batches} | "
+            f"chunks={len(batch)} | embeddings em falta={len(missing)}",
+            flush=True
+        )
         if missing:
+            embedding_started = time.perf_counter()
             embeddings = (embed_fn or llm.embed)([chunk["text"] for chunk in missing], model)
             for chunk, vector in zip(missing, embeddings, strict=True):
                 item = {"id": chunk["id"], "vector": vector}
                 cache.append_cache(vector_path, item, store)
                 vectors[item["id"]] = item
+            print(
+                f"[EMBEDDINGS] Lote {batch_number}/{total_batches} calculado "
+                f"em {time.perf_counter() - embedding_started:.1f}s.",
+                flush=True
+            )
+        else:
+            print(f"[EMBEDDINGS] Lote {batch_number}/{total_batches}: embeddings recuperados da cache.", flush=True)
         collection.upsert(ids=[chunk["id"] for chunk in batch],
                           embeddings=[vectors[chunk["id"]]["vector"] for chunk in batch],
                           documents=[chunk["text"] for chunk in batch])
+        print(
+            f"[EMBEDDINGS] Progresso: {min(offset + len(batch), len(chunks))}/{len(chunks)} "
+            f"chunks ({batch_number}/{total_batches} lotes).",
+            flush=True
+        )
     if collection.count() != len(chunks):
         raise ValueError("Número inesperado de vetores; índice incompleto.")
+    print(
+        f"[ÍNDICE] Todos os {len(chunks)} vetores confirmados na coleção "
+        f"({time.perf_counter() - index_started:.1f}s).",
+        flush=True
+    )
     if store is not None:
         cache.export_cache(vector_path, store)
     manifest = {**manifest, "id": index_id, "count": len(chunks), "complete": True,
                 "vectors_sha256": cache.digest_file(vector_path)}
     save_json(out / "index.json", manifest)
+    print(f"[ÍNDICE OK] Índice completo e guardado em: {out}", flush=True)
     return out
 
 

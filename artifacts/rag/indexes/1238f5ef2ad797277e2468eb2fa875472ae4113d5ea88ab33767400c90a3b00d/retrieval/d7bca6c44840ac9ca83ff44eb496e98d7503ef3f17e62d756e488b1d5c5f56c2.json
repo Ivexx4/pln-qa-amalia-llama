@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quem é o tenista com mais títulos de Grand Slams no mundo?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "09f037ea9f7bc006a399c3d0fa5357654c68bf3c05ac3b9aa56f4c7d7aa8bf7a",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 60008,
+      "end": 60794,
+      "text": "of all time.[132][135][136]\nBy the early twenty-first century, the 'Big Three' of Roger Federer, Rafael Nadal and Novak Djokovic dominated men's singles tennis for two decades,[137][138] collectively winning 66 major singles tournaments; Djokovic with an all-time record 24 titles, Nadal with 22 and Federer with 20; consisting of Djokovic's record 10 Australian Opens, Nadal's record 14 French Opens, and Federer's record 8 Wimbledons. They have been ranked as world No. 1s in singles for a total 947 weeks (equivalent to 18 years); Djokovic for a record 428 weeks, Federer for 310, and Nadal for 209. Both Nadal and Djokovic have matched Agassi's accomplishment of the Career Golden Slam. Djokovic is the only player in singles to have won all of the Big Titles over the course of his",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6356559991836548,
+      "rank": 1
+    },
+    {
+      "id": "88bcdff50df96063a04d54580fa682c1ad4d4c95c40d63cbaeb8924dc7c1a707",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 59284,
+      "end": 60007,
+      "text": "also held the record for most weeks at No. 1 with 286 until it was broken a decade later by Federer and Djokovic after that. Andre Agassi was the first player to complete the Career Grand Slam on all modern three surfaces (hard, grass, and clay courts) as previous winners of Grand Slam tournaments played in an era of grass and clay only (Rod Laver and Ken Rosewall also won major Pro tournaments on the three surfaces). Agassi was also the first player to win all four Grand Slam titles along with the year-end championships and the Olympics which is known as the Career Super Slam; an accomplishment only achieved by one other player, Novak Djokovic. Both Sampras and Agassi are regarded to be among the greatest players",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6307563185691833,
+      "rank": 2
+    },
+    {
+      "id": "95c7e96de0899cf347f43d3a623c7fc998ee5ff99a8fbe2712a5c7c7c676fa97",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 56250,
+      "end": 56995,
+      "text": "five singles titles at Grand Slam tournaments (active players in bold):\nGreatest male players\nA frequent topic of discussion among tennis fans and commentators is who was the greatest male singles player of all time. By a large margin, an Associated Press poll in 1950 named Bill Tilden as the greatest player of the first half of the 20th century.[121] From 1920 to 1930, Tilden won singles titles at Wimbledon three times and the US Championships seven times. In 1938, however, Donald Budge became the first person to win all four major singles titles during the same calendar year, the Grand Slam, and won six consecutive major titles in 1937 and 1938. Tilden called Budge \"the finest player 365 days a year that ever lived.\"[122] In his 1979",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.6045626401901245,
+      "rank": 3
+    },
+    {
+      "id": "a9b064cee54e5f00009f4c362a91aea99aaf4e4e20e63d9d7e08fb58a664444f",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 44858,
+      "end": 45698,
+      "text": "and 7.0 in 1/2 point increments. Average club players under this system would rate 3.0–4.5 while world class players would be 7.0 on this scale.\nGrand Slam tournaments\nThe four Grand Slam tournaments are considered to be the most prestigious tennis events in the world. They are held annually and comprise, in chronological order, the Australian Open, the French Open, Wimbledon, and the US Open. Apart from the Olympic Games, Davis Cup, Fed Cup, and Hopman Cup, they are the only tournaments regulated by the International Tennis Federation (ITF).[96] The ITF's national associations, Tennis Australia (Australian Open), the Fédération Française de Tennis (French Open), the Lawn Tennis Association (Wimbledon) and the United States Tennis Association (US Open) are delegated the responsibility to organize these events.[96]\nAside from the",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5939474105834961,
+      "rank": 4
+    },
+    {
+      "id": "554026629813d467f34f62302d807c490112789cfb9fcef0689d86fdcb081665",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 58502,
+      "end": 59283,
+      "text": "contemporaries as among the greatest ever, having a calm court demeanor and unrivalled physical conditioning, winning six French Opens and five straight Wimbledon titles, retiring at age 26 when he was still in his prime. McEnroe attained the No. 1 ranking in both singles and doubles, finishing his career with 77 singles and 78 doubles titles; this remains the highest men's combined total of the Open Era.[130]\nThe Agassi–Sampras rivalry showcased the two best players in the 1990s.[131] Sampras had a precise and powerful serve while Agassi was considered to be one of the best service returners in the history of the game.[132][133][134] By the early 2000s, Pete Sampras had won a then-record of 14 Grand Slam titles which was by far the most among his contemporaries. Sampras",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5753054618835449,
+      "rank": 5
+    },
+    {
+      "id": "1958baf689b354919725526d56399717c0e8d5ce43a965367a0f3f08e14f6f19",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 2162,
+      "end": 2956,
+      "text": "systems.\nTennis has millions of recreational players and is a popular spectator sport worldwide.[9] The four Grand Slam tournaments, also known as \"majors\", are especially popular and are considered the epitome of competitive tennis. The four Grand Slam tournaments are the Australian Open, played on hardcourts; the French Open, played on red clay courts; Wimbledon, played on grass courts; and the US Open, also played on hardcourts.[10] Tennis was one of the original Olympic sports, and has been consistently part of the Summer Olympic Games since 1988.\nHistory\nPredecessors\nHistorians believe that the game's ancient origin lay in 12th-century northern France, where a ball was struck with the palm of the hand.[11] Louis X of France was a keen player of jeu de paume (\"game of the palm\"),",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.570314884185791,
+      "rank": 6
+    },
+    {
+      "id": "bafab75d8bbb8dbf7351df208903ad967c5c6472d04bceced8810e0fff14060b",
+      "document": "23532e6d280d70c03f6bed40d81244a4c5a2a0c6e9e075f80f6ad9a1fb939dcc",
+      "section": 0,
+      "start": 88717,
+      "end": 89477,
+      "text": "York Times. Retrieved 15 May 2010.\n- ↑ Parsons, John (26 June 2002). \"Grand-slammed\". The Daily Telegraph. London. Archived from the original on 11 January 2022. Retrieved 6 May 2012.\n- ↑ \"Stars pay tribute to Agassi\". BBC Sport. 4 September 2006. Archived from the original on 27 June 2007. Retrieved 6 May 2012.\n- ↑ Eccleshare, Charlie (27 August 2018). \"Roger Federer, Rafael Nadal and Novak Djokovic head to US Open with 'Big Three' more dominant than ever\". The Daily Telegraph. London. Archived from the original on 11 January 2022. Retrieved 19 February 2020.\n- ↑ Chase, Chris (21 August 2018). \"Federer, Nadal and Djokovic: Ranking the Big Three rivalries\". USA Today. Archived from the original on 12 January 2021. Retrieved 19 February 2020.\n- ↑ \"Who",
+      "title": "Tennis",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "tenis-wiki",
+          "themes": [
+            "Ténis"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Tennis",
+          "title": "Tennis",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Tennis",
+          "retrieved_at": "2026-11-21T11:51:51.193708+00:00",
+          "raw_sha256": "1a48c7fecd4a4075e63a1a4417e8b107748d08840eeef7fb87f231ce61d2928f"
+        }
+      ],
+      "score": 0.5677711963653564,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "823354fb5bf00e68f113622ea9547794dfa49bdeaeb649780f3ae9b983b2021b",
+  "seconds": 0.09527759999036789
+}

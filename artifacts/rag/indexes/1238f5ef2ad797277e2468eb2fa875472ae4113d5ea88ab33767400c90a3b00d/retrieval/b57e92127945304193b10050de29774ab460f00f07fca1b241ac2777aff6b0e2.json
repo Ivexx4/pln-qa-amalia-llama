@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Quantos litros de vinho produziu Portugal em 2025?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "f18c24fa8bb971e3978e943f0e02b6f798c703058fbfeaee8032325f3b37c70c",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 11480,
+      "end": 12081,
+      "text": "Wines produced in Vinho Verde region with a distinctive method.\n- Vinho: Wine\nExport\n[edit]\nWine has been one of the most noted Portuguese exports. The country is the seventh largest exporter of the product worldwide, by value.[citation needed]\n| Top ten wine exporting countries in 2005 |  |  |\n|---|---|---|\n| Rank | Country | 1000 tonnes |\n|---|---|---|\n| 1 | Italy | 1,552.10 |\n| 2 | France | 1,367.86 |\n| 3 | Spain | 1,364.75 |\n| 4 | Australia | 695.51 |\n| 5 | Portugal | 534.47 |\n| 6 | Chile | 422.42 |\n| 7 | South Africa | 349.28 |\n| 8 | United States | 345.92 |\n| 9 | Germany | 284.50 |\n| 10 |",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5957146883010864,
+      "rank": 1
+    },
+    {
+      "id": "fd04477d34886131621f7528c8dce224582cb6c4fe6e22b4aa76a4d5c292e342",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 97014,
+      "end": 97845,
+      "text": "| 2025 | 11,424,031 | +2.52% |\n| Source: INE[198][199][200] |  |  |\nSee also\n[edit]\nNotes\n[edit]\n- ↑ Thomas Dawson's The Good Hus-wifes Handmaid for the Kitchen from 1594 includes a meatball receipt for \"farts of Portingale\".[19]\nReferences\n[edit]\n- ↑ \"Portugal Seeks Balance of Emigration, Immigration\". Migrationinformation.org. 2002-08-09. Retrieved 2024-12-19.\n- ↑ \"Portugal – Origin and meaning of the name Portugal by Online Etymology Dictionary\". Etymonline.com.\n- ↑ \"Origem e significado das palavras Portugal e Galiza\" (PDF). agal-gz.org.\n- ↑ Winicius, Marcos. \"Documentos danca portuguesa\" – via www.academia.edu.\n- 1 2 Magarinhos, Luís (January 2011). \"Origem e significado dos nomes de Portugal e da Galiza\". Actas do III Congreso Internacional Sobre a Cultura Celta: Os Celtas da Europa Atlántica. 15, 16 e 17 de Abril",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5503237247467041,
+      "rank": 2
+    },
+    {
+      "id": "3a8721dd7ada5c4b274b465f692f8335caa85f1a47c78eacbe3c506fa2e073fb",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 45672,
+      "end": 46487,
+      "text": "by manufacturer.[167] Meanwhile, the best-selling PHEV model in Europe in 2025 was the Volkswagen Tiguan PHEV, narrowly ahead of the Volvo XC60 Recharge, and followed by a new entrant, the BYD Seal U.[168]\nThe growth of the European hybrid market has been driven substantially by European Union fleet-average CO2 emissions regulations, which impose mandatory targets on each manufacturer with financial penalties for non-compliance under Regulation (EU) 2019/631. From January 2025, new passenger cars registered in the EU must emit on average 15% less CO2 than the targets applicable in 2021, equating to a fleet-wide ceiling of 93.6 g CO2/km under the WLTP cycle; from 2030 the target tightens to 55% below 2021 levels (49.5 g CO2/km).[169]\nChina\n[edit]\nChina is the world's largest plug-in vehicle market and the",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.525209903717041,
+      "rank": 3
+    },
+    {
+      "id": "9a31ed06007885008b3cdafed0fb2958a29a20c1873742ce21aacce99eba7aae",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 44865,
+      "end": 45671,
+      "text": "37% in registrations in 2025 versus 2024, as stronger incentives for full plug-in vehicles expired. PHEV shares grew most sharply in the Netherlands and Spain, both adding 5 percentage points of market share in 2025, while Belgium saw a 6-point decline in PHEV share as buyers shifted toward battery electric vehicles.[165]\nThe best-selling non-plug-in hybrid models in Europe in 2025 were dominated by Toyota. The Yaris Cross Hybrid led with 200,471 units, making it the best-selling car in the European B-segment SUV category overall, followed by the Yaris Hybrid with 166,535 units and the Corolla Hybrid range with 128,544 units.[166] Of the 3,408,907 hybrid electric vehicles registered in the EU in the first eleven months of 2025, Toyota and Lexus models accounted for approximately 74% of the total",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5181522369384766,
+      "rank": 4
+    },
+    {
+      "id": "f67b280a7a841502172c789d3306dc5302cde4d76cd58d89073e8c6792c55103",
+      "document": "622dfa4e19d4dba1e6b3818f77171cc08c1c2f2ab07fcefa6ca2fd8bc5ba1636",
+      "section": 0,
+      "start": 15919,
+      "end": 16684,
+      "text": "wild fires.[24][23]\nIn 2023 Portugal emitted around 339 million tonnes of greenhouse gases (about 5 tonnes per person), equivalent to around 1% of global total emissions.[25] As a EU member state, Portugal is part of their joint plan to reduce emissions by a minimum of 55% by 2030, compared to the level of emissions in 1990. Portugal has committed to carbon neutrality and net zero by 2050.[26] As of 2023, oil made up 44% of Portugal's total energy supply. However the country phased out coal-fired generation in 2021 and has been developing renewable energies such as hydopower and wind power[27] and investing in public transport and electric vehicles.[28][29]\nUV Index table\n[edit]\nSource:[30]\n| Climate data for Continental Portugal |  |  |  |  |  |  |  |  |",
+      "title": "Geography of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "portugal-wiki",
+          "themes": [
+            "Geografia de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "title": "Geography of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Geography_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:30.052996+00:00",
+          "raw_sha256": "d517b24d17710e42462f4a69cf38b26690691bc7d8e343402f09bfff01583a18"
+        }
+      ],
+      "score": 0.5158663392066956,
+      "rank": 5
+    },
+    {
+      "id": "1e4b5ae16df845d6c30b5b55cbfd251d700e4300e4fcb20ef21bfce4b3253f3a",
+      "document": "bb397d2cbb127586427e008a3e893c4d80f9c69b89166d78b7b8a0419c1588f2",
+      "section": 0,
+      "start": 5308,
+      "end": 6221,
+      "text": "Pinot noir, Alicante-Bouschet, Grand noir, Moreto, Syrah; white varieties Arinto, Fernão Pires, Rabo-de-Ovelha, Tália, Trincadeira-das-Pratas, Vital, Verdelho, Tamarez, Cerceal branco, Alicante branco, Chardonnay, Malvasia-Rei, Pinot blanc, Sauvignon, Alvarinho, Moscatel-Graúdo, Síria, Viosinho.\nAppellation system\n[edit]\nThe appellation system of the Douro region was created nearly two hundred years before that of France, in order to protect its superior wines from inferior ones. The quality and great variety of wines in Portugal are due to noble castas, microclimates, soils and proper technology.[citation needed]\nOfficial designations:\n- Quality Wine Produced in a Specific Region (QWPSR) or VQPRD - Vinho de Qualidade Produzido em Região Demarcada\n- These are the most protected wine and indicates a specific vineyard, such as Port Wine, Vinhos Verdes, and Alentejo Wines. These wines are labeled D.O.C.",
+      "title": "Portuguese wine",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "vinhos-wiki",
+          "themes": [
+            "Vinhos"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "title": "Portuguese wine",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Portuguese_wine",
+          "retrieved_at": "2026-11-21T11:52:20.562520+00:00",
+          "raw_sha256": "83e0df8247147f67e48ad0d8cdf662cd1ad5061bac604c0ba9f91e04657128e9"
+        }
+      ],
+      "score": 0.5066850185394287,
+      "rank": 6
+    },
+    {
+      "id": "082f06a959011962e6c4765ecb33d5380477a0c56ba9b428b48017ee8052baaf",
+      "document": "e80c117efe228162c76d04b4f30e374e0bf5e62690e079318e8ab141f606b7d5",
+      "section": 0,
+      "start": 44021,
+      "end": 44864,
+      "text": "electric vehicles alone accounting for 34.5% of new EU passenger car registrations across the year, a total of 3,408,907 units registered in the first eleven months of 2025, led by Spain (+26%), France (+24.2%), Germany (+8.7%), and Italy (+7.9%).[162] Plug-in hybrids (PHEVs) averaged a 9% share of new EU registrations in 2025, up 2 percentage points from 2024, with the full-year European PHEV total reaching 1,283,160 units, a 34.2% year-on-year increase and the technology's strongest annual growth rate in four years.[163]\nMild hybrid electric vehicles (MHEVs) were most prevalent in Italy, where they accounted for 31% of new registrations in 2025, and Poland (26%), reflecting those markets' preference for lower-cost electrification. Full hybrid (HEV) shares were highest in France and Poland at 22% each.[164] In France, MHEVs gained",
+      "title": "Hybrid electric vehicle",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "motores-wiki",
+          "themes": [
+            "Motorizações e Energia Automóvel"
+          ],
+          "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "title": "Hybrid electric vehicle",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle",
+          "retrieved_at": "2026-11-21T11:50:24.836239+00:00",
+          "raw_sha256": "792d7cb7fb56a3e9b448653da04e85561da0c8166fd3a7e5a08ebda39dc41214"
+        }
+      ],
+      "score": 0.5014594197273254,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "702b74896a5695f3d53caec376067ffcc19907b8a6b4e24a844ab63893d26fde",
+  "seconds": 0.08278930000960827
+}

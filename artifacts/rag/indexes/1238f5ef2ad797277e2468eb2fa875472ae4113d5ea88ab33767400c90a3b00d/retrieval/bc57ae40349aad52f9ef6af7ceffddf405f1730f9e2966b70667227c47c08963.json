@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Que artista pintou o teto da Capela Sistina?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "78400d6e6de1b796a075f74155307516b69d0ee02c4e1bce9416496b9c104724",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 49256,
+      "end": 50011,
+      "text": "van Eyck, 1434\n- Rogier van der Weyden, c. 1435\n- Hugo van der Goes, c. 1470\n- Dieric Bouts, 1464–1467\n- Hans Memling, c. 1466–1473\n- Petrus Christus, c. 1470\n- Hieronymus Bosch, c. 1480–1505\n- Fra Angelico, 1425–1428\n- Paolo Uccello, c. 1470\n- Masaccio, 1426–1427\n- Jean Fouquet, 1450\n- Andrea Mantegna, c. 1458–1460\n- Piero della Francesca, 1463–1465\n- Sandro Botticelli, 1483–1485\n- Leonardo da Vinci, 1503–1506\n- Raphael, 1505–1506\n- Michelangelo, c. 1511\n- Lucas Cranach the Elder, c. 1530\n- Albrecht Dürer, 1500\n- Matthias Grünewald, 1512–1516\n- Giovanni Bellini, c. 1480\n- Giorgione, c. 1505\n- Titian, 1520–1523\n- École de Fontainebleau, 1530\n- Bronzino, 1540–1545\n- Pieter Bruegel, 1565\n- Hans Holbein the Younger, 1527\n- Jacopo Tintoretto, 1582\n-",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.46051454544067383,
+      "rank": 1
+    },
+    {
+      "id": "47fa9c3704b0e79978a74aff710959c04044137bdd7590cac589e74e55b204fa",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 11482,
+      "end": 12293,
+      "text": "landscape painting is accredited largely to the Eastern Jin dynasty artist Gu Kaizhi (344 – 406 AD), one of the most famous artists of Chinese history. Like the elongated scroll scenes of Kaizhi, Tang dynasty (618–907 AD) Chinese artists like Wu Daozi painted vivid and highly detailed artwork on long horizontal handscrolls (which were very popular during the Tang), such as his Eighty Seven Celestial People. Painted artwork during the Tang period pertained the effects of an idealized landscape environment, with sparse numbers of objects, persons, or amount of activity, as well as monochromatic in nature (example: the murals of Prince Yide's tomb in the Qianling Mausoleum). There were also figures such as early Tang-era painter Zhan Ziqian, who painted superb landscape paintings that were well ahead of",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.41923677921295166,
+      "rank": 2
+    },
+    {
+      "id": "9f5a169b3b86b635e2a80394fd6ca59b94651f88d8e160f558769b495474d69e",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 9076,
+      "end": 9837,
+      "text": "and were influenced by them.[citation needed]\n- A lacquerware painting from the State of Chu (704–223 BC)\n- Fresco of a Chinese woman, Western Han (202 BC – 9 AD)\n- Paintings of guardian spirits, Han dynasty (202 BC – 220 AD)\n- Night-Shining White, by Han Gan (8th century), Tang dynasty\n- Eighty-Seven Celestials, by Wu Daozi (685–758), Tang dynasty\n- Golden Pheasant and Cotton Rose, by Emperor Huizong of Song (1100–1126 AD), Song dynasty\n- A Man and His Horse in the Wind, by Zhao Mengfu (1254–1322 AD), Chinese\n- Shukei-sansui (Autumn Landscape), Sesshu Toyo (1420–1506), Japanese\n- Pine Trees screen by Hasegawa Tōhaku (1539–1610), Japanese\n- A Cat and a Butterfly, by Kim Hong-do (1745–?), 18th century, Korean\n- Hanging scroll by Kanō Tanyū (1602–1674),",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4094514846801758,
+      "rank": 3
+    },
+    {
+      "id": "5c05c1048cef19a6288e4f7b502583a6eb1cdb40169983f31fbe3a841149c611",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 141092,
+      "end": 141906,
+      "text": "use. Note that Pablo Picasso and other modern artists were influenced by African sculpture and masks in their varied styles. Contemporary African artists follow western art movements and their paintings have little difference from occidental art works.\nSudanese\n[edit]\nThe Kingdom of Kush in ancient Nubia (i.e. modern Sudan), bordering Ancient Egypt, produced a wide variety of arts, including wall paintings and painted objects. At the Sudanese site of Kerma, center of the Kerma culture that predated the Kingdom of Kush, a circa 1700 BC fragmentary painting from a royal tomb depicts a sailing ship and houses with ladders that are similar to scenes in reliefs from the reign of Egyptian queen Hatshepsut (c. 1479–1458 BC).[130][131] The ancient tradition of wall paintings, first described by Abu Salih during",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.40803229808807373,
+      "rank": 4
+    },
+    {
+      "id": "5e181e047177ea8c3e628c4ff88bc016cd441d6a35846f99e67b05a84cf4a3b1",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 109055,
+      "end": 109816,
+      "text": "of the Portrait of Innocent X painted by the Spanish artist Diego Velázquez in 1650. The work is one of a series of variants of the Velázquez painting which Bacon executed throughout the 1950s and early 1960s, over a total of forty-five works.[108] When asked why he was compelled to revisit the subject so often, Bacon replied that he had nothing against the Popes, that he merely \"wanted an excuse to use these colours, and you can't give ordinary clothes that purple colour without getting into a sort of false fauve manner.\"[109] The Pope in this version seethes with anger and aggression, and the dark colors give the image a grotesque and nightmarish appearance.[110] The pleated curtains of the backdrop are rendered transparent, and seem to fall through",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.40732502937316895,
+      "rank": 5
+    },
+    {
+      "id": "66e7bbeaffcf6b7fd76c8864abdbc6d4e3638ab161196702a4992895d071191d",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 55125,
+      "end": 55951,
+      "text": "van Ruisdael, 1670\n- Willem Claesz. Heda, 1631\n- Diego Velázquez, 1656–1657\n- Jusepe de Ribera, 1620–1624\n- Nicolas Poussin, c. 1637–1638\n- Georges de La Tour, 1640s\n- Guido Reni, 1625\n- Salvator Rosa, c. 1645\n- Bartolomé Esteban Murillo, c. 1650–1655\n- Claude Lorrain, 1648\n- Anthony van Dyck, 1635–1636\n- Canaletto, 1723\n- Giovanni Battista Tiepolo, c. 1752–1753\n- Antoine Watteau, c. 1720\n- Jean-Honoré Fragonard, c. 1767–1768\n- François Boucher, 1751\n- Élisabeth Louise Vigée-Le Brun, after 1782\n- Maurice Quentin de La Tour, c. 1761\n- Thomas Gainsborough, c. 1770\n- Joshua Reynolds, 1769\n- Jean-Baptiste-Siméon Chardin, c. 1728\n- William Hogarth, c. 1757\n- Angelica Kauffman, c. 1780\n19th century: Neo-classicism, History painting, Romanticism, Impressionism, Post-Impressionism, Symbolism\n[edit]\nAfter Rococo there arose",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4015547037124634,
+      "rank": 6
+    },
+    {
+      "id": "5ff600d0afb2fa13719215740322974af6d649bf61ef8c2d4d17e1aaeff0478b",
+      "document": "a7649180010c4d4e27b80f67f899c3a8dc8c7c8b90bb4ef83d281b83725a8da8",
+      "section": 0,
+      "start": 31742,
+      "end": 32578,
+      "text": "the ceilings of temples pavilion. Notable modern Indonesian painters in the European tradition include Raden Saleh, Jan Toorop, Basuki Abdullah and Abdullah Suriosubroto, their themes explore landscape and portrait painting.\n- Traditional Balinese painting depicting cockfighting.\n- Capture of Prince Diponegoro, 1857.\n- Javanese Landscape, with Tigers Listening to the Sound of a Travelling Group, 1849.\n- The Wheel of Life, I Ketut Murtika (b. 1952), Gouache on canvas\n- Pre-1920 Kamasan Palindon Painting detail, an example of Kamasan-style classical painting.\n- Mask Dancer (by A.A. Gde Anom Sukawati) in Puri Lukisan Museum.\n- Legong dancer.\n- Indonesian Temple painting.\nFilipino\n[edit]\nFilipino painting as a whole can be seen as an amalgamation of many cultural influences, though it tends to be more Western in its current form",
+      "title": "History of painting",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "pintura-wiki",
+          "themes": [
+            "Pintura"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_painting",
+          "title": "History of painting",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_painting",
+          "retrieved_at": "2026-11-21T11:50:53.202618+00:00",
+          "raw_sha256": "6994c3832b724ae652c1717fcebd066b38b0904698803a355538a45254e47f62"
+        }
+      ],
+      "score": 0.4011228084564209,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "03298377f3933df505574daad96b68d54a1c32d9e0800feef3e3136b0718b754",
+  "seconds": 0.09038890001829714
+}

@@ -1,0 +1,218 @@
+{
+  "identity": {
+    "question": "Entre 1580 e 1640, Portugal esteve sob o domínio de que dinastia?",
+    "index": "1238f5ef2ad797277e2468eb2fa875472ae4113d5ea88ab33767400c90a3b00d",
+    "method": "dense",
+    "top_k": 7,
+    "rrf": 60,
+    "candidates": 20,
+    "code": "e63bd12956748c579a7de807832ae6c1691669b5a2828cd7b7b397ef983ef0b5"
+  },
+  "hits": [
+    {
+      "id": "744086755f4a88165d8398c92789718b8ece1e5a0c4640555392d4c3db5988a0",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 49777,
+      "end": 50560,
+      "text": "claimed to be King Sebastian in 1584, 1585, 1595 and 1598. \"Sebastianism\", the myth that the young king will return to Portugal on a foggy day, has prevailed until modern times.\nDecline of the Portuguese Empire under the Philippine Dynasty\n[edit]\nAfter the 16th century, Portugal gradually saw its wealth and influence decrease. Portugal was officially an autonomous state, but in actuality, the country was in a personal union with the Spanish crown from 1580 to 1640.[112] The Council of Portugal remained independent inasmuch as it was one of the key administrative units of the Castilian monarchy, legally on equal terms with the Council of the Indies.[113] The joining of the two crowns deprived Portugal of a separate foreign policy, and the enemies of Spain became the enemies",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.538802981376648,
+      "rank": 1
+    },
+    {
+      "id": "a40bf8d7cde2a2f31d888e0789dcee50bb45da41ce4c9eb0c0826434b8f5a9f8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 1571,
+      "end": 2321,
+      "text": "of military decline began with the Battle of Alcácer Quibir in Morocco in 1578; this defeat led to the death of King Sebastian and the imprisonment of much of the high nobility, which had to be ransomed at great cost. This eventually led to a small interruption in Portugal's 800-year-old independence by way of a 60-year dynastic union with Spain between 1580 and the beginning of the Portuguese Restoration War led by John IV in 1640. Spain's disastrous defeat in its attempt to conquer England in 1588 by means of the Invincible Armada was also a factor, as Portugal had to contribute ships for the invasion. Further setbacks included the destruction of much of its capital city in an earthquake in 1755, occupation during the Napoleonic Wars, and",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.5096406936645508,
+      "rank": 2
+    },
+    {
+      "id": "ee375cad225c9f76060aec550d081fcd60695a1aff429d78d430f18045348df2",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 46813,
+      "end": 47595,
+      "text": "In 1522, one of the ships in the expedition that Ferdinand Magellan organized in the Spanish service completed the first circumnavigation of the globe.\n1580 succession crisis, Iberian Union and decline of the Empire\n[edit]\nOn 4 August 1578, while fighting in Morocco, young King Sebastian died in the Battle of Alcácer Quibir without an heir.[99] The late king's elderly great-uncle, Cardinal Henry, then became king.[100] Henry I died a mere two years later, on 31 January 1580.[101][102] The death of the latter, without any appointed heirs, led to the Portuguese succession crisis of 1580.[103] Portugal was worried about the maintenance of its independence and sought help to find a new king.\nOne of the claimants to the throne, António, Prior of Crato, a bastard son of Infante",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4923393726348877,
+      "rank": 3
+    },
+    {
+      "id": "054c2acf08002fc493f99043f2ef88670fbf8bed983dc107dc5894caca00b5b8",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 47596,
+      "end": 48339,
+      "text": "Louis, Duke of Beja, and only grandson through the male line of king Manuel I of Portugal, lacked support from the clergy and most of the nobility, but was acclaimed as king in Santarém and in some other towns in June 1580.[104][105]\nPhilip II of Spain, through his mother Isabella of Portugal, also a grandson of Manuel I, claimed the Portuguese throne and did not recognize António as king of Portugal. The king appointed Fernando Alvarez de Toledo, 3rd Duke of Alba, as captain general of his army.[106] The duke was 73 years old and ill at the time,[107] but Fernando mustered his forces, estimated at 20,000 men,[108] in Badajoz, and in June 1580 crossed the Spanish-Portuguese border and moved towards Lisbon.\nThe Duke of Alba met little",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.467430055141449,
+      "rank": 4
+    },
+    {
+      "id": "686b4ba96bee56812078c0b8b8b42726d4ffc70956ad6f66dd1a238ab5a4459f",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 50561,
+      "end": 51340,
+      "text": "of Portugal. England had been an ally of Portugal since the Treaty of Windsor in 1386, but war between Spain and England led to a deterioration of the relations with Portugal's oldest ally and the loss of Hormuz in 1622. From 1595 to 1663, the Dutch–Portuguese War led to invasions of many countries in Asia and competition for commercial interests in Japan, Africa and South America. In 1624, the Dutch seized Salvador, the capital of Brazil;[114] in 1630, they seized Pernambuco in northern Brazil.[114] A treaty of 1654 returned Pernambuco to Portuguese control, however.[115] Both the English and the Dutch continued to aspire to dominate both the Atlantic slave trade and the spice trade with the Far East.\nThe Dutch intrusion into Brazil was long-lasting and troublesome to",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4500386118888855,
+      "rank": 5
+    },
+    {
+      "id": "ddcbb2a2d7bdf3d5ed2c9a6ec37cfcf8b083079c8bcc449980ec9da0902d15c9",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 35828,
+      "end": 36639,
+      "text": "Monastery of the Battle) and led to the creation of the manueline style of architecture in the 16th century.\nNaval exploration and Portuguese Empire (15th–16th centuries)\n[edit]\nDuring the 15th and 16th centuries, Portugal became a leading European power that ranked with England, France and Spain in terms of economic, political and cultural influence. Though not dominant in European affairs, Portugal did have an extensive colonial trading empire throughout the world backed by a powerful thalassocracy. Portugal was a pioneer in, and major beneficiary of, the Atlantic slave trade, leading to nearly four centuries of Slavery in Portugal.\nThe beginnings of the Portuguese Empire can be traced to 25 July 1415, when the Portuguese Armada set sail for the rich Islamic trading center of Ceuta in North Africa.",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4495454430580139,
+      "rank": 6
+    },
+    {
+      "id": "190402d568b3bb5bf7745e0dc843b909bf4564e807b6bfe609063aea3e4e9b77",
+      "document": "795af49cf018d45b61d3fbcc83ec6cef9fbe730d87b3abe2a24393474a3c153b",
+      "section": 0,
+      "start": 52201,
+      "end": 52945,
+      "text": "was peace under the first two Spanish kings, Philip II and Philip III. They maintained Portugal's status, gave positions to Portuguese nobles in the Spanish courts, and Portugal maintained an independent law, currency and government. It was proposed to move the Spanish capital to Lisbon. Later, Philip IV tried to make Portugal a Spanish province, and Portuguese nobles lost power.\nBecause of this, as well as the general strain on the finances of the Spanish throne as a result of the Thirty Years' War, the Duke of Braganza, one of the native noblemen and a descendant of King Manuel I, was proclaimed King of Portugal as John IV on 1 December 1640, and a war of independence against Spain was launched. The governors of Ceuta did not accept",
+      "title": "History of Portugal",
+      "page": 0,
+      "label": "Conteúdo principal",
+      "provenance": [
+        {
+          "id": "historia-wiki",
+          "themes": [
+            "História de Portugal"
+          ],
+          "url": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "title": "History of Portugal",
+          "language": "en",
+          "license": "CC BY-SA; consultar a revisão recolhida",
+          "specialist": false,
+          "location": "https://en.wikipedia.org/wiki/History_of_Portugal",
+          "retrieved_at": "2026-11-21T11:49:42.044378+00:00",
+          "raw_sha256": "21e2a4ec4e2ff2a83f856b06fc45bf4cb95f028bc961e8b8ac13ec26aa9d0426"
+        }
+      ],
+      "score": 0.4437626600265503,
+      "rank": 7
+    }
+  ],
+  "hits_sha256": "72840c8927e000ec8936d6d25392a0af566f45236939a349e60277ee79d64d89",
+  "seconds": 0.08612719993107021
+}

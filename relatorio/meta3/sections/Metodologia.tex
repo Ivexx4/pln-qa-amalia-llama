@@ -1,15 +1,15 @@
-%! Author = ivoro
-%! Date = 19/11/2026
+﻿% ===============================================================================
+% meta3/sections/Metodologia.tex — Metodologia das Metas 1, 2 e 3
+% ===============================================================================
 
-% Preamble
-\documentclass[11pt]{article}
+\section{Metodologia}\label{sec:metodologia}
 
-% Packages
-\usepackage{amsmath}
+Avaliei dois LLMs abertos locais com menos de 21B de parâmetros -- \textbf{AMALIA} (\texttt{teex/amalia:q4\_K\_M}~\cite{amalia_ollama}) e \textbf{Llama~3.1~8B} (\texttt{llama3.1:8b}~\cite{llama31_card}) -- na tarefa de Resposta Automática a Perguntas factuais curtas em português europeu sob dois paradigmas: geração direta sem recuperação externa (\texttt{B0}) e \textit{Retrieval-Augmented Generation} (RAG) documental. Todas as inferências correram localmente via Ollama (\texttt{http://localhost:11434}) com \texttt{temperature = 0}, semente \texttt{42}, janela de contexto \texttt{num\_ctx = 8192} e limite de \texttt{120} tokens na geração (\texttt{32} no julgamento), com registo de \textit{hashes} SHA-256, \textit{caches} persistentes e manifestos de proveniência.
 
-% Document
-\begin{document}
+\paragraph{Meta~1 e Meta~2 (\texttt{B0}).}
+Na Meta~1, redigi manualmente pelo menos metade das perguntas curtas sobre \emph{Cibersegurança}, gerei as restantes com AMALIA através de \textit{prompts} direcionados a perguntas válidas, não repetidas e respondíveis numa frase curta, e validei cada resposta. Na Meta~2 (\texttt{B0}), avaliei ambos os modelos sem recuperação nas 453 entradas recorrendo a um \textit{prompt} de sistema que instrui respostas curtas e factuais em português europeu numa única frase. A avaliação reúne: \textit{Exact Match} (\textit{EM}) normalizado, \textit{Contains} normalizado e \textit{ROUGE-L F1}~\cite{lin_rouge_2004} para medição lexical; \textit{BERTScore F1}~\cite{zhang_bertscore_2020} extraído da 12.\textsuperscript{a} camada do codificador \textit{Albertina~100M~PTPT}~\cite{santos_albertina_2024} (CPU, precisão de 32 bits) para similaridade semântica; e um juiz automático \textit{Qwen~2.5~7B} (\texttt{qwen2.5:7b})~\cite{qwen25_card} configurado para resposta em JSON estrito (\texttt{\{"veredito": "CORRETO" | "INCORRETO"\}}) com até três tentativas em caso de falha de formatação.
 
+\paragraph{Meta~3 (RAG e Otimização).}
+Com apoio de referência no repositório de código aberto \texttt{wiki-RAG}~\cite{wiki_rag_repo}, implementei um \textit{pipeline} RAG com isolamento estrito entre treino e teste. O catálogo externo reúne 59 fontes web válidas em 31 domínios cobrindo os 23 temas (com validação de URL pública, respeito por \texttt{robots.txt}, controlo de taxa e verificação SHA-256, além de suporte para ficheiros locais PDF, HTML, MD e TXT via \texttt{pypdf}~\cite{pypdf} e \texttt{trafilatura}~\cite{trafilatura} e bloqueio explícito de dados do projeto para prevenir \textit{data leakage}). Os textos são segmentados por janela deslizante (\texttt{chunk\_words}, \texttt{overlap\_words}) e indexados no \textbf{ChromaDB}~\cite{chroma} (similaridade de cosseno) com \textit{embeddings} \textbf{\texttt{bge-m3:latest}}~\cite{bge_m3}. A recuperação suporta \texttt{dense} (cosseno em \texttt{bge-m3}), \texttt{tfidf} ($n$-gramas 1--2) e \texttt{hybrid} (\textit{Reciprocal Rank Fusion}, RRF com $k=60$, sobre top-20 denso e lexical), empacotando até \texttt{top\_k} excertos dentro de um orçamento \texttt{context\_chars}. O \textit{prompt} RAG exige fundamentação estrita nos excertos (devolvendo \textit{``Não sei.''} na ausência de evidência) e trata o contexto recuperado como dado não confiável contra \textit{prompt injection}.
 
-
-\end{document}
+Na otimização no treino ($n=362$), combinei um desenho fatorial fracionado $2^{4-1}$ ($I=ABCD$), pontos centrais por método e variações OFAT sobre \texttt{method}, \texttt{top\_k}, \texttt{chunk\_words}, \texttt{overlap\_words} e \texttt{context\_chars}, com triagem progressiva e seleção lexicográfica (\textit{Judge}, \textit{BERTScore F1}, ID) congelada em \texttt{selection.json} antes da avaliação emparelhada no teste ($n=91$, \textit{bootstrap} de 10\,000 amostras, semente 42).
