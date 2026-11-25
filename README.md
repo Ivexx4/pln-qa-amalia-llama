@@ -195,27 +195,34 @@ O relatório apresenta os resultados completos de `principal-ptpt`, com BERTScor
 
 ## Meta 3: otimização por DOE
 
-O percurso `scripts/rag_optimize.py` mantém a bateria fixa acima operacional. A configuração está em `configs/rag_optimization.json`. O espaço completo tem 324 candidatos RAG por modelo (dense/TF-IDF/hybrid, k=1/3/5/8, excertos de 128/256/512 palavras, sobreposição 0/32/64 e contexto de 4000/8000/12000 caracteres), mas a otimização não o percorre. O plano é um DOE de resolução IV (`D=ABC`): 24 pontos extremos, três centros operacionais e cinco pontos OFAT, 32 configurações distintas, por ordem aleatória com seed 42. As interações `AB=CD`, `AC=BD`, `AD=BC` são confundidas; os efeitos exportados são exploratórios.
+A otimização está agora integrada no pipeline RAG principal através de `main.py rag optimize`:
 
 ```powershell
 # Só leitura: não recolhe fontes, não chama modelos, não escreve resultados
-.\.venv\Scripts\python.exe scripts\rag_optimize.py plan
+python main.py rag optimize --optimize-command plan
 
 # Recolha validada, piloto B0/R0 e, se válido, o plano DOE
-.\.venv\Scripts\python.exe scripts\rag_optimize.py start --execute --background
-.\.venv\Scripts\python.exe scripts\rag_optimize.py status
+python main.py rag optimize --optimize-command start --execute
+
+# Consultar estado da campanha
+python main.py rag optimize --optimize-command status
 
 # Pedidos cooperativos; resume relança um processo independente
-.\.venv\Scripts\python.exe scripts\rag_optimize.py pause
-.\.venv\Scripts\python.exe scripts\rag_optimize.py resume --execute --background
-.\.venv\Scripts\python.exe scripts\rag_optimize.py stop
+python main.py rag optimize --optimize-command pause
+python main.py rag optimize --optimize-command resume --execute --background
+python main.py rag optimize --optimize-command stop
 
 # Encerramento antecipado explícito, com seleção e teste dos confirmados
-.\.venv\Scripts\python.exe scripts\rag_optimize.py finalize --execute --background
+python main.py rag optimize --optimize-command finalize --execute --background
 
 # Com o worker parado: regenerar exports e pontuar anotações completas
-.\.venv\Scripts\python.exe scripts\rag_optimize.py summarize
+python main.py rag optimize --optimize-command summarize
+
+# Em modo offline, sem rede nem modelos
+python main.py rag optimize --optimize-command plan --simulate
 ```
+
+Equivalentemente, o percurso `scripts/rag_optimize.py` mantém a bateria fixa operacional com a mesma interface de comandos. A configuração está em `configs/rag_optimization.json`. O espaço completo tem 324 candidatos RAG por modelo (dense/TF-IDF/hybrid, k=1/3/5/8, excertos de 128/256/512 palavras, sobreposição 0/32/64 e contexto de 4000/8000/12000 caracteres), mas a otimização não o percorre. O plano é um DOE de resolução IV (`D=ABC`): 24 pontos extremos, três centros operacionais e cinco pontos OFAT, 32 configurações distintas, por ordem aleatória com seed 42. As interações `AB=CD`, `AC=BD`, `AD=BC` são confundidas; os efeitos exportados são exploratórios.
 
 Usar `--campaign nome-novo` em todos os comandos para separar campanhas. Caminhos personalizados (`--config`, `--train`, `--test`, `--rag-dir`, `--output-dir`) devem ser repetidos na retoma. Alterações a código, dados, catálogo, dependências ou digests depois do congelamento exigem outra campanha. Não editar TSV, prompts, referências ou fontes para melhorar uma campanha já iniciada. Falhas de fontes ficam em `artifacts/rag/corpora/<hash>/corpus.json` e `coverage.csv`; resolver os URLs antes do congelamento, sem contornar robots.txt ou eliminar temas.
 
@@ -250,7 +257,6 @@ Verificar código e compilar as três metas sem sobrescrever PDFs anteriores:
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-.\.venv\Scripts\python.exe scripts\verificar_relatorios.py
 ```
 
 Os PDFs e logs de verificação ficam em `relatorio/build/meta1`, `meta2` e `meta3`; o script verifica o limite do corpo da Meta 3. A assistência da presente extensão por Qoder e os pedidos conhecidos são declarados no relatório, sem inventar um histórico integral de prompts.

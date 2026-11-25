@@ -19,7 +19,7 @@
   .\scripts\executar_experiencias.ps1 -Fase comparar,consolidar
 #>
 param(
-    [ValidateSet("sweeps", "corpus", "comparar", "consolidar", "tudo")]
+    [ValidateSet("sweeps", "corpus", "comparar", "tudo")]
     [string[]]$Fase = @("tudo"),
     [string]$Tema = "Cibersegurança",
     [switch]$Ensaio
@@ -95,13 +95,6 @@ if (Quero "comparar") {
     foreach ($e in $execucoes) {
         Executar "comparar $($e.Name)" (@("compare", "--theme", $Tema, "--run-id", $e.Name) + $extra)
     }
-}
-
-# --- 4. consolidação -------------------------------------------------------------------------------------
-if (Quero "consolidar") {
-    Write-Host "`n=== consolidar ===" -ForegroundColor Cyan
-    & $py scripts\consolidar_resultados.py --meta3 "$saida\meta3"
-    $resultados.Add([pscustomobject]@{ Passo = "consolidar"; Estado = $(if ($LASTEXITCODE -eq 0) { "OK" } else { "FALHOU" }); Duracao = "" })
 }
 
 Write-Host "`n================ RESUMO ($($relogio.Elapsed.ToString('hh\:mm\:ss'))) ================" -ForegroundColor Cyan
