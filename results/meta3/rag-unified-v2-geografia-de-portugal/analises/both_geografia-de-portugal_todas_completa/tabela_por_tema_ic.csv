@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Geografia de Portugal,llama3.1:8b,EM,20,20,n<30,0.1,0.0,0.25
+Geografia de Portugal,teex/amalia:q4_K_M,EM,20,20,n<30,0.1,0.0,0.25
+Geografia de Portugal,llama3.1:8b,Contains,20,20,n<30,0.25,0.1,0.45
+Geografia de Portugal,teex/amalia:q4_K_M,Contains,20,20,n<30,0.3,0.1,0.5
+Geografia de Portugal,llama3.1:8b,ROUGE_L,20,20,n<30,0.37026385903198494,0.2267641033157449,0.5221051120448179
+Geografia de Portugal,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.32366289111645147,0.19757309039429785,0.46702333137278945
+Geografia de Portugal,llama3.1:8b,BERTScore_F1,20,20,n<30,0.708431863,0.6404828963,0.781239463025
+Geografia de Portugal,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.7009907905,0.6390673710375,0.7648740446249999
+Geografia de Portugal,llama3.1:8b,Judge,20,20,n<30,0.65,0.45,0.85
+Geografia de Portugal,teex/amalia:q4_K_M,Judge,20,20,n<30,0.65,0.45,0.85

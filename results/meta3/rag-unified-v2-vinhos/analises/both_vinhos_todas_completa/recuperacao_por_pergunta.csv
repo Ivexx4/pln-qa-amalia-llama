@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_22,Vinhos,HUM,Que madeira é mais usada nas barricas para envelhecer vinho português?,Carvalho francês (Quercus robur / Quercus petraea) e carvalho americano (Quercus alba).,,0.0,0.25,0.6035017967224121,Vinho | Vinificação,0,0,0
+train_35,Vinhos,HUM,Qual é o vinho mais caro alguma vez vendido em leilão?,A garrafa de Romanée-Conti 1945 (Domaine de la Romanée-Conti) (~482.000 €).,,0.0,0.3,0.46833038330078125,Vinho,0,0,0
+train_50,Vinhos,LLM,Qual festa popular celebra anualmente em Portugal a vindima com pisagem de uvas em lagares?,Festas da Vindima do Douro,,0.0,0.8,0.5756968855857849,Vinho,0,0,0
+train_62,Vinhos,LLM,Que casta branca é fundamental para o estilo clássico de Vinho Verde com notas de fruta tropical?,Alvarinho,,0.0,0.0,0.47874701023101807,Vinho | Vinhos do Porto: Introdução,0,0,0
+train_97,Vinhos,LLM,Que casta branca é característica do vinho de Bucelas?,Arinto,,0.0,0.0,0.5528435111045837,Vinho,0,0,0
+train_98,Vinhos,HUM,Top-5 países com maior consumo de vinho anual per-capita?,"Portugal (~61 litros), Itália(~42-43 litros), França(~41-42 litros), Suíça (~30 litros), Áustria (~28-29 litros)",,0.0,0.3076923076923077,0.7032904028892517,Vinho,0,0,0
+train_110,Vinhos,HUM,Quantos litros de vinho produziu Portugal em 2025?,Aproximadamente 620 milhões de litros.,,0.0,0.2,0.5726767182350159,Vinho,0,0,0
+train_122,Vinhos,LLM,Que tipo de solo contribui para as características únicas de certos vinhos do Dão?,Solos graníticos,,0.0,0.0,0.49402886629104614,Vinhos do Porto: Introdução | Vinho,0,0,0
+train_140,Vinhos,HUM,Qual é a temperatura ideal para conservar vinho em garrafa?,Entre 12 °C e 14 °C,,0.0,1.0,0.7373621463775635,Vinho,0,0,0
+train_262,Vinhos,LLM,"Em que concelho português de Trás-os-Montes tem origem a tradição histórica do chamado ""Vinho dos Mortos""?",Boticas,,0.0,0.0,0.4056878089904785,Vinho,0,0,0
+train_267,Vinhos,LLM,Qual região portuguesa é mundialmente reconhecida pela produção de vinho fortificado?,Região Demarcada do Douro (pelo Vinho do Porto) ou Região Autónoma da Madeira (pelo Vinho da Madeira),,0.0,0.9090909090909091,0.6389225125312805,Vinho,0,0,0
+train_271,Vinhos,HUM,"Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como ""seco""?",Até 4 g/L de açúcar residual podendo chegar a 9g/L.,,0.0,0.5454545454545454,0.7293984889984131,Vinho,0,0,0
+train_290,Vinhos,HUM,Qual é a graduação alcoólica típica de um vinho do Porto?,Entre 19% e 22% de volume de álcool,,0.0,0.7142857142857143,0.7370008230209351,Vinhos do Porto: Introdução | Vinho,0,0,0
+train_317,Vinhos,HUM,Que tipo de copo é recomendado para vinho tinto: de boca larga ou estreita?,Copo de boca larga.,,0.0,0.5,0.6018082499504089,Vinho,0,0,0
+train_318,Vinhos,LLM,Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?,Região do Douro,,0.0,1.0,0.5493372082710266,Vinho,0,0,0
+train_356,Vinhos,LLM,Como se chama o processo de aquecimento e envelhecimento térmico característico do Vinho da Madeira?,Estufagem,,0.0,0.0,0.5990245938301086,Vinho | Vinificação,0,0,0
+test_4,Vinhos,LLM,Qual é a casta tinta mais emblemática do Douro?,Touriga Nacional,,0.0,0.5,0.48751312494277954,Vinhos do Porto: Introdução | Vinho,0,0,0
+test_36,Vinhos,LLM,Qual casta autóctone define o caráter fresco e ligeiramente espumante do Vinho Verde?,Loureiro (ou Arinto / Azal),,0.0,0.25,0.49011850357055664,Vinho | Vinhos do Porto: Introdução,0,0,0
+test_56,Vinhos,HUM,Em que mês começa normalmente a vindima no Douro?,"Inicia-se tipicamente no mês de Setembro (em anos mais quentes e secos, pode começar no final de Agosto)",,0.0,0.5294117647058824,0.506247341632843,Vinho | Vinhos do Porto: Introdução,0,0,0
+test_63,Vinhos,HUM,"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?","Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",,0.0,0.38461538461538464,0.6441043615341187,Vinificação | Vinho,0,0,0

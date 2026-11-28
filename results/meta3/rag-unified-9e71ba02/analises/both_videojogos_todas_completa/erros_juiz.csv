@@ -1,0 +1,20 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_26,llama3.1:8b,Videojogos,LLM,Qual é o objetivo do machine learning em videojogos?,Gerar conteúdo ou inteligência mais inteligente.,"O objetivo do machine learning em videojogos é melhorar a experiência do jogador, criando jogos mais personalizados e interativos.",0.08,0.6130654
+train_27,llama3.1:8b,Videojogos,HUM,Em que ano foi lançada a consola original PlayStation no Japão?,1994.,A pergunta não está relacionada aos excertos fornecidos.,0.0,0.61015743
+train_83,llama3.1:8b,Videojogos,HUM,Quais são os nomes das três cidades principais no jogo GTA San Andreas?,"As três cidades principais são Los Santos, San Fierro e Las Venturas.",Não há menção a GTA San Andreas nos excertos fornecidos.,0.0909090909090909,0.5609551
+train_121,llama3.1:8b,Videojogos,LLM,O que são shaders?,Scripts de gráficos.,Não há menção a shaders nos excertos fornecidos.,0.0,0.6354603
+train_139,llama3.1:8b,Videojogos,HUM,Qual é o nome e o respetivo tempo do atual detentor do recorde de speedrun de Minecraft (RSG 1.16-1.19 Any% Glitchless)?,"O atual detentor é o Skycrab, com o tempo de 6:39 (6 minutos e 39 segundos).",Não encontrei a informação necessária nos excertos fornecidos.,0.0,0.5134384
+train_184,llama3.1:8b,Videojogos,LLM,Que motor gráfico é amplamente usado em jogos?,Unity.,"O motor gráfico Unity é amplamente usado em jogos, mas não é mencionado nos excertos.",0.125,0.6582546
+train_269,llama3.1:8b,Videojogos,LLM,O que é NLP em jogos?,Processamento de linguagem natural.,Não há menção a NLP em jogos nos excertos fornecidos.,0.0,0.6433974
+train_343,llama3.1:8b,Videojogos,LLM,Quem criou o Pac-Man?,Toru Iwatani.,Não há menção a Pac-Man nos excertos fornecidos.,0.0,0.5741321
+test_48,llama3.1:8b,Videojogos,HUM,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Nintendo Switch.,A Nintendo DS.,0.4,0.81580323
+train_27,teex/amalia:q4_K_M,Videojogos,HUM,Em que ano foi lançada a consola original PlayStation no Japão?,1994.,Os excertos fornecidos não contêm a informação sobre o lançamento da consola original PlayStation no Japão.,0.0,0.6238911
+train_40,teex/amalia:q4_K_M,Videojogos,LLM,Qual é um exemplo de jogo procedimental?,Starfield.,Não há informação sobre jogos procedimentais nos excertos fornecidos.,0.0,0.6353538
+train_83,teex/amalia:q4_K_M,Videojogos,HUM,Quais são os nomes das três cidades principais no jogo GTA San Andreas?,"As três cidades principais são Los Santos, San Fierro e Las Venturas.",Não há informação sobre cidades principais no jogo GTA San Andreas.,0.2608695652173913,0.65961087
+train_107,teex/amalia:q4_K_M,Videojogos,HUM,Qual Foi o primeiro jogo FPS?,"Maze War, em 1973.","O primeiro jogo FPS foi Wolfenstein 3D, lançado em 1993.",0.14285714285714288,0.64681315
+train_139,teex/amalia:q4_K_M,Videojogos,HUM,Qual é o nome e o respetivo tempo do atual detentor do recorde de speedrun de Minecraft (RSG 1.16-1.19 Any% Glitchless)?,"O atual detentor é o Skycrab, com o tempo de 6:39 (6 minutos e 39 segundos).","O atual detentor do recorde de speedrun de Minecraft (RSG 1.16-1.19 Any% Glitchless) é o jogador conhecido como ""Nihachu"".",0.25641025641025644,0.6679761
+train_184,teex/amalia:q4_K_M,Videojogos,LLM,Que motor gráfico é amplamente usado em jogos?,Unity.,"Nintendo não especifica um motor gráfico único, mas a série Nintendo Entertainment System (NES) utilizou o Ricoh 5A22, um processador de 8 bits.",0.0,0.6323938
+train_239,teex/amalia:q4_K_M,Videojogos,LLM,Qual é o jogo mais vendido de sempre?,Minecraft.,Grand Theft Auto VI,0.0,0.61592764
+test_48,teex/amalia:q4_K_M,Videojogos,HUM,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Nintendo Switch.,A Nintendo Switch é considerada a consola mais vendida de todos os tempos.,0.2666666666666667,0.66151714
+test_50,teex/amalia:q4_K_M,Videojogos,LLM,Qual é o primeiro console de videojogos?,Magnavox Odyssey.,Nintendo Entertainment System™,0.0,0.65294343
+test_90,teex/amalia:q4_K_M,Videojogos,HUM,Qual Foi o jogo vencedor do GOTY em 2020?,The Last of Us Part II,O excerto não fornece informação sobre o jogo vencedor do GOTY em 2020.,0.0,0.4773032

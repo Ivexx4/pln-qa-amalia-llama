@@ -1,0 +1,8 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_137,llama3.1:8b,Pintura,HUM,Que pintor modernista português nasceu em Amarante em 1887?,Amadeo de Souza-Cardoso,Não há informação sobre um pintor modernista português que nasceu em Amarante em 1887 nos excertos fornecidos.,0.0,0.489232
+train_138,llama3.1:8b,Pintura,LLM,Qual foi o movimento associado a Gustav Klimt?,Simbolismo,Não há menção a Gustav Klimt nos excertos fornecidos.,0.0,0.53895146
+train_306,llama3.1:8b,Pintura,HUM,Que alcunha ficou associada ao pintor renascentista português Vasco Fernandes?,Grão Vasco,"O pintor renascentista português Vasco Fernandes ficou conhecido como ""Branco"".",0.16666666666666669,0.6067052
+train_137,teex/amalia:q4_K_M,Pintura,HUM,Que pintor modernista português nasceu em Amarante em 1887?,Amadeo de Souza-Cardoso,Não há informação sobre um pintor modernista português nascido em Amarante em 1887 nos excertos fornecidos.,0.0,0.47139284
+train_138,teex/amalia:q4_K_M,Pintura,LLM,Qual foi o movimento associado a Gustav Klimt?,Simbolismo,O movimento associado a Gustav Klimt é a Art Nouveau.,0.0,0.5880313
+train_293,teex/amalia:q4_K_M,Pintura,LLM,Em que cidade nasceu Henri Matisse?,Le Cateau-Cambrésis,"Nice, França.",0.0,0.60873824
+train_306,teex/amalia:q4_K_M,Pintura,HUM,Que alcunha ficou associada ao pintor renascentista português Vasco Fernandes?,Grão Vasco,Não há alcunha associada a Vasco Fernandes.,0.22222222222222224,0.5714389

@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Motorizações e Energia Automóvel,llama3.1:8b,EM,20,20,n<30,0.0,0.0,0.0
+Motorizações e Energia Automóvel,teex/amalia:q4_K_M,EM,20,20,n<30,0.0,0.0,0.0
+Motorizações e Energia Automóvel,llama3.1:8b,Contains,20,20,n<30,0.15,0.0,0.3
+Motorizações e Energia Automóvel,teex/amalia:q4_K_M,Contains,20,20,n<30,0.3,0.1,0.5
+Motorizações e Energia Automóvel,llama3.1:8b,ROUGE_L,20,20,n<30,0.16175305087069794,0.08779760843731432,0.24575786713286707
+Motorizações e Energia Automóvel,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.21258278271436165,0.12292784992784993,0.3101939792663476
+Motorizações e Energia Automóvel,llama3.1:8b,BERTScore_F1,20,20,n<30,0.615585477,0.5728550031875002,0.6577772781125
+Motorizações e Energia Automóvel,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6104819544999999,0.5676672121875,0.6534729651125
+Motorizações e Energia Automóvel,llama3.1:8b,Judge,20,20,n<30,0.35,0.15,0.55
+Motorizações e Energia Automóvel,teex/amalia:q4_K_M,Judge,20,20,n<30,0.45,0.25,0.65

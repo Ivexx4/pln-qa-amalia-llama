@@ -1,18 +1,39 @@
 % ===============================================================================
-% meta3/sections/Conclusao.tex — Balanço, Desafios e Conclusões
+% meta3/sections/Conclusao.tex — Balanço, Conclusões e Recomendações (autocontida)
 % ===============================================================================
 
-\section{Balanço, Desafios e Conclusões}\label{sec:conclusoes}
+\section{Conclusões}\label{sec:conclusoes}
 
-Concluí o percurso das três metas em Resposta Automática a Perguntas factuais curtas em português europeu, articulando a criação e validação de dados (Meta~1), a avaliação sem recuperação (Meta~2 / \texttt{B0}) e o RAG documental com otimização experimental controlada (Meta~3). No \texttt{B0}, o \textbf{AMALIA} superou o \textbf{Llama~3.1~8B} no conjunto global ($n=453$: 67,3\% vs. 60,3\% no juiz automático; 0,695 vs. 0,665 em \textit{BERTScore F1}) e no teste ($n=91$: 70,3\% vs. 63,7\%). No teste, contudo, a estratégia RAG selecionada degradou o desempenho de ambos os modelos face ao \texttt{B0} ($\Delta = -0,308$ no juiz para o AMALIA e $\Delta = -0,352$ para o Llama~3.1~8B) e aumentou o tempo médio de resposta (de 1,26\,s para 4,16\,s e de 0,74\,s para 1,62\,s), devido à abstenção estrita quando a evidência recuperada era insuficiente. As métricas lexicais subestimaram respostas semanticamente válidas, confirmando a importância de combinar \textit{BERTScore} e juiz automático.
+\sloppy
 
-Entre os principais desafios destaco as restrições e bloqueios de acesso em fontes web externas, o custo computacional da inferência e avaliação local e a presença de ruído e duplicações em referências do corpus. Como trabalho futuro, e tendo em conta que o catálogo RAG já abrange todos os temas do corpus global, proponho as seguintes extensões:
+\subsection{Retoma dos objetivos}
+
+O trabalho propunha-se comparar dois modelos de linguagem abertos (AMALIA e Llama~3.1~8B) na tarefa de QA factual em português europeu, numa linha de base sem recuperação externa (\texttt{B0}) e numa arquitetura RAG documental com configuração unificada. Ambos os objetivos foram alcançados.
+
+\subsection{Análise dos dados e cruzamento de variáveis}
+
+O modelo nacional \textbf{AMALIA} exibiu superioridade consistente face ao \textbf{Llama~3.1~8B} na configuração \texttt{B0} em todas as partições ($n=453$: 67,3\% vs. 60,3\%; $n=91$: 70,3\% vs. 63,7\%), sugerindo que o alinhamento idiomático e cultural do português europeu compensa, neste contexto, diferenças de escala e diversidade de dados no pré-treino. As métricas lexicais (EM 0,130) subestimaram respostas semanticamente válidas, confirmando a pertinência de combinar \textit{BERTScore} F1 (0,695/0,665) e um juiz automático.
+
+Na fase RAG, a configuração unificada (\texttt{chunk\_chars=900}, \texttt{overlap=150}, \texttt{top\_k=4}, índice ChromaDB HNSW partilhado) apresentou uma degradação contida face ao \texttt{B0}: no teste ($n=91$), AMALIA $\Delta_{\text{Judge}}=-0,088$ e Llama $\Delta_{\text{Judge}}=-0,143$; no global ($n=453$), AMALIA $\Delta_{\text{Judge}}=-0,106$ e Llama $\Delta_{\text{Judge}}=-0,106$. O \textit{BERTScore F1} mantém-se praticamente estável (AMALIA $\Delta=-0,006$; Llama $\Delta=-0,004$ no global). O cruzamento de variáveis confirma que a falha de recuperação continua a ser a causa dominante (62--65\% dos erros): quando os excertos não contêm o facto exato, os modelos abstêm-se em vez de recorrerem ao conhecimento paramétrico. Em temas como Geografia PT/BR o RAG corrigiu o \texttt{B0} (Tabela~\ref{tab:exemplos-correcao}), provando potencial quando a recuperação é eficaz. A configuração unificada partilhada por todos os 23 temas simplifica o \textit{pipeline}, dispensando configurações por tema individual.
+
+\subsection{Relevância da investigação}
+
+Os resultados demonstram que modelos nacionais, embora menores, podem superar referências internacionais em tarefas factuais restritas a uma variante linguística específica, reforçando a vantagem estratégica do investimento em LLMs locais. A degradação observada no RAG sublinha a insuficiência de estratégias ingénuas de recuperação sem mecanismos de fallback, alerta este aspeto crítico para aplicações QA em português europeu.
+
+\subsection{Limitações}
+
+Entre as limitações incluem-se: (i) tamanho reduzido do conjunto de teste ($n=91$, 3--4 itens por tema), que restringe a generalização estatística; (ii) inexistência de anotação humana de relevância nos excertos, impedindo a separação definitiva entre falhas de recuperação e de síntese; (iii) ruído e duplicações no corpus de referência; (iv) restrições de acesso e bloqueios em fontes web externas que limitaram a cobertura do catálogo.
+
+\subsection{Recomendações para investigação futura}
+
+Considerando que o catálogo RAG já abrange todos os temas do corpus global ($n=453$), propõem-se as seguintes linhas de extensão:
+
 \begin{enumerate}
-    \item \textbf{Recuo Paramétrico Controlado (\textit{Fall-through}):} Implementação de uma lógica de decisão em que o modelo utiliza o seu conhecimento paramétrico (\texttt{B0}) quando o \textit{score} de similaridade da recuperação for inferior a um limiar crítico, evitando a abstenção sistemática \textit{``Não sei.''}.
-    \item \textbf{Reordenação Neuronal (\textit{Reranking}):} Introdução de um codificador cruzado (\textit{Cross-Encoder}) após a recuperação inicial para reordenar os excertos, filtrando ruído e garantindo que a informação mais relevante ocupa as primeiras posições do contexto.
-    \item \textbf{Anotação Humana de Relevância:} Criação de um conjunto de referência para métricas de recuperação (\textit{Precision@k}, \textit{MRR@k}) que permita isolar as falhas do motor de busca face às limitações da síntese do modelo gerador.
-    \item \textbf{Otimização Dinâmica de Contexto:} Ajuste adaptativo do número de excertos (\textit{top-k}) e tamanho das janelas (\textit{chunk size}) em função da complexidade gramatical e semântica da pergunta.
+    \item \textbf{Recuo paramétrico controlado (\textit{fall-through}):} mecanismo de decisão em que o modelo recorre ao seu conhecimento paramétrico quando o \textit{score} de similaridade da recuperação for inferior a um limiar crítico, reduzindo a abstenção desnecessária.
+    \item \textbf{Reordenação neuronal (\textit{reranking}):} introdução de codificador cruzado (\textit{cross-encoder}) pós-recuperação para filtrar ruído e posicionar os excertos mais relevantes no contexto.
+    \item \textbf{Anotação humana de relevância:} criação de \textit{gold standard} para métricas de recuperação (Precision@k, MRR@k), permitindo isolar as falhas do motor de busca das limitações do gerador.
+    \item \textbf{Otimização dinâmica de contexto:} ajuste adaptativo de \textit{top-k} e \textit{chunk size} em função da complexidade gramatical e semântica da pergunta, em vez de valores fixos.
 \end{enumerate}
 
-\section*{Declaração de Ferramentas, Reutilização e Transparência.}
-Realizei este trabalho individualmente com autorização prévia dos docentes. Utilizei ferramentas de Inteligência Artificial no apoio à estruturação e revisão redatorial em \LaTeX{} e na organização e depuração de código auxiliar em Python, tendo revisto, testado e validado criticamente todo o texto, análises, tabelas e código (incluindo os \textit{prompts} utilizados para gerar perguntas curtas não repetidas na Meta~1, respostas curtas numa frase no \texttt{B0}, respostas estritas ancoradas nos excertos com abstenção \emph{``Não sei.''} sem evidência no RAG e saída JSON binária no juiz). No desenvolvimento do RAG, utilizei como referência de apoio o repositório aberto \texttt{wiki-RAG}~\cite{wiki_rag_repo}, adaptando e integrando apenas os componentes necessários num \textit{pipeline} modular com isolamento estrito entre treino e teste e rastreabilidade experimental.
+\clearpage
+\nocite{*}

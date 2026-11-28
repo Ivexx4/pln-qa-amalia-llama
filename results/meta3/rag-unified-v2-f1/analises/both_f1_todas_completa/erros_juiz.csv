@@ -1,0 +1,15 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_17,llama3.1:8b,F1,LLM,Em que ano a Mercedes GP conquistou o seu primeiro título de construtores?,2014,A pergunta não está relacionada aos excertos fornecidos.,0.0,0.6097275
+train_67,llama3.1:8b,F1,HUM,Qual é a pista mais extensa do calendário da Fórmula 1?,Circuito Spa-Francorchamps,Não há menção a uma pista específica como a mais extensa do calendário da Fórmula 1 nos excertos fornecidos.,0.0,0.46963066
+train_219,llama3.1:8b,F1,LLM,Quantas vitórias conquistou Michael Schumacher na Fórmula 1?,91,Não há informação sobre o número de vitórias de Michael Schumacher na Fórmula 1 nos excertos fornecidos.,0.0,0.12545563
+train_221,llama3.1:8b,F1,LLM,Qual equipa venceu o campeonato de construtores de Fórmula 1 em 2022?,Red Bull Racing,A resposta não está nos excertos fornecidos.,0.0,0.49111518
+train_250,llama3.1:8b,F1,HUM,Qual país possui o maior número de pilotos no grid atualmente na Fórmula 1?,Inglaterra,A Itália é o país com o maior número de pilotos na Fórmula 1.,0.0,0.5283378
+train_257,llama3.1:8b,F1,HUM,Quantas equipas estão na Fórmula 1 em 2026?,11,A resposta não está nos excertos fornecidos.,0.0,0.65303934
+test_47,llama3.1:8b,F1,HUM,Existem quantos pilotos no grid da Fórmula 1 em 2026?,22,A pergunta não está relacionada aos excertos fornecidos.,0.0,0.63239187
+test_84,llama3.1:8b,F1,LLM,Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,Max Verstappen,Não há informação sobre a pole position do Grande Prémio de Abu Dhabi em 2023 nos excertos fornecidos.,0.0,0.41896293
+train_17,teex/amalia:q4_K_M,F1,LLM,Em que ano a Mercedes GP conquistou o seu primeiro título de construtores?,2014,A informação necessária para responder a esta pergunta não está presente nos excertos fornecidos.,0.0,0.5506324
+train_67,teex/amalia:q4_K_M,F1,HUM,Qual é a pista mais extensa do calendário da Fórmula 1?,Circuito Spa-Francorchamps,"O calendário da Fórmula 1 não especifica uma única pista mais extensa, pois as pistas variam anualmente.",0.0,0.46808675
+train_77,teex/amalia:q4_K_M,F1,HUM,Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,Ferrari,A informação necessária para responder a esta pergunta não está presente nos excertos fornecidos.,0.0,0.39569095
+train_219,teex/amalia:q4_K_M,F1,LLM,Quantas vitórias conquistou Michael Schumacher na Fórmula 1?,91,Michael Schumacher conquistou sete vitórias na Fórmula 1.,0.0,0.11467563
+train_257,teex/amalia:q4_K_M,F1,HUM,Quantas equipas estão na Fórmula 1 em 2026?,11,Não há informação sobre o número de equipas na Fórmula 1 para 2026 nos excertos fornecidos.,0.0,0.6001795
+test_47,teex/amalia:q4_K_M,F1,HUM,Existem quantos pilotos no grid da Fórmula 1 em 2026?,22,A informação sobre o número de pilotos no grid da Fórmula 1 em 2026 não está presente nos excertos fornecidos.,0.0,0.6035421

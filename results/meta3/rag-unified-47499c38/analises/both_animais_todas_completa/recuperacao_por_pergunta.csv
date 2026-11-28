@@ -1,0 +1,19 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_66,Animais,LLM,Qual é o animal terrestre mais pesado do mundo?,O animal terrestre mais pesado do mundo é o elefante africano.,,0.0,0.2,0.4582405090332031,IUCN Red List of Threatened Species | www.nhm.ac.uk,0,0,0
+train_75,Animais,LLM,Que animal é conhecido pela sua capacidade de imitar sons e objetos?,O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,,0.0,0.07692307692307693,0.42162585258483887,www.nhm.ac.uk | Education Resources | Animal Diversity Web,0,0,0
+train_93,Animais,HUM,Qual o animal com maior esperança de vida?,O animal com maior esperança de vida é a tartaruga.,,0.0,0.2,0.5275048613548279,IUCN Red List of Threatened Species | www.nhm.ac.uk,0,0,0
+train_102,Animais,HUM,Quais os dois únicos mamíferos que põem ovos?,Os dois únicos mamíferos que põem ovos são os ornitorrincos e as equidnas.,,0.0,0.08333333333333333,0.4365995526313782,www.nhm.ac.uk,0,0,0
+train_143,Animais,HUM,Qual o animal mais rápido do mundo?,O animal mais rápido do mundo é o falcão-peregrino.,,0.0,0.2222222222222222,0.43964648246765137,www.nhm.ac.uk | IUCN Red List of Threatened Species,0,0,0
+train_169,Animais,LLM,Qual o maior felino do mundo?,O maior felino do mundo é o tigre-siberiano.,,0.0,0.125,0.5116382837295532,www.nhm.ac.uk | IUCN Red List of Threatened Species,0,0,0
+train_187,Animais,LLM,Qual animal ainda vivo é considerado o vertebrado mais primitivo?,O animal ainda vivo considerado o vertebrado mais primitivo é o peixe-bruxa,,0.0,0.09090909090909091,0.4392971992492676,www.nhm.ac.uk | IUCN Red List of Threatened Species,0,0,0
+train_220,Animais,LLM,Qual é a ave com maior envergadura de asas?,A ave com maior envergadura de asas é o albatroz-errante.,,0.0,0.09090909090909091,0.4816542863845825,www.nhm.ac.uk | IUCN Red List of Threatened Species,0,0,0
+train_238,Animais,LLM,"Que animal é conhecido como o ""rei da selva""?","O leão é o animal conhecido como o ""rei da selva"".",,0.0,0.2222222222222222,0.43881672620773315,IUCN Red List of Threatened Species | www.nhm.ac.uk,0,0,0
+train_256,Animais,HUM,Quantos corações tem o polvo?,O polvo tem 3 corações.,,0.0,0.0,0.4093902111053467,www.nhm.ac.uk,0,0,0
+train_261,Animais,HUM,Qual a cor da língua de uma girafa?,"A cor da língua de uma girafa pode ser roxa, azul-escura ou quase preta.",,0.0,0.06666666666666667,0.44539153575897217,www.nhm.ac.uk,0,0,0
+train_274,Animais,LLM,Qual é o mamífero que dorme menos horas por dia?,O elefante-africano detém o recorde do mamífero que menos dorme.,,0.0,0.0,0.4052942991256714,IUCN Red List of Threatened Species | www.nhm.ac.uk,0,0,0
+train_307,Animais,HUM,Qual o único mamífero capaz de voar verdadeiramente?,O morcego é o único mamífero capaz de voar verdadeiramente.,,0.0,0.0,0.44085681438446045,www.nhm.ac.uk,0,0,0
+train_335,Animais,HUM,Qual é o maior animal do mundo?,O maior animal do mundo é a baleia azul.,,0.0,0.3333333333333333,0.5579380393028259,www.nhm.ac.uk | IUCN Red List of Threatened Species,0,0,0
+test_44,Animais,HUM,Onde se localiza o coração do camarão?,O coração do camarão está na cabeça do mesmo.,,0.0,0.0,0.4065903425216675,www.nhm.ac.uk,0,0,0
+test_73,Animais,LLM,Qual o animal mais conhecido como mamífero sem dentes?,O animal mamífero sem dentes mais conhecido é o tamanduá-bandeira.,,0.0,0.2,0.41233229637145996,IUCN Red List of Threatened Species | www.nhm.ac.uk,0,0,0
+test_77,Animais,HUM,Qual o animal com impressões digitais mais semelhantes às dos humanos?,O coala é o animal que tem impressões digitais semelhantes às de um humano.,,0.0,0.15384615384615385,0.41348546743392944,www.nhm.ac.uk,0,0,0
+test_86,Animais,LLM,Qual é o animal mais inteligente do mundo animal?,O animal mais inteligente do mundo é o orangotango.,,0.0,0.25,0.4299268126487732,IUCN Red List of Threatened Species | www.nhm.ac.uk | Education Resources | Animal Diversity Web,0,0,0

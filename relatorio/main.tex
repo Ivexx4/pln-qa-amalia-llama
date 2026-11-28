@@ -11,9 +11,7 @@
 \addbibresource{References.bib}
 
 \providecommand{\metaSelecionada}{3}
-\ifnum\metaSelecionada=3
-\addbibresource{rag.bib}
-\fi
+
 \input{details}
 % Dados comuns (se já estiverem definidos em details.tex, podes manter lá)
 
@@ -26,8 +24,8 @@
     \def\subdate{5/11/2026}
     \else
         \ifnum\metaSelecionada=3
-        \def\atitle{Meta 3 -- RAG documental e otimização}
-        \def\subdate{11/12/2026}
+        \def\atitle{Trabalho Final -- Processamento de Linguagem Natural: Resposta Automática a Perguntas com RAG Documental}
+        \def\subdate{25/11/2026}
         \else
             \PackageError{relatorio}
             {Meta \metaSelecionada\space não configurada}
@@ -56,7 +54,6 @@
             \textbf{\subdate}\\[4em]
             \Large{por \name}\\
             \Large{Número de Estudante: \stunum}\\[2em]
-            \normalsize{Trabalho individual autorizado pelos docentes}
         \end{center}
     \end{titlepage}
     \thispagestyle{empty}
@@ -71,7 +68,7 @@
         \input{meta2/main}
         \else
             \input{meta3/main}
-            \typeout{META3-BODY-PAGES=\thepage}
+            \typeout{META3-BODY-PAGES=\the\numexpr\thepage-1\relax}
             \clearpage
         \fi
     \fi

@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Futebol,llama3.1:8b,EM,20,20,n<30,0.05,0.0,0.15
+Futebol,teex/amalia:q4_K_M,EM,20,20,n<30,0.0,0.0,0.0
+Futebol,llama3.1:8b,Contains,20,20,n<30,0.25,0.05,0.45
+Futebol,teex/amalia:q4_K_M,Contains,20,20,n<30,0.2,0.05,0.4
+Futebol,llama3.1:8b,ROUGE_L,20,20,n<30,0.1730798368298368,0.05974242424242425,0.30928183275058246
+Futebol,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.10660173160173161,0.02857142857142857,0.2029220779220779
+Futebol,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6386298810000001,0.5882361054625,0.697217302
+Futebol,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.565512952,0.5199917820375,0.6216752652125
+Futebol,llama3.1:8b,Judge,20,20,n<30,0.4,0.2,0.6
+Futebol,teex/amalia:q4_K_M,Judge,20,20,n<30,0.4,0.2,0.6

@@ -1,0 +1,13 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_6,llama3.1:8b,Corpo Humano e Anatomia,HUM,Qual é o tipo de célula sanguínea responsável pelo transporte de oxigénio?,Glóbulos vermelhos,"A célula sanguínea responsável pelo transporte de oxigénio é a hemoglobina, presente nas hemácias.",0.0,0.49161807
+train_49,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o principal componente que constitui o sangue?,"Glóbulos vermelhos, brancos e plaquetas",O principal componente do sangue é a água.,0.15384615384615385,0.56095606
+train_101,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pelo controlo dos movimentos voluntários?,Sistema nervoso central,O sistema nervoso é responsável pelo controlo dos movimentos voluntários.,0.30769230769230765,0.71907073
+train_233,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é a parte do corpo humano responsável pela digestão mecânica?,A boca,O estômago.,0.0,0.63960296
+train_237,llama3.1:8b,Corpo Humano e Anatomia,HUM,Qual é o maior órgão do corpo humano?,A pele,O maior órgão do corpo humano é o peito.,0.0,0.58921915
+train_295,llama3.1:8b,Corpo Humano e Anatomia,HUM,Qual é o osso mais pequeno do corpo humano?,"O estribo, localizado no ouvido médio",O estribo é considerado o osso mais pequeno do corpo humano.,0.23529411764705885,0.6623272
+test_1,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o principal elemento químico que compõe 65% do corpo humano?,Oxigénio,A água.,0.0,0.6042458
+train_49,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o principal componente que constitui o sangue?,"Glóbulos vermelhos, brancos e plaquetas",O principal componente do sangue é o plasma.,0.15384615384615385,0.5808517
+train_236,teex/amalia:q4_K_M,Corpo Humano e Anatomia,HUM,Qual orgão armazena urina?,Os rins,A bexiga é o órgão que armazena a urina.,0.0,0.5887952
+train_295,teex/amalia:q4_K_M,Corpo Humano e Anatomia,HUM,Qual é o osso mais pequeno do corpo humano?,"O estribo, localizado no ouvido médio",O osso mais pequeno do corpo humano é o estribo.,0.25,0.66317374
+test_1,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o principal elemento químico que compõe 65% do corpo humano?,Oxigénio,Água,0.0,0.46719682
+test_27,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pela proteção do corpo contra ameaças externas?,Sistema imunitário,A pele é o principal sistema responsável pela proteção do corpo contra ameaças externas.,0.125,0.5690759

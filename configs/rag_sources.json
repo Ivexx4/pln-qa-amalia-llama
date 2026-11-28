@@ -805,6 +805,160 @@
       "author": "Fédération Internationale de l'Automobile",
       "license": "Consultar os termos da fonte",
       "specialist": true
+    },
+    {
+      "id": "livro-eilam-reversing",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/4HZADWMW/2005 - Eilam - Reversing secrets of reverse engineering.pdf",
+      "title": "Reversing: The Secrets of Reverse Engineering",
+      "language": "en",
+      "author": "Eldad Eilam",
+      "year": 2005,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-mourani-securing-linux",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/EN2Z2B4I/2001 - Mourani - Securing & optimizing Linux the ultimate solution.pdf",
+      "title": "Securing & Optimizing Linux: The Ultimate Solution",
+      "language": "en",
+      "author": "Gerhard Mourani",
+      "year": 2001,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-viega-network-security-openssl",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/3EY7RM4X/2009 - Viega et al. - Network Security with OpenSSL Cryptography for Secure Communications.pdf",
+      "title": "Network Security with OpenSSL: Cryptography for Secure Communications",
+      "language": "en",
+      "author": "John Viega, Matt Messier, Pravir Chandra",
+      "year": 2009,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-lockhart-network-security-hacks",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/IT3XR3V5/2004 - Lockhart - Network security hacks.pdf",
+      "title": "Network Security Hacks",
+      "language": "en",
+      "author": "Andrew Lockhart",
+      "year": 2004,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-mcnab-network-security-assessment",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/6JIEZILM/2009 - McNab - Network Security Assessment Know Your Network.pdf",
+      "title": "Network Security Assessment: Know Your Network",
+      "language": "en",
+      "author": "Chris McNab",
+      "year": 2009,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-lowe-networking-all-in-one",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/ZVH2SWP4/2018 - Lowe - Networking all-in-one for dummies.pdf",
+      "title": "Networking All-In-One For Dummies",
+      "language": "en",
+      "author": "Doug Lowe",
+      "year": 2018,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-barrett-linux-security-cookbook",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/HC8SIK9E/2007 - Barrett et al. - Linux Security Cookbook.pdf",
+      "title": "Linux Security Cookbook",
+      "language": "en",
+      "author": "Daniel J. Barrett, Richard E. Silverman, Robert G. Byrnes",
+      "year": 2007,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-cachin-reliable-secure-distributed",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/33DQVT7G/2011 - Cachin et al. - Introduction to Reliable and Secure Distributed Programming.pdf",
+      "title": "Introduction to Reliable and Secure Distributed Programming",
+      "language": "en",
+      "author": "Christian Cachin, Rachid Guerraoui, Luís Rodrigues",
+      "year": 2011,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-stallings-cryptography-network-security",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/EIWI33IZ/2017 - Stallings - Cryptography and network security principles and practice.pdf",
+      "title": "Cryptography and Network Security: Principles and Practice",
+      "language": "en",
+      "author": "William Stallings",
+      "year": 2017,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-menezes-handbook-applied-cryptography",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/7BV2PRRE/1997 - Menezes et al. - Handbook of applied cryptography.pdf",
+      "title": "Handbook of Applied Cryptography",
+      "language": "en",
+      "author": "Alfred J. Menezes, Paul C. van Oorschot, Scott A. Vanstone",
+      "year": 1997,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
+    },
+    {
+      "id": "livro-chen-attacks-defenses-deep-learning",
+      "themes": [
+        "Cibersegurança"
+      ],
+      "path": "C:/Users/ivoro/OneDrive/Documentos/LIVROS E ARTIGOS IA/storage/B583AGNF/2024 - Chen et al. - Attacks, Defenses and Testing for Deep Learning.pdf",
+      "title": "Attacks, Defenses and Testing for Deep Learning",
+      "language": "en",
+      "author": "Chen et al.",
+      "year": 2024,
+      "license": "Copyrighted - educational use",
+      "specialist": true,
+      "local": true
     }
   ]
 }

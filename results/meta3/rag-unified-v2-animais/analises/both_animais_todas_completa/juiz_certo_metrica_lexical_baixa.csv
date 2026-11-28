@@ -1,0 +1,4 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_102,teex/amalia:q4_K_M,Quais os dois únicos mamíferos que põem ovos?,Os dois únicos mamíferos que põem ovos são os ornitorrincos e as equidnas.,"Monotremados, como o ornitorrinco e o equidna.",0.1
+train_238,teex/amalia:q4_K_M,"Que animal é conhecido como o ""rei da selva""?","O leão é o animal conhecido como o ""rei da selva"".",Leão,0.16666666666666669
+train_335,llama3.1:8b,Qual é o maior animal do mundo?,O maior animal do mundo é a baleia azul.,A baleia-azul (Balaenoptera musculus) é o maior animal que já existiu.,0.28571428571428575

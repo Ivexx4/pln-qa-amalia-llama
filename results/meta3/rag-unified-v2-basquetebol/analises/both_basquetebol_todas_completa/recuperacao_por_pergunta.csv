@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_15,Basquetebol,HUM,Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001?,AD Ovarense,,0.0,0.0,0.45776814222335815,Basquetebol | FIBA Basketball Official Site,0,0,0
+train_52,Basquetebol,LLM,Qual foi a data de fundação da Federação Portuguesa de Basquetebol?,17 de agosto de 1927,1.0,1.0,1.0,0.7306368350982666,Basquetebol,1,1,1
+train_74,Basquetebol,HUM,"No campeonato do mundo FIBA 1950, qual a seleção que se recusou a entrar num jogo contra a Espanha?",Jugoslávia,,0.0,0.0,0.3897742033004761,FIBA Basketball Official Site | Basquetebol,0,0,0
+train_78,Basquetebol,HUM,Qual a primeira equipa a recuperar uma desvantagem de 3-1 numa final da NBA?,Cleveland Cavaliers,,0.0,0.0,0.4628121852874756,Basquetebol,0,0,0
+train_108,Basquetebol,HUM,Quem foi o primeiro jogador português a estrear na NBA?,Neemias Queta,1.0,1.0,1.0,0.5185369253158569,Basquetebol,1,1,1
+train_141,Basquetebol,LLM,Em que ano foi estabelecida a regra dos 24 segundos?,1954,,0.0,0.0,0.4334760904312134,Basquetebol,0,0,0
+train_158,Basquetebol,LLM,Qual a equipa que conquistou o primeiro campeonato da NBA em 1947?,Philadelphia Warriors,,0.0,0.0,0.4804818630218506,Basquetebol,0,0,0
+train_168,Basquetebol,LLM,"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",John Stockton,,0.0,0.0,0.47024238109588623,Basquetebol,0,0,0
+train_175,Basquetebol,HUM,Quem foi o primeiro jogador a atingir os 100 pontos num único jogo da NBA?,Wilt Chamberlain,,0.0,0.0,0.556840181350708,Basquetebol,0,0,0
+train_182,Basquetebol,HUM,Que objeto serviu de cestos nos primeiros jogos de basquetebol em 1891?,Cestos de pêssegos,3.0,0.3333333333333333,1.0,0.6230791807174683,Basquetebol,0,1,1
+train_183,Basquetebol,LLM,Quantos jogadores são selecionados no draft da NBA num único dia?,30,,0.0,0.0,0.4946380853652954,Basquetebol,0,0,0
+train_202,Basquetebol,HUM,Em que época foi introduzida a linha de 3 pontos na NBA?,Na época de 1979-1980,,0.0,0.4,0.5048415064811707,Basquetebol,0,0,0
+train_229,Basquetebol,LLM,Qual foi o nome da equipa que venceu o primeiro EuroBasket?,Letónia,,0.0,0.0,0.5389407873153687,Basquetebol,0,0,0
+train_258,Basquetebol,LLM,Qual é o tamanho padrão de uma bola de basquetebol utilizada em competições profissionais masculinas da NBA?,Tamanho 7 (74.9 cm de circunferência),,0.0,0.14285714285714285,0.6313730478286743,Basquetebol,0,0,0
+train_260,Basquetebol,HUM,Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008?,WNBA,,0.0,0.0,0.5690495371818542,Basquetebol,0,0,0
+train_276,Basquetebol,LLM,Em que ano a WNBA foi oficialmente estabelecida como liga profissional de basquetebol feminino?,1996,,0.0,0.0,0.5700371265411377,Basquetebol,0,0,0
+test_6,Basquetebol,LLM,Qual o país que sediou o primeiro Campeonato Mundial de basquetebol?,Argentina,,0.0,0.0,0.6246057748794556,Basquetebol,0,0,0
+test_7,Basquetebol,LLM,Qual a cidade que alberga a maior arena de basquetebol do mundo (capacidade em lugares sentados)?,Bulacan,,0.0,0.0,0.5067775249481201,Basquetebol,0,0,0
+test_17,Basquetebol,HUM,Qual o único país não europeu a ganhar o EuroBasket?,Egito,,0.0,0.0,0.45446330308914185,Basquetebol | FIBA Basketball Official Site,0,0,0
+test_88,Basquetebol,HUM,"Como se chama o famoso jogador de basquetebol que contraiu o vírus VIH e que, ainda assim, regressou para jogar ao mais alto nível?",Magic Johnson,,0.0,0.0,0.4102494716644287,Basquetebol | FIBA Basketball Official Site,0,0,0

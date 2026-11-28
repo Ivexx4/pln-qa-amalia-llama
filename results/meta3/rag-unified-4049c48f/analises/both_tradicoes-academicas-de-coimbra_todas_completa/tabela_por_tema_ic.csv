@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Tradições Académicas de Coimbra,llama3.1:8b,EM,20,20,n<30,0.0,0.0,0.0
+Tradições Académicas de Coimbra,teex/amalia:q4_K_M,EM,20,20,n<30,0.05,0.0,0.15
+Tradições Académicas de Coimbra,llama3.1:8b,Contains,20,20,n<30,0.05,0.0,0.15
+Tradições Académicas de Coimbra,teex/amalia:q4_K_M,Contains,20,20,n<30,0.15,0.0,0.3
+Tradições Académicas de Coimbra,llama3.1:8b,ROUGE_L,20,20,n<30,0.1689001347089582,0.12349562594047887,0.21283348689598683
+Tradições Académicas de Coimbra,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.27901584049346273,0.16991069552377458,0.4089918668925981
+Tradições Académicas de Coimbra,llama3.1:8b,BERTScore_F1,20,20,n<30,0.60890011,0.5807615795375,0.6358111752125001
+Tradições Académicas de Coimbra,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.665351129,0.61105601755,0.7275675583625
+Tradições Académicas de Coimbra,llama3.1:8b,Judge,20,20,n<30,0.2,0.05,0.4
+Tradições Académicas de Coimbra,teex/amalia:q4_K_M,Judge,20,20,n<30,0.4,0.2,0.6

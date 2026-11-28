@@ -1,0 +1,3 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_238,teex/amalia:q4_K_M,"Que animal é conhecido como o ""rei da selva""?","O leão é o animal conhecido como o ""rei da selva"".",Leão,0.16666666666666669
+train_335,llama3.1:8b,Qual é o maior animal do mundo?,O maior animal do mundo é a baleia azul.,O blue whale.,0.16666666666666666

@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_30,Futebol,LLM,Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?,2009,,0.0,0.0,0.5603122711181641,Futebol,0,0,0
+train_104,Futebol,HUM,Com quantos jogadores inicia cada equipa no futebol Sénior?,11,2.0,0.5,1.0,0.5694039463996887,Law 3: The Players | Futebol,0,1,1
+train_115,Futebol,LLM,Qual clube espanhol conquistou a Taça Intertoto em 1998?,Valencia CF,,0.0,0.0,0.4160069227218628,Futebol,0,0,0
+train_133,Futebol,HUM,Qual a mascote associada ao SL Benfica?,A águia,,0.0,0.5,0.3664270043373108,Futebol,0,0,0
+train_157,Futebol,LLM,Que jogador de futebol venceu a Bola de Ouro de 2008?,Cristiano Ronaldo,,0.0,0.0,0.4270385503768921,Futebol,0,0,0
+train_164,Futebol,HUM,Qual o treinador de futebol mais titulado da história?,Alex Ferguson,,0.0,0.0,0.47317492961883545,Futebol,0,0,0
+train_178,Futebol,HUM,Qual é o nome do estádio do clube inglês Manchester United?,Old Trafford,,0.0,0.0,0.49167400598526,Futebol,0,0,0
+train_188,Futebol,HUM,Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,Cristiano Ronaldo,,0.0,0.0,0.4947747588157654,Futebol,0,0,0
+train_208,Futebol,HUM,Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?,Luis Enrique,,0.0,0.0,0.3685494065284729,Futebol,0,0,0
+train_213,Futebol,HUM,Qual é a equipa que venceu mais edições da “Champions League”?,Real Madrid,,0.0,0.0,0.4857097268104553,Futebol,0,0,0
+train_302,Futebol,LLM,Em que ano foi assinado o acordo de patrocínio entre a Adidas e o Real Madrid?,1998,,0.0,0.0,0.40733563899993896,Futebol,0,0,0
+train_308,Futebol,LLM,"Qual é a medida oficial do campo de jogo em metros, recomendado pela FIFA?",105 (comprimento) x 68 (largura),,0.0,0.8,0.7357997894287109,Futebol,0,0,0
+train_315,Futebol,HUM,"No futebol, qual o país com mais títulos no mundial de seleções?",Brasil,2.0,0.5,1.0,0.567100465297699,Futebol,0,1,1
+train_321,Futebol,LLM,Qual foi o ano de estreia de Zinedine Zidane na seleção francesa?,1994,3.0,0.3333333333333333,1.0,0.4175823926925659,Futebol,0,1,1
+train_326,Futebol,LLM,Qual foi o treinador que liderou a seleção portuguesa ao quarto lugar no Mundial de 2006?,Luiz Felipe Scolari,,0.0,0.0,0.4438798427581787,Futebol,0,0,0
+train_350,Futebol,LLM,Qual foi o ano em que o FC Porto conquistou a sua primeira Supertaça da UEFA?,1987,,0.0,0.0,0.46472853422164917,Futebol,0,0,0
+test_0,Futebol,LLM,Qual é o nome da competição que reúne clubes campeões continentais da Europa em futebol feminino?,Liga dos Campeões Feminina da UEFA,,0.0,0.6666666666666666,0.5870944261550903,Futebol,0,0,0
+test_21,Futebol,HUM,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Laranja,,0.0,0.0,0.41738569736480713,Futebol,0,0,0
+test_30,Futebol,HUM,Qual o jogador que venceu mais títulos oficiais individuais?,Lionel Messi,,0.0,0.0,0.42420119047164917,Futebol,0,0,0
+test_55,Futebol,LLM,Qual foi a data da estreia de Cristiano Ronaldo pela seleção portuguesa?,20 de agosto de 2003,,0.0,0.5,0.4645232558250427,Futebol,0,0,0

@@ -1,0 +1,13 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_28,teex/amalia:q4_K_M,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,O maior estado do Brasil em extensão territorial é o Amazonas.,0.16666666666666669
+train_55,teex/amalia:q4_K_M,Em qual estado brasileiro fica o Parque Nacional dos Lençóis Maranhenses?,Maranhão,O Parque Nacional dos Lençóis Maranhenses fica no estado do Maranhão.,0.16666666666666669
+train_204,teex/amalia:q4_K_M,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,O menor estado do Brasil em extensão territorial é Sergipe.,0.18181818181818182
+train_216,teex/amalia:q4_K_M,Quantos estados o Brasil tem?,26,O Brasil tem 26 estados federados e um distrito federal.,0.18181818181818182
+train_311,teex/amalia:q4_K_M,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,O rio Amazonas é o maior rio do Brasil e da América do Sul.,0.25
+test_46,teex/amalia:q4_K_M,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai","O Brasil faz fronteira com dez países: Argentina, Bolívia, Colômbia, Guiana, Paraguai, Peru, Suriname, Uruguai, Venezuela, Guiana Francesa (território francês) e Chile.",0.29411764705882354
+train_55,llama3.1:8b,Em qual estado brasileiro fica o Parque Nacional dos Lençóis Maranhenses?,Maranhão,O Parque Nacional dos Lençóis Maranhenses fica no estado do Maranhão.,0.16666666666666669
+train_119,llama3.1:8b,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,O Brasil é o 5º maior país do mundo em termos de área territorial.,0.13333333333333333
+train_311,llama3.1:8b,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,O rio Amazonas é o maior rio do Brasil e da América do Sul.,0.25
+train_312,llama3.1:8b,Qual é a bacia hidrográfica mais importante do Brasil?,Bacia Amazônica,A bacia do rio Amazonas é a maior e mais importante bacia hidrográfica do Brasil.,0.11764705882352941
+test_14,llama3.1:8b,Qual é o país mais extenso da América do Sul?,Brasil,O Brasil é o país mais extenso da América do Sul.,0.16666666666666669
+test_46,llama3.1:8b,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai","O Brasil faz fronteira com o Uruguai, a Argentina, o Paraguai, a Bolívia, a Peru, a Colômbia e a Guiana Francesa.",0.12121212121212123

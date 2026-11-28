@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_2,Cinema,LLM,Em que ano foi fundada a Warner Bros.?,1923,,0.0,0.0,0.48119115829467773,História do cinema,0,0,0
+train_24,Cinema,LLM,"Em que década começou a produção regular da série ""Os Simpsons""?",década de 80,,0.0,0.6666666666666666,0.48204857110977173,História do cinema,0,0,0
+train_46,Cinema,HUM,Qua foi o primeiro filme produzido?,A Saída dos Operários da Fábrica Lumière,,0.0,0.7142857142857143,0.6312678456306458,História do cinema | In the beginning: cinema's murky origin story,0,0,0
+train_76,Cinema,HUM,Quem foi a pessoa mais velha a ganhar Óscar?,James Ivory,,0.0,0.0,0.4921071529388428,História do cinema,0,0,0
+train_96,Cinema,LLM,"Em que ano estreou o filme ""Pulp Fiction""?",1994,,0.0,0.0,0.447757363319397,História do cinema,0,0,0
+train_123,Cinema,LLM,Qual é o número aproximado de filmes produzidos na indústria cinematográfica mundial anualmente?,O número depende da definição de filme e das fontes utilizadas.,,0.0,0.45454545454545453,0.5288858413696289,BFI: British Film Institute | História do cinema,0,0,0
+train_154,Cinema,LLM,Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,Meryl Streep,,0.0,0.0,0.3788301944732666,História do cinema | BFI: British Film Institute,0,0,0
+train_166,Cinema,HUM,Quem inventou cinema?,Auguste e Louis Lumière,1.0,1.0,1.0,0.7391307950019836,História do cinema | In the beginning: cinema's murky origin story,1,1,1
+train_180,Cinema,LLM,"Qual é o ator com o papel principal no filme ""Titanic""?",Leonardo DiCaprio,,0.0,0.0,0.47123801708221436,BFI: British Film Institute | História do cinema,0,0,0
+train_301,Cinema,HUM,"No cinema, qual é a empresa mais premiada?",Columbia Pictures,,0.0,0.0,0.5365728735923767,História do cinema,0,0,0
+train_331,Cinema,HUM,Qual o prémio mais valorizado no mundo da cinema?,Oscar,1.0,1.0,1.0,0.5157422423362732,História do cinema | BFI: British Film Institute,1,1,1
+train_337,Cinema,LLM,Qual é o diretor português que recebeu maior reconhecimento internacional em 2021?,Catarina Vasconcelos,,0.0,0.0,0.4262373447418213,História do cinema | BFI: British Film Institute,0,0,0
+train_338,Cinema,HUM,Qual foi o filme que mais caro já produzido?,Star wars: O Despertar da força (2015),,0.0,0.2857142857142857,0.4922748804092407,História do cinema,0,0,0
+train_341,Cinema,HUM,o que define um longa-metragem?,Uma produção audiovisual com mais de 70 min,,0.0,0.625,0.5870309472084045,História do cinema | In the beginning: cinema's murky origin story,0,0,0
+train_347,Cinema,LLM,"Em que país se localiza a cidade de Cannes, onde se realiza o Festival de Cinema?",França,1.0,1.0,1.0,0.449556827545166,História do cinema | In the beginning: cinema's murky origin story,1,1,1
+train_355,Cinema,HUM,Em que ano foi realizado o primeiro filme a cores?,1902,4.0,0.25,1.0,0.6290326118469238,História do cinema,0,0,1
+test_3,Cinema,LLM,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Universal Pictures,,0.0,0.5,0.4085315465927124,In the beginning: cinema's murky origin story | História do cinema,0,0,0
+test_13,Cinema,HUM,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Asas (Wings),,0.0,0.0,0.5731923580169678,História do cinema,0,0,0
+test_45,Cinema,HUM,Qual foi a famosa confusão na cerimônia do Óscar de 2017?,"A famosa confusão do Óscar de 2017 ocorreu quando o filme La La Land foi anunciado por engano como o vencedor da categoria de Melhor Filme, mas o verdadeiro vencedor era Moonlight",,0.0,0.4230769230769231,0.43821418285369873,História do cinema | In the beginning: cinema's murky origin story,0,0,0
+test_49,Cinema,LLM,"Qual é o realizador do filme ""Cidadão Kane""?",Orson Welles,1.0,1.0,1.0,0.5631999373435974,História do cinema | BFI: British Film Institute,1,1,1

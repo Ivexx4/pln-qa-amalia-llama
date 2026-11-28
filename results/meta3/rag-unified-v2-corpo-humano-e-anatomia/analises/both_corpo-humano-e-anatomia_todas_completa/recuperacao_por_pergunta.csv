@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_5,Corpo Humano e Anatomia,HUM,Quantos ossos tem o esqueleto de um ser humano adulto?,206 ossos,,0.0,0.5,0.6443894505500793,Corpo humano,0,0,0
+train_6,Corpo Humano e Anatomia,HUM,Qual é o tipo de célula sanguínea responsável pelo transporte de oxigénio?,Glóbulos vermelhos,,0.0,0.0,0.5799622535705566,Corpo humano,0,0,0
+train_21,Corpo Humano e Anatomia,HUM,Qual é a principal artéria do corpo humano?,A aorta,2.0,0.5,1.0,0.5940581560134888,Corpo humano,0,1,1
+train_49,Corpo Humano e Anatomia,LLM,Qual é o principal componente que constitui o sangue?,"Glóbulos vermelhos, brancos e plaquetas",,0.0,0.2,0.6322054862976074,Corpo humano,0,0,0
+train_53,Corpo Humano e Anatomia,LLM,Qual é o principal nutriente utilizado como fonte de energia no corpo?,A glucose,,0.0,0.5,0.5895763635635376,Corpo humano,0,0,0
+train_101,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pelo controlo dos movimentos voluntários?,Sistema nervoso central,,0.0,0.6666666666666666,0.4957458972930908,Corpo humano,0,0,0
+train_106,Corpo Humano e Anatomia,LLM,Qual é a função principal das mitocôndrias?,Produzir energia para as células,,0.0,0.8,0.6095713973045349,Corpo humano,0,0,0
+train_126,Corpo Humano e Anatomia,HUM,Que órgão é responsável por bombear o sangue pelo o corpo?,O coração,2.0,0.5,1.0,0.6813040971755981,Corpo humano,0,1,1
+train_131,Corpo Humano e Anatomia,LLM,O coração humano é dividido internamente em quantas cavidades?,4 cavidades,,0.0,0.5,0.6169726848602295,Corpo humano,0,0,0
+train_207,Corpo Humano e Anatomia,LLM,Qual é a glândula responsável por produzir insulina no corpo humano?,O pâncreas,,0.0,1.0,0.5866170525550842,Corpo humano,0,0,0
+train_233,Corpo Humano e Anatomia,LLM,Qual é a parte do corpo humano responsável pela digestão mecânica?,A boca,,0.0,1.0,0.6899053454399109,Corpo humano,0,0,0
+train_236,Corpo Humano e Anatomia,HUM,Qual orgão armazena urina?,Os rins,,0.0,1.0,0.6630125641822815,Corpo humano,0,0,0
+train_237,Corpo Humano e Anatomia,HUM,Qual é o maior órgão do corpo humano?,A pele,,0.0,1.0,0.6819387674331665,Corpo humano,0,0,0
+train_292,Corpo Humano e Anatomia,LLM,Qual é o órgão responsável pela filtração do sangue?,Os rins,,0.0,1.0,0.6179376244544983,Corpo humano,0,0,0
+train_295,Corpo Humano e Anatomia,HUM,Qual é o osso mais pequeno do corpo humano?,"O estribo, localizado no ouvido médio",,0.0,0.3333333333333333,0.5268126130104065,Corpo humano,0,0,0
+train_352,Corpo Humano e Anatomia,HUM,Qual é o osso mais longo do corpo humano?,O fémur,,0.0,0.5,0.5721447467803955,Corpo humano,0,0,0
+test_1,Corpo Humano e Anatomia,LLM,Qual é o principal elemento químico que compõe 65% do corpo humano?,Oxigénio,2.0,0.5,1.0,0.6897486448287964,Corpo humano,0,1,1
+test_27,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pela proteção do corpo contra ameaças externas?,Sistema imunitário,,0.0,0.5,0.6146506071090698,Corpo humano,0,0,0
+test_37,Corpo Humano e Anatomia,HUM,Qual substancia dá cor à pele?,A melanina,,0.0,0.5,0.5166469216346741,Corpo humano,0,0,0
+test_79,Corpo Humano e Anatomia,HUM,Quantos pares de costelas possui habitualmente o ser humano?,12 pares,,0.0,0.0,0.5754038691520691,Corpo humano,0,0,0

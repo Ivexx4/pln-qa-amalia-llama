@@ -1,0 +1,7 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_105,teex/amalia:q4_K_M,Como se chama a celebração que marca o início do ano na Tailândia?,Songkran,"A celebração que marca o início do ano na Tailândia é o Ano Novo Tailandês, também conhecido como Songkran.",0.1
+train_358,teex/amalia:q4_K_M,Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,Holi,O Festival das Cores é vulgarmente conhecido como Holi.,0.19999999999999998
+test_24,teex/amalia:q4_K_M,"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",Coco,"O filme da Pixar de 2017 que retrata a tradição do Dia de los Muertos no México é ""Coco"".",0.1
+train_8,llama3.1:8b,Qual é a peregrinação muçulmana a Meca?,Haje,A peregrinação muçulmana a Meca é chamada de Haje.,0.19999999999999998
+train_177,llama3.1:8b,Em que cidade alemã teve origem e ainda se realiza anualmente a Oktoberfest?,Em Munique,"A Oktoberfest não é um evento relacionado ao Carnaval, mas sim uma festa de outono que se realiza anualmente em Munique, na Alemanha.",0.16
+train_358,llama3.1:8b,Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,Holi,"O Festival das Cores não é mencionado nos excertos, mas o festival que se assemelha mais ao Carnaval é o Holi, que é vulgarmente conhecido como o Festival das Cores.",0.06451612903225806

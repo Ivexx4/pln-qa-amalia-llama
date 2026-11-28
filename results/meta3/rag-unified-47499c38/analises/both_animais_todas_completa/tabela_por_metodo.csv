@@ -1,0 +1,5 @@
+Metodo,Modelo,n_respostas,EM,Contains,ROUGE_L,BERTScore_F1,Judge,n_EM,n_Contains,n_ROUGE_L,n_BERTScore_F1,n_Judge
+HUM,llama3.1:8b,9,0.0,0.0,0.447,0.752,0.222,9,9,9,9,9
+HUM,teex/amalia:q4_K_M,9,0.0,0.0,0.548,0.836,0.444,9,9,9,9,9
+LLM,llama3.1:8b,9,0.0,0.0,0.368,0.744,0.0,9,9,9,9,9
+LLM,teex/amalia:q4_K_M,9,0.0,0.111,0.43,0.767,0.444,9,9,9,9,9

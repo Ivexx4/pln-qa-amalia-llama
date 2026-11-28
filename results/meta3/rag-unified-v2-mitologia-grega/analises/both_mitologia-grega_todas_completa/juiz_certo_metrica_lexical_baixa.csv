@@ -1,0 +1,13 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_82,teex/amalia:q4_K_M,Qual é a deusa que protege a cidade de Atenas?,Atena,Atena é a deusa que protege a cidade de Atenas.,0.18181818181818182
+train_85,teex/amalia:q4_K_M,"Qual narrativa mitológica grega é contada pelos poemas épicos Ilíada e Odisseia, de Homero?",A Guerra de Troia.,"Os poemas épicos de Homero, a Ilíada e a Odisseia, contam a história da Guerra de Troia e o regresso de Odisseu, respetivamente.",0.29629629629629634
+train_127,teex/amalia:q4_K_M,Como é chamado o submundo grego?,Hades.,Submundo grego.,0.0
+train_145,teex/amalia:q4_K_M,Qual deus grego é conhecido como o deus do vinho e das festas?,O deus grego conhecido como deus do vinho e das festas é Dionísio.,Dionísio,0.14285714285714288
+train_297,teex/amalia:q4_K_M,Onde viviam os principais deuses do panteão grego?,Os principais deuses do panteão grego viviam no Monte Olimpo.,"No Olimpo, sob os olhos de Zeus.",0.23529411764705882
+train_333,teex/amalia:q4_K_M,Quem é a deusa que preside ao casamento e à família?,Hera,Hera é a deusa que preside ao casamento e à família.,0.16666666666666669
+test_75,teex/amalia:q4_K_M,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Hércules,Héracles,0.0
+train_73,llama3.1:8b,"Onde se localizava a floresta sagrada de Dodona, onde se consultava o oráculo de Zeus?",Épiro,"A floresta sagrada de Dodona localizava-se na região da Épiro, no norte da Grécia.",0.125
+train_82,llama3.1:8b,Qual é a deusa que protege a cidade de Atenas?,Atena,Athena.,0.0
+train_145,llama3.1:8b,Qual deus grego é conhecido como o deus do vinho e das festas?,O deus grego conhecido como deus do vinho e das festas é Dionísio.,Dioníso.,0.0
+train_193,llama3.1:8b,Que deus é considerado o pai e rei de todos os deuses?,Zeus.,Zeus é considerado o pai e rei de todos os deuses.,0.16666666666666669
+test_75,llama3.1:8b,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Hércules,Héracles.,0.0

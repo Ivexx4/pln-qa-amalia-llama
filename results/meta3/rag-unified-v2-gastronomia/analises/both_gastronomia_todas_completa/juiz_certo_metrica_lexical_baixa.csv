@@ -1,0 +1,6 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_31,teex/amalia:q4_K_M,"Que técnica de cozedura envolve a utilização de vapor para cozinhar arroz, garantindo a preservação do aroma e sabor?",Cozedura ao vapor,"Cozer arroz no vapor, semelhante ao congee, que preserva o aroma e o sabor.",0.11764705882352941
+train_117,teex/amalia:q4_K_M,"De que ingrediente é tradicionalmente extraído o azeite utilizado na região do Alentejo, em Portugal?",Azeitona (sobretudo da variedade Galega),"O azeite utilizado na região do Alentejo, em Portugal, é extraído da azeitona.",0.1111111111111111
+train_313,teex/amalia:q4_K_M,Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes?,Ovos moles,O doce típico de Aveiro que corresponde a esta descrição é o Ovos Moles.,0.25
+train_31,llama3.1:8b,"Que técnica de cozedura envolve a utilização de vapor para cozinhar arroz, garantindo a preservação do aroma e sabor?",Cozedura ao vapor,"A técnica de cozedura que envolve a utilização de vapor para cozinhar arroz, garantindo a preservação do aroma e sabor, é a cozimento a vapor.",0.14285714285714285
+test_70,llama3.1:8b,O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,Portugal,O bacalhau é um dos peixes mais consumidos na gastronomia portuguesa.,0.0

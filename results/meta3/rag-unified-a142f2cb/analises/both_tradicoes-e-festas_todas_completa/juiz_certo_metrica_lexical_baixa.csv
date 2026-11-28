@@ -1,0 +1,7 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_8,teex/amalia:q4_K_M,Qual é a peregrinação muçulmana a Meca?,Haje,A peregrinação muçulmana a Meca é o Hajj.,0.0
+train_105,teex/amalia:q4_K_M,Como se chama a celebração que marca o início do ano na Tailândia?,Songkran,"A celebração que marca o início do ano na Tailândia é o Ano Novo Tailandês, também conhecido como Songkran.",0.1
+train_358,teex/amalia:q4_K_M,Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,Holi,O Festival das Cores realizado na Índia é vulgarmente conhecido como Holi.,0.15384615384615385
+train_8,llama3.1:8b,Qual é a peregrinação muçulmana a Meca?,Haje,A peregrinação muçulmana a Meca é conhecida como Haje.,0.19999999999999998
+train_105,llama3.1:8b,Como se chama a celebração que marca o início do ano na Tailândia?,Songkran,"A celebração que marca o início do ano na Tailândia chama-se ""Songkran"".",0.14285714285714288
+train_358,llama3.1:8b,Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,Holi,O Festival das Cores é vulgarmente conhecido como Holi.,0.19999999999999998

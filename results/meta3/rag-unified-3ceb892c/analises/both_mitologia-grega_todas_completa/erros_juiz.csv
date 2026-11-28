@@ -1,0 +1,7 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_41,llama3.1:8b,Mitologia Grega,LLM,Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,Odisseu,"O herói grego conhecido pela sua viagem de regresso ao lar após a Guerra de Troia é Ulisses, mas não está mencionado nos excertos.",0.0,0.5599713
+train_90,llama3.1:8b,Mitologia Grega,LLM,Quantos deuses principais compunham o panteão olímpico?,Doze,"Dez deuses principais compunham o panteão olímpico: Zeus, Poseidon, Hera, Demeter, Atena, Apolo, Artemisa, Ares, Afrodite e Hefesto.",0.0,0.5449634
+train_217,llama3.1:8b,Mitologia Grega,LLM,Qual criatura possuía serpentes em vez de cabelos?,Medusa,O Ophion.,0.0,0.6110846
+train_351,llama3.1:8b,Mitologia Grega,HUM,Quem eram os Primordiais?,"Segundo Hesíodo, Caos, Gaia, Tártaro e Eros.","Os Primordiais eram os deuses que existiam antes da criação do universo e incluíam deuses como Aether, Ananke, Chaos, Chronos, Erebus, Gaea, Hemera, Nesoi, Nyx, Ourea, Phanes, Pontus, Tartarus, Thalassa e Thesis.",0.05128205128205128,0.6734776
+test_52,llama3.1:8b,Mitologia Grega,HUM,O que os Titãs têm a ver com os deuses gregos?,Os Titãs são os pais e os antepassados diretos dos deuses olímpicos.,Os Titãs são uma geração de deuses gregos que precedem os deuses olímpicos e são considerados os filhos de Urano e Gaia.,0.3529411764705882,0.7782619
+train_90,teex/amalia:q4_K_M,Mitologia Grega,LLM,Quantos deuses principais compunham o panteão olímpico?,Doze,Dezoito deuses principais compunham o panteão olímpico.,0.0,0.57855165

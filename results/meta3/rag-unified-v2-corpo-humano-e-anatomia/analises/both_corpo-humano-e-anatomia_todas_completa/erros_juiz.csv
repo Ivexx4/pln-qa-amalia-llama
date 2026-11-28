@@ -1,0 +1,14 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_49,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o principal componente que constitui o sangue?,"Glóbulos vermelhos, brancos e plaquetas",A água.,0.0,0.6000076
+train_53,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o principal nutriente utilizado como fonte de energia no corpo?,A glucose,"A água é um dos nutrientes críticos, cuja ausência leva à óbito, compõe entre 75% (em bebês) e 55% (em idosos) da massa corporal de um humano.",0.06896551724137931,0.5879145
+train_101,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pelo controlo dos movimentos voluntários?,Sistema nervoso central,O sistema nervoso somático (SNS).,0.5,0.765865
+train_236,llama3.1:8b,Corpo Humano e Anatomia,HUM,Qual orgão armazena urina?,Os rins,A bexiga.,0.0,0.6702625
+train_292,llama3.1:8b,Corpo Humano e Anatomia,LLM,Qual é o órgão responsável pela filtração do sangue?,Os rins,Os rins e o fígado.,0.5714285714285715,0.75583994
+train_295,llama3.1:8b,Corpo Humano e Anatomia,HUM,Qual é o osso mais pequeno do corpo humano?,"O estribo, localizado no ouvido médio",O estribo é o osso mais pequeno do corpo humano.,0.25,0.66255194
+test_79,llama3.1:8b,Corpo Humano e Anatomia,HUM,Quantos pares de costelas possui habitualmente o ser humano?,12 pares,O ser humano habitualmente possui 24 pares de costelas.,0.1818181818181818,0.6563372
+train_49,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o principal componente que constitui o sangue?,"Glóbulos vermelhos, brancos e plaquetas","O principal componente do sangue é o plasma, que transporta os glóbulos vermelhos, brancos e plaquetas.",0.47619047619047616,0.8526518
+train_101,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o sistema responsável pelo controlo dos movimentos voluntários?,Sistema nervoso central,O sistema nervoso somático (SNS) é responsável pelo controlo dos movimentos voluntários.,0.26666666666666666,0.68575925
+train_131,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,O coração humano é dividido internamente em quantas cavidades?,4 cavidades,O coração humano é dividido internamente em duas cavidades: o átrio esquerdo e o ventrículo esquerdo.,0.1111111111111111,0.5533937
+train_236,teex/amalia:q4_K_M,Corpo Humano e Anatomia,HUM,Qual orgão armazena urina?,Os rins,A bexiga.,0.0,0.6702625
+train_292,teex/amalia:q4_K_M,Corpo Humano e Anatomia,LLM,Qual é o órgão responsável pela filtração do sangue?,Os rins,Os rins e o fígado são responsáveis pela filtração do sangue.,0.3076923076923077,0.65303934
+train_295,teex/amalia:q4_K_M,Corpo Humano e Anatomia,HUM,Qual é o osso mais pequeno do corpo humano?,"O estribo, localizado no ouvido médio",O osso mais pequeno do corpo humano é o estribo.,0.25,0.6631738

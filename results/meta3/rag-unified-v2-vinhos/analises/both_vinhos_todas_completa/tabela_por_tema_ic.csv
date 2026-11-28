@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Vinhos,llama3.1:8b,EM,20,20,n<30,0.0,0.0,0.0
+Vinhos,teex/amalia:q4_K_M,EM,20,20,n<30,0.0,0.0,0.0
+Vinhos,llama3.1:8b,Contains,20,20,n<30,0.1,0.0,0.25
+Vinhos,teex/amalia:q4_K_M,Contains,20,20,n<30,0.15,0.0,0.3
+Vinhos,llama3.1:8b,ROUGE_L,20,20,n<30,0.20228221533368593,0.12349803178847298,0.2890717574908751
+Vinhos,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.1715787549316961,0.10329960028048263,0.24673696533990658
+Vinhos,llama3.1:8b,BERTScore_F1,20,20,n<30,0.62489026,0.5831177835,0.6708184715624999
+Vinhos,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.598944386,0.561612764725,0.6414769667625
+Vinhos,llama3.1:8b,Judge,20,20,n<30,0.35,0.15,0.55
+Vinhos,teex/amalia:q4_K_M,Judge,20,20,n<30,0.35,0.15,0.55

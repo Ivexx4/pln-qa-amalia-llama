@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_3,Geografia de Portugal,LLM,Qual é a região de Portugal Continental com maior precipitação média anual?,Serra da Peneda / Gerês.,,0.0,0.75,0.6167150735855103,Geografia de Portugal,0,0,0
+train_7,Geografia de Portugal,HUM,Quantos habitantes tem o distrito de Coimbra?,Cerca de 400 mil habitantes.,,0.0,0.2,0.37962156534194946,Geografia de Portugal,0,0,0
+train_37,Geografia de Portugal,HUM,Quantas ilhas tem o arquipélago dos Açores?,9 ilhas.,,0.0,0.0,0.5132869482040405,Geografia de Portugal,0,0,0
+train_72,Geografia de Portugal,LLM,Qual é o ponto mais alto do território português?,"Montanha do Pico, com 2351 m.",,0.0,0.8333333333333334,0.6837788820266724,Geografia de Portugal,0,0,0
+train_79,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal?,"Ilhéu do Monchique, junto à ilha das Flores",,0.0,0.5,0.6087493300437927,Geografia de Portugal,0,0,0
+train_120,Geografia de Portugal,HUM,Que oceano banha a costa portuguesa?,Oceano Atlântico.,1.0,1.0,1.0,0.6019487977027893,Geografia de Portugal,1,1,1
+train_150,Geografia de Portugal,HUM,Onde desagua o Rio Mondego?,Figueira da Foz.,,0.0,0.6666666666666666,0.5735818147659302,Geografia de Portugal,0,0,0
+train_192,Geografia de Portugal,LLM,Qual é a maior albufeira de Portugal em área de espelho de água?,Albufeira de Alqueva.,,0.0,0.3333333333333333,0.42584723234176636,Geografia de Portugal,0,0,0
+train_206,Geografia de Portugal,LLM,Com que país faz Portugal a sua única fronteira terrestre?,Espanha.,1.0,1.0,1.0,0.6002482771873474,Geografia de Portugal,1,1,1
+train_249,Geografia de Portugal,LLM,Qual é a região NUTS II mais populosa de Portugal?,Região do Norte.,,0.0,1.0,0.45823585987091064,Geografia de Portugal,0,0,0
+train_291,Geografia de Portugal,LLM,Qual é o rio mais longo que nasce em Portugal?,Rio Mondego.,,0.0,1.0,0.6438916921615601,Geografia de Portugal,0,0,0
+train_322,Geografia de Portugal,HUM,Quantos afluentes tem o Rio Mondego?,7 afluentes.,,0.0,0.5,0.5231323838233948,Geografia de Portugal,0,0,0
+train_323,Geografia de Portugal,HUM,Qual é a maior ilha do arquipélago da Madeira?,Ilha da Madeira.,2.0,0.5,1.0,0.5238351225852966,Geografia de Portugal,0,1,1
+train_328,Geografia de Portugal,HUM,Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?,Rio Sado.,,0.0,1.0,0.5921079516410828,Geografia de Portugal,0,0,0
+train_349,Geografia de Portugal,LLM,Qual é a capital de Portugal?,Lisboa.,2.0,0.5,1.0,0.557828426361084,Geografia de Portugal,0,1,1
+train_354,Geografia de Portugal,LLM,Qual é a maior ilha dos Açores?,São Miguel.,,0.0,0.5,0.5157128572463989,Geografia de Portugal,0,0,0
+test_23,Geografia de Portugal,HUM,Qual é o maior rio que desagua em Portugal?,O rio Tejo.,4.0,0.25,1.0,0.6683408617973328,Geografia de Portugal,0,0,1
+test_41,Geografia de Portugal,LLM,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1215 km.,,0.0,0.5,0.6970371007919312,Geografia de Portugal,0,0,0
+test_68,Geografia de Portugal,LLM,Qual é o ponto mais alto de Portugal Continental?,"Torre, com 1993 m.",,0.0,1.0,0.6532884836196899,Geografia de Portugal,0,0,0
+test_82,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal continental?,Cabo da Roca.,,0.0,0.6666666666666666,0.6290494799613953,Geografia de Portugal,0,0,0

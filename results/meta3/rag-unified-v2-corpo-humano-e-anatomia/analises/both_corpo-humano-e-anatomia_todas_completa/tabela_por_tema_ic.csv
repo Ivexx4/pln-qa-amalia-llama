@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Corpo Humano e Anatomia,llama3.1:8b,EM,20,20,n<30,0.2,0.05,0.4
+Corpo Humano e Anatomia,teex/amalia:q4_K_M,EM,20,20,n<30,0.15,0.0,0.3
+Corpo Humano e Anatomia,llama3.1:8b,Contains,20,20,n<30,0.5,0.3,0.7
+Corpo Humano e Anatomia,teex/amalia:q4_K_M,Contains,20,20,n<30,0.6,0.4,0.8
+Corpo Humano e Anatomia,llama3.1:8b,ROUGE_L,20,20,n<30,0.39336806195832563,0.25011514174635363,0.5473044149477972
+Corpo Humano e Anatomia,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.4345657120657121,0.3093663628038628,0.57007683982684
+Corpo Humano e Anatomia,llama3.1:8b,BERTScore_F1,20,20,n<30,0.7199606834999999,0.6631839331624999,0.7804267123625002
+Corpo Humano e Anatomia,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.7457563845,0.6990496562875,0.7954843540625001
+Corpo Humano e Anatomia,llama3.1:8b,Judge,20,20,n<30,0.65,0.45,0.85
+Corpo Humano e Anatomia,teex/amalia:q4_K_M,Judge,20,20,n<30,0.7,0.5,0.9

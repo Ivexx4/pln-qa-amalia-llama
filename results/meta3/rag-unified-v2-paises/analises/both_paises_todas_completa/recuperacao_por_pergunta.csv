@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_11,Países,HUM,Qual é o país com menor índice de criminalidade?,Andorra,,0.0,0.0,0.41454803943634033,India to overtake China as most populous country,0,0,0
+train_51,Países,HUM,Qual é o país com mais pirâmides do mundo?,Sudão,,0.0,0.0,0.3912395238876343,India to overtake China as most populous country | Lista de Estados soberanos,0,0,0
+train_91,Países,HUM,Qual é o país cuja moeda apresenta a menor valorização face ao dólar americano?,Irão,,0.0,0.0,0.33897119760513306,India to overtake China as most populous country,0,0,0
+train_95,Países,LLM,Qual país europeu lidera em consumo de cerveja per capita?,Républica Checa,,0.0,0.0,0.39055871963500977,India to overtake China as most populous country,0,0,0
+train_112,Países,LLM,Qual país sul-americano é o maior produtor de soja?,Brasil,3.0,0.3333333333333333,1.0,0.368086040019989,India to overtake China as most populous country | Lista de Estados soberanos,0,1,1
+train_113,Países,HUM,Qual é o país com maior taxa de sobrevivência ao cancro?,Índia,1.0,1.0,1.0,0.43606817722320557,India to overtake China as most populous country,1,1,1
+train_134,Países,LLM,Qual país da Ásia tem a maior densidade populacional em termos de população por quilómetro quadrado?,Singapura,,0.0,0.0,0.555769145488739,India to overtake China as most populous country,0,0,0
+train_135,Países,HUM,Qual é o país que apresenta maior procura por profissionais de ciência de dados?,Estados Unidos da América,,0.0,0.0,0.4676933288574219,India to overtake China as most populous country,0,0,0
+train_160,Países,LLM,Qual país da América Central é o maior produtor de café?,Honduras,,0.0,0.0,0.3708387613296509,India to overtake China as most populous country,0,0,0
+train_185,Países,LLM,Qual país africano possui o maior número de falantes nativos de árabe?,Egipto,,0.0,0.0,0.35955142974853516,India to overtake China as most populous country | Lista de Estados soberanos,0,0,0
+train_227,Países,LLM,Qual país da Oceania é a maior economia em PIB nominal?,Austrália,,0.0,0.0,0.4221327304840088,India to overtake China as most populous country,0,0,0
+train_235,Países,LLM,Qual país da América do Sul tem a maior população de imigrantes portugueses?,Brasil,1.0,1.0,1.0,0.41258567571640015,Lista de Estados soberanos | India to overtake China as most populous country,1,1,1
+train_270,Países,HUM,Qual é o país com mais jogadores profissionais de futebol nas cinco principais ligas europeias?,Espanha,,0.0,0.0,0.3591043949127197,India to overtake China as most populous country | Lista de Estados soberanos,0,0,0
+train_277,Países,HUM,Qual é o país mais populoso do mundo?,Índia,1.0,1.0,1.0,0.6529780626296997,India to overtake China as most populous country,1,1,1
+train_287,Países,HUM,Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?,Noruega,,0.0,0.0,0.39745384454727173,India to overtake China as most populous country,0,0,0
+train_316,Países,LLM,Qual país africano possui o maior índice de produção de cacau a nível mundial?,Costa do Marfim,,0.0,0.3333333333333333,0.3796531558036804,India to overtake China as most populous country,0,0,0
+test_2,Países,LLM,Qual país asiático detém o maior número de cidades classificadas como Património Mundial da UNESCO?,China,1.0,1.0,1.0,0.4467555284500122,India to overtake China as most populous country | Lista de Estados soberanos,1,1,1
+test_18,Países,HUM,Qual é o país de língua nativa não inglesa com maior proficiência em inglês?,Países Baixos,,0.0,0.0,0.3674035668373108,Lista de Estados soberanos | India to overtake China as most populous country,0,0,0
+test_54,Países,HUM,Qual é o país com maior utilização de LLMs?,Estados Unidos da América,,0.0,0.0,0.4102439880371094,India to overtake China as most populous country,0,0,0
+test_62,Países,LLM,Qual país da Europa é o maior produtor de azeite na região mediterrânea?,Espanha,,0.0,0.0,0.32685261964797974,India to overtake China as most populous country | Lista de Estados soberanos,0,0,0

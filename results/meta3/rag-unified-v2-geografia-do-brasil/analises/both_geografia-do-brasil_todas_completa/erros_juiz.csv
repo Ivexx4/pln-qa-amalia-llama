@@ -1,0 +1,12 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_28,llama3.1:8b,Geografia do Brasil,LLM,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,O maior estado do Brasil em extensão territorial é o Pará.,0.0,0.6070729
+train_33,llama3.1:8b,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,"São Luís, no Maranhão.",0.0,0.54389256
+train_204,llama3.1:8b,Geografia do Brasil,LLM,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,"O estado de São Pedro do Sul, no Rio Grande do Sul, é o menor estado do Brasil em extensão territorial.",0.0,0.50474316
+train_230,llama3.1:8b,Geografia do Brasil,HUM,Quais são as regiões que dividem o Brasil?,"Norte, Nordeste, Centro-Oeste, Sudeste e Sul","O Brasil é dividido em cinco regiões e três complexos geoeconômicos: Amazônia, Nordeste e Centro-Sul.",0.26086956521739124,0.6185385
+train_319,llama3.1:8b,Geografia do Brasil,HUM,Qual é a capital de Pernambuco?,Recife,São Luís.,0.0,0.6259635
+train_361,llama3.1:8b,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,Não há informação disponível sobre a distância entre o Brasil e o Paquistão.,0.0,0.5381268
+test_76,llama3.1:8b,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,"O Brasil é o quinto país mais extenso do mundo, mas não há informação sobre a sua posição no ranking da população mundial nos excertos fornecidos.",0.0,0.60902125
+train_33,teex/amalia:q4_K_M,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,"A maior cidade da região Nordeste do Brasil é São Paulo, embora esta se localize na região Sudeste.",0.0,0.51719445
+train_204,teex/amalia:q4_K_M,Geografia do Brasil,LLM,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,O menor estado do Brasil em extensão territorial é o Rio Grande do Norte.,0.0,0.5110012
+train_361,teex/amalia:q4_K_M,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,A informação fornecida não contém dados sobre a distância entre o Brasil e o Paquistão.,0.0,0.48253953
+test_76,teex/amalia:q4_K_M,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,"O Brasil é o sexto país mais populoso do mundo, com mais de 215 milhões de habitantes.",0.0,0.60334164

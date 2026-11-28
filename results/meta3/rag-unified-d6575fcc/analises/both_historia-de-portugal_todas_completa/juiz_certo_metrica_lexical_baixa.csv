@@ -1,0 +1,7 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_240,teex/amalia:q4_K_M,Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?,1995.,Portugal aderiu à Organização Mundial do Comércio (WTO) em 1995.,0.18181818181818182
+train_146,llama3.1:8b,Em que ano aconteceu o grande terramoto em Lisboa?,1755.,O grande terramoto em Lisboa ocorreu em 1755.,0.2222222222222222
+train_159,llama3.1:8b,Em que data se iniciou o período do Estado Novo em Portugal?,1933.,"O período do Estado Novo em Portugal iniciou-se em 1933, após a Revolução de 28 de Maio de 1926.",0.09523809523809523
+train_252,llama3.1:8b,"Entre 1580 e 1640, Portugal esteve sob o domínio de que dinastia?","Da dinastia Filipina, com reis espanhóis.","A dinastia de Filipe I de Portugal, também conhecida como a Dinastia Filipina.",0.21052631578947367
+train_324,llama3.1:8b,Qual navegador português chegou ao Brasil?,Pedro Álvares Cabral.,Não há menção a um navegador português que chegou ao Brasil nos excertos fornecidos.,0.0
+test_16,llama3.1:8b,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1494.,O Tratado de Tordesilhas foi assinado em 2 de junho de 1494.,0.15384615384615385

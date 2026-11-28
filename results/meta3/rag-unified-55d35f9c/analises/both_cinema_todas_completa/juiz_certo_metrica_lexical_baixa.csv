@@ -1,0 +1,5 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_341,teex/amalia:q4_K_M,o que define um longa-metragem?,Uma produção audiovisual com mais de 70 min,Um longa-metragem é um filme com uma duração superior a 60 minutos.,0.09523809523809525
+test_13,teex/amalia:q4_K_M,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Asas (Wings),"O primeiro vencedor do Óscar de melhor filme foi Wings, em 1927.",0.14285714285714285
+train_96,llama3.1:8b,"Em que ano estreou o filme ""Pulp Fiction""?",1994,"O filme ""Pulp Fiction"" estreou em 1994.",0.25
+train_347,llama3.1:8b,"Em que país se localiza a cidade de Cannes, onde se realiza o Festival de Cinema?",França,A cidade de Cannes localiza-se na França.,0.2222222222222222

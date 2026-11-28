@@ -1,0 +1,8 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_104,teex/amalia:q4_K_M,Com quantos jogadores inicia cada equipa no futebol Sénior?,11,"Cada equipa inicia o jogo com um máximo de onze jogadores, sendo um deles o guarda-redes.",0.0
+train_213,teex/amalia:q4_K_M,Qual é a equipa que venceu mais edições da “Champions League”?,Real Madrid,"O Real Madrid venceu mais edições da “Champions League”, com 14 títulos.",0.2857142857142857
+train_133,llama3.1:8b,Qual a mascote associada ao SL Benfica?,A águia,O mascote associado ao SL Benfica é o Águia.,0.1818181818181818
+train_178,llama3.1:8b,Qual é o nome do estádio do clube inglês Manchester United?,Old Trafford,O nome do estádio do clube inglês Manchester United é Old Trafford.,0.2857142857142857
+train_213,llama3.1:8b,Qual é a equipa que venceu mais edições da “Champions League”?,Real Madrid,"O Real Madrid é a equipa que venceu mais edições da ""Champions League"".",0.2666666666666667
+train_315,llama3.1:8b,"No futebol, qual o país com mais títulos no mundial de seleções?",Brasil,"Brasil é o país com mais títulos no mundial de seleções, com cinco conquistas.",0.13333333333333333
+train_321,llama3.1:8b,Qual foi o ano de estreia de Zinedine Zidane na seleção francesa?,1994,Não há informação sobre o ano de estreia de Zinedine Zidane na seleção francesa nos excertos fornecidos.,0.0

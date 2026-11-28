@@ -1,0 +1,12 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_53,teex/amalia:q4_K_M,Qual é o principal nutriente utilizado como fonte de energia no corpo?,A glucose,Glicose,0.0
+train_106,teex/amalia:q4_K_M,Qual é a função principal das mitocôndrias?,Produzir energia para as células,As mitocôndrias são responsáveis pela produção de energia celular através da respiração celular.,0.1111111111111111
+train_131,teex/amalia:q4_K_M,O coração humano é dividido internamente em quantas cavidades?,4 cavidades,O coração humano é dividido internamente em quatro cavidades.,0.1818181818181818
+train_233,teex/amalia:q4_K_M,Qual é a parte do corpo humano responsável pela digestão mecânica?,A boca,"A parte do corpo humano responsável pela digestão mecânica é a boca, especificamente os dentes e a língua.",0.19999999999999998
+train_292,teex/amalia:q4_K_M,Qual é o órgão responsável pela filtração do sangue?,Os rins,O rim.,0.0
+test_37,teex/amalia:q4_K_M,Qual substancia dá cor à pele?,A melanina,"Melanosomas, que contêm melanina, dão cor à pele.",0.2
+train_53,llama3.1:8b,Qual é o principal nutriente utilizado como fonte de energia no corpo?,A glucose,O principal nutriente utilizado como fonte de energia no corpo é o glicose.,0.0
+train_131,llama3.1:8b,O coração humano é dividido internamente em quantas cavidades?,4 cavidades,O coração humano é dividido internamente em quatro cavidades.,0.1818181818181818
+train_207,llama3.1:8b,Qual é a glândula responsável por produzir insulina no corpo humano?,O pâncreas,A glândula responsável por produzir insulina no corpo humano é a glândula pancreática.,0.0
+train_236,llama3.1:8b,Qual orgão armazena urina?,Os rins,O rim.,0.0
+train_292,llama3.1:8b,Qual é o órgão responsável pela filtração do sangue?,Os rins,O rim é o órgão responsável pela filtração do sangue.,0.0

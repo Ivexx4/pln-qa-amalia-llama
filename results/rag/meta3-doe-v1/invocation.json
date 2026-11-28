@@ -1,8 +1,0 @@
-{
-  "config": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\configs\\rag_optimization.json",
-  "train": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\dataset_PLN_train.tsv",
-  "test": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\data\\dataset_PLN_test.tsv",
-  "rag_dir": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\artifacts\\rag",
-  "output_dir": "C:\\Users\\ivoro\\OneDrive\\Ambiente de Trabalho\\LECD\\3º Ano\\PLN\\results\\rag",
-  "simulate": false
-}

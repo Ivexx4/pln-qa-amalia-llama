@@ -1,4 +1,4 @@
-"""Comparação emparelhada entre a Meta 2 (sem RAG) e a Meta 3 (com RAG) nas mesmas perguntas."""
+"""Comparação emparelhada entre a linha de base (sem RAG) e o pipeline RAG nas mesmas perguntas."""
 from pathlib import Path
 
 import numpy as np

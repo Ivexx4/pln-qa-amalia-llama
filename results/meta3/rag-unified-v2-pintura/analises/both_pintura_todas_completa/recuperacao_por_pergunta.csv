@@ -1,0 +1,20 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_57,Pintura,HUM,Como se chama a técnica de pintura que usa tinta diluída em água sobre papel?,Aguarela,,0.0,0.0,0.6136536002159119,Pintura,0,0,0
+train_69,Pintura,LLM,Em que cidade se destacou Johannes Vermeer?,Delft,,0.0,0.0,0.2913188934326172,Cubism | Pintura,0,0,0
+train_137,Pintura,HUM,Que pintor modernista português nasceu em Amarante em 1887?,Amadeo de Souza-Cardoso,,0.0,0.25,0.36490195989608765,Cubism | Pintura,0,0,0
+train_138,Pintura,LLM,Qual foi o movimento associado a Gustav Klimt?,Simbolismo,,0.0,0.0,0.46416550874710083,Cubism | Pintura,0,0,0
+train_167,Pintura,LLM,Em que ano faleceu Andy Warhol?,1987,,0.0,0.0,0.3416174650192261,Cubism | Pintura,0,0,0
+train_176,Pintura,LLM,Em que país nasceu Frida Kahlo?,México,1.0,1.0,1.0,0.32459765672683716,Pintura | Cubism,1,1,1
+train_179,Pintura,HUM,"Em que ano pintou Pablo Picasso ""Guernica""?",1937,,0.0,0.0,0.48110252618789673,Cubism | Pintura,0,0,0
+train_255,Pintura,HUM,"Quem pintou os ""Painéis de São Vicente de Fora""?",Nuno Gonçalves,,0.0,0.0,0.4166284203529358,Cubism | Pintura,0,0,0
+train_264,Pintura,LLM,"Em que museu se encontra a ""Mona Lisa"" de Leonardo da Vinci?",Louvre,,0.0,0.0,0.40318918228149414,Pintura | Cubism,0,0,0
+train_273,Pintura,LLM,Em que país nasceu Francisco de Goya?,Espanha,2.0,0.5,1.0,0.3193206787109375,Pintura | Cubism,0,1,1
+train_275,Pintura,LLM,Em que país nasceu Gustav Klimt?,Áustria,,0.0,0.0,0.34603655338287354,Cubism | Pintura,0,0,0
+train_283,Pintura,HUM,"Em que museu de Madrid se encontra ""As Meninas"", de Diego Velázquez?",Museu do Prado,,0.0,0.3333333333333333,0.34104490280151367,Cubism | Pintura,0,0,0
+train_293,Pintura,LLM,Em que cidade nasceu Henri Matisse?,Le Cateau-Cambrésis,,0.0,0.0,0.3763488531112671,Cubism | Pintura,0,0,0
+train_299,Pintura,HUM,"Que pintor norueguês pintou ""O Grito""?",Edvard Munch,,0.0,0.0,0.3590550422668457,Cubism | Pintura,0,0,0
+train_306,Pintura,HUM,Que alcunha ficou associada ao pintor renascentista português Vasco Fernandes?,Grão Vasco,,0.0,0.0,0.4564780592918396,Cubism | Pintura,0,0,0
+test_10,Pintura,HUM,Que movimento artístico foi fundado por Pablo Picasso e Georges Braque?,Cubismo,,0.0,0.0,0.5268622040748596,Cubism | Pintura,0,0,0
+test_15,Pintura,HUM,Que artista pintou o teto da Capela Sistina?,Michelangelo,,0.0,0.0,0.36927491426467896,Pintura | Cubism,0,0,0
+test_58,Pintura,LLM,Em que país nasceu Sandro Botticelli?,Itália,1.0,1.0,1.0,0.2927597761154175,Pintura | Cubism,1,1,1
+test_72,Pintura,LLM,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pós-Impressionismo,,0.0,0.0,0.4612169861793518,Cubism | Pintura,0,0,0

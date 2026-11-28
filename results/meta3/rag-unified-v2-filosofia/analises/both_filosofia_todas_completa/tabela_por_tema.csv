@@ -1,0 +1,3 @@
+Tema,Modelo,n_respostas,EM,Contains,ROUGE_L,BERTScore_F1,Judge,n_EM,n_Contains,n_ROUGE_L,n_BERTScore_F1,n_Judge
+Filosofia,llama3.1:8b,20,0.05,0.4,0.303,0.659,0.55,20,20,20,20,20
+Filosofia,teex/amalia:q4_K_M,20,0.15,0.65,0.432,0.707,0.85,20,20,20,20,20

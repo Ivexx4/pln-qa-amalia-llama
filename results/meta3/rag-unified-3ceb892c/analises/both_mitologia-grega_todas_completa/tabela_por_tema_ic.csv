@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Mitologia Grega,llama3.1:8b,EM,20,20,n<30,0.15,0.0,0.3
+Mitologia Grega,teex/amalia:q4_K_M,EM,20,20,n<30,0.35,0.15,0.55
+Mitologia Grega,llama3.1:8b,Contains,20,20,n<30,0.35,0.15,0.55
+Mitologia Grega,teex/amalia:q4_K_M,Contains,20,20,n<30,0.5,0.3,0.7
+Mitologia Grega,llama3.1:8b,ROUGE_L,20,20,n<30,0.28540601283248346,0.14997594358256122,0.44122856065503113
+Mitologia Grega,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.4804978354978354,0.3084388528138528,0.6622227633477634
+Mitologia Grega,llama3.1:8b,BERTScore_F1,20,20,n<30,0.7258061155000001,0.6723185853625,0.7828416913875
+Mitologia Grega,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.7910261450000001,0.7226531813,0.8608359077125001
+Mitologia Grega,llama3.1:8b,Judge,20,20,n<30,0.75,0.55,0.9
+Mitologia Grega,teex/amalia:q4_K_M,Judge,20,20,n<30,0.95,0.85,1.0

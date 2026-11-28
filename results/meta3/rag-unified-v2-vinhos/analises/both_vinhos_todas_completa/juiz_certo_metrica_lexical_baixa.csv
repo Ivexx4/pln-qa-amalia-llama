@@ -1,0 +1,7 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_110,teex/amalia:q4_K_M,Quantos litros de vinho produziu Portugal em 2025?,Aproximadamente 620 milhões de litros.,Não existem dados disponíveis sobre a produção de vinho de Portugal em 2025.,0.1111111111111111
+train_122,teex/amalia:q4_K_M,Que tipo de solo contribui para as características únicas de certos vinhos do Dão?,Solos graníticos,"Os solos do Dão, caracterizados por xisto e granito, contribuem para as características únicas dos vinhos da região.",0.09999999999999999
+train_356,teex/amalia:q4_K_M,Como se chama o processo de aquecimento e envelhecimento térmico característico do Vinho da Madeira?,Estufagem,"O processo de aquecimento e envelhecimento térmico característico do Vinho da Madeira é conhecido como ""estufagem"".",0.11764705882352941
+train_50,llama3.1:8b,Qual festa popular celebra anualmente em Portugal a vindima com pisagem de uvas em lagares?,Festas da Vindima do Douro,Festa das Vindimas.,0.0
+train_110,llama3.1:8b,Quantos litros de vinho produziu Portugal em 2025?,Aproximadamente 620 milhões de litros.,Não há informação disponível sobre a produção de vinho em Portugal em 2025.,0.1111111111111111
+test_56,llama3.1:8b,Em que mês começa normalmente a vindima no Douro?,"Inicia-se tipicamente no mês de Setembro (em anos mais quentes e secos, pode começar no final de Agosto)",Não há informação específica sobre o mês em que começa a vindima no Douro nos excertos fornecidos.,0.16666666666666669

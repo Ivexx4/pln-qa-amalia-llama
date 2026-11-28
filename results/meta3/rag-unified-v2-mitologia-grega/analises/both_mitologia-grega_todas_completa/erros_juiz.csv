@@ -1,0 +1,11 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_41,llama3.1:8b,Mitologia Grega,LLM,Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,Odisseu,Eneias.,0.0,0.62390715
+train_90,llama3.1:8b,Mitologia Grega,LLM,Quantos deuses principais compunham o panteão olímpico?,Doze,"De acordo com o texto, a limitação do número de deuses olímpicos para doze parece ter sido uma ideia moderna e não antiga.",0.08333333333333333,0.5608905
+train_127,llama3.1:8b,Mitologia Grega,HUM,Como é chamado o submundo grego?,Hades.,O submundo grego é chamado de Tartaro.,0.0,0.6357675
+train_147,llama3.1:8b,Mitologia Grega,LLM,Que deus grego é conhecido como o deus do sol?,Hélio,Apolo.,0.0,0.5285502
+train_217,llama3.1:8b,Mitologia Grega,LLM,Qual criatura possuía serpentes em vez de cabelos?,Medusa,Laocoonte.,0.0,0.5767661
+train_333,llama3.1:8b,Mitologia Grega,LLM,Quem é a deusa que preside ao casamento e à família?,Hera,Héstia.,0.0,0.71378714
+train_351,llama3.1:8b,Mitologia Grega,HUM,Quem eram os Primordiais?,"Segundo Hesíodo, Caos, Gaia, Tártaro e Eros.","Eros, Tártaro e Érebo.",0.36363636363636365,0.840936
+train_73,teex/amalia:q4_K_M,Mitologia Grega,LLM,"Onde se localizava a floresta sagrada de Dodona, onde se consultava o oráculo de Zeus?",Épiro,"Dodona localizava-se na região da Tessália, na Grécia.",0.0,0.5313467
+train_147,teex/amalia:q4_K_M,Mitologia Grega,LLM,Que deus grego é conhecido como o deus do sol?,Hélio,Apolo,0.0,0.55948615
+train_217,teex/amalia:q4_K_M,Mitologia Grega,LLM,Qual criatura possuía serpentes em vez de cabelos?,Medusa,Laocoonte,0.0,0.5719357

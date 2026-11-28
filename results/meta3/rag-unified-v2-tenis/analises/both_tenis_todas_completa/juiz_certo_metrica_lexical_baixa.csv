@@ -1,0 +1,14 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_163,teex/amalia:q4_K_M,Em que país decorre o torneio de Wimbledon?,Inglaterra,Reino Unido,0.0
+train_263,teex/amalia:q4_K_M,Qual é o nome da parte onde o tenista segura a raquete?,Grip,O tenista segura a raquete no handle.,0.0
+train_268,teex/amalia:q4_K_M,Quantos pontos contam por jogo no ténis?,4(com pelo menos 2 de diferença),No mínimo quatro pontos são disputados num jogo de ténis.,0.11764705882352941
+train_329,teex/amalia:q4_K_M,Qual o primeiro torneio do ano do Grand Slam?,Australian Open,O primeiro torneio do Grand Slam é o Aberto da Austrália.,0.0
+train_346,teex/amalia:q4_K_M,Quantos torneios de Grand Slam de Ténis no circuito mundial existem?,Quatro,"Existem quatro torneios de Grand Slam de Ténis no circuito mundial: Roland Garros, Wimbledon, US Open e Aberto da Austrália.",0.09523809523809523
+train_155,llama3.1:8b,Quem é o maior vencedor do Open de França em singulares?,Rafael Nadal,Rafael Nadal é o maior vencedor do Open de França em singulares.,0.2857142857142857
+train_163,llama3.1:8b,Em que país decorre o torneio de Wimbledon?,Inglaterra,O torneio de Wimbledon decorre na Inglaterra.,0.25
+train_205,llama3.1:8b,Qual o torneio do Grand Slam que se joga no saibro em Paris?,Roland Garros,O torneio do Grand Slam que se joga no saibro em Paris é o Roland Garros.,0.2222222222222222
+train_268,llama3.1:8b,Quantos pontos contam por jogo no ténis?,4(com pelo menos 2 de diferença),No mínimo quatro pontos são disputados no game.,0.0
+train_309,llama3.1:8b,Onde é que o ténis teve origem?,França,"A origem do ténis é incerta, mas alguns historiadores acreditam que a modalidade data do século XII, em França.",0.1
+train_329,llama3.1:8b,Qual o primeiro torneio do ano do Grand Slam?,Australian Open,O Aberto da Austrália é o primeiro torneio do ano do Grand Slam.,0.0
+train_330,llama3.1:8b,Qual o recorde de vitórias no Open de França em singulares?,14 vitórias,Rafael Nadal detém o recorde de vitórias no Open de França em singulares com 14 títulos.,0.1111111111111111
+train_346,llama3.1:8b,Quantos torneios de Grand Slam de Ténis no circuito mundial existem?,Quatro,"Existem quatro torneios de Grand Slam de Ténis no circuito mundial: Roland Garros (França), Wimbledon (Inglaterra), US Open (Estados Unidos) e Aberto da Austrália.",0.07999999999999999

@@ -4,7 +4,7 @@
 
 \section{Análise de Erros e Limitações}\label{sec:erros}
 
-A queda do RAG face ao \texttt{B0} resultou sobretudo da \textbf{abstenção excessiva} (43/73 casos no AMALIA e 44/75 no Llama~3.1~8B em teste) quando os excertos recuperados não continham o facto exato, forçando o modelo a descartar o seu conhecimento paramétrico. Inversamente, o RAG corrigiu erros factuais do \texttt{B0} quando a evidência estava presente (Tabela~\ref{tab:exemplos-correcao}).
+A configuração RAG unificada apresentou uma degradação contida face ao \texttt{B0} (AMALIA $\Delta_{\text{Judge}}=-0,088$; Llama $\Delta_{\text{Judge}}=-0,143$ no teste $n=91$), mas a abstenção excessiva persiste como principal fator limitante quando os excertos recuperados não contêm o facto exato. Inversamente, o RAG corrigiu erros factuais do \texttt{B0} quando a evidência estava presente (Tabela~\ref{tab:exemplos-correcao}).
 
 \begin{table}[ht]
     \centering\scriptsize
@@ -20,7 +20,7 @@ A queda do RAG face ao \texttt{B0} resultou sobretudo da \textbf{abstenção exc
     \label{tab:exemplos-correcao}
 \end{table}
 
-Os erros dividem-se em: (i) \textbf{recuperação} (excertos irrelevantes), (ii) \textbf{síntese} (alucinação ou conflito) e (iii) \textbf{calibração} (abstenção indevida). A Tabela~\ref{tab:tipologia-erros} quantifica esta distribuição. O juiz \textit{Qwen~2.5~7B} foi eficaz na equivalência semântica, embora sensível a variações de formato (ex.: \textit{1214 km} vs \textit{1,215 quilômetros}). A reduzida dimensão do teste ($n=91$; 3--4 por tema) e a falta de anotação de relevância limitam a separação entre falhas de busca e de geração.
+Os erros dividem-se em: (i) \textbf{recuperação} (excertos irrelevantes — 62--65\% dos casos), (ii) \textbf{síntese} (alucinação ou conflito) e (iii) \textbf{calibração} (abstenção indevida). A Tabela~\ref{tab:tipologia-erros} quantifica esta distribuição. O juiz \textit{Qwen~2.5~7B} foi eficaz na equivalência semântica, embora sensível a variações de formato (ex.: \textit{1214 km} vs \textit{1,215 quilômetros}). A reduzida dimensão do teste ($n=91$; 3--4 por tema) e a falta de anotação de relevância limitam a separação entre falhas de busca e de geração. A configuração unificada (\texttt{chunk\_chars=900}, \texttt{overlap=150}, \texttt{top\_k=4}, índice ChromaDB HNSW partilhado) aplica-se de forma homogénea a todos os 23 temas, evitando configurações específicas por tema.
 
 \begin{table}[ht]
     \centering\scriptsize

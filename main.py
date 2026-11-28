@@ -3,7 +3,7 @@
 """Ponto de entrada. Exemplos:
     python main.py generate --limit 5
     python main.py all
-    python main.py rag corpus --theme "Futebol"      # Meta 3 (RAG)
+    python main.py rag corpus --theme "Futebol"      # RAG (recuperação documental)
     python main.py rag all --theme "Futebol"
 """
 import sys

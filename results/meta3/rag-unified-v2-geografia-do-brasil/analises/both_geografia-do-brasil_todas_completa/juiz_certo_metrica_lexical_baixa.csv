@@ -1,0 +1,17 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_28,teex/amalia:q4_K_M,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,O maior estado do Brasil em extensão territorial é o Amazonas.,0.16666666666666669
+train_119,teex/amalia:q4_K_M,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,O Brasil é o quinto maior país do mundo em área territorial.,0.0
+train_259,teex/amalia:q4_K_M,Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?,Aproximadamente 7.491 km,O litoral brasileiro banhado pelo Oceano Atlântico tem uma extensão aproximada de 7 367 km.,0.2105263157894737
+train_311,teex/amalia:q4_K_M,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,O rio Amazonas é o maior rio do Brasil e da América do Sul.,0.25
+train_312,teex/amalia:q4_K_M,Qual é a bacia hidrográfica mais importante do Brasil?,Bacia Amazônica,A Bacia Amazônica é a maior e mais importante bacia hidrográfica do Brasil.,0.2666666666666667
+train_319,teex/amalia:q4_K_M,Qual é a capital de Pernambuco?,Recife,A capital de Pernambuco é Recife.,0.2857142857142857
+test_14,teex/amalia:q4_K_M,Qual é o país mais extenso da América do Sul?,Brasil,O Brasil é o país mais extenso da América do Sul.,0.16666666666666669
+test_46,teex/amalia:q4_K_M,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai","Brasil faz fronteira com Argentina, Paraguai, Bolívia, Peru, Colômbia, Suriname, Guiana, Uruguai e Guiana Francesa.",0.22222222222222224
+train_55,llama3.1:8b,Em qual estado brasileiro fica o Parque Nacional dos Lençóis Maranhenses?,Maranhão,O Parque Nacional dos Lençóis Maranhenses fica no estado do Maranhão.,0.16666666666666669
+train_119,llama3.1:8b,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,O Brasil é o quinto maior país do mundo.,0.0
+train_216,llama3.1:8b,Quantos estados o Brasil tem?,26,O Brasil tem 26 estados-membros.,0.2857142857142857
+train_259,llama3.1:8b,Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?,Aproximadamente 7.491 km,A extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico é de 7 367 km.,0.2105263157894737
+train_311,llama3.1:8b,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,O rio Amazonas é o maior rio do Brasil e da América do Sul.,0.25
+train_312,llama3.1:8b,Qual é a bacia hidrográfica mais importante do Brasil?,Bacia Amazônica,A Bacia Amazônica é a maior e mais importante bacia hidrográfica do Brasil.,0.2666666666666667
+test_14,llama3.1:8b,Qual é o país mais extenso da América do Sul?,Brasil,O Brasil é o país mais extenso da América do Sul.,0.16666666666666669
+test_46,llama3.1:8b,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai","O Brasil faz fronteira com os seguintes países: Uruguai, Argentina, Paraguai, Bolívia, Peru, Colômbia, Venezuela, Suriname, Guiana e Guiana Francesa.",0.25

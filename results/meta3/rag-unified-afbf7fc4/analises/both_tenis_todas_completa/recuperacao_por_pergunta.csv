@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_43,Ténis,HUM,Qual o torneio de ténis mais antigo do mundo?,Torneio de Wimbledon,,0.0,0.0,0.4775029420852661,www.world.tennis,0,0,0
+train_88,Ténis,HUM,Qual é o torneio de Grand Slam de ténis que decorre todos os anos em Nova Iorque?,US Open,,0.0,0.0,0.4195743203163147,www.world.tennis,0,0,0
+train_153,Ténis,LLM,Qual a medida padrão da raquete de ténis (comprimento)?,"Cerca de 68,6 cm",,0.0,0.4,0.706521213054657,www.world.tennis,0,0,0
+train_155,Ténis,LLM,Quem é o maior vencedor do Open de França em singulares?,Rafael Nadal,,0.0,0.0,0.32754480838775635,www.world.tennis,0,0,0
+train_162,Ténis,HUM,Qual é a superfície tradicional do Torneio de Wimbledon?,Relva,,0.0,0.0,0.5529996752738953,www.world.tennis,0,0,0
+train_163,Ténis,HUM,Em que país decorre o torneio de Wimbledon?,Inglaterra,,0.0,0.0,0.49365562200546265,www.world.tennis,0,0,0
+train_199,Ténis,HUM,Quem é o tenista com mais títulos de Grand Slams no mundo?,Novak Djokovic,,0.0,0.0,0.40722477436065674,www.world.tennis,0,0,0
+train_205,Ténis,LLM,Qual o torneio do Grand Slam que se joga no saibro em Paris?,Roland Garros,,0.0,0.0,0.4561920762062073,www.world.tennis,0,0,0
+train_245,Ténis,LLM,O que é um break no ténis?,Ganhar um jogo em que o adversário está ao serviço(quebra de serviço),,0.0,0.0,0.621303379535675,www.world.tennis,0,0,0
+train_263,Ténis,HUM,Qual é o nome da parte onde o tenista segura a raquete?,Grip,,0.0,0.0,0.5899988412857056,www.world.tennis,0,0,0
+train_268,Ténis,LLM,Quantos pontos contam por jogo no ténis?,4(com pelo menos 2 de diferença),,0.0,0.2857142857142857,0.6376015543937683,www.world.tennis,0,0,0
+train_309,Ténis,HUM,Onde é que o ténis teve origem?,França,,0.0,0.0,0.4983309507369995,www.world.tennis,0,0,0
+train_329,Ténis,LLM,Qual o primeiro torneio do ano do Grand Slam?,Australian Open,,0.0,0.0,0.4283595085144043,www.world.tennis,0,0,0
+train_330,Ténis,LLM,Qual o recorde de vitórias no Open de França em singulares?,14 vitórias,,0.0,0.0,0.38765251636505127,www.world.tennis,0,0,0
+train_346,Ténis,HUM,Quantos torneios de Grand Slam de Ténis no circuito mundial existem?,Quatro,,0.0,0.0,0.48790186643600464,www.world.tennis,0,0,0
+train_348,Ténis,LLM,Qual o nome do primeiro campeão do Australian Open em singulares?,Rodney Heath,,0.0,0.0,0.3596142530441284,www.world.tennis,0,0,0
+test_11,Ténis,HUM,Quais são as marcas de raquetes de ténis mais vendidas em Portugal?,"Wilson, Babolat e Head",,0.0,0.0,0.4761870503425598,www.world.tennis,0,0,0
+test_35,Ténis,LLM,Qual jogador conquistou o US Open em 2022?,Carlos Alcaraz,,0.0,0.0,0.3783475160598755,www.world.tennis,0,0,0
+test_53,Ténis,HUM,Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,Carlos Alcaraz,,0.0,0.0,0.35673123598098755,www.world.tennis,0,0,0
+test_80,Ténis,LLM,Qual o campeão do Open de França de 2023?,Novak Djokovic,,0.0,0.0,0.34877753257751465,www.world.tennis,0,0,0

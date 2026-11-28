@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Geografia do Brasil,llama3.1:8b,EM,20,20,n<30,0.1,0.0,0.25
+Geografia do Brasil,teex/amalia:q4_K_M,EM,20,20,n<30,0.25,0.05,0.45
+Geografia do Brasil,llama3.1:8b,Contains,20,20,n<30,0.45,0.25,0.65
+Geografia do Brasil,teex/amalia:q4_K_M,Contains,20,20,n<30,0.6,0.4,0.8
+Geografia do Brasil,llama3.1:8b,ROUGE_L,20,20,n<30,0.27831005379060303,0.14960210865602738,0.4261759958195886
+Geografia do Brasil,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.39660495936811724,0.23367573763955346,0.5692857142857143
+Geografia do Brasil,llama3.1:8b,BERTScore_F1,20,20,n<30,0.677673832,0.6236175809250001,0.7365790958249999
+Geografia do Brasil,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.7256088395,0.6502893532874999,0.8037772835500001
+Geografia do Brasil,llama3.1:8b,Judge,20,20,n<30,0.65,0.45,0.85
+Geografia do Brasil,teex/amalia:q4_K_M,Judge,20,20,n<30,0.8,0.6,0.95

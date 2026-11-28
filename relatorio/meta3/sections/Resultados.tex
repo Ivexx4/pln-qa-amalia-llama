@@ -1,13 +1,14 @@
 % ===============================================================================
-% meta3/sections/Resultados.tex — Experiências e Resultados (Metas 2 e 3)
+% meta3/sections/Resultados.tex — Experiências e Resultados (autocontida)
 % ===============================================================================
 
 \section{Experiências e Resultados}\label{sec:experiencias-resultados}
 
-As experiências decorreram via Ollama (\texttt{temp=0}, semente \texttt{42}, \texttt{ctx=8192}, geração \texttt{120} tokens) com o mesmo protocolo para \texttt{B0} e RAG.
+Os testes correram localmente via Ollama, com protocolo idêntico para as fases \texttt{B0} e RAG.
 
-\subsection{Meta 2: Avaliação sem Recuperação (\texttt{B0})}
-O \textbf{AMALIA} superou o \textbf{Llama~3.1~8B} em todas as métricas no global ($n=453$: 67,3\% vs. 60,3\% no juiz) e no teste ($n=91$: 70,3\% vs. 63,7\%); ver Tabela~\ref{tab:resultados-globais}. A discrepância entre \textit{EM} (0,130) e juiz (0,673) realça a natureza descritiva de certas referências face a respostas curtas válidas. Por método (\texttt{B0} global), o juiz validou 64,3\% das \texttt{HUM} e 70,4\% das \texttt{LLM} no AMALIA (58,7\% e 61,9\% no Llama). Por tema, os modelos variaram entre 100\% (AMALIA em \textit{Motorizações}) e 25--30\% (\textit{Tradições Académicas}).
+\subsection{Linha de base (\texttt{B0})}
+
+O \textbf{AMALIA} superou o \textbf{Llama~3.1~8B} em todas as métricas, no global ($n=453$) e no teste ($n=91$) -- ver Tabela~\ref{tab:resultados-globais}. A diferença entre o \textit{EM} (0,130) e a pontuação do juiz (0,673) evidencia que as referências são descritivas, enquanto as respostas válidas são curtas e variadas. O AMALIA validou 64,3\% das entradas manuais e 70,4\% das geradas automaticamente; por tema, atingiu 100\% em \emph{Motorizações} e 25--30\% em \emph{Tradições Académicas de Coimbra}.
 
 \begin{table}[ht]
     \centering\scriptsize
@@ -16,19 +17,24 @@ O \textbf{AMALIA} superou o \textbf{Llama~3.1~8B} em todas as métricas no globa
         \toprule
         Modelo & Partição & EM & Contains & ROUGE-L & BERTScore & Juiz \\
         \midrule
-        AMALIA & Global ($n=453$) & 0,130 & 0,411 & 0,334 & 0,695 & 0,673 \\
-        Llama 3.1 8B & Global ($n=453$) & 0,062 & 0,360 & 0,270 & 0,665 & 0,603 \\
+        AMALIA & \texttt{B0} Global ($n=453$) & 0,130 & 0,411 & 0,334 & 0,695 & 0,673 \\
+        AMALIA & RAG Global ($n=453$) & 0,155 & 0,338 & 0,325 & 0,689 & 0,567 \\
+        \multicolumn{2}{l}{\textit{$\Delta$ RAG vs. \texttt{B0} (AMALIA)}} & +0,025 & $-$0,073 & $-$0,009 & $-$0,006 & $-$0,106 \\
+        Llama~3.1~8B & \texttt{B0} Global ($n=453$) & 0,062 & 0,360 & 0,270 & 0,665 & 0,603 \\
+        Llama~3.1~8B & RAG Global ($n=453$) & 0,088 & 0,289 & 0,273 & 0,661 & 0,497 \\
+        \multicolumn{2}{l}{\textit{$\Delta$ RAG vs. \texttt{B0} (Llama)}} & +0,026 & $-$0,071 & +0,003 & $-$0,004 & $-$0,106 \\
         \midrule
-        AMALIA & Teste ($n=91$) & 0,165 & 0,418 & 0,374 & 0,717 & 0,703 \\
-        Llama 3.1 8B & Teste ($n=91$) & 0,066 & 0,341 & 0,300 & 0,673 & 0,637 \\
+        AMALIA & \texttt{B0} Teste ($n=91$) & 0,165 & 0,418 & 0,374 & 0,717 & 0,703 \\
+        Llama~3.1~8B & \texttt{B0} Teste ($n=91$) & 0,066 & 0,341 & 0,300 & 0,673 & 0,637 \\
         \bottomrule
     \end{tabular}
-    \caption{Médias da linha de base (\texttt{B0}) no conjunto global e de teste.}
+    \caption{Médias da linha de base (\texttt{B0}) e do RAG unificado nos conjuntos global e de teste; $\Delta$ face ao \texttt{B0} global. Sem IC95 nestas partições.}
     \label{tab:resultados-globais}
 \end{table}
 
-\subsection{Meta 3: Otimização no Treino e Avaliação Final em Teste}
-A otimização no treino ($n=362$) selecionou \texttt{method=dense}, \texttt{top\_k=7} e \texttt{ctx\_chars=12000} para ambos, variando o \textit{chunk} (512 para AMALIA, 128 para Llama). No teste ($n=91$, \textit{bootstrap} 10k), o RAG degradou os resultados face ao \texttt{B0} (Tabela~\ref{tab:comparacao-teste}): no AMALIA, o juiz caiu de 0,703 para 0,396 ($\Delta = -0,308$); no Llama, de 0,637 para 0,286 ($\Delta = -0,352$). O tempo médio subiu de 1,26\,s para 4,16\,s (AMALIA) e de 0,74\,s para 1,62\,s (Llama), com tokens de \textit{prompt} a exceder os 1600.
+\subsection{RAG documental (configuração unificada)}
+
+A configuração RAG unificada (\texttt{chunk\_chars=900}, \texttt{overlap=150}, \texttt{top\_k=4}, índice ChromaDB HNSW partilhado) foi avaliada no teste ($n=91$) com \textit{bootstrap} de 4000 reamostragens (semente 42). Os resultados (Tabela~\ref{tab:comparacao-teste}) mostram que a degradação face ao \texttt{B0} é contida: no AMALIA, o juiz cai de 0,703 para 0,615 ($\Delta = -0,088$); no Llama, de 0,637 para 0,495 ($\Delta = -0,143$). Ambos os modelos permanecem abaixo da linha de base no juiz, mas a degradação do \textit{BERTScore F1} é mínima (AMALIA $\Delta=-0,027$; Llama $\Delta=-0,018$). O AMALIA continua a superar o Llama em todas as métricas.
 
 \begin{table}[ht]
     \centering\scriptsize
@@ -36,34 +42,35 @@ A otimização no treino ($n=362$) selecionou \texttt{method=dense}, \texttt{top
     \resizebox{\textwidth}{!}{%
         \input{meta3/tables/test/tabela_comparacao}
     }
-    \caption{Comparação emparelhada no teste ($n=91$) entre \texttt{B0} e RAG (IC95\%).}
+    \caption{Comparação emparelhada no teste ($n=91$) entre \texttt{B0} e RAG unificado, com intervalos de confiança bootstrap IC95\,\% (4000 reamostragens, semente 42).}
     \label{tab:comparacao-teste}
 \end{table}
 
-\subsubsection{Desempenho por Tema (Conjunto de Teste)}
-A Tabela~\ref{tab:resultados-temas} detalha o juiz por tema ($n=91$, 3--4 itens/tema). O RAG foi inferior ao \texttt{B0} na maioria dos casos devido à abstenção sistemática, exceto em temas onde a recuperação foi exata (ex.: Geografia).
+\subsection*{Desempenho por tema}
+
+A Tabela~\ref{tab:resultados-temas} apresenta a pontuação do juiz (\%) por tema ($n=91$) para a configuração RAG unificada. O AMALIA atinge 100\% em 6 temas e o Llama em 3; ambos falham em Animais, Basquetebol e Ténis.
 
 \begin{table}[ht]
     \centering\scriptsize
     \setlength{\tabcolsep}{2pt}
     \begin{tabular}{lrrrr|lrrrr}
         \toprule
-        Tema & A.\texttt{B0} & A.RG & L.\texttt{B0} & L.RG & Tema & A.\texttt{B0} & A.RG & L.\texttt{B0} & L.RG \\
+        Tema & A.\texttt{B0} & A.RAG & L.\texttt{B0} & L.RAG & Tema & A.\texttt{B0} & A.RAG & L.\texttt{B0} & L.RAG \\
         \midrule
-        Animais & 0\% & 50\% & 0\% & 0\% & Jogos Olím. & 0\% & 25\% & 50\% & 0\% \\
-        Basquetebol & 0\% & 50\% & 25\% & 25\% & Mitologia & 100\% & 75\% & 100\% & 50\% \\
-        Ciberseg. & 100\% & 50\% & 50\% & 0\% & Motorizaç. & 100\% & 0\% & 50\% & 0\% \\
-        Cinema & 75\% & 0\% & 75\% & 25\% & Países & 75\% & 25\% & 25\% & 0\% \\
-        Corpo Hum. & 75\% & 50\% & 75\% & 50\% & Pintura & 100\% & 75\% & 100\% & 50\% \\
-        F1 & 67\% & 0\% & 0\% & 0\% & Teol./Filos. & 100\% & 50\% & 100\% & 75\% \\
-        Filosofia & 100\% & 0\% & 100\% & 50\% & Trad. Coimbra & 25\% & 75\% & 50\% & 25\% \\
-        Futebol & 100\% & 25\% & 75\% & 25\% & Trad./Festas & 75\% & 0\% & 75\% & 25\% \\
-        Gastronomia & 50\% & 25\% & 25\% & 25\% & Ténis & 75\% & 0\% & 75\% & 25\% \\
-        Geog. PT & 50\% & 75\% & 100\% & 25\% & Videojogos & 100\% & 75\% & 75\% & 25\% \\
-        Geog. BR & 100\% & 75\% & 75\% & 75\% & Vinhos & 50\% & 25\% & 75\% & 25\% \\
-        Hist. PT & 100\% & 75\% & 75\% & 50\% & \textbf{Média} & \textbf{70\%} & \textbf{40\%} & \textbf{64\%} & \textbf{29\%} \\
+        Animais & 0\% & 0\% & 0\% & 0\% & Jogos Olímpicos & 0\% & 50\% & 50\% & 25\% \\
+        Basquetebol & 0\% & 0\% & 25\% & 0\% & Mitologia & 100\% & 100\% & 100\% & 100\% \\
+        Cibersegurança & 100\% & 100\% & 50\% & 50\% & Motorizações & 100\% & 75\% & 50\% & 25\% \\
+        Cinema & 75\% & 75\% & 75\% & 25\% & Países e Capitais & 75\% & 25\% & 25\% & 50\% \\
+        Corpo Humano & 75\% & 100\% & 75\% & 75\% & Pintura & 100\% & 100\% & 100\% & 100\% \\
+        Fórmula 1 & 67\% & 67\% & 0\% & 33\% & Teol./Filosofia & 100\% & 100\% & 100\% & 50\% \\
+        Filosofia & 100\% & 100\% & 100\% & 75\% & Tradições Coimbra & 25\% & 75\% & 50\% & 0\% \\
+        Futebol & 100\% & 0\% & 75\% & 75\% & Tradições/Festas & 75\% & 75\% & 75\% & 75\% \\
+        Gastronomia & 50\% & 25\% & 25\% & 25\% & Ténis & 75\% & 25\% & 75\% & 0\% \\
+        Geografia PT & 50\% & 75\% & 100\% & 75\% & Videojogos & 100\% & 50\% & 75\% & 50\% \\
+        Geografia BR & 100\% & 75\% & 75\% & 75\% & Vinhos & 50\% & 25\% & 75\% & 75\% \\
+        História PT & 100\% & 100\% & 75\% & 75\% & \textbf{Média} & \textbf{70\%} & \textbf{61,5\%} & \textbf{64\%} & \textbf{49,5\%} \\
         \bottomrule
     \end{tabular}
-    \caption{\textit{Score} do juiz (\%) por tema no teste ($n=91$). A: AMALIA; L: Llama; RG: RAG.}
+    \caption{Pontuação do juiz (\%) por tema no teste ($n=91$). A: AMALIA; L: Llama~3.1~8B; RAG: configuração unificada.}
     \label{tab:resultados-temas}
 \end{table}

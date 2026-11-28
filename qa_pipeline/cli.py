@@ -18,7 +18,7 @@ VALIDATION_STAGES = ["validate-judge", "judge-agreement"]
 
 
 def build_parser() -> argparse.ArgumentParser:
-    ap = argparse.ArgumentParser(description="PLN Meta 3: avaliação de resposta a perguntas com LLMs.")
+    ap = argparse.ArgumentParser(description="Resposta a perguntas com LLMs abertos locais (pt-PT).")
     ap.add_argument("stage", choices=STAGES + VALIDATION_STAGES + ["all"])
     ap.add_argument("--models", nargs="+", default=config.DEFAULT_MODELS)
     ap.add_argument("--judge-model", default=config.DEFAULT_JUDGE)
@@ -39,7 +39,7 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--rag-method", choices=["dense", "tfidf", "hybrid"], default="dense")
     ap.add_argument("--rag-context-chars", type=int, default=8000)
     ap.add_argument("--rag-corpus", type=Path, help="corpus congelado da suite, incluindo a baseline")
-    ap.add_argument("--suite", help="nome da bateria RAG, isolada da Meta 2")
+    ap.add_argument("--suite", help="nome da bateria RAG, isolada da baseline sem recuperação")
     ap.add_argument("--question-ids", nargs="+", help="subconjunto exato, registado no manifesto")
     ap.add_argument("--num-ctx", type=int, default=8192, help="janela usada nas experiências RAG")
     ap.add_argument("--stats", action="store_true",
@@ -139,7 +139,7 @@ def main(argv=None) -> None:
     if len(set(args.models)) != len(args.models):
         parser.error("--models não pode conter modelos repetidos")
     if len(args.models) < 2 or config.DEFAULT_AMALIA_MODEL not in args.models:
-        print("Aviso: a comparação exigida na Meta 2 requer AMALIA e pelo menos outro LLM aberto com menos de 21B parâmetros.")
+        print("Aviso: requer AMALIA e pelo menos outro LLM aberto com menos de 21B parâmetros para comparação.")
     if args.judge_model in args.models:
         print("Aviso: o modelo de avaliação também consta entre os modelos avaliados.")
     if args.rag and args.rag_index is None:

@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_2,Cinema,LLM,Em que ano foi fundada a Warner Bros.?,1923,,0.0,0.0,0.4398461580276489,www.bfi.org.uk,0,0,0
+train_24,Cinema,LLM,"Em que década começou a produção regular da série ""Os Simpsons""?",década de 80,,0.0,0.0,0.39683032035827637,www.bfi.org.uk,0,0,0
+train_46,Cinema,HUM,Qua foi o primeiro filme produzido?,A Saída dos Operários da Fábrica Lumière,,0.0,0.2857142857142857,0.6038116812705994,www.bfi.org.uk,0,0,0
+train_76,Cinema,HUM,Quem foi a pessoa mais velha a ganhar Óscar?,James Ivory,,0.0,0.0,0.38572585582733154,www.bfi.org.uk,0,0,0
+train_96,Cinema,LLM,"Em que ano estreou o filme ""Pulp Fiction""?",1994,,0.0,0.0,0.42650389671325684,www.bfi.org.uk,0,0,0
+train_123,Cinema,LLM,Qual é o número aproximado de filmes produzidos na indústria cinematográfica mundial anualmente?,O número depende da definição de filme e das fontes utilizadas.,,0.0,0.0,0.5139176249504089,www.bfi.org.uk,0,0,0
+train_154,Cinema,LLM,Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,Meryl Streep,,0.0,0.0,0.362778902053833,www.bfi.org.uk,0,0,0
+train_166,Cinema,HUM,Quem inventou cinema?,Auguste e Louis Lumière,,0.0,0.75,0.7146939635276794,www.bfi.org.uk,0,0,0
+train_180,Cinema,LLM,"Qual é o ator com o papel principal no filme ""Titanic""?",Leonardo DiCaprio,,0.0,0.0,0.4656559228897095,www.bfi.org.uk,0,0,0
+train_301,Cinema,HUM,"No cinema, qual é a empresa mais premiada?",Columbia Pictures,,0.0,0.0,0.4654417634010315,www.bfi.org.uk,0,0,0
+train_331,Cinema,HUM,Qual o prémio mais valorizado no mundo da cinema?,Oscar,,0.0,0.0,0.4555431008338928,www.bfi.org.uk,0,0,0
+train_337,Cinema,LLM,Qual é o diretor português que recebeu maior reconhecimento internacional em 2021?,Catarina Vasconcelos,,0.0,0.0,0.4189019203186035,www.bfi.org.uk,0,0,0
+train_338,Cinema,HUM,Qual foi o filme que mais caro já produzido?,Star wars: O Despertar da força (2015),,0.0,0.0,0.41463398933410645,www.bfi.org.uk,0,0,0
+train_341,Cinema,HUM,o que define um longa-metragem?,Uma produção audiovisual com mais de 70 min,,0.0,0.0,0.45754098892211914,www.bfi.org.uk,0,0,0
+train_347,Cinema,LLM,"Em que país se localiza a cidade de Cannes, onde se realiza o Festival de Cinema?",França,,0.0,0.0,0.4485114812850952,www.bfi.org.uk,0,0,0
+train_355,Cinema,HUM,Em que ano foi realizado o primeiro filme a cores?,1902,,0.0,0.0,0.5722560286521912,www.bfi.org.uk,0,0,0
+test_3,Cinema,LLM,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Universal Pictures,,0.0,0.5,0.4056288003921509,www.bfi.org.uk,0,0,0
+test_13,Cinema,HUM,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Asas (Wings),,0.0,0.0,0.4969404935836792,www.bfi.org.uk,0,0,0
+test_45,Cinema,HUM,Qual foi a famosa confusão na cerimônia do Óscar de 2017?,"A famosa confusão do Óscar de 2017 ocorreu quando o filme La La Land foi anunciado por engano como o vencedor da categoria de Melhor Filme, mas o verdadeiro vencedor era Moonlight",,0.0,0.038461538461538464,0.4011620283126831,www.bfi.org.uk,0,0,0
+test_49,Cinema,LLM,"Qual é o realizador do filme ""Cidadão Kane""?",Orson Welles,,0.0,0.0,0.41237539052963257,www.bfi.org.uk,0,0,0

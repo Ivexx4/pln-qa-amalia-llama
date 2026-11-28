@@ -1,0 +1,10 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_104,teex/amalia:q4_K_M,Com quantos jogadores inicia cada equipa no futebol Sénior?,11,"Cada equipa inicia cada jogo de futebol sénior com um máximo de onze jogadores, incluindo um guarda-redes.",0.0
+train_133,teex/amalia:q4_K_M,Qual a mascote associada ao SL Benfica?,A águia,"A mascote associada ao SL Benfica é o ""Eagle"".",0.1818181818181818
+train_213,teex/amalia:q4_K_M,Qual é a equipa que venceu mais edições da “Champions League”?,Real Madrid,"O Real Madrid venceu mais edições da “Champions League”, com 14 títulos.",0.2857142857142857
+train_302,teex/amalia:q4_K_M,Em que ano foi assinado o acordo de patrocínio entre a Adidas e o Real Madrid?,1998,Não há informação sobre o ano de assinatura do acordo de patrocínio entre a Adidas e o Real Madrid nos excertos fornecidos.,0.0
+train_326,teex/amalia:q4_K_M,Qual foi o treinador que liderou a seleção portuguesa ao quarto lugar no Mundial de 2006?,Luiz Felipe Scolari,O treinador que liderou a seleção portuguesa ao quarto lugar no Mundial de 2006 foi Luiz Felipe Scolari.,0.2857142857142857
+test_21,teex/amalia:q4_K_M,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Laranja,A seleção dos Países Baixos joga com equipamento predominantemente laranja.,0.18181818181818182
+train_104,llama3.1:8b,Com quantos jogadores inicia cada equipa no futebol Sénior?,11,"Cada equipa inicia com onze jogadores, incluindo um guarda-redes.",0.0
+train_213,llama3.1:8b,Qual é a equipa que venceu mais edições da “Champions League”?,Real Madrid,"O Real Madrid é a equipa que venceu mais edições da ""Champions League"".",0.2666666666666667
+train_315,llama3.1:8b,"No futebol, qual o país com mais títulos no mundial de seleções?",Brasil,"A Brasil é o país com mais títulos no mundial de seleções, com cinco conquistas.",0.125

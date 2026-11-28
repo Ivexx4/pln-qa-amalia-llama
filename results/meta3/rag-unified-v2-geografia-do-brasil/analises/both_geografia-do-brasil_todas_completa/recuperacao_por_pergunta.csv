@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_13,Geografia do Brasil,HUM,Qual é a capital do Amazonas?,Manaus,,0.0,0.0,0.4918394088745117,A tale of two biomes as deforestation surges in Cerrado but wanes in Amazon | Geografia do Brasil,0,0,0
+train_28,Geografia do Brasil,LLM,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,3.0,0.3333333333333333,1.0,0.6292670369148254,Geografia do Brasil,0,1,1
+train_33,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,,0.0,0.0,0.4907004237174988,Geografia do Brasil,0,0,0
+train_44,Geografia do Brasil,LLM,Em que continente está localizado o Brasil?,América do Sul,1.0,1.0,1.0,0.6483790874481201,Geografia do Brasil,1,1,1
+train_55,Geografia do Brasil,HUM,Em qual estado brasileiro fica o Parque Nacional dos Lençóis Maranhenses?,Maranhão,1.0,1.0,1.0,0.5535904765129089,Geografia do Brasil,1,1,1
+train_119,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,,0.0,0.0,0.623100996017456,Geografia do Brasil,0,0,0
+train_171,Geografia do Brasil,LLM,Qual é o território ultramarino da França que faz fronteira com o Brasil?,Guiana Francesa,1.0,1.0,1.0,0.5281166434288025,Geografia do Brasil,1,1,1
+train_189,Geografia do Brasil,LLM,Qual é a área territorial do Brasil em km²,"Aproximadamente 8,5 milhões de km²",,0.0,0.8333333333333334,0.7526607513427734,Geografia do Brasil,0,0,0
+train_204,Geografia do Brasil,LLM,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,,0.0,0.0,0.5397371649742126,Geografia do Brasil,0,0,0
+train_216,Geografia do Brasil,HUM,Quantos estados o Brasil tem?,26,1.0,1.0,1.0,0.7307464480400085,Geografia do Brasil,1,1,1
+train_230,Geografia do Brasil,HUM,Quais são as regiões que dividem o Brasil?,"Norte, Nordeste, Centro-Oeste, Sudeste e Sul",,0.0,0.8571428571428571,0.6613901257514954,Geografia do Brasil,0,0,0
+train_259,Geografia do Brasil,LLM,Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?,Aproximadamente 7.491 km,,0.0,0.5,0.7453081011772156,Geografia do Brasil,0,0,0
+train_311,Geografia do Brasil,LLM,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,1.0,1.0,1.0,0.6396490335464478,Geografia do Brasil,1,1,1
+train_312,Geografia do Brasil,LLM,Qual é a bacia hidrográfica mais importante do Brasil?,Bacia Amazônica,1.0,1.0,1.0,0.7216728925704956,Geografia do Brasil,1,1,1
+train_319,Geografia do Brasil,HUM,Qual é a capital de Pernambuco?,Recife,,0.0,0.0,0.4470524191856384,Geografia do Brasil,0,0,0
+train_361,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,,0.0,0.0,0.5854664444923401,Geografia do Brasil,0,0,0
+test_14,Geografia do Brasil,LLM,Qual é o país mais extenso da América do Sul?,Brasil,1.0,1.0,1.0,0.641822874546051,Geografia do Brasil,1,1,1
+test_46,Geografia do Brasil,LLM,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai",,0.0,1.0,0.6385577321052551,Geografia do Brasil,0,0,0
+test_76,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,,0.0,0.0,0.6073453426361084,Geografia do Brasil,0,0,0
+test_87,Geografia do Brasil,HUM,Qual é a capital do Brasil?,Brasília,2.0,0.5,1.0,0.5562165975570679,Geografia do Brasil,0,1,1

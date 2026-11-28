@@ -1,0 +1,15 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_7,llama3.1:8b,Geografia de Portugal,HUM,Quantos habitantes tem o distrito de Coimbra?,Cerca de 400 mil habitantes.,Não há informação disponível sobre o número de habitantes do distrito de Coimbra nos excertos fornecidos.,0.19047619047619047,0.5327417
+train_79,llama3.1:8b,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal?,"Ilhéu do Monchique, junto à ilha das Flores",Não há menção a um ponto específico como o mais a oeste de Portugal nos excertos fornecidos.,0.07999999999999999,0.5004676
+train_249,llama3.1:8b,Geografia de Portugal,LLM,Qual é a região NUTS II mais populosa de Portugal?,Região do Norte.,A região NUTS II mais populosa de Portugal é a Área Metropolitana de Lisboa.,0.11764705882352941,0.61478996
+train_291,llama3.1:8b,Geografia de Portugal,LLM,Qual é o rio mais longo que nasce em Portugal?,Rio Mondego.,O Tejo.,0.0,0.58970624
+train_323,llama3.1:8b,Geografia de Portugal,HUM,Qual é a maior ilha do arquipélago da Madeira?,Ilha da Madeira.,"A ilha da Madeira não é mencionada como tendo uma ilha maior, mas sim que tem diversos picos acima dos 1 700 metros na cordilheira central, sendo o de maior elevação o Pico Ruivo com 1 862 metros de altitude.",0.13953488372093023,0.62215966
+train_354,llama3.1:8b,Geografia de Portugal,LLM,Qual é a maior ilha dos Açores?,São Miguel.,A Ilha do Pico.,0.0,0.5870234
+test_82,llama3.1:8b,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal continental?,Cabo da Roca.,"O cabo de Santa Maria, no Algarve.",0.2,0.6345153
+train_3,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é a região de Portugal Continental com maior precipitação média anual?,Serra da Peneda / Gerês.,"A Guarda, com mais de 3.000 mm de precipitação média anual.",0.0,0.5439898
+train_7,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Quantos habitantes tem o distrito de Coimbra?,Cerca de 400 mil habitantes.,Os excertos não fornecem informações sobre a população do distrito de Coimbra.,0.11764705882352941,0.49475455
+train_79,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal?,"Ilhéu do Monchique, junto à ilha das Flores",Cabo de Santa Maria no Algarve.,0.0,0.5410965
+train_249,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é a região NUTS II mais populosa de Portugal?,Região do Norte.,Lisboa,0.0,0.5356247
+train_291,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é o rio mais longo que nasce em Portugal?,Rio Mondego.,O rio mais longo que nasce em Portugal é o Douro.,0.15384615384615385,0.5964305
+train_354,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é a maior ilha dos Açores?,São Miguel.,A maior ilha dos Açores é a Ilha do Pico.,0.0,0.54290825
+test_82,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal continental?,Cabo da Roca.,"Melgaço, no Minho.",0.0,0.59022987

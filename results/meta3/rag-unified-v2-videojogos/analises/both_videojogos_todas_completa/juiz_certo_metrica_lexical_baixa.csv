@@ -1,0 +1,13 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_26,teex/amalia:q4_K_M,Qual é o objetivo do machine learning em videojogos?,Gerar conteúdo ou inteligência mais inteligente.,O machine learning em videojogos visa melhorar a inteligência artificial e a experiência do jogador através da aprendizagem automática de padrões e comportamentos.,0.06896551724137931
+train_100,teex/amalia:q4_K_M,Em que ano foi lançado o FIFA17?,2016.,O FIFA17 foi lançado em 2016.,0.2857142857142857
+test_50,teex/amalia:q4_K_M,Qual é o primeiro console de videojogos?,Magnavox Odyssey.,O primeiro console de videojogos foi o Odyssey da Magnavox.,0.16666666666666669
+test_83,teex/amalia:q4_K_M,O que faz um NPC em videojogos?,Agir como personagens não-jogáveis.,"Os NPCs (Personagens Não Jogáveis) em videojogos servem como personagens controlados pelo computador que interagem com o jogador, fornecendo missões, informações ou desafios.",0.21428571428571427
+train_26,llama3.1:8b,Qual é o objetivo do machine learning em videojogos?,Gerar conteúdo ou inteligência mais inteligente.,"O objetivo do machine learning em videojogos é melhorar a experiência do jogador, personalizando o jogo e adaptando-se às habilidades e preferências do jogador.",0.0
+train_100,llama3.1:8b,Em que ano foi lançado o FIFA17?,2016.,Não há informação sobre o lançamento do FIFA 17 nos excertos fornecidos.,0.0
+train_107,llama3.1:8b,Qual Foi o primeiro jogo FPS?,"Maze War, em 1973.",Não há menção a um jogo FPS (First-Person Shooter) nos excertos fornecidos.,0.0
+train_121,llama3.1:8b,O que são shaders?,Scripts de gráficos.,"Os shaders são programas de computador que controlam a aparência visual de um jogo ou aplicativo, permitindo a personalização de efeitos visuais como luz, sombra e texturas.",0.06666666666666667
+train_184,llama3.1:8b,Que motor gráfico é amplamente usado em jogos?,Unity.,O motor gráfico Unity é amplamente usado em jogos.,0.19999999999999998
+train_285,llama3.1:8b,"Qual é o nome do protagonista principal da série ""The Legend of Zelda""?",Link.,"O nome do protagonista principal da série ""The Legend of Zelda"" é Link.",0.14285714285714288
+test_50,llama3.1:8b,Qual é o primeiro console de videojogos?,Magnavox Odyssey.,"O primeiro console de videojogos foi o Odyssey, lançado em 1972 pela Magnavox.",0.13333333333333336
+test_83,llama3.1:8b,O que faz um NPC em videojogos?,Agir como personagens não-jogáveis.,"Um NPC (Non-Player Character) em videojogos é um personagem que não é controlado pelo jogador e geralmente tem uma função específica no jogo, como fornecer informações ou desafios.",0.0588235294117647

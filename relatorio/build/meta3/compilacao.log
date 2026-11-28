@@ -231,7 +231,8 @@ brarytopaths.code.tex)))
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.sty
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.def)
 (c:/texlive/2026/texmf-dist/tex/latex/csquotes/csquotes.cfg)) (./details.tex)
-No file verificacao-meta3.aux.
+(C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
+meta3/verificacao-meta3.aux)
 (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 ) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
@@ -257,81 +258,21 @@ enc/dvips/cm-super/cm-super-t1.enc} <./FCTUC.png>] (./meta3/main.tex
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg)
 (c:/texlive/2026/texmf-dist/tex/latex/stmaryrd/Ustmry.fd)
 (c:/texlive/2026/texmf-dist/tex/latex/microtype/mt-eur.cfg)
-(./meta3/sections/Introducao.tex
-
-LaTeX Warning: Reference `sec:dados' on page 1 undefined on input line 17.
-
-
-LaTeX Warning: Reference `sec:metodologia' on page 1 undefined on input line 17
-.
-
-
-LaTeX Warning: Reference `sec:experiencias-resultados' on page 1 undefined on i
-nput line 17.
-
-
-LaTeX Warning: Reference `sec:erros' on page 1 undefined on input line 17.
-
-
-LaTeX Warning: Reference `sec:conclusoes' on page 1 undefined on input line 17.
-
-
-) (./meta3/sections/Dados.tex
+(./meta3/sections/Introducao.tex) (./meta3/sections/Dados.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.4 
-     [1{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-
-LaTeX Warning: Reference `tab:distribuicao-temas' on page 2 undefined on input 
-line 9.
-
-) (./meta3/sections/Metodologia.tex [2]
-
-LaTeX Warning: Reference `tab:config-experimentos' on page 3 undefined on input
- line 19.
-
-[3]) (./meta3/sections/Resultados.tex
-
-LaTeX Warning: Reference `tab:resultados-globais' on page 4 undefined on input 
-line 10.
-
-
-LaTeX Warning: Reference `tab:comparacao-teste' on page 4 undefined on input li
-ne 31.
-
-[4] (./meta3/tables/test/tabela_comparacao.tex)
-
-LaTeX Warning: Reference `tab:resultados-temas' on page 5 undefined on input li
-ne 44.
-
-) (./meta3/sections/Erros_e_Limitacoes.tex
-
-LaTeX Warning: Reference `tab:exemplos-correcao' on page 5 undefined on input l
-ine 7.
-
-
-LaTeX Warning: Reference `tab:tipologia-erros' on page 5 undefined on input lin
-e 23.
-
-[5]) (./meta3/sections/Conclusao.tex [6]))
+     [1{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}])
+(./meta3/sections/Metodologia.tex [2] [3]) (./meta3/sections/Resultados.tex
+[4] (./meta3/tables/test/tabela_comparacao.tex))
+(./meta3/sections/Erros_e_Limitacoes.tex [5]) (./meta3/sections/Conclusao.tex
+[6]))
 META3-BODY-PAGES=7
 [7] [8] (./meta3/apendices/rag_sources.tex) [9] [10] [11]
 (C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\
-meta3/verificacao-meta3.aux)
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package biblatex Warning: Please (re)run Biber on the file:
-(biblatex)                verificacao-meta3
-(biblatex)                and rerun LaTeX afterwards.
-
- )
+meta3/verificacao-meta3.aux) )
 (see the transcript file for additional information)<c:/texlive/2026/texmf-dist
 /fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/ty
 pe1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/publi
@@ -359,7 +300,7 @@ fonts/type1/public/cm-super/sftt0800.pfb><c:/texlive/2026/texmf-dist/fonts/type
 m-super/sftt1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sf
 tt1440.pfb>
 Output written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PL
-N\relatorio\build\meta3/verificacao-meta3.pdf" (12 pages, 798005 bytes).
+N\relatorio\build\meta3/verificacao-meta3.pdf" (12 pages, 797851 bytes).
 Transcript written on "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º An
 o\PLN\relatorio\build\meta3/verificacao-meta3.log".
 INFO - This is Biber 2.21
@@ -372,8 +313,8 @@ INFO - Processing section 0
 INFO - Looking for bibtex file 'References.bib' for section 0
 INFO - LaTeX decoding ...
 INFO - Found BibTeX data source 'References.bib'
-INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
 INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
 INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
 INFO - No sort tailoring available for locale 'pt-PT'
 INFO - Processing section 1

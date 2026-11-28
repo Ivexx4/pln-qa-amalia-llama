@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Teologia e Filosofia,llama3.1:8b,EM,20,20,n<30,0.0,0.0,0.0
+Teologia e Filosofia,teex/amalia:q4_K_M,EM,20,20,n<30,0.0,0.0,0.0
+Teologia e Filosofia,llama3.1:8b,Contains,20,20,n<30,0.05,0.0,0.15
+Teologia e Filosofia,teex/amalia:q4_K_M,Contains,20,20,n<30,0.05,0.0,0.15
+Teologia e Filosofia,llama3.1:8b,ROUGE_L,20,20,n<30,0.2310209562041005,0.16059079526152636,0.3086447563360034
+Teologia e Filosofia,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.2766439646437524,0.1831369409952814,0.3793679253034091
+Teologia e Filosofia,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6683184525,0.6327334611125,0.7045386264250001
+Teologia e Filosofia,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6827942625,0.6412611245375,0.728075059825
+Teologia e Filosofia,llama3.1:8b,Judge,20,20,n<30,0.5,0.3,0.7
+Teologia e Filosofia,teex/amalia:q4_K_M,Judge,20,20,n<30,0.6,0.4,0.8

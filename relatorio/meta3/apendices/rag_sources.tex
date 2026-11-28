@@ -4,8 +4,8 @@
 
 \section{Fontes Documentais do Sistema RAG}\label{app:fontes-rag}
 
-Este apêndice apresenta o catálogo completo das \textbf{59 fontes externas} recolhidas e indexadas na base documental do sistema de \textit{Retrieval-Augmented Generation} (RAG) que desenvolvi na Meta~3[cite: 1]. As fontes distribuem-se por \textbf{31 domínios distintos} e cobrem integralmente os \textbf{23 temas} do conjunto de dados (entre duas e cinco fontes por tema), combinando artigos enciclopédicos com fontes institucionais, académicas e normativas.
+Este apêndice apresenta o catálogo completo das \textbf{132 entradas bibliográficas} (99 fontes web + 11 livros de cibersegurança + 22 fontes adicionais: 5 referências normativas/standards e 17 artigos académicos).
 
-Todas as ligações foram submetidas a validação de endereço público, respeito pelas diretivas de \texttt{robots.txt}, limites de taxa de acesso e verificação de proveniência por \textit{hash} SHA-256, bloqueando ficheiros ou tabelas de perguntas e respostas do próprio projeto para evitar \textit{data leakage}.
+As fontes web foram submetidas a validação de endereço público, respeito pelas diretivas de \texttt{robots.txt}, limites de taxa de acesso e verificação de proveniência por \textit{hash} SHA-256. Os 11 livros de cibersegurança (PDFs locais) foram extraídos com \texttt{pypdf} (tecto de 150 000 caracteres por livro) e integrados no corpus do tema ``Cibersegurança'' como documentos \texttt{livro\_<chave>}. Nenhuma fonte provém do próprio projeto de avaliação, evitando \textit{data leakage}.
 
 \nocite{*}

@@ -1,0 +1,14 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_137,llama3.1:8b,Pintura,HUM,Que pintor modernista português nasceu em Amarante em 1887?,Amadeo de Souza-Cardoso,Amílcar de Castro.,0.28571428571428575,0.6301951
+train_138,llama3.1:8b,Pintura,LLM,Qual foi o movimento associado a Gustav Klimt?,Simbolismo,O movimento associado a Gustav Klimt foi o Art Nouveau.,0.0,0.5824233
+train_176,llama3.1:8b,Pintura,LLM,Em que país nasceu Frida Kahlo?,México,A resposta não está nos excertos fornecidos.,0.0,0.49886808
+train_255,llama3.1:8b,Pintura,HUM,"Quem pintou os ""Painéis de São Vicente de Fora""?",Nuno Gonçalves,"Não há informação nos excertos sobre quem pintou os ""Painéis de São Vicente de Fora"".",0.0,0.44486365
+train_275,llama3.1:8b,Pintura,LLM,Em que país nasceu Gustav Klimt?,Áustria,Austríaco.,0.0,0.514451
+train_283,llama3.1:8b,Pintura,HUM,"Em que museu de Madrid se encontra ""As Meninas"", de Diego Velázquez?",Museu do Prado,Não sei responder à sua pergunta com base nos excertos fornecidos.,0.0,0.44716147
+train_293,llama3.1:8b,Pintura,LLM,Em que cidade nasceu Henri Matisse?,Le Cateau-Cambrésis,Não há informações sobre o nascimento de Henri Matisse nos excertos fornecidos.,0.0,0.50779665
+train_306,llama3.1:8b,Pintura,HUM,Que alcunha ficou associada ao pintor renascentista português Vasco Fernandes?,Grão Vasco,"O pintor renascentista português Vasco Fernandes ficou associado à alcunha ""Branco"".",0.15384615384615385,0.6064835
+train_137,teex/amalia:q4_K_M,Pintura,HUM,Que pintor modernista português nasceu em Amarante em 1887?,Amadeo de Souza-Cardoso,Não há informação sobre um pintor modernista português nascido em Amarante em 1887 nos excertos fornecidos.,0.0,0.4713929
+train_138,teex/amalia:q4_K_M,Pintura,LLM,Qual foi o movimento associado a Gustav Klimt?,Simbolismo,Gustav Klimt é mais conhecido pelo movimento Art Nouveau.,0.0,0.5726663
+train_167,teex/amalia:q4_K_M,Pintura,LLM,Em que ano faleceu Andy Warhol?,1987,Os excertos fornecidos não contêm a resposta.,0.0,0.62727565
+train_293,teex/amalia:q4_K_M,Pintura,LLM,Em que cidade nasceu Henri Matisse?,Le Cateau-Cambrésis,"Henri Matisse nasceu em Le Havre, França.",0.2,0.58418393
+train_306,teex/amalia:q4_K_M,Pintura,HUM,Que alcunha ficou associada ao pintor renascentista português Vasco Fernandes?,Grão Vasco,Não há alcunha associada ao pintor renascentista português Vasco Fernandes.,0.16666666666666669,0.548039

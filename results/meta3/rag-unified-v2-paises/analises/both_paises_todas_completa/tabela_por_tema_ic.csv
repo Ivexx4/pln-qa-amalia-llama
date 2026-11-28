@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Países,llama3.1:8b,EM,20,20,n<30,0.0,0.0,0.0
+Países,teex/amalia:q4_K_M,EM,20,20,n<30,0.0,0.0,0.0
+Países,llama3.1:8b,Contains,20,20,n<30,0.25,0.05,0.45
+Países,teex/amalia:q4_K_M,Contains,20,20,n<30,0.1,0.0,0.25
+Países,llama3.1:8b,ROUGE_L,20,20,n<30,0.0879004329004329,0.025476190476190475,0.17151623376623376
+Países,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.010416666666666666,0.0,0.02708333333333333
+Países,llama3.1:8b,BERTScore_F1,20,20,n<30,0.5485080285,0.5093887475250001,0.5933386548125001
+Países,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.48999940999999997,0.470268719,0.5113182603875
+Países,llama3.1:8b,Judge,20,20,n<30,0.35,0.15,0.55
+Países,teex/amalia:q4_K_M,Judge,20,20,n<30,0.1,0.0,0.25

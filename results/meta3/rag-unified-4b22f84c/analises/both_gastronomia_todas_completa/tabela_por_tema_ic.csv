@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Gastronomia,llama3.1:8b,EM,20,20,n<30,0.2,0.05,0.4
+Gastronomia,teex/amalia:q4_K_M,EM,20,20,n<30,0.25,0.05,0.45
+Gastronomia,llama3.1:8b,Contains,20,20,n<30,0.2,0.05,0.4
+Gastronomia,teex/amalia:q4_K_M,Contains,20,20,n<30,0.5,0.3,0.7
+Gastronomia,llama3.1:8b,ROUGE_L,20,20,n<30,0.3022408963585434,0.13781512605042018,0.4855742296918767
+Gastronomia,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.4281222943722944,0.24439258658008658,0.6129443993506493
+Gastronomia,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6799752234999998,0.6142608901,0.7506229191374999
+Gastronomia,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.7393240290000002,0.6604961049750001,0.8199586676375001
+Gastronomia,llama3.1:8b,Judge,20,20,n<30,0.35,0.15,0.55
+Gastronomia,teex/amalia:q4_K_M,Judge,20,20,n<30,0.65,0.45,0.85

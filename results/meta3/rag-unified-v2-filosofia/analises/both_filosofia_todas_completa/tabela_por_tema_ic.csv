@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Filosofia,llama3.1:8b,EM,20,20,n<30,0.05,0.0,0.15
+Filosofia,teex/amalia:q4_K_M,EM,20,20,n<30,0.15,0.0,0.3
+Filosofia,llama3.1:8b,Contains,20,20,n<30,0.4,0.2,0.6
+Filosofia,teex/amalia:q4_K_M,Contains,20,20,n<30,0.65,0.45,0.85
+Filosofia,llama3.1:8b,ROUGE_L,20,20,n<30,0.3029211665527455,0.1648482683982684,0.44693017202096136
+Filosofia,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.4322060209567692,0.2751900320742067,0.5922524410328723
+Filosofia,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6592190950000001,0.602798187425,0.7170220325375
+Filosofia,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.707465341,0.6449070806249999,0.7735959933125
+Filosofia,llama3.1:8b,Judge,20,20,n<30,0.55,0.35,0.75
+Filosofia,teex/amalia:q4_K_M,Judge,20,20,n<30,0.85,0.7,1.0

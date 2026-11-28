@@ -1,0 +1,8 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_112,teex/amalia:q4_K_M,Qual país sul-americano é o maior produtor de soja?,Brasil,"O Brasil é o maior produtor de soja do mundo, sendo um país sul-americano.",0.125
+test_18,teex/amalia:q4_K_M,Qual é o país de língua nativa não inglesa com maior proficiência em inglês?,Países Baixos,Não há informação suficiente para determinar o país de língua nativa não inglesa com maior proficiência em inglês.,0.0
+train_112,llama3.1:8b,Qual país sul-americano é o maior produtor de soja?,Brasil,O Brasil é o maior produtor de soja do mundo.,0.18181818181818182
+train_227,llama3.1:8b,Qual país da Oceania é a maior economia em PIB nominal?,Austrália,A Austrália é a maior economia da Oceania em PIB nominal.,0.16666666666666669
+train_235,llama3.1:8b,Qual país da América do Sul tem a maior população de imigrantes portugueses?,Brasil,O Brasil tem a maior população de imigrantes portugueses da América do Sul.,0.14285714285714288
+train_277,llama3.1:8b,Qual é o país mais populoso do mundo?,Índia,A Índia é o país mais populoso do mundo.,0.19999999999999998
+test_54,llama3.1:8b,Qual é o país com maior utilização de LLMs?,Estados Unidos da América,Não há informação disponível nos excertos sobre o país com maior utilização de LLMs.,0.0

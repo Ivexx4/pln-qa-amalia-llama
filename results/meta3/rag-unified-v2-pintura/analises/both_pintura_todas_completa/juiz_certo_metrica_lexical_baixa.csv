@@ -1,0 +1,11 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_69,teex/amalia:q4_K_M,Em que cidade se destacou Johannes Vermeer?,Delft,Johannes Vermeer destacou-se em Delft.,0.2857142857142857
+train_255,teex/amalia:q4_K_M,"Quem pintou os ""Painéis de São Vicente de Fora""?",Nuno Gonçalves,"Os ""Painéis de São Vicente de Fora"" foram pintados por Nuno Gonçalves.",0.2857142857142857
+train_264,teex/amalia:q4_K_M,"Em que museu se encontra a ""Mona Lisa"" de Leonardo da Vinci?",Louvre,"A ""Mona Lisa"" de Leonardo da Vinci encontra-se no Museu do Louvre, em Paris.",0.125
+test_72,teex/amalia:q4_K_M,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pós-Impressionismo,"O movimento artístico a que se enquadra ""A Noite Estrelada"" de Vincent van Gogh é o pós-impressionismo.",0.19999999999999998
+train_57,llama3.1:8b,Como se chama a técnica de pintura que usa tinta diluída em água sobre papel?,Aguarela,A técnica de pintura que usa tinta diluída em água sobre papel é a aquarela.,0.0
+train_179,llama3.1:8b,"Em que ano pintou Pablo Picasso ""Guernica""?",1937,"Pablo Picasso pintou ""Guernica"" em 1937.",0.2857142857142857
+train_255,llama3.1:8b,"Quem pintou os ""Painéis de São Vicente de Fora""?",Nuno Gonçalves,"Os ""Painéis de São Vicente de Fora"" foram pintados por Nuno Gonçalves.",0.2857142857142857
+train_264,llama3.1:8b,"Em que museu se encontra a ""Mona Lisa"" de Leonardo da Vinci?",Louvre,"A ""Mona Lisa"" de Leonardo da Vinci encontra-se no Museu do Louvre, em Paris.",0.125
+test_15,llama3.1:8b,Que artista pintou o teto da Capela Sistina?,Michelangelo,Michelangelo pintou o teto da Capela Sistina.,0.25
+test_72,llama3.1:8b,"Em que movimento artístico se enquadra a obra ""A Noite Estrelada"" de Vincent van Gogh?",Pós-Impressionismo,"Não se enquadra em nenhum movimento artístico mencionado nos excertos, pois ""A Noite Estrelada"" é uma obra do pós-impressionismo.",0.18181818181818182

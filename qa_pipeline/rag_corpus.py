@@ -240,8 +240,93 @@ def load_corpus(out_dir: Path) -> list[dict]:
         return [json.loads(line) for line in stream if line.strip()]
 
 
+def unified_corpus_path(base: Path | None = None) -> Path:
+    return (base or rag_config.RAG_DIR) / "corpus-unificado.jsonl"
+
+
+def load_unified_corpus(base: Path | None = None) -> list[dict]:
+    """Carrega o corpus unificado de todos os temas (cada doc com campo 'theme')."""
+    path = unified_corpus_path(base)
+    if not path.is_file():
+        raise FileNotFoundError(f"Corpus unificado inexistente em {path}; execute 'main.py rag index-unified' primeiro.")
+    with path.open(encoding="utf-8") as stream:
+        return [json.loads(line) for line in stream if line.strip()]
+
+
+def merge_all_corpora(base: Path | None = None) -> list[dict]:
+    """Funde todos os corpus por tema (corpus.jsonl + documentos web rag_bib_*.json) num único corpus unificado.
+
+    Temas sem corpus.jsonl ainda contribuem com os documentos web extraídos do rag.bib.
+    """
+    rag_base = base or rag_config.RAG_DIR
+    all_docs: dict[str, dict] = {}  # key: theme/doc_id
+    themes: set[str] = set()
+
+    for theme_dir_path in sorted(rag_base.iterdir()):
+        if not theme_dir_path.is_dir() or theme_dir_path.name.startswith("_"):
+            continue
+        theme_name = slugify(theme_dir_path.name)
+        corpus_path = theme_dir_path / "corpus.jsonl"
+        docs = load_corpus(theme_dir_path) if corpus_path.is_file() else []
+        if docs:
+            n_added = 0
+            for doc in docs:
+                key = f"{theme_name}/{doc['doc_id']}"
+                if key not in all_docs:
+                    doc.setdefault("origin", "semente")
+                    doc["theme"] = theme_name  # normaliza para lower-case-hifenizado
+                    all_docs[key] = doc
+                    n_added += 1
+            if n_added:
+                themes.add(theme_name)
+                print(f"  {theme_dir_path.name}: +{n_added} docs (total parcial {len(all_docs)})")
+        # Documentos web extraídos do rag.bib (save_web_doc): ficheiros rag_bib_*.json
+        web_docs = sorted(theme_dir_path.glob("rag_bib_*.json"))
+        if web_docs:
+            n_web = 0
+            for web_path in web_docs:
+                try:
+                    doc = json.loads(web_path.read_text(encoding="utf-8"))
+                except (json.JSONDecodeError, OSError):
+                    print(f"  Aviso: {web_path.name} inválido, ignorado.")
+                    continue
+                if not doc.get("text"):
+                    continue
+                doc.setdefault("doc_id", web_path.stem.removeprefix("rag_bib_"))
+                doc.setdefault("origin", "web")
+                doc["theme"] = theme_name  # normaliza para o slug do tema (filtro de recuperação)
+                key = f"{theme_name}/{doc['doc_id']}"
+                if key not in all_docs:
+                    all_docs[key] = doc
+                    n_web += 1
+            if n_web:
+                themes.add(theme_name)
+                print(f"  {theme_dir_path.name}: +{n_web} docs web do rag.bib (total parcial {len(all_docs)})")
+
+    print(f"Fusão: {len(themes)} temas -> {len(all_docs)} documentos unificados")
+    return list(all_docs.values())
+
+
+def build_unified_corpus(base: Path | None = None) -> Path:
+    """Constrói corpus-unificado.jsonl a partir de todos os temas e devolve o caminho."""
+    rag_base = base or rag_config.RAG_DIR
+    out_path = unified_corpus_path(rag_base)
+    docs = merge_all_corpora(rag_base)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("w", encoding="utf-8") as stream:
+        for doc in docs:
+            stream.write(json.dumps(doc, ensure_ascii=False) + "\n")
+    print(f"Corpus unificado: {len(docs)} docs -> {out_path}")
+    return out_path
+
+
 def corpus_digest(out_dir: Path) -> str:
     return cache.digest_file(out_dir / "corpus.jsonl")
+
+
+def unified_corpus_digest(base: Path | None = None) -> str:
+    """Hash do corpus unificado (corpus-unificado.jsonl); usado no manifesto em modo unificado."""
+    return cache.digest_file(unified_corpus_path(base))
 
 
 def _split_long(paragraph: str, size: int) -> list[str]:

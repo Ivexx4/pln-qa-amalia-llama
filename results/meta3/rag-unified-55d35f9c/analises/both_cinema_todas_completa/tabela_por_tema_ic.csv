@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Cinema,llama3.1:8b,EM,20,20,n<30,0.05,0.0,0.15
+Cinema,teex/amalia:q4_K_M,EM,20,20,n<30,0.15,0.0,0.3
+Cinema,llama3.1:8b,Contains,20,20,n<30,0.2,0.05,0.4
+Cinema,teex/amalia:q4_K_M,Contains,20,20,n<30,0.25,0.05,0.45
+Cinema,llama3.1:8b,ROUGE_L,20,20,n<30,0.1683303202010296,0.0711950819489435,0.290601812295891
+Cinema,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.24748359040994133,0.11130967967496859,0.40327012454155914
+Cinema,llama3.1:8b,BERTScore_F1,20,20,n<30,0.5801925380000001,0.5252227942624998,0.640492430175
+Cinema,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6420850574999999,0.5623751101375,0.729883890275
+Cinema,llama3.1:8b,Judge,20,20,n<30,0.2,0.05,0.4
+Cinema,teex/amalia:q4_K_M,Judge,20,20,n<30,0.35,0.15,0.55

@@ -1,4 +1,4 @@
-# PLN 2026/2027 — Meta 2: resposta a perguntas
+# PLN 2026/2027 — Meta 3: resposta a perguntas+Rag e comparação dos resultados
 
 O projeto compara o AMALIA e o Llama 3.1 8B em perguntas de resposta curta, com avaliação lexical e semântica. Os conjuntos originais de treino e teste estão em `data/`; por omissão são avaliados em conjunto, sem treino dos modelos.
 

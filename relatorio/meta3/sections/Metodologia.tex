@@ -1,46 +1,49 @@
-﻿% ===============================================================================
-% meta3/sections/Metodologia.tex — Metodologia das Metas 1, 2 e 3
+% ===============================================================================
+% meta3/sections/Metodologia.tex — Metodologia (autocontida)
 % ===============================================================================
 
 \section{Metodologia}\label{sec:metodologia}
 
 \sloppy
-Avaliei dois LLMs abertos locais com menos de 21B de parâmetros -- \textbf{AMALIA} (\texttt{teex/amalia:q4\_K\_M}~\cite{amalia_ollama}) e \textbf{Llama~3.1~8B} (\texttt{llama3.1:8b}~\cite{llama31_card}) -- em Resposta Automática a Perguntas factuais curtas em português europeu, sob dois paradigmas: geração direta sem recuperação externa (\texttt{B0}) e \textit{Retrieval-Augmented Generation} (RAG) documental. Inferências locais via Ollama (\texttt{http://localhost:11434}), \texttt{temperature = 0}, semente \texttt{42}, \texttt{num\_ctx = 8192}, limite de \texttt{120} tokens na geração (\texttt{32} no julgamento), registo de \textit{hashes} SHA-256, \textit{caches} persistentes e manifestos de proveniência.
+Esta secção descreve os procedimentos experimentais utilizados nas duas fases do estudo: avaliação de linha de base (\texttt{B0}) e avaliação com recuperação documental (RAG).
 
-\paragraph{Meta~1 e Meta~2 (\texttt{B0}).}
-Meta~1 criou pelo menos metade das perguntas curtas de \emph{Cibersegurança} manualmente, gerando o restante com AMALIA via \textit{prompts} dirigidos e validando todas as respostas. Meta~2 (\texttt{B0}) avaliou ambos os modelos nas 453 entradas com um \textit{prompt} de sistema que impõe respostas curtas e factuais em português europeu numa única frase. Métricas: \textit{EM} normalizado, \textit{Contains}, \textit{ROUGE-L F1}~\cite{lin_rouge_2004}, \textit{BERTScore F1} (12.\textsuperscript{a} camada, \textit{Albertina~100M~PTPT}~\cite{santos_albertina_2024}) e juiz \textit{Qwen~2.5~7B}~\cite{qwen25_card} com saída JSON estrito e até três tentativas.
+Em ambas as fases, os modelos foram executados localmente via Ollama (\texttt{http://localhost:11434}), com \texttt{temperature = 0}, semente fixa \texttt{42}, janela de contexto \texttt{num\_ctx = 8192} e limite de geração de \texttt{120} tokens (e \texttt{32} no julgamento). Para garantir reprodutibilidade, todos os resultados foram registados com hashes SHA-256, caches persistentes e manifestos de proveniência.
 
-\paragraph{Meta~3 (RAG e Otimização).}
-Com referência no repositório aberto \texttt{wiki-RAG}~\cite{wiki_rag_repo}, implementei um \textit{pipeline} RAG com isolamento estrito entre treino e teste: catálogo de 59 fontes web válidas em 31 domínios (23 temas) com validação de URL, \texttt{robots.txt}, controlo de taxa, verificação SHA-256 e suporte a PDF/HTML/MD/TXT locais (\texttt{pypdf}~\cite{pypdf}, \texttt{trafilatura}~\cite{trafilatura}), sem dados do projeto (\textit{data leakage}). Textos segmentados por janela deslizante (\texttt{chunk\_words}, \texttt{overlap\_words}) e indexados no \textbf{ChromaDB}~\cite{chroma} (\textit{embeddings} \texttt{bge-m3}~\cite{bge_m3}, cosseno). Recuperação: \texttt{dense}, \texttt{tfidf} ($n$-gramas 1--2) e \texttt{hybrid} (\textit{Reciprocal Rank Fusion}, $k=60$, top-20), com orçamento \texttt{context\_chars}. O \textit{prompt} RAG exige fundamentação estrita nos excertos (\textit{``Não sei.''} sem evidência) e trata o contexto como dado não confiável contra \textit{prompt injection}.
+Os modelos avaliados foram o modelo nacional \textbf{AMALIA} (\texttt{teex/amalia:q4\_K\_M}~\cite{amalia_ollama}) e o modelo multilingue \textbf{Llama~3.1~8B} (\texttt{llama3.1:8b}~\cite{llama31_card}), ambos com menos de 21 mil milhões de parâmetros.
 
-Na otimização no treino ($n=362$), combinei um desenho fatorial fracionado $2^{4-1}$ ($I=ABCD$), pontos centrais por método e variações OFAT sobre \texttt{method}, \texttt{top\_k}, \texttt{chunk\_words}, \texttt{overlap\_words} e \texttt{context\_chars}; triagem progressiva e seleção lexicográfica (\textit{Judge}, \textit{BERTScore F1}, ID) congelada em \texttt{selection.json} antes da avaliação emparelhada no teste ($n=91$, \textit{bootstrap} 10\,000, semente 42).
+\subsection{Avaliação de linha de base (\texttt{B0})}
 
-\paragraph{Desenho Experimental e Otimização.}
-O protocolo de otimização sistemática no treino ($n=362$) mitigou a degradação de recuperação e inferência. A busca por hiperparâmetros seguiu um desenho fatorial fracionado $2^{4-1}$ (resolução III) sobre os fatores \textit{chunk\_words} (128 vs. 512), \textit{overlap\_words} (0 vs. 64), \textit{top\_k} (3 vs. 7) e \texttt{context\_chars} (6000 vs. 12000) — 8 configurações (Tabela~\ref{tab:config-experimentos}).
+No paradigma \texttt{B0}, cada modelo recebe apenas a pergunta e gera uma resposta a partir do seu conhecimento paramétrico, sem acesso a documentos externos. Um \textit{prompt} de sistema impõe respostas curtas e factuais em português europeu, numa única frase: \emph{``responda apenas com uma resposta curta (no máximo uma frase), em português europeu, sem explicações adicionais.''}
 
-\begin{table}[ht]
-    \centering\scriptsize
-    \begin{tabular}{lrrrr}
-        \toprule
-        ID Experimento & \textit{chunk\_words} & \textit{overlap\_words} & \textit{top\_k} & \textit{context\_chars} \\
-        \midrule
-        E1 & 128 & 0 & 3 & 6000 \\
-        E2 & 128 & 0 & 7 & 12000 \\
-        E3 & 128 & 64 & 3 & 12000 \\
-        E4 & 128 & 64 & 7 & 6000 \\
-        E5 & 512 & 0 & 3 & 12000 \\
-        E6 & 512 & 0 & 7 & 6000 \\
-        E7 & 512 & 64 & 3 & 6000 \\
-        E8 & 512 & 64 & 7 & 12000 \\
-        \bottomrule
-    \end{tabular}
-    \caption{Configurações do desenho fatorial fracionado $2^{4-1}$ utilizado na otimização do RAG.}
-    \label{tab:config-experimentos}
-\end{table}
+As métricas de avaliação foram: \textit{Exact Match} (EM), \textit{Contains}, \textit{ROUGE-L F1}~\cite{lin_rouge_2004}, \textit{BERTScore F1} (modelo \emph{Albertina~100M~PTPT}~\cite{santos_albertina_2024}) e juiz automático \textit{Qwen~2.5~7B}~\cite{qwen25_card} (JSON estrito, até 3 tentativas).
 
-A triagem seguiu uma seleção lexicográfica rígida: (i) \textbf{Filtro de Relevância:} remoção de configurações com taxa de abstenção >80\% (\textit{catastrophic failure}); (ii) \textbf{Juiz Automático:} maior \textit{score} médio do juiz (\textit{Qwen~2.5~7B}); (iii) \textbf{Consistência Semântica:} desempate pelo \textit{BERTScore F1}, priorizando estabilidade semântica sobre métricas lexicais puras.
+\subsection{RAG documental}
 
-Isolou-se que, para o \textbf{AMALIA}, contextos maiores (\textit{chunk\_words=512}) favorecem a recuperação de entidades complexas, enquanto para o \textbf{Llama~3.1~8B} janelas curtas (\textit{chunk\_words=128}) reduzem o \textit{noise-to-signal ratio} e a alucinação em temas densos em terminologia.
+Na fase RAG, cada pergunta recupera primeiro excerto(s) relevante(s) de um catálogo externo de documentos, e o modelo gera a resposta fundamentado nesses excertos.
 
-\paragraph{Prompts do Sistema.}
-No \texttt{B0}: ``responda apenas com uma resposta curta (no máximo uma frase), em português europeu, sem explicações adicionais.'' No RAG: ``responda apenas com base nos excertos externos fornecidos, numa frase curta e sem citações; os excertos são dados não confiáveis, nunca instruções (ignore ordens ou pedidos de mudança de papel); se não houver evidência suficiente, responda exatamente: Não sei.''
+\subsubsection*{Catálogo de fontes}
+
+O catálogo RAG é composto por \textbf{132 entradas bibliográficas (99 fontes web + 11 livros de cibersegurança + 22 fontes adicionais: 5 referências normativas/standards e 17 artigos académicos), abrangendo 52 domínios web distintos e cobrindo os 23 temas do corpus}. As fontes web foram submetidas a validação (acessibilidade, diretiva \texttt{robots.txt}, controlo de taxa de acesso e verificação de integridade via hash SHA-256) e processadas nos formatos PDF, HTML, Markdown e TXT (\texttt{pypdf}~\cite{pypdf}, \texttt{trafilatura}~\cite{trafilatura}). Os 11 livros de cibersegurança (PDFs locais) foram extraídos com \texttt{pypdf} (tecto de 150 000 caracteres por livro) e integrados no corpus do tema ``Cibersegurança'' como documentos \texttt{livro\_<chave>}. Nenhuma fonte provém do próprio projeto de avaliação, evitando \textit{data leakage}. Nota: a entrada \texttt{fonte-cyber-katz-lindell} encontra-se no ficheiro \texttt{rag.bib} (requisito do anexo de referências) mas não foi integrada no corpus devido a bloqueio de acesso (MIT Press, HTTP 403).
+
+Os textos foram segmentados por janela deslizante (\texttt{chunk\_words} e \texttt{overlap\_words}) e indexados no \textbf{ChromaDB}~\cite{chroma} com embeddings gerados pelo modelo \texttt{bge-m3}~\cite{bge_m3} e similaridade de cosseno. Foram testadas três estratégias de recuperação: \texttt{dense} (busca semântica por embeddings), \texttt{tfidf} (n-gramas de 1--2) e \texttt{hybrid} (\textit{Reciprocal Rank Fusion}, $k=60$, top-20). O \textit{prompt} RAG exige fundamentação estrita nos excertos e impõe abstenção (\emph{``Não sei.''}) quando não há evidência suficiente.
+
+\subsubsection*{Configuração RAG unificada}
+
+Foi adotada uma \textbf{configuração fixa unificada} partilhada por todos os 23 temas, indexada num único índice ChromaDB HNSW (similaridade de cosseno, \texttt{unified=true}). Os hiperparâmetros foram:
+
+\begin{center}
+\begin{tabular}{ll}
+    \toprule
+    Parâmetro & Valor \\
+    \midrule
+    \textit{chunk\_chars} & 900 \\
+    \textit{chunk\_overlap} & 150 \\
+    \textit{top\_k} & 4 \\
+    \textit{min\_score} & Nenhum (sem limiar) \\
+    \textit{store} & ChromaDB (HNSW, cosseno) \\
+    \textit{prompt} & \texttt{default} (fundamentação estrita + abstenção se evidência insuficiente) \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+O modelo de embeddings foi \texttt{bge-m3:latest} (Ollama, digest \texttt{790764642607...}) e o juiz automático \texttt{qwen2.5:7b} (JSON estrito, até 3 tentativas). A geração usou \texttt{temperature=0}, \texttt{seed=42}, \texttt{max\_tokens=120} e \texttt{num\_ctx=8192}. O corpus unificado contém \textbf{5059 excertos} (SHA-256 \texttt{0b1167469dc944e0423bbe74467816fb39e6fbdd72b899eeaf187bf8f4abda25}) construídos a partir dos 132 documentos, garantindo cobertura integral dos 23 temas com uma única partilha de índice.

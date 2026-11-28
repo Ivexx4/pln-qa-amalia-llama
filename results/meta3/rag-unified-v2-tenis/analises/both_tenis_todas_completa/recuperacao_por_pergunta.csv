@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_43,Ténis,HUM,Qual o torneio de ténis mais antigo do mundo?,Torneio de Wimbledon,1.0,1.0,1.0,0.7046340107917786,Ténis,1,1,1
+train_88,Ténis,HUM,Qual é o torneio de Grand Slam de ténis que decorre todos os anos em Nova Iorque?,US Open,1.0,1.0,1.0,0.6245909333229065,Ténis,1,1,1
+train_153,Ténis,LLM,Qual a medida padrão da raquete de ténis (comprimento)?,"Cerca de 68,6 cm",,0.0,0.6,0.7349082231521606,"Ténis | Rules of Tennis (English Edition, 2025) | ITF Rules of Tennis 2026",0,0,0
+train_155,Ténis,LLM,Quem é o maior vencedor do Open de França em singulares?,Rafael Nadal,2.0,0.5,1.0,0.5506989359855652,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,1,1
+train_162,Ténis,HUM,Qual é a superfície tradicional do Torneio de Wimbledon?,Relva,1.0,1.0,1.0,0.619864821434021,"Ténis | Rules of Tennis (English Edition, 2025)",1,1,1
+train_163,Ténis,HUM,Em que país decorre o torneio de Wimbledon?,Inglaterra,2.0,0.5,1.0,0.6303257346153259,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,1,1
+train_199,Ténis,HUM,Quem é o tenista com mais títulos de Grand Slams no mundo?,Novak Djokovic,3.0,0.3333333333333333,1.0,0.6953051090240479,Ténis,0,1,1
+train_205,Ténis,LLM,Qual o torneio do Grand Slam que se joga no saibro em Paris?,Roland Garros,1.0,1.0,1.0,0.6384742856025696,Ténis | Grand Slam Rulebook (2025),1,1,1
+train_245,Ténis,LLM,O que é um break no ténis?,Ganhar um jogo em que o adversário está ao serviço(quebra de serviço),,0.0,1.0,0.660502552986145,"Ténis | Rules of Tennis (English Edition, 2025)",0,0,0
+train_263,Ténis,HUM,Qual é o nome da parte onde o tenista segura a raquete?,Grip,,0.0,0.0,0.6038826704025269,"Rules of Tennis (English Edition, 2025) | The Inner Game of Tennis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001 | Ténis",0,0,0
+train_268,Ténis,LLM,Quantos pontos contam por jogo no ténis?,4(com pelo menos 2 de diferença),,0.0,0.7142857142857143,0.6808329224586487,"Ténis | Rules of Tennis (English Edition, 2025)",0,0,0
+train_309,Ténis,HUM,Onde é que o ténis teve origem?,França,1.0,1.0,1.0,0.7828658819198608,Ténis,1,1,1
+train_329,Ténis,LLM,Qual o primeiro torneio do ano do Grand Slam?,Australian Open,,0.0,0.5,0.6646853089332581,Ténis | Grand Slam Rulebook (2025),0,0,0
+train_330,Ténis,LLM,Qual o recorde de vitórias no Open de França em singulares?,14 vitórias,,0.0,0.0,0.5623175501823425,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,0,0
+train_346,Ténis,HUM,Quantos torneios de Grand Slam de Ténis no circuito mundial existem?,Quatro,1.0,1.0,1.0,0.771422803401947,Ténis | Grand Slam Rulebook (2025),1,1,1
+train_348,Ténis,LLM,Qual o nome do primeiro campeão do Australian Open em singulares?,Rodney Heath,,0.0,0.0,0.5390405654907227,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,0,0
+test_11,Ténis,HUM,Quais são as marcas de raquetes de ténis mais vendidas em Portugal?,"Wilson, Babolat e Head",,0.0,0.25,0.5370691418647766,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,0,0
+test_35,Ténis,LLM,Qual jogador conquistou o US Open em 2022?,Carlos Alcaraz,,0.0,0.0,0.5046536922454834,"Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,0,0
+test_53,Ténis,HUM,Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,Carlos Alcaraz,,0.0,0.0,0.4812461733818054,"Grand Slam Rulebook (2025) | Ténis | International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001",0,0,0
+test_80,Ténis,LLM,Qual o campeão do Open de França de 2023?,Novak Djokovic,,0.0,0.0,0.4798601269721985,"International Journal of Sports Science and Tennis Research, 10.1123/ijsnem.2025-0001 | Ténis",0,0,0

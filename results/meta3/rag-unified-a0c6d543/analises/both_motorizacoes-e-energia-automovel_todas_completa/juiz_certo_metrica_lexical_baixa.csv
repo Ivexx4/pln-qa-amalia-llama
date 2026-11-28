@@ -1,0 +1,10 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_20,teex/amalia:q4_K_M,Qual combustível renovável é derivado da biomassa e utilizado em alguns automóveis?,Biocombustíveis,"Biogás, um combustível renovável derivado da biomassa, é utilizado em alguns automóveis.",0.0
+train_114,teex/amalia:q4_K_M,Em que unidade se mede a capacidade de uma bateria de um carro elétrico?,Quilowatt-hora (kWh),A capacidade de uma bateria de um carro elétrico mede-se em kilowatts-hora (kWh).,0.2222222222222222
+train_116,teex/amalia:q4_K_M,"Na mecânica automóvel, o que significa a sigla DPF?",Filtro de partículas diesel,DPF significa Diesel Particulate Filter.,0.22222222222222224
+train_357,teex/amalia:q4_K_M,Que tipo de energia se liberta no processo de combustão de um motor convencional?,Energia térmica,A combustão de um motor convencional liberta energia química armazenada no combustível (como a gasolina) em energia térmica e cinética.,0.18181818181818182
+test_65,teex/amalia:q4_K_M,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Grafite,Os ânodos das baterias de iões de lítio são habitualmente fabricados em grafite.,0.14285714285714288
+train_38,llama3.1:8b,A que classe de motores pertence o motor a diesel?,Motores de ignição por compressão,O motor a diesel pertence à classe de motores de combustão interna.,0.23529411764705882
+train_201,llama3.1:8b,"No setor dos combustíveis automóveis, o que significa a sigla GPL?",Gás de Petróleo Liquefeito,"A sigla GPL não está relacionada aos excertos fornecidos, mas é uma sigla comum no setor dos combustíveis automóveis. GPL significa ""Gás de Petróleo Liquefeito"", um tipo de combustível alternativo para veículos.",0.2222222222222222
+train_251,llama3.1:8b,A que tipo de motor pertence o motor Wankel?,Motor rotativo,O motor Wankel é um tipo de motor de combustão interna.,0.15384615384615385
+train_282,llama3.1:8b,"O que significa a sigla LFP, nas baterias dos carros elétricos?",Fosfato de ferro-lítio,"LFP é uma sigla que significa Lithium Ferro Fosfato, um tipo de bateria de íon de lítio utilizada em alguns carros elétricos.",0.23076923076923075

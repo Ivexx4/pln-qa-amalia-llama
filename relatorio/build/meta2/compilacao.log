@@ -295,8 +295,8 @@ INFO - Processing section 0
 INFO - Looking for bibtex file 'References.bib' for section 0
 INFO - LaTeX decoding ...
 INFO - Found BibTeX data source 'References.bib'
-INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
 INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
 INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
 INFO - No sort tailoring available for locale 'pt-PT'
 INFO - Writing 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta2\verificacao-meta2.bbl' with encoding 'UTF-8'

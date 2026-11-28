@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Tradições e festas,llama3.1:8b,EM,20,20,n<30,0.15,0.0,0.3
+Tradições e festas,teex/amalia:q4_K_M,EM,20,20,n<30,0.05,0.0,0.15
+Tradições e festas,llama3.1:8b,Contains,20,20,n<30,0.3,0.1,0.5
+Tradições e festas,teex/amalia:q4_K_M,Contains,20,20,n<30,0.3,0.1,0.5
+Tradições e festas,llama3.1:8b,ROUGE_L,20,20,n<30,0.27899940711995036,0.1292431178753335,0.4459018433179723
+Tradições e festas,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.3290462962962963,0.20299768518518518,0.46291782407407406
+Tradições e festas,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6681890065,0.6061210890375,0.73584853095
+Tradições e festas,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6809381185000001,0.6281828517999999,0.7375350504874999
+Tradições e festas,llama3.1:8b,Judge,20,20,n<30,0.4,0.2,0.6
+Tradições e festas,teex/amalia:q4_K_M,Judge,20,20,n<30,0.6,0.4,0.8

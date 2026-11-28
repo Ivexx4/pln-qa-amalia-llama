@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_26,Videojogos,LLM,Qual é o objetivo do machine learning em videojogos?,Gerar conteúdo ou inteligência mais inteligente.,,0.0,0.3333333333333333,0.531146764755249,Jogo eletrônico,0,0,0
+train_27,Videojogos,HUM,Em que ano foi lançada a consola original PlayStation no Japão?,1994.,3.0,0.3333333333333333,1.0,0.6497515439987183,Jogo eletrônico | History of Nintendo,0,1,1
+train_40,Videojogos,LLM,Qual é um exemplo de jogo procedimental?,Starfield.,,0.0,0.0,0.4795730710029602,Jogo eletrônico,0,0,0
+train_83,Videojogos,HUM,Quais são os nomes das três cidades principais no jogo GTA San Andreas?,"As três cidades principais são Los Santos, San Fierro e Las Venturas.",,0.0,0.4166666666666667,0.4033222794532776,Jogo eletrônico | History of Nintendo | Game Developer: news and history of the video game industry,0,0,0
+train_100,Videojogos,HUM,Em que ano foi lançado o FIFA17?,2016.,3.0,0.3333333333333333,1.0,0.5093541145324707,Jogo eletrônico | History of Nintendo,0,1,1
+train_107,Videojogos,HUM,Qual Foi o primeiro jogo FPS?,"Maze War, em 1973.",,0.0,0.5,0.5432401895523071,Jogo eletrônico,0,0,0
+train_121,Videojogos,LLM,O que são shaders?,Scripts de gráficos.,,0.0,0.6666666666666666,0.4366603493690491,Jogo eletrônico | Computer History Museum,0,0,0
+train_139,Videojogos,HUM,Qual é o nome e o respetivo tempo do atual detentor do recorde de speedrun de Minecraft (RSG 1.16-1.19 Any% Glitchless)?,"O atual detentor é o Skycrab, com o tempo de 6:39 (6 minutos e 39 segundos).",,0.0,0.0,0.3688123822212219,Computer History Museum | Game Developer: news and history of the video game industry | History of Nintendo,0,0,0
+train_156,Videojogos,LLM,Qual é a linguagem principal para desenvolvimento de jogos?,C++.,,0.0,0.0,0.5221794247627258,Jogo eletrônico,0,0,0
+train_184,Videojogos,LLM,Que motor gráfico é amplamente usado em jogos?,Unity.,,0.0,0.0,0.502334475517273,Jogo eletrônico,0,0,0
+train_210,Videojogos,HUM,"Quem é o principal criador da franquia ""Super Mario""?",Shigeru Miyamoto.,,0.0,0.0,0.5075344443321228,History of Nintendo | Jogo eletrônico,0,0,0
+train_239,Videojogos,LLM,Qual é o jogo mais vendido de sempre?,Minecraft.,,0.0,0.0,0.6007079482078552,Game Developer: news and history of the video game industry | Jogo eletrônico,0,0,0
+train_269,Videojogos,LLM,O que é NLP em jogos?,Processamento de linguagem natural.,,0.0,0.25,0.47106409072875977,Jogo eletrônico,0,0,0
+train_285,Videojogos,HUM,"Qual é o nome do protagonista principal da série ""The Legend of Zelda""?",Link.,,0.0,0.0,0.3869897127151489,History of Nintendo | Jogo eletrônico,0,0,0
+train_343,Videojogos,LLM,Quem criou o Pac-Man?,Toru Iwatani.,,0.0,0.0,0.4297998547554016,Jogo eletrônico | Computer History Museum,0,0,0
+train_359,Videojogos,HUM,"Que estúdio é responsável pela criação da famosa franquia ""Grand Theft Auto"" (GTA)?",Rockstar Games.,,0.0,0.0,0.5394647717475891,Game Developer: news and history of the video game industry | History of Nintendo | Jogo eletrônico,0,0,0
+test_48,Videojogos,HUM,Que consola da Nintendo é considerada a mais vendida de todos os tempos?,Nintendo Switch.,1.0,1.0,1.0,0.6444987058639526,Jogo eletrônico | History of Nintendo,1,1,1
+test_50,Videojogos,LLM,Qual é o primeiro console de videojogos?,Magnavox Odyssey.,,0.0,1.0,0.7366531491279602,Jogo eletrônico,0,0,0
+test_83,Videojogos,LLM,O que faz um NPC em videojogos?,Agir como personagens não-jogáveis.,,0.0,0.4,0.5324416160583496,Jogo eletrônico,0,0,0
+test_90,Videojogos,HUM,Qual Foi o jogo vencedor do GOTY em 2020?,The Last of Us Part II,,0.0,0.3333333333333333,0.44379210472106934,Game Developer: news and history of the video game industry | Jogo eletrônico,0,0,0

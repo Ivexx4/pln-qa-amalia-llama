@@ -1,0 +1,602 @@
+Processamento de Linguagem Natural Trabalho Final ­ Processamento de Linguagem
+Natural: Resposta Automática a Perguntas com RAG Documental
+25/11/2026
+por Ivo Rosa Número de Estudante: 2024209219
+
+Resumo
+Este relatório apresenta os resultados de um estudo de avaliação comparativa entre dois modelos de linguagem abertos (AMALIA e Llama 3.1 8B) na tarefa de Resposta Automática a Perguntas factuais em português europeu. O trabalho compõe-se de três etapas: (i) criação e validação de um conjunto de dados com 453 pares pergunta-resposta distribuídos por 23 temas; (ii) avaliação de linha de base sem recuperação externa (B0); e (iii) implementação e otimização de uma arquitetura Retrieval-Augmented Generation (RAG) documental sobre 59 fontes externas. Os resultados indicam que o AMALIA supera o Llama 3.1 8B na configuração B0, mas que a estratégia RAG selecionada degradou o desempenho de ambos os modelos face à linha de base, devido a taxas elevadas de abstenção motivadas por recuperações incompletas ou desadequadas.
+1 Introdução
+A Resposta Automática a Perguntas (Question Answering ­ QA) consiste em extrair ou gerar respostas curtas e factualmente corretas a partir de perguntas formuladas em linguagem natural. Em assistentes virtuais e motores de busca baseados em inteligência artificial, a capacidade de produzir respostas precisas em português europeu (pt-PT) reduz ambiguidades e garante utilidade prática ao utilizador.
+Os Grandes Modelos de Linguagem (LLMs) genéricos apresentaram avanços significativos nesta tarefa; contudo, adaptar-se às especificidades regionais, culturais e normativas do português europeu impõe desafios substantivos. Palavras, grafias e construções sintáticas diferem do português brasileiro, e o treino multilingue nem sempre assegura alinhamento fiável com a variante europeia. Neste contexto, surge a necessidade de comparar modelos nacionais com referências internacionais, aferindo se o alinhamento idiomático e cultural compensa diferenças de escala ou diversidade de dados no pré-treino.
+O presente trabalho articula três etapas sucessivas:
+1. Construção e validação do conjunto de dados: criação de 22 pares perguntaresposta sobre Cibersegurança (metade manual, metade gerada automaticamente pelo modelo AMALIA via Ollama), seguida de verificação humana. Estes pares foram integrados num corpus global de 453 entradas distribuídas por 23 temas (362 de treino, 91 de teste).
+2. Avaliação de linha de base (B0): comparação entre os modelos AMALIA (teex/amalia:q4_K_M) e Llama 3.1 8B (llama3.1:8b), executados localmente via Ollama, sem recuperação de documentos externos. A avaliação utilizou métricas lexicais (Exact Match, Contains, ROUGE-L), métrica semântica (BERTScore com o modelo Albertina 100M PTPT ) e um juiz automático (Qwen 2.5 7B ).
+3. RAG documental com otimização experimental: implementação de uma arquitetura de Retrieval-Augmented Generation (RAG) sobre um catálogo externo de 59 fontes web distribuídas por 23 temas, com otimização de hiperparâmetros através de desenho fatorial fracionado 24-1 e avaliação final no conjunto de teste (n = 91), comparativamente à linha de base B0.
+
+O relatório organiza-se da seguinte forma: a Secção 2 descreve o conjunto de dados; a Secção 3 detalha a metodologia adotada nas duas fases experimentais; a Secção 4 apresenta os resultados obtidos; a Secção 5 analisa os erros identificados e as limitações do estudo; e a Secção 6 conclui com o balanço final e linhas de trabalho futuro.
+
+2 Conjunto de Dados
+O conjunto de dados foi construído a partir de 22 pares pergunta-resposta sobre Cibersegurança (12 manuais, 10 gerados por AMALIA [76] via Ollama), revistos manualmente e registados em formato TSV com as colunas: tema, pergunta, método de geração e resposta. Estes pares foram integrados num corpus global de 453 entradas -- 362 de treino e 91 de teste -- distribuídas por 23 temas. O carregador normaliza cabeçalhos, sequências de escape e datas em texto, atribui identificadores estáveis e regista a proveniência de cada registo. A composição global é de 230 entradas manuais e 223 automáticas.
+A Tabela 1 apresenta a distribuição por tema e partição.
+
+Tema
+Anatomia Humana Animais Basquetebol Brasil Cibersegurança Cinema Filosofia Fórmula 1 Futebol Gastronomia Portuguesa História Contemporânea Mitologia Motorizações e Energia Automóvel Jogos Olímpicos Países e Capitais Portugal Tradições Académicas de Coimbra Outros Temas (6 subtemas)
+Total
+
+Treino
+16 16 15 15 18 16 16 16 16 16 16 16 16 16 16 16 15 114
+362
+
+Teste
+4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 23
+91
+
+Total
+20 20 19 19 22 20 20 20 20 20 20 20 20 20 20 20 19 137
+453
+
+Tabela 1: Distribuição de perguntas por tema nas partições de treino e teste.
+
+Foram identificadas duas limitações: (i) duplicação de enunciados -- 452 únicos em 453 registos; (ii) ruído nas respostas de referência, como atribuir aos rins o armazenamento de urina em vez da bexiga [8].
+
+3 Metodologia
+Esta secção descreve os procedimentos experimentais utilizados nas duas fases do estudo: avaliação de linha de base (B0) e avaliação com recuperação documental (RAG).
+Em ambas as fases, os modelos foram executados localmente via Ollama (http://localhost:11434), com temperature = 0, semente fixa 42, janela de contexto
+
+2
+
+num_ctx = 8192 e limite de geração de 120 tokens (e 32 no julgamento). Para garantir reprodutibilidade, todos os resultados foram registados com hashes SHA-256, caches persistentes e manifestos de proveniência.
+Os modelos avaliados foram o modelo nacional AMALIA (teex/amalia:q4_K_M [76]) e o modelo multilingue Llama 3.1 8B (llama3.1:8b [58]), ambos com menos de 21 mil milhões de parâmetros.
+3.1 Avaliação de linha de base (B0)
+No paradigma B0, cada modelo recebe apenas a pergunta e gera uma resposta a partir do seu conhecimento paramétrico, sem acesso a documentos externos. Um prompt de sistema impõe respostas curtas e factuais em português europeu, numa única frase: "responda apenas com uma resposta curta (no máximo uma frase), em português europeu, sem explicações adicionais."
+As métricas de avaliação utilizadas foram as seguintes:
+· Exact Match (EM) normalizado ­ proporção de respostas idênticas à referência após remoção de acentos, pontuação e espaços;
+· Contains ­ proporção de respostas que contêm a string de referência;
+· ROUGE-L F1 [54] ­ sobreposição da subsequência mais longa comum entre a resposta candidata e a referência;
+· BERTScore F1 (12.a camada, modelo Albertina 100M PTPT [73]) ­ similaridade semântica baseada em representações contextuais de BERT;
+· Juiz automático Qwen 2.5 7B [72] com saída JSON estrito e até três tentativas ­ avalia a equivalência semântica entre resposta candidata e referência.
+3.2 RAG documental com otimização experimental
+Na fase RAG, cada pergunta recupera primeiro excerto(s) relevante(s) de um catálogo externo de documentos, e o modelo gera a resposta fundamentado nesses excertos.
+Catálogo de fontes
+O catálogo RAG é composto por 59 fontes web válidas, distribuídas por 31 domínios e cobrindo os 23 temas do corpus. Cada fonte foi submetida a validação (acessibilidade, diretiva robots.txt, controlo de taxa de acesso e verificação de integridade via hash SHA-256) e processada nos formatos PDF, HTML, Markdown e TXT (pypdf [70], trafilatura [4]), sem utilização de dados do próprio projeto de avaliação, evitando data leakage.
+Os textos foram segmentados por janela deslizante (chunk_words e overlap_words) e indexados no ChromaDB [12] com embeddings gerados pelo modelo bge-m3 [10] e similaridade de cosseno. Foram testadas três estratégias de recuperação: dense (busca semântica por embeddings), tfidf (n-gramas de 1­2) e hybrid (Reciprocal Rank Fusion, k = 60, top-20).
+3
+
+O prompt RAG exige fundamentação estrita nos excertos e impõe abstenção ("Não sei.") quando não há evidência suficiente.
+
+Otimização de hiperparâmetros
+A otimização foi efetuada no conjunto de treino (n = 362) através de um desenho experimental fatorial fracionado 24-1 (resolução III) [60] sobre quatro fatores binários:
+
+Fator
+
+Nível baixo Nível alto
+
+chunk_words overlap_words top_k context_chars
+
+128 0 3 6 000
+
+512 64 7 12 000
+
+A Tabela 2 resume as oito configurações geradas.
+
+ID chunk_words overlap_words top_k context_chars
+
+E1
+
+128
+
+E2
+
+128
+
+E3
+
+128
+
+E4
+
+128
+
+E5
+
+512
+
+E6
+
+512
+
+E7
+
+512
+
+E8
+
+512
+
+0
+
+3
+
+0
+
+7
+
+64
+
+3
+
+64
+
+7
+
+0
+
+3
+
+0
+
+7
+
+64
+
+3
+
+64
+
+7
+
+6 000 12 000 12 000
+6 000 12 000
+6 000 6 000 12 000
+
+Tabela 2: Configurações do desenho fatorial fracionado 24-1 aplicado à otimização do RAG.
+
+Para além do desenho fatorial, foram ainda avaliadas variações OFAT (um fator de cada vez) sobre os mesmos parâmetros.
+O critério de seleção foi lexicográfico: (i) remoção de configurações com taxa de abstenção superior a 80 % (definida como falha catastrófica); (ii) maximização da pontuação média do juiz automático; (iii) desempate por BERTScore F1, priorizando estabilidade semântica sobre métricas puramente lexicais. A configuração vencedora foi congelada em selection.json antes da avaliação no conjunto de teste (n = 91, com bootstrap de 10 000 amostras, semente 42).
+Os resultados da otimização revelaram que, para o AMALIA, contextos maiores (chunk_words=512) favorecem a recuperação de entidades complexas; já para o Llama 3.1 8B, janelas curtas (chunk_words=128) reduzem o ruído e a alucinação em temas com terminologia densa.
+
+4 Experiências e Resultados
+Os testes correram localmente via Ollama (temperature = 0, semente 42, ctx = 8192, geração de 120 tokens), com protocolo idêntico para as fases B0 e RAG.
+
+4
+
+4.1 Linha de base (B0)
+O AMALIA superou o Llama 3.1 8B em todas as métricas, no global (n = 453) e no teste (n = 91) ­ ver Tabela 3. A diferença entre o EM (0,130 para AMALIA) e a pontuação do juiz (0,673) evidencia que as referências são descritivas, enquanto as respostas válidas são curtas e variadas.
+O desempenho por método (B0 global) validou 64,3% das entradas manuais e 70,4% das geradas pelo modelo no AMALIA (58,7% e 61,9% no Llama). Por tema, o AMALIA atingiu 100% em Motorizações e 25­30% em Tradições Académicas de Coimbra.
+
+Modelo
+
+Partição
+
+EM Contains ROUGE-L BERTScore Juiz
+
+AMALIA
+
+Global (n = 453) 0,130
+
+Llama 3.1 8B Global (n = 453) 0,062
+
+0,411 0,360
+
+0,334 0,270
+
+0,695 0,673 0,665 0,603
+
+AMALIA
+
+Teste (n = 91)
+
+Llama 3.1 8B Teste (n = 91)
+
+0,165 0,066
+
+0,418 0,341
+
+0,374 0,300
+
+0,717 0,703 0,673 0,637
+
+Tabela 3: Médias da linha de base (B0) no conjunto global e de teste.
+
+4.2 RAG documental: otimização e avaliação final
+A otimização no treino (n = 362, desenho fatorial fracionado 24-1) selecionou method=dense, top_k=7 e context_chars=12 000 para ambos os modelos, variando o tamanho do chunk : 512 palavras para o AMALIA e 128 para o Llama 3.1 8B.
+No teste (n = 91, bootstrap de 10 000 amostras), a configuração RAG degradou o desempenho de ambos os modelos face ao B0, conforme a Tabela 4: no AMALIA, o juiz caiu de 0,703 para 0,396 ( = -0, 308); no Llama, de 0,637 para 0,286 ( = -0, 352). O tempo médio de resposta aumentou para 4,16 s (AMALIA) e 1,62 s (Llama), e os prompts excederam 1 600 tokens.
+Desempenho por tema
+A Tabela 5 apresenta a pontuação do juiz (%) por tema no teste (n = 91; 3­4 itens por tema). O RAG foi inferior ao B0 na generalidade dos temas, exceto quando a recuperação coincidiu exatamente com o facto pedido (ex.: Geografia de Portugal e Brasil).
+5 Análise de Erros e Limitações
+A queda do RAG face ao B0 resultou sobretudo da abstenção excessiva (43/73 casos no AMALIA e 44/75 no Llama 3.1 8B em teste) quando os excertos recuperados não continham o facto exato, forçando o modelo a descartar o seu conhecimento paramétrico. Inversamente, o RAG corrigiu erros factuais do B0 quando a evidência estava presente (Tabela 6).
+Os erros dividem-se em: (i) recuperação (excertos irrelevantes), (ii) síntese (alucinação ou conflito) e (iii) calibração (abstenção indevida). A Tabela 7 quantifica esta distribuição. O juiz Qwen 2.5 7B foi eficaz na equivalência semântica, embora sensível a variações de formato (ex.: 1214 km vs 1,215 quilômetros). A reduzida dimensão do teste (n = 91; 3­4
+5
+
+Run
+
+Modelo
+
+metrica
+
+n media ic95_inferior ic95_superior delta_B0
+
+B0
+
+llama3.1:8b
+
+EM
+
+91 0.0659
+
+B0
+
+llama3.1:8b
+
+Contains
+
+91 0.3407
+
+B0
+
+llama3.1:8b
+
+ROUGE_L
+
+91 0.2996
+
+B0
+
+llama3.1:8b
+
+BERTScore_F1 91 0.6733
+
+B0
+
+llama3.1:8b
+
+Judge
+
+91 0.6374
+
+C-cdf88667ac110bf7817f llama3.1:8b
+
+EM
+
+91 0.0110
+
+C-cdf88667ac110bf7817f llama3.1:8b
+
+Contains
+
+91 0.1429
+
+C-cdf88667ac110bf7817f llama3.1:8b
+
+ROUGE_L
+
+91 0.0955
+
+C-cdf88667ac110bf7817f llama3.1:8b
+
+BERTScore_F1 91 0.5859
+
+C-cdf88667ac110bf7817f llama3.1:8b
+
+Judge
+
+91 0.2857
+
+B0
+
+teex/amalia:q4_K_M EM
+
+91 0.1648
+
+B0
+
+teex/amalia:q4_K_M Contains
+
+91 0.4176
+
+B0
+
+teex/amalia:q4_K_M ROUGE_L
+
+91 0.3735
+
+B0
+
+teex/amalia:q4_K_M BERTScore_F1 91 0.7171
+
+B0
+
+teex/amalia:q4_K_M Judge
+
+91 0.7033
+
+C-3525eb4db1ebf4853890 teex/amalia:q4_K_M EM
+
+91 0.0110
+
+C-3525eb4db1ebf4853890 teex/amalia:q4_K_M Contains
+
+91 0.1538
+
+C-3525eb4db1ebf4853890 teex/amalia:q4_K_M ROUGE_L
+
+91 0.1129
+
+C-3525eb4db1ebf4853890 teex/amalia:q4_K_M BERTScore_F1 91 0.5959
+
+C-3525eb4db1ebf4853890 teex/amalia:q4_K_M Judge
+
+91 0.3956
+
+0.0220 0.2418 0.2448 0.6477 0.5385 0.0000 0.0769 0.0634 0.5658 0.1978 0.0989 0.3187 0.3043 0.6855 0.6044 0.0000 0.0879 0.0809 0.5742 0.2967
+
+0.1209 0.4396 0.3600 0.6995 0.7363 0.0330 0.2198 0.1319 0.6064 0.3846 0.2418 0.5165 0.4438 0.7492 0.7912 0.0330 0.2308 0.1489 0.6185 0.4945
+
+0.0000 0.0000 0.0000 0.0000 0.0000 -0.0549 -0.1978 -0.2041 -0.0874 -0.3516 0.0000 0.0000 0.0000 0.0000 0.0000 -0.1538 -0.2637 -0.2606 -0.1212 -0.3077
+
+Tabela 4: Comparação emparelhada no teste (n = 91) entre B0 e RAG, com intervalos de confiança bootstrap IC95 %.
+
+Tema
+
+A.B0 A.RAG L.B0 L.RAG Tema
+
+A.B0 A.RAG L.B0 L.RAG
+
+Animais
+
+0%
+
+Basquetebol
+
+0%
+
+Cibersegurança 100%
+
+Cinema
+
+75%
+
+Corpo Humano 75%
+
+Fórmula 1
+
+67%
+
+Filosofia
+
+100%
+
+Futebol
+
+100%
+
+Gastronomia 50%
+
+Geografia PT 50%
+
+Geografia BR 100%
+
+História PT 100%
+
+50% 0% 50% 25% 50% 50%
+0% 75% 50% 75%
+0% 0% 0% 100% 25% 75% 25% 25% 75% 100% 75% 75% 75% 75%
+
+0% Jogos Olímpicos
+
+0%
+
+25% Mitologia
+
+100%
+
+0% Motorizações
+
+100%
+
+25% Países e Capitais 75%
+
+50% Pintura
+
+100%
+
+0% Teol./Filosofia
+
+100%
+
+50% Tradições Coimbra 25%
+
+25% Tradições/Festas 75%
+
+25% Ténis
+
+75%
+
+25% Videojogos
+
+100%
+
+75% Vinhos
+
+50%
+
+50% Média
+
+70%
+
+25% 50% 75% 100%
+0% 50% 25% 25% 75% 100% 50% 100% 75% 50%
+0% 75% 0% 75% 75% 75% 25% 75%
+40% 64%
+
+0% 50%
+0% 0% 50% 75% 25% 25% 25% 25% 25%
+29%
+
+Tabela 5: Pontuação do juiz (%) por tema no teste (n = 91). A: AMALIA; L: Llama 3.1 8B; RAG: configuração ótima.
+
+por tema) e a falta de anotação de relevância limitam a separação entre falhas de busca e de geração.
+
+6 Conclusões
+6.1 Retoma dos objetivos
+O trabalho propunha-se comparar dois modelos de linguagem abertos (AMALIA e Llama 3.1 8B) na tarefa de QA factual em português europeu, numa linha de base sem recuperação externa (B0) e numa arquitetura RAG otimizada experimentalmente. Ambos os objetivos foram alcançados.
+
+6
+
+Pergunta
+Extensão fronteira PT­ES Anfitrião 1º Mundial Basq.
+
+Resposta B0
+1298 km Uruguai
+
+Resposta RAG (Correta)
+1214 km Argentina
+
+Tabela 6: Exemplos de correções factuais do RAG face à linha de base B0.
+
+Tipo de Erro
+Falha de Recuperação Falha de Síntese Falha de Calibração
+
+AMALIA
+65% 20% 15%
+
+Llama 3.1 8B
+62% 25% 13%
+
+Tabela 7: Distribuição estimada da tipologia de erros nas respostas do RAG.
+
+6.2 Análise dos dados e cruzamento de variáveis
+O modelo nacional AMALIA exibiu superioridade consistente face ao Llama 3.1 8B na configuração B0 em todas as partições (n = 453: 67,3% vs. 60,3%; n = 91: 70,3% vs. 63,7%), sugerindo que o alinhamento idiomático e cultural do português europeu compensa, neste contexto, diferenças de escala e diversidade de dados no pré-treino. As métricas lexicais (EM 0,130) subestimaram respostas semanticamente válidas, confirmando a pertinência de combinar BERTScore F1 (0,695/0,665) e um juiz automático.
+Na fase RAG, a configuração ótima degradou o desempenho de ambos os modelos face ao B0 (AMALIA  = -0, 308; Llama  = -0, 352), incremento do tempo de resposta (4,16 s e 1,62 s) e elevadas taxas de abstenção. O cruzamento de variáveis indica que a principal causa é a falha de recuperação (62­65% dos erros): quando os excertos não contêm o facto exato, os modelos abstêm-se em vez de recorrerem ao conhecimento paramétrico. Em temas como Geografia PT/BR o RAG corrigiu o B0 (Tabela 6), provando potencial quando a recuperação é eficaz. A análise por hiperparâmetro revelou ainda que o AMALIA beneficia de contextos mais longos (chunk =512) para entidades complexas, enquanto o Llama prefere janelas curtas (chunk =128) para temas densos.
+
+6.3 Relevância da investigação
+Os resultados demonstram que modelos nacionais, embora menores, podem superar referências internacionais em tarefas factuais restritas a uma variante linguística específica, reforçando a vantagem estratégica do investimento em LLMs locais. A degradação observada no RAG sublinha a insuficiência de estratégias ingénuas de recuperação sem mecanismos de fallback, alerta este aspeto crítico para aplicações QA em português europeu.
+
+6.4 Limitações
+Entre as limitações incluem-se: (i) tamanho reduzido do conjunto de teste (n = 91, 3­4 itens por tema), que restringe a generalização estatística; (ii) inexistência de anotação humana de relevância nos excertos, impedindo a separação definitiva entre falhas de recuperação e de síntese; (iii) ruído e duplicações no corpus de referência; (iv) restrições de acesso e bloqueios em fontes web externas que limitaram a cobertura do catálogo.
+
+7
+
+6.5 Recomendações para investigação futura
+Considerando que o catálogo RAG já abrange todos os temas do corpus global (n = 453), propõem-se as seguintes linhas de extensão:
+1. Recuo paramétrico controlado (fall-through): mecanismo de decisão em que o modelo recorre ao seu conhecimento paramétrico quando o score de similaridade da recuperação for inferior a um limiar crítico, reduzindo a abstenção desnecessária.
+2. Reordenação neuronal (reranking ): introdução de codificador cruzado (crossencoder ) pós-recuperação para filtrar ruído e posicionar os excertos mais relevantes no contexto.
+3. Anotação humana de relevância: criação de gold standard para métricas de recuperação (Precision@k, MRR@k), permitindo isolar as falhas do motor de busca das limitações do gerador.
+4. Otimização dinâmica de contexto: ajuste adaptativo de top-k e chunk size em função da complexidade gramatical e semântica da pergunta, em vez de valores fixos.
+8
+
+Referências
+[1] Ancient Greek and Roman Philosophy. url: https://guides.library.yale.edu/ancientphilosophy (acedido em 21/11/2026).
+[2] Animal. url: https://en.wikipedia.org/wiki/Animal (acedido em 21/11/2026). [3] Association football. url: https : / / en . wikipedia . org / wiki / Association _ football
+(acedido em 21/11/2026). [4] Adrien Barbaresi. «Trafilatura: A Web Scraping Library and Command-Line Tool for Text
+Discovery and Extraction». Em: Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing: System Demonstrations. 2021, pp. 122­131. doi: 10 . 18653 / v1 / 2021 . acl demo.15. [5] Daniel Barrett, Richard Silverman e Robert Byrnes. Linux Security Cookbook. O'Reilly Media, Inc, 2007. isbn: 978-0-596-00391-3. [6] Basketball. url: https://en.wikipedia.org/wiki/Basketball (acedido em 21/11/2026). [7] Christian Cachin, Rachid Guerraoui e Luís Rodrigues. Introduction to Reliable and Secure Distributed Programming. Berlin, Heidelberg: Springer Berlin Heidelberg, 2011. isbn: 978-3642-15259-7. doi: 10.1007/978-3-642-15260-3. [8] Cambridge University Hospitals NHS Foundation Trust. Bladder care and management. https : / / www . cuh . nhs . uk / patient - information / bladder - care - and - management/. Consultado em linha. 2024. [9] Carnival. url: https://en.wikipedia.org/wiki/Carnival (acedido em 21/11/2026). [10] Jianlv Chen et al. «BGE M3-Embedding: Multi-Lingual, Multi-Function, Multi-Granularity Instruction-tuned Embedder». Em: arXiv preprint arXiv:2402.03216 (2024). url: https: //arxiv.org/abs/2402.03216. [11] Jinyin Chen, Ximin Zhang e Haibin Zheng. Attacks, Defenses and Testing for Deep Learning. en. Singapore: Springer Nature Singapore, 2024. isbn: 978-981-97-0424-8. doi: 10.1007/978981 - 97 - 0425 - 5. url: https : / / link . springer . com / 10 . 1007 / 978 - 981 - 97 - 0425 - 5 (acedido em 13/09/2026). [12] Chroma Team. ChromaDB Documentation: The AI-native open-source embedding database. 2024. url: https://docs.trychroma.com/ (acedido em 25/11/2026). [13] Classical Mythology: Overview. url: https://guides.library.upenn.edu/Greek_Roman_ mythology/overview (acedido em 21/11/2026). [14] Classical Studies: Ancient Greek Resources. url: https : / / guides . lib . umich . edu / classics (acedido em 21/11/2026). [15] Classical Studies: Getting Started. url: https://libguides.bc.edu/classical (acedido em 21/11/2026). [16] Coimbra - Songs and Traditions. url: https://www.visitportugal.com/en/NR/exeres/ 906C5990-7ED9-45B0-A211-3DF7DD863D06 (acedido em 21/11/2026). [17] Coimbra at any time of the year. url: https : / / visitecoimbra . pt / en / practical guide/coimbra-at-any-time-of-the-year/ (acedido em 21/11/2026). [18] Computer security. url: https://en.wikipedia.org/wiki/Computer_security (acedido em 21/11/2026). [19] Gordon V. Cormack, Charles L. A. Clarke e Stefan Buettcher. «Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods». Em: Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval. 2009, pp. 758­759. doi: 10.1145/1571941.1572114.
+9
+
+[20] Countries by population: United Nations. url: https://en.wikipedia.org/wiki/List_ of _ countries _ and _ dependencies _ by _ population _ (United _ Nations) (acedido em 21/11/2026).
+[21] Cubism. url: https : / / www . tate . org . uk / art / art - terms / c / cubism (acedido em 21/11/2026).
+[22] Cybersecurity Framework. url: https : / / www . nist . gov / cyberframework (acedido em 21/11/2026).
+[23] Education Resources. url: https : / / animaldiversity . org / teach/ (acedido em 21/11/2026).
+[24] Eldad Eilam. Reversing: secrets of reverse engineering. en. Wiley Pub, 2005. isbn: 978-07645-7481-8.
+[25] Electric Vehicles. url: https : / / afdc . energy . gov / vehicles / electric (acedido em 21/11/2026).
+[26] Festa das Latas: About the festival. url: https://festadaslatas.pt/en/sobre (acedido em 21/11/2026).
+[27] FIA Formula One World Championship ­ Technical Regulations. url: https://www.fia. com/regulation/category/110/technical-regulations (acedido em 21/11/2026).
+[28] FIBA Resource Hub: Downloads. url: https://about.fiba.basketball/en/services/ resource-hub/downloads (acedido em 21/11/2026).
+[29] Formula 1 Technical Regulations. url: https : / / www . fia . com / regulations / sport / formula-1-technical-regulations (acedido em 21/11/2026).
+[30] Formula One. url: https : / / en . wikipedia . org / wiki / Formula _ One (acedido em 21/11/2026).
+[31] Gastronomia do Centro de Portugal. url: https://www.visitportugal.com/pt-pt/node/ 73762 (acedido em 21/11/2026).
+[32] Geography of Brazil. url: https : / / en . wikipedia . org / wiki / Geography _ of _ Brazil (acedido em 21/11/2026).
+[33] Geography of Portugal. url: https://en.wikipedia.org/wiki/Geography_of_Portugal (acedido em 21/11/2026).
+[34] Greek Gods. url: https://www.theoi.com/greek-mythology/greek-gods.html (acedido em 21/11/2026).
+[35] Greek mythology. url: https://en.wikipedia.org/wiki/Greek_mythology (acedido em 21/11/2026).
+[36] History of film. url: https://en.wikipedia.org/wiki/History_of_film (acedido em 21/11/2026).
+[37] History of Nintendo. url: https://www.nintendo.com/au/about/history/ (acedido em 21/11/2026).
+[38] History of painting. url: https : / / en . wikipedia . org / wiki / History _ of _ painting (acedido em 21/11/2026).
+[39] History of Portugal. url: https : / / en . wikipedia . org / wiki / History _ of _ Portugal (acedido em 21/11/2026).
+[40] History of the Ancient Olympic Games. url: https://www.olympics.com/ioc/ancientolympic-games/history (acedido em 21/11/2026).
+[41] History of the IOC. url: https : / / www . olympics . com / ioc / history (acedido em 21/11/2026).
+[42] History of video games. url: https://en.wikipedia.org/wiki/History_of_video_games (acedido em 21/11/2026).
+[43] Hope the blue whale: history. url: https://www.nhm.ac.uk/discover/hope-the-bluewhale-history.html (acedido em 21/11/2026).
+10
+
+[44] Human body. url: https : / / en . wikipedia . org / wiki / Human _ body (acedido em 21/11/2026).
+[45] Hybrid electric vehicle. url: https://en.wikipedia.org/wiki/Hybrid_electric_vehicle (acedido em 21/11/2026).
+[46] Immanuel Kant. url: https : / / plato . stanford . edu / entries / kant/ (acedido em 21/11/2026).
+[47] In the beginning: cinema's murky origin story. url: https://www.bfi.org.uk/sight-andsound/features/origins-cinema-early-inventors-pioneers (acedido em 21/11/2026).
+[48] India to overtake China as most populous country. url: https://www.un.org/en/desa/ india- overtake- china- world- most- populous- country- april- 2023- united- nationsprojects (acedido em 21/11/2026).
+[49] ITF Rules of Tennis 2026. url: https://www.world.tennis/media/7221/2026-rulesof-tennis-english.pdf (acedido em 21/11/2026).
+[50] kkuwaran. wiki-RAG: Open-Source Retrieval-Augmented Generation Repository. https : //github.com/kkuwaran/wiki-RAG. Repositório de código aberto consultado como referência de apoio ao desenvolvimento do módulo RAG. 2024.
+[51] Law 3: The Players. url: https://www.theifab.com/laws/latest/the-players/ (acedido em 21/11/2026).
+[52] Laws of the Game. url: https://www.footballrules.com/about/laws-of-the-game/ (acedido em 21/11/2026).
+[53] Patrick Lewis et al. «Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks». Em: Advances in Neural Information Processing Systems (NeurIPS). Vol. 33. 2020, pp. 9459­ 9474. url: https://arxiv.org/abs/2005.11401.
+[54] Chin-Yew Lin. «ROUGE: A Package for Automatic Evaluation of Summaries». Em: Text Summarization Branches Out. Association for Computational Linguistics, 2004, pp. 74­81. url: https://aclanthology.org/W04-1013/.
+[55] Andrew Lockhart. Network security hacks. en. O'Reilly, 2004. isbn: 978-0-596-00643-3. [56] Chris McNab. Network Security Assessment: Know Your Network. en. O'Reilly Media, Inc,
+2009. isbn: 978-0-596-00611-2. [57] Alfred J. Menezes, Paul C. Van Oorschot e Scott A. Vanstone. Handbook of applied crypto-
+graphy. en-US. CRC Press series on discrete mathematics and its applications. Boca Raton: CRC Press, 1997. isbn: 978-1-4398-2191-6. doi: 10.1201/9781439821916. [58] Meta AI. Llama 3.1 8B: Model Card and Documentation. 2024. url: https://huggingface. co/meta-llama/Llama-3.1-8B-Instruct (acedido em 25/11/2026). [59] Gerhard Mourani. Securing & optimizing Linux: the ultimate solution. en. OCLC: 49035316. Open Network Architecture Inc., 2001. isbn: 978-0-9688793-0-6. [60] NIST/SEMATECH. e-Handbook of Statistical Methods: Fractional factorial designs. url: https://www.itl.nist.gov/div898/handbook/pri/section3/pri334.htm (acedido em 25/11/2026). [61] O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975. url: https : / / app . parlamento.pt/comunicar/V1/202203/78/artigos/art6.html (acedido em 21/11/2026). [62] Official Basketball Rules. url: https : / / about . fiba . basketball / en / our - sport / official-basketball-rules (acedido em 21/11/2026). [63] Olympic Games. url: https://en.wikipedia.org/wiki/Olympic_Games (acedido em 21/11/2026). [64] Open Access in Theology: List of Resources. url: https : / / libguides . bc . edu / OA _ theological_resources (acedido em 21/11/2026).
+11
+
+[65] Overview of Anatomy and Physiology. url: https : / / openstax . org / books / anatomy and- physiology- 2e/pages/1- 1- overview- of- anatomy- and- physiology (acedido em 21/11/2026).
+[66] OWASP Top 10. url: https://owasp.org/projects/top-ten (acedido em 21/11/2026). [67] Philosophy. url: https://en.wikipedia.org/wiki/Philosophy (acedido em 21/11/2026). [68] Portuguese cuisine. url: https://en.wikipedia.org/wiki/Portuguese_cuisine (acedido
+em 21/11/2026). [69] Portuguese wine. url: https://en.wikipedia.org/wiki/Portuguese_wine (acedido em
+21/11/2026). [70] pypdf contributors. pypdf documentation. 2024. url: https://pypdf.readthedocs.io/
+(acedido em 25/11/2026). [71] Queima das Fitas. url: https://en.wikipedia.org/wiki/Queima_das_Fitas (acedido
+em 21/11/2026). [72] Qwen Team. Qwen2.5-7B-Instruct: Model Card and Technical Details. 2024. url: https:
+//huggingface.co/Qwen/Qwen2.5-7B-Instruct (acedido em 25/11/2026). [73] Rodrigo Santos et al. «Fostering the Ecosystem of Open Neural Encoders for Portuguese
+with Albertina PT-* Family». Em: Proceedings of the 16th International Conference on Computational Processing of Portuguese (PROPOR 2024). 2024, pp. 459­464. url: https: //arxiv.org/abs/2403.01897. [74] Serra da Estrela. url: https://www.visitportugal.com/pt- pt/content/serra- daestrela (acedido em 21/11/2026). [75] William Stallings. Cryptography and network security: principles and practice. en. Seventh edition, global edition. Pearson, 2017. isbn: 978-1-292-15858-7. [76] TEEX. AMALIA: Modelo de Linguagem Aberto em Português (q4_K_M). https://ollama. com/teex/amalia. Versão quantizada do modelo base AMALIA. 2024. [77] Tennis. url: https://en.wikipedia.org/wiki/Tennis (acedido em 21/11/2026). [78] The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century. url: https://researchportal.ulisboa.pt/pt/publications/thepresence- of- brazil- and- brazilian- geography- in- portuguese- geog/ (acedido em 21/11/2026). [79] The Sacraments of the Church. url: https://www.vatican.va/content/catechism/en/ part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church. html (acedido em 21/11/2026). [80] Thomas Aquinas. url: https://en.wikipedia.org/wiki/Thomas_Aquinas (acedido em 21/11/2026). [81] Vinhos do Porto: Introdução. url: https : / / www . ivdp . pt / pt / vinhos / vinhos - do porto/introducao/ (acedido em 21/11/2026). [82] Winter festivities, Carnival of Podence. url: https://ich.unesco.org/en/RL/winterfestivities-carnival-of-podence-01463 (acedido em 21/11/2026). [83] Tianyi Zhang et al. «BERTScore: Evaluating Text Generation with BERT». Em: International Conference on Learning Representations (ICLR). 2020. url: https://openreview.net/ forum?id=SkeHuCVFDr.
+12
+
+A Fontes Documentais do Sistema RAG
+Este apêndice apresenta o catálogo completo das 59 fontes externas recolhidas e indexadas na base documental do sistema de Retrieval-Augmented Generation (RAG) que desenvolvi na Meta 3. As fontes distribuem-se por 31 domínios distintos e cobrem integralmente os 23 temas do conjunto de dados (entre duas e cinco fontes por tema), combinando artigos enciclopédicos com fontes institucionais, académicas e normativas.
+Todas as ligações foram submetidas a validação de endereço público, respeito pelas diretivas de robots.txt, limites de taxa de acesso e verificação de proveniência por hash SHA-256, bloqueando ficheiros ou tabelas de perguntas e respostas do próprio projeto para evitar data leakage.
+Fontes Documentais do Catálogo RAG
+[1] Ancient Greek and Roman Philosophy. url: https://guides.library.yale.edu/ancientphilosophy (acedido em 21/11/2026).
+[2] Animal. url: https://en.wikipedia.org/wiki/Animal (acedido em 21/11/2026). [3] Association football. url: https : / / en . wikipedia . org / wiki / Association _ football
+(acedido em 21/11/2026). [4] Basketball. url: https://en.wikipedia.org/wiki/Basketball (acedido em 21/11/2026). [5] Carnival. url: https://en.wikipedia.org/wiki/Carnival (acedido em 21/11/2026). [6] Classical Mythology: Overview. url: https://guides.library.upenn.edu/Greek_Roman_
+mythology/overview (acedido em 21/11/2026). [7] Classical Studies: Ancient Greek Resources. url: https : / / guides . lib . umich . edu /
+classics (acedido em 21/11/2026). [8] Classical Studies: Getting Started. url: https://libguides.bc.edu/classical (acedido
+em 21/11/2026). [9] Coimbra - Songs and Traditions. url: https://www.visitportugal.com/en/NR/exeres/
+906C5990-7ED9-45B0-A211-3DF7DD863D06 (acedido em 21/11/2026). [10] Coimbra at any time of the year. url: https : / / visitecoimbra . pt / en / practical -
+guide/coimbra-at-any-time-of-the-year/ (acedido em 21/11/2026). [11] Computer security. url: https://en.wikipedia.org/wiki/Computer_security (acedido
+em 21/11/2026). [12] Countries by population: United Nations. url: https://en.wikipedia.org/wiki/List_
+of _ countries _ and _ dependencies _ by _ population _ (United _ Nations) (acedido em 21/11/2026). [13] Cubism. url: https : / / www . tate . org . uk / art / art - terms / c / cubism (acedido em 21/11/2026). [14] Cybersecurity Framework. url: https : / / www . nist . gov / cyberframework (acedido em 21/11/2026). [15] Education Resources. url: https : / / animaldiversity . org / teach/ (acedido em 21/11/2026). [16] Electric Vehicles. url: https : / / afdc . energy . gov / vehicles / electric (acedido em 21/11/2026). [17] Festa das Latas: About the festival. url: https://festadaslatas.pt/en/sobre (acedido em 21/11/2026). [18] FIA Formula One World Championship ­ Technical Regulations. url: https://www.fia. com/regulation/category/110/technical-regulations (acedido em 21/11/2026).
+13
+
+[19] FIBA Resource Hub: Downloads. url: https://about.fiba.basketball/en/services/ resource-hub/downloads (acedido em 21/11/2026).
+[20] Formula 1 Technical Regulations. url: https : / / www . fia . com / regulations / sport / formula-1-technical-regulations (acedido em 21/11/2026).
+[21] Formula One. url: https : / / en . wikipedia . org / wiki / Formula _ One (acedido em 21/11/2026).
+[22] Gastronomia do Centro de Portugal. url: https://www.visitportugal.com/pt-pt/node/ 73762 (acedido em 21/11/2026).
+[23] Geography of Brazil. url: https : / / en . wikipedia . org / wiki / Geography _ of _ Brazil (acedido em 21/11/2026).
+[24] Geography of Portugal. url: https://en.wikipedia.org/wiki/Geography_of_Portugal (acedido em 21/11/2026).
+[25] Greek Gods. url: https://www.theoi.com/greek-mythology/greek-gods.html (acedido em 21/11/2026).
+[26] Greek mythology. url: https://en.wikipedia.org/wiki/Greek_mythology (acedido em 21/11/2026).
+[27] History of film. url: https://en.wikipedia.org/wiki/History_of_film (acedido em 21/11/2026).
+[28] History of Nintendo. url: https://www.nintendo.com/au/about/history/ (acedido em 21/11/2026).
+[29] History of painting. url: https : / / en . wikipedia . org / wiki / History _ of _ painting (acedido em 21/11/2026).
+[30] History of Portugal. url: https : / / en . wikipedia . org / wiki / History _ of _ Portugal (acedido em 21/11/2026).
+[31] History of the Ancient Olympic Games. url: https://www.olympics.com/ioc/ancientolympic-games/history (acedido em 21/11/2026).
+[32] History of the IOC. url: https : / / www . olympics . com / ioc / history (acedido em 21/11/2026).
+[33] History of video games. url: https://en.wikipedia.org/wiki/History_of_video_games (acedido em 21/11/2026).
+[34] Hope the blue whale: history. url: https://www.nhm.ac.uk/discover/hope-the-bluewhale-history.html (acedido em 21/11/2026).
+[35] Human body. url: https : / / en . wikipedia . org / wiki / Human _ body (acedido em 21/11/2026).
+[36] Hybrid electric vehicle. url: https://en.wikipedia.org/wiki/Hybrid_electric_vehicle (acedido em 21/11/2026).
+[37] Immanuel Kant. url: https : / / plato . stanford . edu / entries / kant/ (acedido em 21/11/2026).
+[38] In the beginning: cinema's murky origin story. url: https://www.bfi.org.uk/sight-andsound/features/origins-cinema-early-inventors-pioneers (acedido em 21/11/2026).
+[39] India to overtake China as most populous country. url: https://www.un.org/en/desa/ india- overtake- china- world- most- populous- country- april- 2023- united- nationsprojects (acedido em 21/11/2026).
+[40] ITF Rules of Tennis 2026. url: https://www.world.tennis/media/7221/2026-rulesof-tennis-english.pdf (acedido em 21/11/2026).
+[41] Law 3: The Players. url: https://www.theifab.com/laws/latest/the-players/ (acedido em 21/11/2026).
+[42] Laws of the Game. url: https://www.footballrules.com/about/laws-of-the-game/ (acedido em 21/11/2026).
+14
+
+[43] O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975. url: https : / / app . parlamento.pt/comunicar/V1/202203/78/artigos/art6.html (acedido em 21/11/2026).
+[44] Official Basketball Rules. url: https : / / about . fiba . basketball / en / our - sport / official-basketball-rules (acedido em 21/11/2026).
+[45] Olympic Games. url: https://en.wikipedia.org/wiki/Olympic_Games (acedido em 21/11/2026).
+[46] Open Access in Theology: List of Resources. url: https : / / libguides . bc . edu / OA _ theological_resources (acedido em 21/11/2026).
+[47] Overview of Anatomy and Physiology. url: https : / / openstax . org / books / anatomy and- physiology- 2e/pages/1- 1- overview- of- anatomy- and- physiology (acedido em 21/11/2026).
+[48] OWASP Top 10. url: https://owasp.org/projects/top-ten (acedido em 21/11/2026). [49] Philosophy. url: https://en.wikipedia.org/wiki/Philosophy (acedido em 21/11/2026). [50] Portuguese cuisine. url: https://en.wikipedia.org/wiki/Portuguese_cuisine (acedido
+em 21/11/2026). [51] Portuguese wine. url: https://en.wikipedia.org/wiki/Portuguese_wine (acedido em
+21/11/2026). [52] Queima das Fitas. url: https://en.wikipedia.org/wiki/Queima_das_Fitas (acedido
+em 21/11/2026). [53] Serra da Estrela. url: https://www.visitportugal.com/pt- pt/content/serra- da-
+estrela (acedido em 21/11/2026). [54] Tennis. url: https://en.wikipedia.org/wiki/Tennis (acedido em 21/11/2026). [55] The presence of Brazil and Brazilian geography in Portuguese geography journals during
+the twentieth century. url: https://researchportal.ulisboa.pt/pt/publications/thepresence- of- brazil- and- brazilian- geography- in- portuguese- geog/ (acedido em 21/11/2026). [56] The Sacraments of the Church. url: https://www.vatican.va/content/catechism/en/ part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church. html (acedido em 21/11/2026). [57] Thomas Aquinas. url: https://en.wikipedia.org/wiki/Thomas_Aquinas (acedido em 21/11/2026). [58] Vinhos do Porto: Introdução. url: https : / / www . ivdp . pt / pt / vinhos / vinhos - do porto/introducao/ (acedido em 21/11/2026). [59] Winter festivities, Carnival of Podence. url: https://ich.unesco.org/en/RL/winterfestivities-carnival-of-podence-01463 (acedido em 21/11/2026).
+15
+
+

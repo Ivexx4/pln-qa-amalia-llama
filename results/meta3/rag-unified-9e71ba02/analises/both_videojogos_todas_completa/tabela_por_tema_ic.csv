@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Videojogos,llama3.1:8b,EM,20,20,n<30,0.15,0.0,0.3
+Videojogos,teex/amalia:q4_K_M,EM,20,20,n<30,0.15,0.0,0.3
+Videojogos,llama3.1:8b,Contains,20,20,n<30,0.4,0.2,0.6
+Videojogos,teex/amalia:q4_K_M,Contains,20,20,n<30,0.35,0.15,0.55
+Videojogos,llama3.1:8b,ROUGE_L,20,20,n<30,0.2605433467544473,0.11996972939694714,0.4239948863636363
+Videojogos,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.26389699672979405,0.1331886285530779,0.4214315328393092
+Videojogos,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6988745055,0.6400535882625,0.7654466165749998
+Videojogos,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6987663769999999,0.6506235455375,0.753632760575
+Videojogos,llama3.1:8b,Judge,20,20,n<30,0.55,0.35,0.75
+Videojogos,teex/amalia:q4_K_M,Judge,20,20,n<30,0.5,0.3,0.7

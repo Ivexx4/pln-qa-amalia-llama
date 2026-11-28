@@ -1,0 +1,3 @@
+Autor,Modelo,n_respostas,EM,Contains,ROUGE_L,BERTScore_F1,Judge,n_EM,n_Contains,n_ROUGE_L,n_BERTScore_F1,n_Judge
+2022215346_2023205565,llama3.1:8b,20,0.0,0.05,0.169,0.609,0.2,20,20,20,20,20
+2022215346_2023205565,teex/amalia:q4_K_M,20,0.05,0.15,0.279,0.665,0.4,20,20,20,20,20

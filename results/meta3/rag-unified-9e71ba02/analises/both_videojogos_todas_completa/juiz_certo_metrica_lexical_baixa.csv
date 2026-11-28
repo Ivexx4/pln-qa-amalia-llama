@@ -1,0 +1,13 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_26,teex/amalia:q4_K_M,Qual é o objetivo do machine learning em videojogos?,Gerar conteúdo ou inteligência mais inteligente.,"O machine learning em videojogos visa melhorar a inteligência artificial dos personagens e sistemas do jogo, proporcionando experiências mais dinâmicas e adaptativas para os jogadores.",0.12903225806451613
+train_100,teex/amalia:q4_K_M,Em que ano foi lançado o FIFA17?,2016.,O FIFA17 foi lançado em 2016.,0.2857142857142857
+train_121,teex/amalia:q4_K_M,O que são shaders?,Scripts de gráficos.,"Shaders são programas de computador que controlam como os gráficos são renderizados, definindo como a luz, a cor e outros efeitos visuais interagem com os objetos num ambiente virtual.",0.125
+train_156,teex/amalia:q4_K_M,Qual é a linguagem principal para desenvolvimento de jogos?,C++.,Não é mencionada no texto.,0.0
+train_269,teex/amalia:q4_K_M,O que é NLP em jogos?,Processamento de linguagem natural.,NLP em jogos refere-se à integração de Processamento de Linguagem Natural para permitir a interação de jogadores com sistemas de jogo através de comandos de voz ou texto.,0.2424242424242424
+test_83,teex/amalia:q4_K_M,O que faz um NPC em videojogos?,Agir como personagens não-jogáveis.,"Um NPC (Personagem Não Jogável) em videojogos serve como um personagem controlado pelo computador que interage com o jogador, fornecendo missões, informações ou desafios.",0.06896551724137931
+train_40,llama3.1:8b,Qual é um exemplo de jogo procedimental?,Starfield.,O exemplo de jogo procedimental é o Minecraft.,0.0
+train_100,llama3.1:8b,Em que ano foi lançado o FIFA17?,2016.,Não há informação sobre o lançamento do FIFA 17 nos excertos fornecidos.,0.0
+train_156,llama3.1:8b,Qual é a linguagem principal para desenvolvimento de jogos?,C++.,"C++ e C# são linguagens principais para desenvolvimento de jogos, mas o C# é mais comum em jogos de console e PC, enquanto o C++ é mais comum em jogos de console e em jogos de alta performance.",0.05128205128205127
+train_285,llama3.1:8b,"Qual é o nome do protagonista principal da série ""The Legend of Zelda""?",Link.,"O nome do protagonista principal da série ""The Legend of Zelda"" é Link.",0.14285714285714288
+test_50,llama3.1:8b,Qual é o primeiro console de videojogos?,Magnavox Odyssey.,"O primeiro console de videojogos foi o Magnavox Odyssey, lançado em 1972.",0.2857142857142857
+test_83,llama3.1:8b,O que faz um NPC em videojogos?,Agir como personagens não-jogáveis.,Um NPC (Non-Player Character) é um personagem que não é controlado pelo jogador e geralmente tem um papel de apoio ou de enredo no jogo.,0.06451612903225806

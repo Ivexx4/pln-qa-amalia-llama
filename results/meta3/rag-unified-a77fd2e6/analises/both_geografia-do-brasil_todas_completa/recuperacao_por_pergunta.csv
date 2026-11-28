@@ -1,0 +1,41 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_13,Geografia do Brasil,HUM,Qual é a capital do Amazonas?,Manaus,,0.0,0.0,0.30034130811691284,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_28,Geografia do Brasil,LLM,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,,0.0,0.0,0.35474491119384766,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_33,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,,0.0,0.0,0.29161596298217773,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_44,Geografia do Brasil,LLM,Em que continente está localizado o Brasil?,América do Sul,,0.0,0.3333333333333333,0.47732216119766235,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_55,Geografia do Brasil,HUM,Em qual estado brasileiro fica o Parque Nacional dos Lençóis Maranhenses?,Maranhão,,0.0,0.0,0.31815147399902344,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_119,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,,0.0,0.0,0.41777265071868896,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_171,Geografia do Brasil,LLM,Qual é o território ultramarino da França que faz fronteira com o Brasil?,Guiana Francesa,,0.0,0.0,0.34282028675079346,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_189,Geografia do Brasil,LLM,Qual é a área territorial do Brasil em km²,"Aproximadamente 8,5 milhões de km²",,0.0,0.16666666666666666,0.4848781228065491,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_204,Geografia do Brasil,LLM,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,,0.0,0.0,0.27776801586151123,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_216,Geografia do Brasil,HUM,Quantos estados o Brasil tem?,26,,0.0,0.0,0.443214476108551,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_230,Geografia do Brasil,HUM,Quais são as regiões que dividem o Brasil?,"Norte, Nordeste, Centro-Oeste, Sudeste e Sul",,0.0,0.14285714285714285,0.44103479385375977,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_259,Geografia do Brasil,LLM,Qual é a extensão aproximada do litoral brasileiro banhado pelo Oceano Atlântico?,Aproximadamente 7.491 km,,0.0,0.0,0.3798872232437134,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_311,Geografia do Brasil,LLM,Qual é o maior rio do Brasil e da América do Sul?,Rio Amazonas,,0.0,0.0,0.3880866765975952,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_312,Geografia do Brasil,LLM,Qual é a bacia hidrográfica mais importante do Brasil?,Bacia Amazônica,,0.0,0.0,0.412716269493103,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_319,Geografia do Brasil,HUM,Qual é a capital de Pernambuco?,Recife,,0.0,0.0,0.3587045669555664,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+train_361,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,,0.0,0.0,0.3736209273338318,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+test_14,Geografia do Brasil,LLM,Qual é o país mais extenso da América do Sul?,Brasil,,0.0,0.0,0.362956166267395,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+test_46,Geografia do Brasil,LLM,Quais são os países que fazem fronteira com o Brasil?,"Venezuela, Guiana, Suriname, Guiana Francesa, Colômbia, Peru, Bolívia, Paraguai, Argentina e Uruguai",,0.0,0.0,0.43546390533447266,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+test_76,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,,0.0,0.0,0.40198755264282227,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",0,0,0
+test_87,Geografia do Brasil,HUM,Qual é a capital do Brasil?,Brasília,1.0,1.0,1.0,0.4566493034362793,"The presence of Brazil and Brazilian geography in Portuguese geography journals during the twentieth century
+      -  Universidade de Lisboa",1,1,1

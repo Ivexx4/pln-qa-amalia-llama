@@ -1,25 +1,25 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.blg'
-[124] biber-MSWIN64:342> INFO - === 
-[185] Biber.pm:421> INFO - Reading 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bcf'
-[317] Biber.pm:1002> INFO - Found 13 citekeys in bib section 0
-[317] Biber.pm:999> INFO - Using all citekeys in bib section 1
-[317] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
-[337] Biber.pm:4487> INFO - Processing section 0
-[350] Biber.pm:4678> INFO - Looking for bibtex file 'References.bib' for section 0
-[463] bibtex.pm:1713> INFO - LaTeX decoding ...
-[509] bibtex.pm:1519> INFO - Found BibTeX data source 'References.bib'
-[609] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[609] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
-[609] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
-[609] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-PT'
-[625] Biber.pm:4487> INFO - Processing section 1
-[625] Biber.pm:4678> INFO - Looking for bibtex file 'rag.bib' for section 1
-[747] bibtex.pm:1713> INFO - LaTeX decoding ...
-[795] bibtex.pm:1519> INFO - Found BibTeX data source 'rag.bib'
-[852] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[852] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
-[852] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
-[853] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-PT'
-[882] bbl.pm:676> INFO - Writing 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bbl' with encoding 'UTF-8'
-[896] bbl.pm:779> INFO - Output to C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bbl
+[166] biber-MSWIN64:342> INFO - === 
+[218] Biber.pm:421> INFO - Reading 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bcf'
+[309] Biber.pm:1002> INFO - Found 13 citekeys in bib section 0
+[310] Biber.pm:999> INFO - Using all citekeys in bib section 1
+[310] Biber.pm:1002> INFO - Found 0 citekeys in bib section 0
+[325] Biber.pm:4487> INFO - Processing section 0
+[334] Biber.pm:4678> INFO - Looking for bibtex file 'References.bib' for section 0
+[431] bibtex.pm:1713> INFO - LaTeX decoding ...
+[473] bibtex.pm:1519> INFO - Found BibTeX data source 'References.bib'
+[581] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[581] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[581] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
+[581] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-PT'
+[594] Biber.pm:4487> INFO - Processing section 1
+[595] Biber.pm:4678> INFO - Looking for bibtex file 'rag.bib' for section 1
+[676] bibtex.pm:1713> INFO - LaTeX decoding ...
+[726] bibtex.pm:1519> INFO - Found BibTeX data source 'rag.bib'
+[786] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[786] UCollate.pm:68> INFO - Overriding locale 'pt-PT' defaults 'variable = shifted' with 'variable = non-ignorable'
+[786] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'pt-PT'
+[786] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-PT'
+[809] bbl.pm:676> INFO - Writing 'C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bbl' with encoding 'UTF-8'
+[824] bbl.pm:779> INFO - Output to C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\PLN\relatorio\build\meta3\verificacao-meta3.bbl

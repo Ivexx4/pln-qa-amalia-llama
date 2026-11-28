@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_4,Mitologia Grega,HUM,Em que a Medusa transformava as suas vítimas?,Em pedra.,,0.0,0.5,0.5269034504890442,Mitologia grega,0,0,0
+train_41,Mitologia Grega,LLM,Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,Odisseu,,0.0,0.0,0.5657361149787903,Mitologia grega,0,0,0
+train_73,Mitologia Grega,LLM,"Onde se localizava a floresta sagrada de Dodona, onde se consultava o oráculo de Zeus?",Épiro,,0.0,0.0,0.46265482902526855,Mitologia grega,0,0,0
+train_82,Mitologia Grega,LLM,Qual é a deusa que protege a cidade de Atenas?,Atena,2.0,0.5,1.0,0.5934119820594788,Greek Gods | Mitologia grega,0,1,1
+train_85,Mitologia Grega,HUM,"Qual narrativa mitológica grega é contada pelos poemas épicos Ilíada e Odisseia, de Homero?",A Guerra de Troia.,,0.0,1.0,0.6939694881439209,Mitologia grega,0,0,0
+train_90,Mitologia Grega,LLM,Quantos deuses principais compunham o panteão olímpico?,Doze,1.0,1.0,1.0,0.657411515712738,Mitologia grega | Greek Gods,1,1,1
+train_109,Mitologia Grega,LLM,Qual deusa grega é associada ao amor e à beleza?,Afrodite,1.0,1.0,1.0,0.6091059446334839,Mitologia grega | Greek Gods,1,1,1
+train_127,Mitologia Grega,HUM,Como é chamado o submundo grego?,Hades.,,0.0,0.0,0.542977511882782,Mitologia grega | Greek Gods,0,0,0
+train_145,Mitologia Grega,HUM,Qual deus grego é conhecido como o deus do vinho e das festas?,O deus grego conhecido como deus do vinho e das festas é Dionísio.,,0.0,0.7272727272727273,0.5854214429855347,Mitologia grega | Greek Gods,0,0,0
+train_147,Mitologia Grega,LLM,Que deus grego é conhecido como o deus do sol?,Hélio,1.0,1.0,1.0,0.5830246806144714,Mitologia grega | Greek Gods,1,1,1
+train_193,Mitologia Grega,HUM,Que deus é considerado o pai e rei de todos os deuses?,Zeus.,2.0,0.5,1.0,0.5237202048301697,Greek Gods | Mitologia grega,0,1,1
+train_217,Mitologia Grega,LLM,Qual criatura possuía serpentes em vez de cabelos?,Medusa,,0.0,0.0,0.4801630973815918,Mitologia grega,0,0,0
+train_296,Mitologia Grega,HUM,Quem roubou o fogo para dá-lo à humanidade?,Foi o Titã Prometeu.,,0.0,0.75,0.5731121897697449,Mitologia grega,0,0,0
+train_297,Mitologia Grega,HUM,Onde viviam os principais deuses do panteão grego?,Os principais deuses do panteão grego viviam no Monte Olimpo.,,0.0,0.6,0.6376234889030457,Mitologia grega | Greek Gods,0,0,0
+train_333,Mitologia Grega,LLM,Quem é a deusa que preside ao casamento e à família?,Hera,,0.0,0.0,0.5018831491470337,Mitologia grega | Greek Gods,0,0,0
+train_351,Mitologia Grega,HUM,Quem eram os Primordiais?,"Segundo Hesíodo, Caos, Gaia, Tártaro e Eros.",,0.0,1.0,0.4415290951728821,Mitologia grega,0,0,0
+test_29,Mitologia Grega,HUM,"Em relação à religiosidade, o que eram os antigos gregos?","Os antigos gregos eram politeístas, pois cultuavam vários deuses.",,0.0,0.5555555555555556,0.6366788744926453,Mitologia grega,0,0,0
+test_52,Mitologia Grega,HUM,O que os Titãs têm a ver com os deuses gregos?,Os Titãs são os pais e os antepassados diretos dos deuses olímpicos.,,0.0,0.7,0.6049937009811401,Mitologia grega,0,0,0
+test_61,Mitologia Grega,LLM,Quem foi o herói que matou a Medusa no mito da transformação?,Perseu,1.0,1.0,1.0,0.4751197099685669,Mitologia grega,1,1,1
+test_75,Mitologia Grega,LLM,"Quem foi o herói que matou o leão de Nemeia, uma das suas doze proezas?",Hércules,,0.0,0.0,0.4509509205818176,Mitologia grega,0,0,0

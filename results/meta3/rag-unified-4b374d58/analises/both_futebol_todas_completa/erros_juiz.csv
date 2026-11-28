@@ -1,0 +1,25 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_30,llama3.1:8b,Futebol,LLM,Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?,2009,O primeiro Mundial de Clubes da FIFA foi disputado em 2000.,0.0,0.64014626
+train_115,llama3.1:8b,Futebol,LLM,Qual clube espanhol conquistou a Taça Intertoto em 1998?,Valencia CF,O Deportivo Alavés conquistou a Taça Intertoto em 1998.,0.0,0.5349196
+train_133,llama3.1:8b,Futebol,HUM,Qual a mascote associada ao SL Benfica?,A águia,O leão.,0.0,0.6259503
+train_157,llama3.1:8b,Futebol,LLM,Que jogador de futebol venceu a Bola de Ouro de 2008?,Cristiano Ronaldo,Lionel Messi.,0.0,0.5884447
+train_164,llama3.1:8b,Futebol,HUM,Qual o treinador de futebol mais titulado da história?,Alex Ferguson,"Carlos Alberto Parreira é considerado o treinador de futebol mais titulado da história, com mais de 100 títulos conquistados ao longo da carreira.",0.0,0.5149098
+train_208,llama3.1:8b,Futebol,HUM,Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?,Luis Enrique,Não tenho informações sobre o treinador campeão da Liga dos Campeões na época 2025/26.,0.0,0.5068326
+train_302,llama3.1:8b,Futebol,LLM,Em que ano foi assinado o acordo de patrocínio entre a Adidas e o Real Madrid?,1998,Não encontrei essa informação nos excertos fornecidos.,0.0,0.5931841
+train_308,llama3.1:8b,Futebol,LLM,"Qual é a medida oficial do campo de jogo em metros, recomendado pela FIFA?",105 (comprimento) x 68 (largura),Não há menção a isso nos excertos fornecidos.,0.0,0.4834209
+train_321,llama3.1:8b,Futebol,LLM,Qual foi o ano de estreia de Zinedine Zidane na seleção francesa?,1994,Zinedine Zidane estreou-se na seleção francesa em 1989.,0.0,0.5839084
+train_350,llama3.1:8b,Futebol,LLM,Qual foi o ano em que o FC Porto conquistou a sua primeira Supertaça da UEFA?,1987,Não encontrei a resposta nos excertos fornecidos.,0.0,0.6198513
+test_21,llama3.1:8b,Futebol,HUM,Qual é a cor predominante do equipamento da seleção dos Países Baixos?,Laranja,Azul.,0.0,0.6140297
+test_30,llama3.1:8b,Futebol,HUM,Qual o jogador que venceu mais títulos oficiais individuais?,Lionel Messi,Cristiano Ronaldo.,0.0,0.59181714
+train_30,teex/amalia:q4_K_M,Futebol,LLM,Em que ano o Barcelona venceu o primeiro Mundial de Clubes da FIFA?,2009,Os excertos fornecidos não contêm a informação sobre o ano em que o Barcelona venceu o primeiro Mundial de Clubes da FIFA.,0.0,0.6075518
+train_115,teex/amalia:q4_K_M,Futebol,LLM,Qual clube espanhol conquistou a Taça Intertoto em 1998?,Valencia CF,Os excertos fornecidos não contêm informação sobre a Taça Intertoto de 1998 ou o clube espanhol que a conquistou.,0.0,0.4888871
+train_157,teex/amalia:q4_K_M,Futebol,LLM,Que jogador de futebol venceu a Bola de Ouro de 2008?,Cristiano Ronaldo,O excerto não fornece a resposta.,0.0,0.42654172
+train_164,teex/amalia:q4_K_M,Futebol,HUM,Qual o treinador de futebol mais titulado da história?,Alex Ferguson,A informação necessária para responder a esta pergunta não está presente nos excertos fornecidos.,0.0,0.46559748
+train_188,teex/amalia:q4_K_M,Futebol,HUM,Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,Cristiano Ronaldo,Lionel Messi,0.0,0.5765091
+train_208,teex/amalia:q4_K_M,Futebol,HUM,Qual foi o treinador campeão da Liga dos Campeões na época 2025/26?,Luis Enrique,Os excertos fornecidos não contêm informação sobre o treinador campeão da Liga dos Campeões na época 2025/6.,0.0,0.49249905
+train_308,teex/amalia:q4_K_M,Futebol,LLM,"Qual é a medida oficial do campo de jogo em metros, recomendado pela FIFA?",105 (comprimento) x 68 (largura),A FIFA não especifica uma medida única para o campo de jogo em metros.,0.0,0.50187653
+train_315,teex/amalia:q4_K_M,Futebol,HUM,"No futebol, qual o país com mais títulos no mundial de seleções?",Brasil,A informação necessária para responder a esta pergunta não está presente nos excertos fornecidos.,0.0,0.45077032
+train_321,teex/amalia:q4_K_M,Futebol,LLM,Qual foi o ano de estreia de Zinedine Zidane na seleção francesa?,1994,A informação necessária para responder a esta pergunta não está presente nos excertos fornecidos.,0.0,0.59458125
+train_350,teex/amalia:q4_K_M,Futebol,LLM,Qual foi o ano em que o FC Porto conquistou a sua primeira Supertaça da UEFA?,1987,Os excertos fornecidos não contêm a informação sobre o ano em que o FC Porto conquistou a sua primeira Supertaça da UEFA.,0.0,0.55778354
+test_30,teex/amalia:q4_K_M,Futebol,HUM,Qual o jogador que venceu mais títulos oficiais individuais?,Lionel Messi,A informação fornecida não especifica qual o jogador que venceu mais títulos oficiais individuais.,0.0,0.4544589
+test_55,teex/amalia:q4_K_M,Futebol,LLM,Qual foi a data da estreia de Cristiano Ronaldo pela seleção portuguesa?,20 de agosto de 2003,A pergunta não pode ser respondida com base nos excertos fornecidos.,0.0,0.4684839

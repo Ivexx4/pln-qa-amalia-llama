@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Basquetebol,llama3.1:8b,EM,20,20,n<30,0.25,0.05,0.45
+Basquetebol,teex/amalia:q4_K_M,EM,20,20,n<30,0.15,0.0,0.3
+Basquetebol,llama3.1:8b,Contains,20,20,n<30,0.35,0.15,0.55
+Basquetebol,teex/amalia:q4_K_M,Contains,20,20,n<30,0.2,0.05,0.4
+Basquetebol,llama3.1:8b,ROUGE_L,20,20,n<30,0.2999084249084249,0.125,0.49326923076923074
+Basquetebol,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.17094298245614034,0.03135964912280702,0.3377220394736842
+Basquetebol,llama3.1:8b,BERTScore_F1,20,20,n<30,0.6386365950000001,0.5580829615749999,0.7253091034375
+Basquetebol,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.620483402,0.5360672140375,0.7122662231625
+Basquetebol,llama3.1:8b,Judge,20,20,n<30,0.4,0.2,0.6
+Basquetebol,teex/amalia:q4_K_M,Judge,20,20,n<30,0.2,0.05,0.4

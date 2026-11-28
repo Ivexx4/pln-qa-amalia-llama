@@ -1,3 +1,0 @@
-Modelo,n_respostas,EM,Contains,ROUGE_L,BERTScore_F1,Judge,n_EM,n_Contains,n_ROUGE_L,n_BERTScore_F1,n_Judge
-llama3.1:8b,362,0.061,0.365,0.263,0.663,0.591,362,362,362,362,362
-teex/amalia:q4_K_M,362,0.122,0.409,0.324,0.69,0.666,362,362,362,362,362

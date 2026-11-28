@@ -1,0 +1,12 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_37,teex/amalia:q4_K_M,Quantas ilhas tem o arquipélago dos Açores?,9 ilhas.,O arquipélago dos Açores tem nove ilhas.,0.22222222222222224
+train_206,teex/amalia:q4_K_M,Com que país faz Portugal a sua única fronteira terrestre?,Espanha.,Portugal faz fronteira terrestre com Espanha.,0.2857142857142857
+test_41,teex/amalia:q4_K_M,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1215 km.,Portugal e Espanha partilham uma fronteira terrestre de 1214 quilómetros.,0.0
+test_68,teex/amalia:q4_K_M,Qual é o ponto mais alto de Portugal Continental?,"Torre, com 1993 m.","O ponto mais alto de Portugal Continental é a Torre, no Maciço de Uredanha, na Serra da Estrela.",0.0909090909090909
+train_37,llama3.1:8b,Quantas ilhas tem o arquipélago dos Açores?,9 ilhas.,O arquipélago dos Açores tem nove ilhas.,0.22222222222222224
+train_150,llama3.1:8b,Onde desagua o Rio Mondego?,Figueira da Foz.,"O Rio Mondego desagua no Oceano Atlântico, na costa de Portugal.",0.0
+train_192,llama3.1:8b,Qual é a maior albufeira de Portugal em área de espelho de água?,Albufeira de Alqueva.,A Barragem do Alqueva.,0.28571428571428575
+train_323,llama3.1:8b,Qual é a maior ilha do arquipélago da Madeira?,Ilha da Madeira.,"Madeira é um arquipélago, não um conjunto de ilhas, mas a maior ilha é a Ilha da Madeira.",0.2857142857142857
+test_41,llama3.1:8b,Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1215 km.,A fronteira terrestre de Portugal com Espanha tem uma extensão de cerca de 1 214 km.,0.1111111111111111
+test_68,llama3.1:8b,Qual é o ponto mais alto de Portugal Continental?,"Torre, com 1993 m.","O ponto mais alto de Portugal Continental é o Topo da Cruz Alta, na Serra da Estrela, com 1 993 metros de altitude.",0.07407407407407408
+test_82,llama3.1:8b,Qual é o ponto mais a oeste de Portugal continental?,Cabo da Roca.,"O Cabo da Roca, localizado na costa de Sintra, é o ponto mais a oeste de Portugal continental.",0.2857142857142857

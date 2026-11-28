@@ -1,0 +1,15 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_9,teex/amalia:q4_K_M,Em que país e cidade se organizaram os Jogos Olímpicos de Inverno de 2022?,"Pequim, China","Os Jogos Olímpicos de Inverno de 2022 foram organizados em Pequim, China.",0.2857142857142857
+train_34,teex/amalia:q4_K_M,Em que ano foi introduzida a medalha de bronze?,1904,A medalha de bronze foi introduzida em 1904 nos Jogos Olímpicos.,0.16666666666666669
+train_99,teex/amalia:q4_K_M,Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,Paris 1900,Os Jogos Olímpicos de 1900 em Paris.,0.22222222222222224
+train_197,teex/amalia:q4_K_M,Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,19,Não há informação suficiente para determinar quantos atletas têm mais de 7 medalhas de ouro olímpicas.,0.0
+train_288,teex/amalia:q4_K_M,Qual foi o primeiro país a ganhar uma medalha de ouro em natação sincronizada e em que edição?,Estados Unidos,Os EUA ganharam a primeira medalha de ouro em natação sincronizada nos Jogos Olímpicos de Barcelona em 1992.,0.0
+test_51,teex/amalia:q4_K_M,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Michael Phelps,"Michael Phelps, com 23 medalhas de ouro nos Jogos Olímpicos de Pequim 2008.",0.2666666666666667
+test_74,teex/amalia:q4_K_M,Qual foi o primeiro português a conquistar uma medalha de ouro olímpica?,Carlos Lopes,"O primeiro português a conquistar uma medalha de ouro olímpica foi Carlos Lopes, nos Jogos Olímpicos de Los Angeles em 1984.",0.17391304347826084
+train_34,llama3.1:8b,Em que ano foi introduzida a medalha de bronze?,1904,A medalha de bronze foi introduzida em 1904.,0.2222222222222222
+train_48,llama3.1:8b,Qual edição teve um boicote liderado pelos EUA?,Moscovo 1980,"A edição de 1980, realizada em Moscovo, União Soviética.",0.1818181818181818
+train_99,llama3.1:8b,Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,Paris 1900,"As mulheres participaram pela primeira vez nos Jogos Olímpicos em 1900, nos Jogos de Paris.",0.11764705882352941
+train_181,llama3.1:8b,Em que país e cidade foram acolhidos os primeiros Jogos Olímpicos da Era Moderna?,"Atenas, Grécia","A Grécia, na cidade de Atenas.",0.25
+train_345,llama3.1:8b,Qual foi o atleta mais velho a ganhar uma medalha olímpica e qual a sua idade?,"Oscar Swahn, 72 anos","O atleta mais velho a ganhar uma medalha olímpica foi Oscar Swahn, um atirador sueco que ganhou uma medalha de ouro em 1920 com 72 anos de idade.",0.25
+test_5,llama3.1:8b,Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,"Dimitrios Loundras, 10 anos","O atleta mais jovem a conquistar uma medalha olímpica foi Dimitrios Loundras, que conquistou uma medalha de bronze em tiro esportivo em 1896, com apenas 10 anos de idade.",0.2424242424242424
+test_51,llama3.1:8b,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Michael Phelps,Michael Phelps conquistou 8 medalhas de ouro em uma única edição dos jogos olímpicos.,0.25

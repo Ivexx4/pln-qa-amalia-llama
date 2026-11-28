@@ -1,0 +1,8 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_37,teex/amalia:q4_K_M,Quantas ilhas tem o arquipélago dos Açores?,9 ilhas.,O arquipélago dos Açores tem nove ilhas.,0.22222222222222224
+train_322,teex/amalia:q4_K_M,Quantos afluentes tem o Rio Mondego?,7 afluentes.,Os excertos não fornecem informação sobre o número de afluentes do Rio Mondego.,0.13333333333333336
+test_68,teex/amalia:q4_K_M,Qual é o ponto mais alto de Portugal Continental?,"Torre, com 1993 m.","A Torre da Serra da Estrela, com 1 993 metros de altitude.",0.25
+train_37,llama3.1:8b,Quantas ilhas tem o arquipélago dos Açores?,9 ilhas.,"O arquipélago dos Açores é composto por nove ilhas principais: São Miguel, Santa Maria, Terceira, Graciosa, Flores, Faial, Pico, São Jorge e Corvo.",0.08
+train_150,llama3.1:8b,Onde desagua o Rio Mondego?,Figueira da Foz.,O Rio Mondego desagua no Oceano Atlântico.,0.0
+train_322,llama3.1:8b,Quantos afluentes tem o Rio Mondego?,7 afluentes.,Não há informação disponível sobre o número de afluentes do Rio Mondego.,0.14285714285714285
+test_68,llama3.1:8b,Qual é o ponto mais alto de Portugal Continental?,"Torre, com 1993 m.","A Torre da Serra da Estrela, com 1 993 metros de altitude.",0.25

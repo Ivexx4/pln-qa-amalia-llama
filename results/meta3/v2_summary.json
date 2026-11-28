@@ -1,0 +1,222 @@
+{
+ "out": {
+  "B0_test_from_report": {
+   "llama3.1:8b": {
+    "EM": 0.0659,
+    "Contains": 0.3407,
+    "ROUGE_L": 0.2996,
+    "BERTScore_F1": 0.6733,
+    "Judge": 0.6374
+   },
+   "teex/amalia:q4_K_M": {
+    "EM": 0.1648,
+    "Contains": 0.4176,
+    "ROUGE_L": 0.3735,
+    "BERTScore_F1": 0.7171,
+    "Judge": 0.7033
+   }
+  },
+  "test": {
+   "llama3.1:8b": {
+    "means": {
+     "n": 91,
+     "EM": 0.0989,
+     "Contains": 0.2418,
+     "ROUGE_L": 0.2768,
+     "BERTScore_F1": 0.6557,
+     "Judge": 0.4945
+    },
+    "ci": {
+     "EM": {
+      "mean": 0.0989,
+      "ic95_lo": 0.044,
+      "ic95_hi": 0.1648,
+      "delta_B0": 0.033
+     },
+     "Contains": {
+      "mean": 0.2418,
+      "ic95_lo": 0.1538,
+      "ic95_hi": 0.3297,
+      "delta_B0": -0.0989
+     },
+     "ROUGE_L": {
+      "mean": 0.2768,
+      "ic95_lo": 0.2154,
+      "ic95_hi": 0.3417,
+      "delta_B0": -0.0228
+     },
+     "BERTScore_F1": {
+      "mean": 0.6557,
+      "ic95_lo": 0.6257,
+      "ic95_hi": 0.6872,
+      "delta_B0": -0.0176
+     },
+     "Judge": {
+      "mean": 0.4945,
+      "ic95_lo": 0.3956,
+      "ic95_hi": 0.5934,
+      "delta_B0": -0.1429
+     }
+    }
+   },
+   "teex/amalia:q4_K_M": {
+    "means": {
+     "n": 91,
+     "EM": 0.1538,
+     "Contains": 0.3077,
+     "ROUGE_L": 0.327,
+     "BERTScore_F1": 0.6903,
+     "Judge": 0.6154
+    },
+    "ci": {
+     "EM": {
+      "mean": 0.1538,
+      "ic95_lo": 0.0879,
+      "ic95_hi": 0.2308,
+      "delta_B0": -0.011
+     },
+     "Contains": {
+      "mean": 0.3077,
+      "ic95_lo": 0.2198,
+      "ic95_hi": 0.3956,
+      "delta_B0": -0.1099
+     },
+     "ROUGE_L": {
+      "mean": 0.327,
+      "ic95_lo": 0.2604,
+      "ic95_hi": 0.3981,
+      "delta_B0": -0.0465
+     },
+     "BERTScore_F1": {
+      "mean": 0.6903,
+      "ic95_lo": 0.6557,
+      "ic95_hi": 0.724,
+      "delta_B0": -0.0268
+     },
+     "Judge": {
+      "mean": 0.6154,
+      "ic95_lo": 0.5165,
+      "ic95_hi": 0.7143,
+      "delta_B0": -0.0879
+     }
+    }
+   }
+  },
+  "full": {
+   "llama3.1:8b": {
+    "means": {
+     "n": 453,
+     "EM": 0.0883,
+     "Contains": 0.2892,
+     "ROUGE_L": 0.2725,
+     "BERTScore_F1": 0.6612,
+     "Judge": 0.4967
+    }
+   },
+   "teex/amalia:q4_K_M": {
+    "means": {
+     "n": 453,
+     "EM": 0.1545,
+     "Contains": 0.3377,
+     "ROUGE_L": 0.3247,
+     "BERTScore_F1": 0.6893,
+     "Judge": 0.5673
+    }
+   }
+  }
+ },
+ "per_theme": {
+  "Animais": {
+   "llama3.1:8b": 0.0,
+   "teex/amalia:q4_K_M": 0.0
+  },
+  "Basquetebol": {
+   "llama3.1:8b": 0.0,
+   "teex/amalia:q4_K_M": 0.0
+  },
+  "Cibersegurança": {
+   "llama3.1:8b": 0.5,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Cinema": {
+   "llama3.1:8b": 0.25,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "Corpo Humano e Anatomia": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "F1": {
+   "llama3.1:8b": 0.333,
+   "teex/amalia:q4_K_M": 0.667
+  },
+  "Filosofia": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Futebol": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 0.0
+  },
+  "Gastronomia": {
+   "llama3.1:8b": 0.25,
+   "teex/amalia:q4_K_M": 0.25
+  },
+  "Geografia de Portugal": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "Geografia do Brasil": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "História de Portugal": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Jogos Olímpicos": {
+   "llama3.1:8b": 0.25,
+   "teex/amalia:q4_K_M": 0.5
+  },
+  "Mitologia Grega": {
+   "llama3.1:8b": 1.0,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Motorizações e Energia Automóvel": {
+   "llama3.1:8b": 0.25,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "Países": {
+   "llama3.1:8b": 0.5,
+   "teex/amalia:q4_K_M": 0.25
+  },
+  "Pintura": {
+   "llama3.1:8b": 1.0,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Teologia e Filosofia": {
+   "llama3.1:8b": 0.5,
+   "teex/amalia:q4_K_M": 1.0
+  },
+  "Tradições Académicas de Coimbra": {
+   "llama3.1:8b": 0.0,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "Tradições e festas": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 0.75
+  },
+  "Ténis": {
+   "llama3.1:8b": 0.0,
+   "teex/amalia:q4_K_M": 0.25
+  },
+  "Videojogos": {
+   "llama3.1:8b": 0.5,
+   "teex/amalia:q4_K_M": 0.5
+  },
+  "Vinhos": {
+   "llama3.1:8b": 0.75,
+   "teex/amalia:q4_K_M": 0.25
+  }
+ }
+}

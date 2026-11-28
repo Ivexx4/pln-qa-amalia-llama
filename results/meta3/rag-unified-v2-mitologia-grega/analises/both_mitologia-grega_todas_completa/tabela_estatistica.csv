@@ -1,0 +1,16 @@
+tipo,metrica,modelo,modelo_comparado,n,estimativa,ic_95_inferior,ic_95_superior,teste,estatistica,p_valor,discordantes_amalia,discordantes_outro
+media,EM,llama3.1:8b,,20,0.15,0.0,0.3,,,,,
+media,EM,teex/amalia:q4_K_M,,20,0.25,0.09875000000000114,0.45,,,,,
+diferenca,EM,teex/amalia:q4_K_M,llama3.1:8b,20,0.1,-0.1,0.3,,,,,
+media,Contains,llama3.1:8b,,20,0.35,0.15,0.55,,,,,
+media,Contains,teex/amalia:q4_K_M,,20,0.4,0.2,0.6,,,,,
+diferenca,Contains,teex/amalia:q4_K_M,llama3.1:8b,20,0.05,-0.15,0.25,McNemar exato,2.0,1.0,3.0,2.0
+media,ROUGE_L,llama3.1:8b,,20,0.31262403786145204,0.16110862630885517,0.48057904704944177,,,,,
+media,ROUGE_L,teex/amalia:q4_K_M,,20,0.4031287631214102,0.24475252666723257,0.5743459219293778,,,,,
+diferenca,ROUGE_L,teex/amalia:q4_K_M,llama3.1:8b,20,0.09050472525995812,-0.08675972097403441,0.2804450074633498,Wilcoxon,24.0,0.23931654122149526,,
+media,BERTScore_F1,llama3.1:8b,,20,0.7435291314999999,0.6827197234374999,0.805873308675,,,,,
+media,BERTScore_F1,teex/amalia:q4_K_M,,20,0.7670670985,0.7025358225,0.8329005604749999,,,,,
+diferenca,BERTScore_F1,teex/amalia:q4_K_M,llama3.1:8b,20,0.023537967000000014,-0.04942441322499999,0.101686374825,Wilcoxon,90.0,0.8405336616716674,,
+media,Judge,llama3.1:8b,,20,0.65,0.45,0.85,,,,,
+media,Judge,teex/amalia:q4_K_M,,20,0.85,0.7,1.0,,,,,
+diferenca,Judge,teex/amalia:q4_K_M,llama3.1:8b,20,0.2,0.0,0.4,McNemar exato,1.0,0.21875,5.0,1.0

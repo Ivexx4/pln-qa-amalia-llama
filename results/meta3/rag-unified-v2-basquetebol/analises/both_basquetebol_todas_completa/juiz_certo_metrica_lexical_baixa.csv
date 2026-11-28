@@ -1,0 +1,4 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_168,teex/amalia:q4_K_M,"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",John Stockton,"O jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos, é John Stockton.",0.21052631578947367
+train_202,llama3.1:8b,Em que época foi introduzida a linha de 3 pontos na NBA?,Na época de 1979-1980,A linha de 3 pontos foi introduzida na NBA em 1979.,0.25000000000000006
+train_276,llama3.1:8b,Em que ano a WNBA foi oficialmente estabelecida como liga profissional de basquetebol feminino?,1996,A WNBA foi oficialmente estabelecida em 1996.,0.25

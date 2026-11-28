@@ -1,0 +1,33 @@
+{
+  "name": "chunks-topk-all-themes",
+  "base": {},
+  "grid": {
+    "theme": [
+      "Animais",
+      "Basquetebol",
+      "Cibersegurança",
+      "Cinema",
+      "Corpo Humano e Anatomia",
+      "F1",
+      "Filosofia",
+      "Futebol",
+      "Gastronomia",
+      "Geografia de Portugal",
+      "Geografia do Brasil",
+      "História de Portugal",
+      "Jogos Olímpicos",
+      "Mitologia Grega",
+      "Motorizações e Energia Automóvel",
+      "Países",
+      "Pintura",
+      "Teologia e Filosofia",
+      "Tradições Acadêmicas de Coimbra",
+      "Tradições e festas",
+      "Tênis",
+      "Videojogos",
+      "Vinhos"
+    ],
+    "chunk_chars": [500, 900],
+    "top_k": [1, 3, 5]
+  }
+}

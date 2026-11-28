@@ -1,0 +1,7 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_53,teex/amalia:q4_K_M,Qual é o principal nutriente utilizado como fonte de energia no corpo?,A glucose,Glicose (C6H12O6) é um nutriente principal utilizado como fonte de energia no corpo.,0.0
+train_233,teex/amalia:q4_K_M,Qual é a parte do corpo humano responsável pela digestão mecânica?,A boca,"A boca, especificamente a ação de mastigar, é responsável pela digestão mecânica.",0.2857142857142857
+train_6,llama3.1:8b,Qual é o tipo de célula sanguínea responsável pelo transporte de oxigénio?,Glóbulos vermelhos,As hemácias são as células sanguíneas responsáveis pelo transporte de oxigênio.,0.0
+train_131,llama3.1:8b,O coração humano é dividido internamente em quantas cavidades?,4 cavidades,"O coração humano é dividido internamente em quatro cavidades: a aurícula direita, a aurícula esquerda, a ventrícula direita e a ventrícula esquerda.",0.08333333333333334
+train_207,llama3.1:8b,Qual é a glândula responsável por produzir insulina no corpo humano?,O pâncreas,O pâncreas é a glândula responsável por produzir insulina no corpo humano.,0.2857142857142857
+test_1,llama3.1:8b,Qual é o principal elemento químico que compõe 65% do corpo humano?,Oxigénio,O oxigênio é o principal elemento químico que compõe 65% do corpo humano.,0.14285714285714288

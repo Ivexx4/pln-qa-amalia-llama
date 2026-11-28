@@ -1,0 +1,8 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_99,teex/amalia:q4_K_M,Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,Paris 1900,Os Jogos Olímpicos de 1900 em Paris.,0.22222222222222224
+train_197,teex/amalia:q4_K_M,Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,19,Não há informação suficiente para determinar quantos atletas têm mais de 7 medalhas de ouro olímpicas.,0.0
+train_288,teex/amalia:q4_K_M,Qual foi o primeiro país a ganhar uma medalha de ouro em natação sincronizada e em que edição?,Estados Unidos,Os Estados Unidos ganharam a primeira medalha de ouro em natação sincronizada nos Jogos Olímpicos de Verão de 1984.,0.1904761904761905
+train_48,llama3.1:8b,Qual edição teve um boicote liderado pelos EUA?,Moscovo 1980,Os Jogos Olímpicos de Moscou em 1980.,0.22222222222222224
+train_99,llama3.1:8b,Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,Paris 1900,"As mulheres participaram pela primeira vez nos Jogos Olímpicos em 1900, nos Jogos de Paris.",0.11764705882352941
+train_181,llama3.1:8b,Em que país e cidade foram acolhidos os primeiros Jogos Olímpicos da Era Moderna?,"Atenas, Grécia","Os primeiros Jogos Olímpicos da Era Moderna foram acolhidos na Grécia, na cidade de Atenas.",0.11764705882352941
+train_345,llama3.1:8b,Qual foi o atleta mais velho a ganhar uma medalha olímpica e qual a sua idade?,"Oscar Swahn, 72 anos","O atleta mais velho a ganhar uma medalha olímpica foi Oscar Swahn, que ganhou uma medalha de prata de tiro aos 72 anos.",0.29629629629629634

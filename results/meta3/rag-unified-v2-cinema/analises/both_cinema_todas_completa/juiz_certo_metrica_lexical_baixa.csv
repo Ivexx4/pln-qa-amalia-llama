@@ -1,0 +1,15 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_24,teex/amalia:q4_K_M,"Em que década começou a produção regular da série ""Os Simpsons""?",década de 80,"A produção regular da série ""Os Simpsons"" começou na década de 1980.",0.26666666666666666
+train_46,teex/amalia:q4_K_M,Qua foi o primeiro filme produzido?,A Saída dos Operários da Fábrica Lumière,"""Sortie de l'usine Lumière à Lyon"" (ou ""Empregados deixando a Fábrica Lumière"") é tido como o primeiro audiovisual exibido na história, sendo dirigido e produzido por Louis Lumière.",0.16666666666666663
+train_123,teex/amalia:q4_K_M,Qual é o número aproximado de filmes produzidos na indústria cinematográfica mundial anualmente?,O número depende da definição de filme e das fontes utilizadas.,"Não há um número exato fornecido, mas estima-se que a indústria cinematográfica mundial produza cerca de 500 a 600 filmes por ano.",0.1176470588235294
+train_166,teex/amalia:q4_K_M,Quem inventou cinema?,Auguste e Louis Lumière,"Os irmãos Lumière inventaram o cinema, embora a invenção tenha raízes em trabalhos anteriores de vários inventores.",0.09523809523809523
+train_331,teex/amalia:q4_K_M,Qual o prémio mais valorizado no mundo da cinema?,Oscar,O prémio Óscar ou Prêmios da Academia é o prémio mais valorizado no mundo do cinema.,0.11764705882352941
+train_337,teex/amalia:q4_K_M,Qual é o diretor português que recebeu maior reconhecimento internacional em 2021?,Catarina Vasconcelos,Não há informação sobre um diretor português que tenha recebido maior reconhecimento internacional em 2021.,0.0
+train_341,teex/amalia:q4_K_M,o que define um longa-metragem?,Uma produção audiovisual com mais de 70 min,Um longa-metragem é um filme com uma duração superior a 60 minutos.,0.09523809523809525
+test_3,teex/amalia:q4_K_M,"Qual é o estúdio responsável pela produção do filme ""Os Pássaros""?",Universal Pictures,"A produção do filme ""Os Pássaros"" foi realizada pela Universal Studios.",0.15384615384615385
+test_13,teex/amalia:q4_K_M,Quem foi o primeiro vencedor do prémio Óscar de melhor filme?,Asas (Wings),"O primeiro vencedor do Óscar de melhor filme foi ""Wings"" em 1929.",0.14285714285714285
+train_46,llama3.1:8b,Qua foi o primeiro filme produzido?,A Saída dos Operários da Fábrica Lumière,"""Sortie de l'usine Lumière à Lyon"" é considerado o primeiro audiovisual exibido na história, dirigido e produzido por Louis Lumière.",0.14285714285714285
+train_96,llama3.1:8b,"Em que ano estreou o filme ""Pulp Fiction""?",1994,"O filme ""Pulp Fiction"" estreou em 1994.",0.25
+train_331,llama3.1:8b,Qual o prémio mais valorizado no mundo da cinema?,Oscar,"O Óscar, também conhecido como Prêmios da Academia, é considerado o prêmio mais valorizado no mundo da cinema.",0.10526315789473684
+train_341,llama3.1:8b,o que define um longa-metragem?,Uma produção audiovisual com mais de 70 min,Um longa-metragem é um filme com duração superior a 60 minutos.,0.1
+train_347,llama3.1:8b,"Em que país se localiza a cidade de Cannes, onde se realiza o Festival de Cinema?",França,A cidade de Cannes está localizada na França.,0.2222222222222222

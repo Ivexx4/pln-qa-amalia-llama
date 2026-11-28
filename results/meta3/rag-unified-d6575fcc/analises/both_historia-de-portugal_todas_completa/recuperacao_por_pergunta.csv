@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_36,História de Portugal,LLM,Quem foi responsável pela construção do Palácio da Pena em Sintra?,"Fernando II, rei consorte de D. Maria II.",,0.0,0.42857142857142855,0.3232623338699341,ComunicAR,0,0,0
+train_60,História de Portugal,LLM,Que figura foi responsável pela reforma do sistema fiscal português no século XVIII?,Marquês de Pombal.,,0.0,0.3333333333333333,0.4058784246444702,ComunicAR,0,0,0
+train_81,História de Portugal,HUM,"Quem é o autor da obra ""Os Lusíadas""?",Luís de Camões.,,0.0,0.3333333333333333,0.25212275981903076,ComunicAR,0,0,0
+train_124,História de Portugal,LLM,Qual foi o evento que desencadeou o fim do Estado Novo?,Revolução de 25 de Abril de 1974.,1.0,1.0,1.0,0.5137498378753662,ComunicAR,1,1,1
+train_136,História de Portugal,LLM,Quem foi o primeiro-ministro de Portugal após a implantação da República?,Teófilo Braga.,2.0,0.5,1.0,0.5069459080696106,ComunicAR,0,1,1
+train_146,História de Portugal,HUM,Em que ano aconteceu o grande terramoto em Lisboa?,1755.,,0.0,0.0,0.40358442068099976,ComunicAR,0,0,0
+train_159,História de Portugal,LLM,Em que data se iniciou o período do Estado Novo em Portugal?,1933.,,0.0,0.0,0.585182785987854,ComunicAR,0,0,0
+train_203,História de Portugal,HUM,Quantos sítios portugueses estão atualmente inscritos na Lista do Património Mundial da UNESCO?,17.,,0.0,0.0,0.40147918462753296,ComunicAR,0,0,0
+train_214,História de Portugal,HUM,Em que ano Portugal foi reconhecido como reino independente pelo Tratado de Zamora?,1143.,,0.0,0.0,0.4837478995323181,ComunicAR,0,0,0
+train_234,História de Portugal,LLM,Quem criou o Conselho de Estado após a Revolução de Abril?,António de Spínola.,,0.0,0.6666666666666666,0.49766433238983154,ComunicAR,0,0,0
+train_240,História de Portugal,LLM,Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?,1995.,,0.0,0.0,0.41194862127304077,ComunicAR,0,0,0
+train_243,História de Portugal,HUM,Quem comandava as tropas portuguesas na Batalha de Aljubarrota?,D. Nuno Álvares Pereira.,,0.0,0.25,0.3500756025314331,ComunicAR,0,0,0
+train_246,História de Portugal,HUM,Em que ano foi fundada a Universidade de Coimbra?,1290.,,0.0,0.0,0.39134860038757324,ComunicAR,0,0,0
+train_252,História de Portugal,HUM,"Entre 1580 e 1640, Portugal esteve sob o domínio de que dinastia?","Da dinastia Filipina, com reis espanhóis.",,0.0,0.5,0.30808067321777344,ComunicAR,0,0,0
+train_324,História de Portugal,HUM,Qual navegador português chegou ao Brasil?,Pedro Álvares Cabral.,,0.0,0.0,0.40221530199050903,ComunicAR,0,0,0
+train_344,História de Portugal,LLM,Que navegador ficou conhecido pela exploração do Oceano Índico e das rotas africanas?,Vasco da Gama.,,0.0,0.3333333333333333,0.26551032066345215,ComunicAR,0,0,0
+test_12,História de Portugal,LLM,Qual foi o primeiro tratado comercial assinado entre Portugal e Inglaterra no século XVIII?,"Tratado de Methuen, em 1703.",,0.0,0.4,0.41774982213974,ComunicAR,0,0,0
+test_16,História de Portugal,LLM,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1494.,,0.0,0.0,0.3972182273864746,ComunicAR,0,0,0
+test_38,História de Portugal,HUM,Quem foi o primeiro Rei de Portugal?,D. Afonso Henriques.,,0.0,0.0,0.4868164658546448,ComunicAR,0,0,0
+test_39,História de Portugal,HUM,Quem foi o rei que restaurou a independência de Portugal em 1640?,D. João IV.,,0.0,0.0,0.334147572517395,ComunicAR,0,0,0

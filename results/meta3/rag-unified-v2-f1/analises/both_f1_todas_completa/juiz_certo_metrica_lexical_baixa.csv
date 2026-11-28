@@ -1,0 +1,10 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_165,teex/amalia:q4_K_M,Quantos títulos mundiais venceu o Ayrton Senna?,3,Três,0.0
+train_222,teex/amalia:q4_K_M,"Na Fórmula 1, quem foi o campeão mundial de pilotos em 2025?",Lando Norris,Não há informação sobre o campeão mundial de pilotos de 2025 nos excertos fornecidos.,0.0
+train_250,teex/amalia:q4_K_M,Qual país possui o maior número de pilotos no grid atualmente na Fórmula 1?,Inglaterra,Não há informação sobre o número de pilotos por país no grid atualmente.,0.0
+train_77,llama3.1:8b,Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,Ferrari,A Ferrari é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores.,0.1111111111111111
+train_165,llama3.1:8b,Quantos títulos mundiais venceu o Ayrton Senna?,3,Ayrton Senna venceu três títulos mundiais de Fórmula 1.,0.0
+train_222,llama3.1:8b,"Na Fórmula 1, quem foi o campeão mundial de pilotos em 2025?",Lando Norris,Não há informação disponível sobre o campeão mundial de pilotos em 2025.,0.0
+train_289,llama3.1:8b,Em que ano Max Verstappen venceu o seu primeiro título mundial?,2021,Max Verstappen conquistou seu primeiro título mundial em 2021.,0.19999999999999998
+train_300,llama3.1:8b,Quantos campeonatos mundiais de pilotos foram vencidos por Juan Manuel Fangio?,5,Cinco.,0.0
+test_20,llama3.1:8b,Qual o piloto que mais corridas de Fórmula 1 venceu na história da categoria?,Lewis Hamilton,Lewis Hamilton é o piloto que mais corridas de Fórmula 1 venceu na história da categoria.,0.2222222222222222

@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+Ténis,llama3.1:8b,EM,20,20,n<30,0.05,0.0,0.15
+Ténis,teex/amalia:q4_K_M,EM,20,20,n<30,0.1,0.0,0.25
+Ténis,llama3.1:8b,Contains,20,20,n<30,0.35,0.15,0.55
+Ténis,teex/amalia:q4_K_M,Contains,20,20,n<30,0.35,0.15,0.55
+Ténis,llama3.1:8b,ROUGE_L,20,20,n<30,0.20017653406391797,0.0936597757158419,0.32975942716267787
+Ténis,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.19897212866253117,0.08588839321153564,0.3418369349089163
+Ténis,llama3.1:8b,BERTScore_F1,20,20,n<30,0.611547263,0.5584850889249999,0.6699269753999999
+Ténis,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.6152604685,0.556051944325,0.686275721875
+Ténis,llama3.1:8b,Judge,20,20,n<30,0.6,0.4,0.8
+Ténis,teex/amalia:q4_K_M,Judge,20,20,n<30,0.45,0.25,0.65

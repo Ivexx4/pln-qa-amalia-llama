@@ -1,0 +1,11 @@
+Tema,Modelo,metrica,n_tema,n,aviso,media,ic_95_inferior,ic_95_superior
+História de Portugal,llama3.1:8b,EM,20,20,n<30,0.25,0.05,0.45
+História de Portugal,teex/amalia:q4_K_M,EM,20,20,n<30,0.4,0.2,0.6
+História de Portugal,llama3.1:8b,Contains,20,20,n<30,0.45,0.25,0.65
+História de Portugal,teex/amalia:q4_K_M,Contains,20,20,n<30,0.5,0.3,0.7
+História de Portugal,llama3.1:8b,ROUGE_L,20,20,n<30,0.5564420024420025,0.3793484126984127,0.7247252747252747
+História de Portugal,teex/amalia:q4_K_M,ROUGE_L,20,20,n<30,0.6310449735449736,0.46107076719576723,0.7937830687830688
+História de Portugal,llama3.1:8b,BERTScore_F1,20,20,n<30,0.7939224914999999,0.7101406633625,0.874172206875
+História de Portugal,teex/amalia:q4_K_M,BERTScore_F1,20,20,n<30,0.8004985345,0.7313434538375,0.8642776687499999
+História de Portugal,llama3.1:8b,Judge,20,20,n<30,0.75,0.55,0.9
+História de Portugal,teex/amalia:q4_K_M,Judge,20,20,n<30,0.75,0.55,0.9

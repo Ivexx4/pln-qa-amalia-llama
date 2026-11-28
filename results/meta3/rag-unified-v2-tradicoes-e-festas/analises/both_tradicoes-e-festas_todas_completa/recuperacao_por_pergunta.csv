@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_1,Tradições e festas,LLM,"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",Fête des Vendanges,,0.0,0.0,0.4848216772079468,"Carnaval | Winter festivities, Carnival of Podence",0,0,0
+train_8,Tradições e festas,LLM,Qual é a peregrinação muçulmana a Meca?,Haje,1.0,1.0,1.0,0.7031900882720947,Haje,1,1,1
+train_87,Tradições e festas,HUM,"Como se chama o pão tradicional português, muitas vezes decorado com ovos cozidos inteiros, que os padrinhos costumam oferecer na Páscoa?",Folar,,0.0,0.0,0.4319135546684265,Carnaval,0,0,0
+train_105,Tradições e festas,LLM,Como se chama a celebração que marca o início do ano na Tailândia?,Songkran,,0.0,0.0,0.5012193918228149,Carnaval,0,0,0
+train_130,Tradições e festas,HUM,Que peixe é tradicionalmente assado na brasa e consumido no pão durante os Santos Populares?,Sardinha,,0.0,0.0,0.4016900062561035,Carnaval,0,0,0
+train_149,Tradições e festas,LLM,"Onde se localiza a festa do Dia da Independência do Brasil, com grandes desfiles militares e pirotecnia?","Na Esplanada dos Ministérios, em Brasília",,0.0,0.5,0.4818015694618225,Carnaval,0,0,0
+train_173,Tradições e festas,HUM,Qual é o signo e elemento do Ano Novo Chinês que se iniciará em 2027?,Ano da Cabra de Fogo Yin,,0.0,0.5,0.41782861948013306,"Carnaval | Winter festivities, Carnival of Podence",0,0,0
+train_177,Tradições e festas,HUM,Em que cidade alemã teve origem e ainda se realiza anualmente a Oktoberfest?,Em Munique,,0.0,0.5,0.4075736999511719,Carnaval,0,0,0
+train_198,Tradições e festas,LLM,Em que país se celebra a festividade de Inti Raymi?,No Perú,,0.0,0.5,0.42108792066574097,Carnaval,0,0,0
+train_209,Tradições e festas,LLM,Em que país se encontra o Festival de Jazz de Montreux?,Na Suíça,,0.0,0.5,0.3942391872406006,Carnaval,0,0,0
+train_242,Tradições e festas,HUM,Em que dia se celebra o Thanksgiving Day nos USA?,Celebra-se na quarta quinta-feira do mês de novembro,,0.0,0.6,0.41994643211364746,Carnaval | Haje,0,0,0
+train_265,Tradições e festas,LLM,Qual é o festival de dança mais famoso de Bali?,Dança do Fogo Kecak,,0.0,0.25,0.44633978605270386,Carnaval,0,0,0
+train_266,Tradições e festas,LLM,Quantos dias dura o Carnaval de Veneza?,Dura 10 dias,,0.0,0.3333333333333333,0.6107949614524841,Carnaval,0,0,0
+train_286,Tradições e festas,HUM,Qual é o principal símbolo do St. Patrick's Day?,"Shamrock, o trevo de três folhas",,0.0,0.3333333333333333,0.40542447566986084,"Carnaval | Winter festivities, Carnival of Podence",0,0,0
+train_305,Tradições e festas,HUM,Em que ano o Carnaval de Podence foi classificado como Património Cultural Imaterial da Humanidade pela UNESCO?,Em 2019,,0.0,1.0,0.5557875037193298,"Winter festivities, Carnival of Podence | Carnaval",0,0,0
+train_358,Tradições e festas,HUM,Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,Holi,,0.0,0.0,0.4268839359283447,Carnaval,0,0,0
+test_24,Tradições e festas,HUM,"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",Coco,,0.0,0.0,0.3608887195587158,"Winter festivities, Carnival of Podence | Carnaval",0,0,0
+test_59,Tradições e festas,LLM,Qual é o festival das lanternas no Vietname?,Festival das Lanternas de Hoi Na,,0.0,0.6666666666666666,0.49741029739379883,Carnaval,0,0,0
+test_78,Tradições e festas,HUM,"Como se chama a missa celebrada à meia-noite do dia 25 de dezembro, em Portugal?",Missa do Galo,,0.0,0.3333333333333333,0.4259820580482483,"Carnaval | Winter festivities, Carnival of Podence | Haje",0,0,0
+test_81,Tradições e festas,LLM,Quem celebra o Dia de Muharram com procissões e luto em várias cidades do Irão?,Os Muçulmanos Xiitas,,0.0,0.6666666666666666,0.48654431104660034,Haje,0,0,0

@@ -1,0 +1,2 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_324,llama3.1:8b,Qual navegador português chegou ao Brasil?,Pedro Álvares Cabral.,Não há menção a um navegador português que chegou ao Brasil nos excertos fornecidos.,0.0

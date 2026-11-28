@@ -1,0 +1,21 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_36,História de Portugal,LLM,Quem foi responsável pela construção do Palácio da Pena em Sintra?,"Fernando II, rei consorte de D. Maria II.",,0.0,0.8571428571428571,0.36899471282958984,História de Portugal,0,0,0
+train_60,História de Portugal,LLM,Que figura foi responsável pela reforma do sistema fiscal português no século XVIII?,Marquês de Pombal.,2.0,0.5,1.0,0.4694589376449585,História de Portugal,0,1,1
+train_81,História de Portugal,HUM,"Quem é o autor da obra ""Os Lusíadas""?",Luís de Camões.,,0.0,1.0,0.4695855379104614,História de Portugal,0,0,0
+train_124,História de Portugal,LLM,Qual foi o evento que desencadeou o fim do Estado Novo?,Revolução de 25 de Abril de 1974.,2.0,0.5,1.0,0.5098947882652283,"História de Portugal | O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",0,1,1
+train_136,História de Portugal,LLM,Quem foi o primeiro-ministro de Portugal após a implantação da República?,Teófilo Braga.,1.0,1.0,1.0,0.6177884936332703,História de Portugal,1,1,1
+train_146,História de Portugal,HUM,Em que ano aconteceu o grande terramoto em Lisboa?,1755.,1.0,1.0,1.0,0.5039820075035095,História de Portugal,1,1,1
+train_159,História de Portugal,LLM,Em que data se iniciou o período do Estado Novo em Portugal?,1933.,1.0,1.0,1.0,0.6282023191452026,"História de Portugal | O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975",1,1,1
+train_203,História de Portugal,HUM,Quantos sítios portugueses estão atualmente inscritos na Lista do Património Mundial da UNESCO?,17.,,0.0,0.0,0.4740043878555298,História de Portugal,0,0,0
+train_214,História de Portugal,HUM,Em que ano Portugal foi reconhecido como reino independente pelo Tratado de Zamora?,1143.,1.0,1.0,1.0,0.610414981842041,História de Portugal | Historiography and Portuguese identity: How in Medieval Portugal the kingdom is seen through the eyes of the Iberian Peninsula,1,1,1
+train_234,História de Portugal,LLM,Quem criou o Conselho de Estado após a Revolução de Abril?,António de Spínola.,,0.0,0.6666666666666666,0.49323058128356934,"O início dos trabalhos no Parlamento: 1821, 1911, 1935, 1975 | História de Portugal",0,0,0
+train_240,História de Portugal,LLM,Em que ano é que Portugal se tornou membro da Organização Mundial do Comércio (WTO)?,1995.,2.0,0.5,1.0,0.5386486649513245,História de Portugal,0,1,1
+train_243,História de Portugal,HUM,Quem comandava as tropas portuguesas na Batalha de Aljubarrota?,D. Nuno Álvares Pereira.,,0.0,1.0,0.5504225492477417,História de Portugal,0,0,0
+train_246,História de Portugal,HUM,Em que ano foi fundada a Universidade de Coimbra?,1290.,1.0,1.0,1.0,0.4972432255744934,História de Portugal,1,1,1
+train_252,História de Portugal,HUM,"Entre 1580 e 1640, Portugal esteve sob o domínio de que dinastia?","Da dinastia Filipina, com reis espanhóis.",,0.0,0.6666666666666666,0.5234019160270691,Historiography and Portuguese identity: How in Medieval Portugal the kingdom is seen through the eyes of the Iberian Peninsula | História de Portugal,0,0,0
+train_324,História de Portugal,HUM,Qual navegador português chegou ao Brasil?,Pedro Álvares Cabral.,,0.0,0.0,0.4576495885848999,História de Portugal,0,0,0
+train_344,História de Portugal,LLM,Que navegador ficou conhecido pela exploração do Oceano Índico e das rotas africanas?,Vasco da Gama.,1.0,1.0,1.0,0.47396016120910645,História de Portugal,1,1,1
+test_12,História de Portugal,LLM,Qual foi o primeiro tratado comercial assinado entre Portugal e Inglaterra no século XVIII?,"Tratado de Methuen, em 1703.",,0.0,0.6,0.531853973865509,História de Portugal,0,0,0
+test_16,História de Portugal,LLM,Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1494.,1.0,1.0,1.0,0.6091866493225098,História de Portugal,1,1,1
+test_38,História de Portugal,HUM,Quem foi o primeiro Rei de Portugal?,D. Afonso Henriques.,1.0,1.0,1.0,0.6831552982330322,História de Portugal,1,1,1
+test_39,História de Portugal,HUM,Quem foi o rei que restaurou a independência de Portugal em 1640?,D. João IV.,2.0,0.5,1.0,0.506206750869751,História de Portugal,0,1,1

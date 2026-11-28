@@ -1,0 +1,5 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_277,teex/amalia:q4_K_M,Qual é o país mais populoso do mundo?,Índia,"Em abril de 2023, a Índia deverá ultrapassar a China para se tornar o país mais populoso do mundo, segundo as projeções da ONU.",0.07999999999999999
+train_227,llama3.1:8b,Qual país da Oceania é a maior economia em PIB nominal?,Austrália,A Austrália é a maior economia da Oceania em PIB nominal.,0.16666666666666669
+train_277,llama3.1:8b,Qual é o país mais populoso do mundo?,Índia,"A Índia é o país mais populoso do mundo, ultrapassando a China em abril de 2023.",0.11764705882352941
+test_54,llama3.1:8b,Qual é o país com maior utilização de LLMs?,Estados Unidos da América,Não há informação disponível sobre o país com maior utilização de LLMs nos excertos fornecidos.,0.0

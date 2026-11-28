@@ -1,0 +1,19 @@
+id,Tema,Metodo,Pergunta,Gold,rank_gold,mrr,token_recall,score_top1,fontes,hit@1,hit@3,hit@5
+train_9,Jogos Olímpicos,LLM,Em que país e cidade se organizaram os Jogos Olímpicos de Inverno de 2022?,"Pequim, China",,0.0,1.0,0.6253509521484375,Jogos Olímpicos | Jogos Olímpicos de Verão,0,0,0
+train_34,Jogos Olímpicos,HUM,Em que ano foi introduzida a medalha de bronze?,1904,1.0,1.0,1.0,0.5880633592605591,Jogos Olímpicos | Jogos Olímpicos de Verão,1,1,1
+train_48,Jogos Olímpicos,LLM,Qual edição teve um boicote liderado pelos EUA?,Moscovo 1980,,0.0,0.5,0.628207802772522,Jogos Olímpicos,0,0,0
+train_65,Jogos Olímpicos,LLM,Em que cidade se realizam os Jogos Olímpicos de 2028?,Los Angeles,1.0,1.0,1.0,0.5935503244400024,Jogos Olímpicos | Jogos Olímpicos de Verão,1,1,1
+train_99,Jogos Olímpicos,HUM,Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,Paris 1900,,0.0,1.0,0.6516017317771912,History of the IOC | Jogos Olímpicos de Verão,0,0,0
+train_111,Jogos Olímpicos,HUM,"Na última edição dos jogos olímpicos, que desporto teve a menor média de idades?",Skate,1.0,1.0,1.0,0.5681299567222595,Jogos Olímpicos,1,1,1
+train_132,Jogos Olímpicos,HUM,Quem foi a primeira mulher portuguesa a ganhar uma medalha de ouro olímpica?,Rosa Mota,,0.0,0.0,0.48889631032943726,Jogos Olímpicos de Verão,0,0,0
+train_181,Jogos Olímpicos,LLM,Em que país e cidade foram acolhidos os primeiros Jogos Olímpicos da Era Moderna?,"Atenas, Grécia",,0.0,1.0,0.6833817958831787,Jogos Olímpicos de Verão | Jogos Olímpicos | History of the IOC,0,0,0
+train_197,Jogos Olímpicos,HUM,Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,19,,0.0,0.0,0.6128481030464172,Jogos Olímpicos | Jogos Olímpicos de Verão,0,0,0
+train_241,Jogos Olímpicos,HUM,Qual é o atleta que mais vezes subiu ao pódio sem nunca ganhar uma medalha de ouro olímpica?,Franziska Van Almsick,,0.0,0.0,0.4704406261444092,Jogos Olímpicos | Jogos Olímpicos de Verão,0,0,0
+train_247,Jogos Olímpicos,HUM,Por quantos atletas foi constituída a equipa de Portugal nos Jogos de 2024?,73 atletas,,0.0,0.5,0.5555883049964905,Jogos Olímpicos | Jogos Olímpicos de Verão,0,0,0
+train_288,Jogos Olímpicos,LLM,Qual foi o primeiro país a ganhar uma medalha de ouro em natação sincronizada e em que edição?,Estados Unidos,3.0,0.3333333333333333,1.0,0.5588561296463013,Jogos Olímpicos de Verão,0,1,1
+train_345,Jogos Olímpicos,HUM,Qual foi o atleta mais velho a ganhar uma medalha olímpica e qual a sua idade?,"Oscar Swahn, 72 anos",,0.0,0.25,0.5412754416465759,Jogos Olímpicos de Verão | Jogos Olímpicos,0,0,0
+train_353,Jogos Olímpicos,LLM,Qual foi a primeira mulher a ganhar uma medalha de ouro olímpica e em que edição?,"Charlotte Cooper, Paris 1900",,0.0,0.5,0.5806517601013184,Jogos Olímpicos de Verão | History of the IOC,0,0,0
+test_5,Jogos Olímpicos,LLM,Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,"Dimitrios Loundras, 10 anos",,0.0,0.25,0.533932626247406,Jogos Olímpicos | Jogos Olímpicos de Verão,0,0,0
+test_51,Jogos Olímpicos,LLM,Que atleta conquistou mais medalhas de ouro em uma única edição dos jogos olímpicos?,Michael Phelps,1.0,1.0,1.0,0.6331080198287964,Jogos Olímpicos de Verão,1,1,1
+test_57,Jogos Olímpicos,HUM,Qual é o lema dos Jogos Olímpicos?,"Citius, Altius, Fortius – Communiter",,0.0,0.75,0.6462388038635254,Jogos Olímpicos,0,0,0
+test_74,Jogos Olímpicos,HUM,Qual foi o primeiro português a conquistar uma medalha de ouro olímpica?,Carlos Lopes,,0.0,0.0,0.49325788021087646,Jogos Olímpicos de Verão | Jogos Olímpicos,0,0,0

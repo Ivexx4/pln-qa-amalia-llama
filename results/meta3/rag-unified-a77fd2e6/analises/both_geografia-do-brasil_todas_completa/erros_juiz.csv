@@ -1,0 +1,11 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_28,llama3.1:8b,Geografia do Brasil,LLM,Qual é o maior estado do Brasil em extensão territorial?,Amazonas,O maior estado do Brasil em extensão territorial é o estado de São Paulo.,0.0,0.5938088
+train_33,llama3.1:8b,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,Recife.,0.0,0.63023233
+train_204,llama3.1:8b,Geografia do Brasil,LLM,Qual é o menor estado do Brasil em extensão territorial?,Sergipe,O estado de São Pedro e São Paulo.,0.0,0.5671274
+train_361,llama3.1:8b,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,A distância entre o Brasil e o Paquistão é de aproximadamente 12.000 quilômetros.,0.0,0.55404735
+test_76,llama3.1:8b,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,O Brasil é o quinto país mais populoso do mundo.,0.0,0.63892204
+train_33,teex/amalia:q4_K_M,Geografia do Brasil,HUM,Qual é a maior cidade da região Nordeste do Brasil?,Fortaleza,Salvador,0.0,0.58166885
+train_119,teex/amalia:q4_K_M,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking dos maiores países do mundo?,5º,O Brasil é um dos maiores países do mundo em área territorial e população.,0.0,0.6011184
+train_171,teex/amalia:q4_K_M,Geografia do Brasil,LLM,Qual é o território ultramarino da França que faz fronteira com o Brasil?,Guiana Francesa,Não existe nenhum território ultramarino da França que faça fronteira com o Brasil.,0.0,0.55484813
+train_361,teex/amalia:q4_K_M,Geografia do Brasil,HUM,"Qual é a distância, em quilômetros, entre o Brasil e o Paquistão?",10904,Os excertos fornecidos não contêm informação sobre a distância entre o Brasil e o Paquistão.,0.0,0.5347235
+test_76,teex/amalia:q4_K_M,Geografia do Brasil,HUM,Qual é a posição do Brasil no ranking da população mundial?,7º,O Brasil é o sexto país mais populoso do mundo.,0.0,0.63961154

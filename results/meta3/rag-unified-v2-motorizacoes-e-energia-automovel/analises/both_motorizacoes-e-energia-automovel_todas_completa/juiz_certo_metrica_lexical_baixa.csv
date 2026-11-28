@@ -1,0 +1,8 @@
+id,Modelo,Pergunta,Gold,Pred,ROUGE_L
+train_38,teex/amalia:q4_K_M,A que classe de motores pertence o motor a diesel?,Motores de ignição por compressão,Motor de combustão interna,0.22222222222222224
+test_26,teex/amalia:q4_K_M,Qual é o combustível fóssil mais poluente?,Carvão,O carvão é o combustível fóssil mais poluente.,0.2222222222222222
+test_65,teex/amalia:q4_K_M,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Grafite,Os ânodos das baterias de iões de lítio são habitualmente fabricados em carbono.,0.0
+train_61,llama3.1:8b,Que tipo de motor usa velas de ignição: a gasolina ou a gasóleo?,Gasolina,O motor a gasolina usa velas de ignição.,0.2222222222222222
+train_251,llama3.1:8b,A que tipo de motor pertence o motor Wankel?,Motor rotativo,O motor Wankel é um motor rotativo e uma variação de motor de combustão interna.,0.23529411764705882
+train_282,llama3.1:8b,"O que significa a sigla LFP, nas baterias dos carros elétricos?",Fosfato de ferro-lítio,"LFP é a sigla para ""Lítio Ferro Fosfato"", um tipo de bateria utilizada em carros elétricos.",0.2
+test_65,llama3.1:8b,De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,Grafite,O material habitualmente utilizado para fabricar os ânodos das baterias de iões de lítio é grafite.,0.11764705882352941

@@ -1,0 +1,16 @@
+id,Modelo,Tema,Metodo,Pergunta,Gold,Pred,ROUGE_L,BERTScore_F1
+train_3,llama3.1:8b,Geografia de Portugal,LLM,Qual é a região de Portugal Continental com maior precipitação média anual?,Serra da Peneda / Gerês.,A região de Portugal Continental com maior precipitação média anual é a região do Centro.,0.0,0.47289175
+train_7,llama3.1:8b,Geografia de Portugal,HUM,Quantos habitantes tem o distrito de Coimbra?,Cerca de 400 mil habitantes.,"Infelizmente, não encontrei a resposta nos excertos fornecidos.",0.0,0.55076617
+train_72,llama3.1:8b,Geografia de Portugal,LLM,Qual é o ponto mais alto do território português?,"Montanha do Pico, com 2351 m.","O ponto mais alto do território português é o topónimo de Picoto, no Maciço do Peneda-Gerês, com 1  Parker.",0.15384615384615383,0.62799835
+train_79,llama3.1:8b,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal?,"Ilhéu do Monchique, junto à ilha das Flores","A Ponta de Sagres, no Algarve.",0.14285714285714288,0.5768288
+train_249,llama3.1:8b,Geografia de Portugal,LLM,Qual é a região NUTS II mais populosa de Portugal?,Região do Norte.,A região NUTS II mais populosa de Portugal é a Área Metropolitana de Lisboa.,0.11764705882352941,0.61478996
+train_291,llama3.1:8b,Geografia de Portugal,LLM,Qual é o rio mais longo que nasce em Portugal?,Rio Mondego.,Não encontrei a resposta nos excertos fornecidos.,0.0,0.49264026
+train_3,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é a região de Portugal Continental com maior precipitação média anual?,Serra da Peneda / Gerês.,A informação fornecida não responde à pergunta.,0.0,0.45256263
+train_7,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Quantos habitantes tem o distrito de Coimbra?,Cerca de 400 mil habitantes.,Os excertos fornecidos não contêm a informação sobre a população do distrito de Coimbra.,0.10526315789473682,0.48462686
+train_72,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é o ponto mais alto do território português?,"Montanha do Pico, com 2351 m.","O ponto mais alto do território português é a Torre, no Maciço de Uredanha, na Serra da Estrela.",0.08333333333333333,0.61680156
+train_79,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Qual é o ponto mais a oeste de Portugal?,"Ilhéu do Monchique, junto à ilha das Flores",O ponto mais a oeste de Portugal é o Cabo da Roca.,0.1,0.5548707
+train_249,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é a região NUTS II mais populosa de Portugal?,Região do Norte.,Lisboa,0.0,0.5356247
+train_291,teex/amalia:q4_K_M,Geografia de Portugal,LLM,Qual é o rio mais longo que nasce em Portugal?,Rio Mondego.,O rio mais longo que nasce em Portugal é o rio Douro.,0.14285714285714285,0.59936213
+train_322,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Quantos afluentes tem o Rio Mondego?,7 afluentes.,Os excertos fornecidos não contêm informação sobre o Rio Mondego ou os seus afluentes.,0.125,0.6154229
+train_328,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Qual é o rio de Portugal cuja nascente fica mais a sul do que a foz e que desagua perto da cidade de Setúbal?,Rio Sado.,O rio Tejo.,0.4,0.6713431
+test_23,teex/amalia:q4_K_M,Geografia de Portugal,HUM,Qual é o maior rio que desagua em Portugal?,O rio Tejo.,O maior rio que desagua em Portugal é o rio Douro.,0.28571428571428575,0.7078404
